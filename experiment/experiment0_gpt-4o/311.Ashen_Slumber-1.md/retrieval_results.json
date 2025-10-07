@@ -1,0 +1,868 @@
+{
+  "question": "Can you give me an introduction to the Ashen Slumber in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "gpt-4o"
+  },
+  "filename": "311.Ashen_Slumber-1.md",
+  "difficulty": "2",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.7284354062481551,
+      "bm25_score": 0.9368230407780505,
+      "dense_score": 0.6391264200210571,
+      "metadata": {
+        "source_file": "311.Ashen_Slumber.md",
+        "h1_title": "Ashen Slumber",
+        "chunk_index": 1
+      },
+      "document": "Ashen Slumber is one of the best Transformation Spells in Black Myth: Wukong for crowd control and dealing sustained damage. It has a solid basic combo, a fantastic heavy attack, and a self-destruct attack that can completely destroy groups of enemies."
+    },
+    {
+      "fused_score": 0.6279814160078234,
+      "bm25_score": 0.7240693490404111,
+      "dense_score": 0.5868008732795715,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "h1_title": "Things Black Myth Wukong Doesn't Tell You",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong comes with an in-game journal with some hints and tips but even if you read the know-how and wisdom sections, there’s plenty that the game lets you figure out on your own. To give you a helping hand, here are some things that Black Myth: Wukong doesn’t tell you."
+    },
+    {
+      "fused_score": 0.5965408617249256,
+      "bm25_score": 0.5732641398877323,
+      "dense_score": 0.6065165996551514,
+      "metadata": {
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.4611585021018982,
+      "bm25_score": 0.0,
+      "dense_score": 0.6587978601455688,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Forest of Wolves Walkthrough",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.44525497555732724,
+      "bm25_score": 0.0,
+      "dense_score": 0.6360785365104675,
+      "metadata": {
+        "source_file": "5.Walkthrough.md",
+        "h1_title": "Walkthrough",
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "chunk_index": 6
+      },
+      "document": "Chapter 1 of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.4375126004219055,
+      "bm25_score": 0.0,
+      "dense_score": 0.6250180006027222,
+      "metadata": {
+        "h1_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "7.Chapter_1_-_Black_Cloud,_Red_Fire.md",
+        "h2_title": "Chapter 1 Walkthrough Sections",
+        "chunk_index": 2
+      },
+      "document": "**Chapter 1** of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.4357684016227722,
+      "bm25_score": 0.0,
+      "dense_score": 0.6225262880325317,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "h2_title": "Walkthrough",
+        "chunk_index": 8
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.43255345821380614,
+      "bm25_score": 0.0,
+      "dense_score": 0.6179335117340088,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong Guide",
+        "chunk_index": 3
+      },
+      "document": "Welcome to IGN's Guide to Black Myth: Wukong, an Action RPG by developer Game Science set in the ancient realm of the classic Chinese tale, Journey to the West. As a Monkey Warrior destined to follow in the footsteps of the legendary Sun Wukong, you'll journey across ancient China and face off against countless fearsome Yaoguai creatures."
+    },
+    {
+      "fused_score": 0.42624181509017944,
+      "bm25_score": 0.0,
+      "dense_score": 0.6089168787002563,
+      "metadata": {
+        "h1_title": "Woods of Ember Walkthrough",
+        "chunk_index": 1,
+        "source_file": "36.Woods_of_Ember_Walkthrough.md"
+      },
+      "document": "Chapter 5 of Black Myth: Wukong begins in the Woods of Ember, with The Destined One and Zhu Bajie jumping straight into a fight. Below, you'll find a Walkthrough for the first major area of The Flaming Mountains called Woods of Ember, as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.4256679534912109,
+      "bm25_score": 0.0,
+      "dense_score": 0.6080970764160156,
+      "metadata": {
+        "h1_title": "Chapter 1 - Black Cloud, Red Fire",
+        "chunk_index": 1,
+        "source_file": "7.Chapter_1_-_Black_Cloud,_Red_Fire.md"
+      },
+      "document": "Black Cloud, Red Fire is the first Chapter of Black Myth Wukong, taking place on Black Wind Mountain where the Destined One starts his adventure. This Walkthrough is divided up by the major regions in this chapter within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way."
+    },
+    {
+      "fused_score": 0.42196722626686095,
+      "bm25_score": 0.0,
+      "dense_score": 0.6028103232383728,
+      "metadata": {
+        "h1_title": "Sandgate Village Walkthrough",
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "chunk_index": 3
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.42040014266967773,
+      "bm25_score": 0.0,
+      "dense_score": 0.6005716323852539,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "5.Walkthrough.md",
+        "h1_title": "Walkthrough"
+      },
+      "document": "IGN's Walkthrough for Black Myth: Wukong will guide you through the legendary adventure of the Destined One, following in the footsteps of Sun Wukong and his Journey to the West, and features and in-depth walkthrough for every main chapter and region within, where to find treasure and gear, and how to seek out and defeat the many Yaoguai Bosses."
+    },
+    {
+      "fused_score": 0.41886422634124754,
+      "bm25_score": 0.0,
+      "dense_score": 0.5983774662017822,
+      "metadata": {
+        "h1_title": "Chapter 5 - Golden Child, Crimson Blood",
+        "source_file": "35.Chapter_5_-_Golden_Child,_Crimson_Blood.md",
+        "h2_title": "Chapter 5 Walkthrough Sections",
+        "chunk_index": 2
+      },
+      "document": "Chapter 5 of Black Myth: Wukong takes place in The Flaming Mountains, where lava flows and the paths are covered in ash. With the help of familiar faces, the Destined One treads the treacherous path to come face to face with the Bull King."
+    },
+    {
+      "fused_score": 0.4181351542472839,
+      "bm25_score": 0.0,
+      "dense_score": 0.597335934638977,
+      "metadata": {
+        "h1_title": "Snowhill Path Walkthrough",
+        "chunk_index": 1,
+        "source_file": "21.Snowhill_Path_Walkthrough.md"
+      },
+      "document": "Black Myth: Wukong's Chapter 3 begins in the freezing mountain trail toward The New West. Below you'll find a guide for the first major area of The New West: Snowhill Path, as well as how to win your first encounter with Macaque Chief, and defeat the mighty Kang-Jin Loong."
+    },
+    {
+      "fused_score": 0.41748135089874266,
+      "bm25_score": 0.0,
+      "dense_score": 0.5964019298553467,
+      "metadata": {
+        "source_file": "5.Walkthrough.md",
+        "chunk_index": 2,
+        "h1_title": "Walkthrough"
+      },
+      "document": "In Black Myth: Wukong, you'll need to trek across deadly regions divided up by chapters that you can freely travel between once unlocking Shrines to rest at. Between these shrines you'll have to fight against deadly Yaoguai creatures, and uncover both optional and required Yaoguai Chief \"minibosses\" and Yaoguai King bosses at the end of each region. Every area is also home to many secrets, including treasures, characters and hidden questlines, and even secret bosses."
+    },
+    {
+      "fused_score": 0.4129015564918518,
+      "bm25_score": 0.0,
+      "dense_score": 0.5898593664169312,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "h2_title": "Beginner's Guide and Getting Started",
+        "source_file": "1.black-myth-wukong.md",
+        "chunk_index": 5
+      },
+      "document": "Black Myth: Wukong throws you into the action with only a brief tutorial. So, to help you understand some of the gameplay mechanics and features, we've compiled a list of handy beginner tips and tricks, as well as things that the game doesn't explain to you."
+    },
+    {
+      "fused_score": 0.4112762689590454,
+      "bm25_score": 0.0,
+      "dense_score": 0.5875375270843506,
+      "metadata": {
+        "chunk_index": 2,
+        "h1_title": "Chapter 2 Walkthrough Sections",
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md"
+      },
+      "document": "Chapter 2 of Black Myth: Wukong takes place in the arid badlands of the Yellow Wind Ridge, where a mysterious Rat Sage has taken control of the region with his Yaoguai army."
+    },
+    {
+      "fused_score": 0.4103466749191284,
+      "bm25_score": 0.0,
+      "dense_score": 0.5862095355987549,
+      "metadata": {
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md",
+        "h1_title": "Chapter 3 - White Snow, Ice Cold",
+        "h2_title": "Chapter 3 Walkthrough Sections",
+        "chunk_index": 2
+      },
+      "document": "Chapter 3 of Black Myth: Wukong takes place in the frigid mountains of The New West, where the devious Yellowbrow has taken control of one of the Great Sage's six senses for his own ends."
+    },
+    {
+      "fused_score": 0.40916281938552856,
+      "bm25_score": 0.0,
+      "dense_score": 0.584518313407898,
+      "metadata": {
+        "h1_title": "Ashen Slumber",
+        "chunk_index": 7,
+        "source_file": "311.Ashen_Slumber.md",
+        "h2_title": "Black Myth: Wukong Ashen Slumber Location"
+      },
+      "document": "The Ashen Slumber spell can be found in the first cell within the Pagoda Realm, near the Lower Pagoda Shrine in The New West. However, you will need to interact with the hut in Sandgate Village - Village Entrance, just next to the entrance to the Valley of Despair Shrine area. Its on the first incline up the hill by that large door to the Shrine area."
+    },
+    {
+      "fused_score": 0.4081191539764404,
+      "bm25_score": 0.0,
+      "dense_score": 0.5830273628234863,
+      "metadata": {
+        "h1_title": "Village of Lanxi Walkthrough",
+        "h2_title": "The Webbed Hollow",
+        "chunk_index": 3,
+        "source_file": "28.Village_of_Lanxi_Walkthrough.md"
+      },
+      "document": "You'll awaken in this new realm hiding inside an offering chest for a mysterious \"Lady\", being carried to The Webbed Hollow by two Yaoguai. Eventually, your fiend Zhu Bajie will grow tired of hiding, but before you can bust out, a mysterious woman will eliminate the two Wushan Lesser Guai."
+    },
+    {
+      "fused_score": 0.3,
+      "bm25_score": 1.0,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "311.Ashen_Slumber.md",
+        "h1_title": "Ashen Slumber",
+        "chunk_index": 3
+      },
+      "document": "Ashen Slumber's moveset is as follows:"
+    },
+    {
+      "fused_score": 0.21223550013373232,
+      "bm25_score": 0.7074516671124411,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "h1_title": "New Thunderclap Temple Walkthrough",
+        "h2_title": "Temple Inner Courtyard",
+        "chunk_index": 94
+      },
+      "document": "Try to draw in both if using the Ashen Slumber to detonate yourself to hit them both, and keep one of the overlords between you and his friend at all times to limit how easily the far one can reach you with their swipes."
+    },
+    {
+      "fused_score": 0.20372144730755162,
+      "bm25_score": 0.6790714910251721,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "311.Ashen_Slumber.md",
+        "h1_title": "Ashen Slumber",
+        "chunk_index": 6
+      },
+      "document": "* **Spell: Fiery Burst - Upon self-detonation, deals area damage triggers de-transform.** This is a manual de-transform attack that can be activated to have Ashen Slumber blow up."
+    },
+    {
+      "fused_score": 0.20052156070848584,
+      "bm25_score": 0.6684052023616195,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "321.Wind_Tamer.md",
+        "h1_title": "Wind Tamer",
+        "chunk_index": 1
+      },
+      "document": "The Wind Tamer is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.20052156070848584,
+      "bm25_score": 0.6684052023616195,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "322.Weaver's_Needle.md",
+        "h1_title": "Weaver's Needle",
+        "chunk_index": 1
+      },
+      "document": "Weaver's Needle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.20052156070848584,
+      "bm25_score": 0.6684052023616195,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "323.Plantain_Fan.md",
+        "h1_title": "Plantain Fan",
+        "chunk_index": 1
+      },
+      "document": "Plantain Fan is one of the Vessels you can find in Black Myth: Wukong. Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.1879711082844652,
+      "bm25_score": 0.6265703609482174,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "132.Gray-Bronze_Cart.md",
+        "h1_title": "Gray-Bronze Cart",
+        "chunk_index": 1
+      },
+      "document": "Gray-Bronze Cart is a Yaoguai Chief boss fight that you'll go up against at the start of Chapter 5 in Black Myth: Wukong. Blocking the pathway to the Ashen Pass II, the cart is just one of the Five Element Carts you'll need to fight in this Chapter."
+    },
+    {
+      "fused_score": 0.18474964296248456,
+      "bm25_score": 0.6158321432082818,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "320.Fireproof_Mantle.md",
+        "h1_title": "Fireproof Mantle",
+        "chunk_index": 1
+      },
+      "document": "The Fireproof Mantle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you powerful, active abilities that completely change combat for a brief moment, enhancing your power, defense, and more."
+    },
+    {
+      "fused_score": 0.1846649789469243,
+      "bm25_score": 0.615549929823081,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "130.Brown-Iron_Cart.md",
+        "h1_title": "Brown-Iron Cart",
+        "chunk_index": 1
+      },
+      "document": "Brown-Iron Cart is a Yaoguai Chief boss fight that you'll go up against at the start of Chapter 5 in Black Myth: Wukong. Blocking the pathway from the Ashen Pass to the Camp of Seasons, the cart is just one of the Five Element Carts you'll need to fight in this Chapter."
+    },
+    {
+      "fused_score": 0.18183761884790492,
+      "bm25_score": 0.6061253961596831,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "107.Non-Pure.md",
+        "h1_title": "Non-Pure",
+        "h2_title": "Where to Find Non-Pure",
+        "h3_title": "Non-Pure Miniboss Fight and Guide",
+        "chunk_index": 15
+      },
+      "document": "The one thing his powered up gauntlet isn't great at deflecting is Transformation attacks -- both from Spirits and Spells. The Ashen Slumber in particular is a good bet, as the Rat Captain has a very long evasive dash, and you can breath fire on him that can't be blocked, nor can your Fiery Burst detonation."
+    },
+    {
+      "fused_score": 0.17924745821028307,
+      "bm25_score": 0.5974915273676102,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "chunk_index": 4
+      },
+      "document": "| Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Black Wind Mountain | Yellow Wind Ridge | The New West |\n| The Webbed Hollow | Flaming Mountains |                                                              |"
+    },
+    {
+      "fused_score": 0.17863936837298697,
+      "bm25_score": 0.59546456124329,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "181.The_Spirit_of_Captain_Lotus-Vision.md",
+        "h1_title": "The Spirit of Captain Lotus-Vision",
+        "h2_title": "Where To Use The Spirit of Captain Lotus-Vision in Black Myth: Wukong",
+        "chunk_index": 5
+      },
+      "document": "The Spirit of Captain Lotus Vision isn't used. Instead, possession of it will cause the purple-sealed gates within the Pagoda Realm to unlock, allowing you to enter them to find secrets, gear, enemies, and even Ashen Slumber, one of the Transformation Spells."
+    },
+    {
+      "fused_score": 0.1755516781493084,
+      "bm25_score": 0.5851722604976947,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "207.How_to_Open_the_Purple_Seal_Prison_Doors_in_the_Pagoda_Realm.md",
+        "h1_title": "How to Open the Purple Seal Prison Doors in the Pagoda Realm",
+        "h2_title": "How to Remove the Purple Magic Seals on the Prison Cells in Chapter 3",
+        "chunk_index": 11
+      },
+      "document": "Return to the Lower Pagoda Keeper's Shrine, and you can now make your way back to the prison cell that you first saw with the purple magic seal on it. Speak to the NPC inside, and collect the sword from the dead two-headed rat. This will reward you with the**Ashen Slumber spell.**"
+    },
+    {
+      "fused_score": 0.17256891265165605,
+      "bm25_score": 0.5752297088388535,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "h1_title": "New Thunderclap Temple Walkthrough",
+        "h2_title": "Yaoguai Chief Miniboss Fight - Macaque Chief (Final Encounter)",
+        "chunk_index": 143
+      },
+      "document": "The clones don't have a whole lot of health (but they can replicate most of his moves - including poison spewing!), so go all in and blitz them quickly with a combination of Spirits attacks and Transformation Spells like Ashen Slumber, getting in enough hits to detonate yourself and deal massive damage to everyone if possible."
+    },
+    {
+      "fused_score": 0.17197924196631967,
+      "bm25_score": 0.5732641398877323,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "414.Collectibles.md",
+        "h1_title": "Collectibles",
+        "chunk_index": 3
+      },
+      "document": "Black Myth Wukong Collectibles"
+    },
+    {
+      "fused_score": 0.1691230551504095,
+      "bm25_score": 0.5637435171680317,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "List of Achievements and Trophies in Black Myth: Wukong",
+        "chunk_index": 7
+      },
+      "document": "| All PS5 Exclusive Trophies and Achievements in Black Myth: Wukong | All PS5 Exclusive Trophies and Achievements in Black Myth: Wukong | All PS5 Exclusive Trophies and Achievements in Black Myth: Wukong |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| A Spark of Thought (Bronze) | The Sire and Sons (Bronze) | Fickle Forms (Silver) |"
+    },
+    {
+      "fused_score": 0.1682114174098735,
+      "bm25_score": 0.5607047246995783,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "h1_title": "Medicine Ingredients",
+        "chunk_index": 1
+      },
+      "document": "Medicine Ingredients are one of the most plentiful resources in Black Myth: Wukong. The game is filled with them across the different areas and chapters They are vital for crafting new Consumable Items or stockpiling them to give you an edge in boss battles and tough fights."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6673839926719665,
+      "bm25_score": 1.0,
+      "dense_score": 0.5248342752456665,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.34451743960380554,
+      "bm25_score": 0.0,
+      "dense_score": 0.49216777086257935,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4c/Zodiac_Village_%289%29.png",
+        "alt_text": "Zodiac Village \\(9\\).png",
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md"
+      },
+      "document": "A character with monkey-like features, dressed in ornate armor and a red and blue robe, stands on a snowy beach next to a turbulent sea. They are holding and looking at a large, unrolled scroll. The scene is viewed from over the shoulder of another character. Subtitles at the bottom read: \"The Painted Realm. A peaceful haven I built with my fellow deities.\""
+    },
+    {
+      "fused_score": 0.3396628975868225,
+      "bm25_score": 0.0,
+      "dense_score": 0.48523271083831787,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/69/Wukong_Yellow_50.jpg",
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "alt_text": "Wukong Yellow 50.jpg"
+      },
+      "document": "This is a screenshot from a video game, set in a rocky, cavernous area with large, weathered statues carved into the cliffside. An elderly man with white hair and a yellow robe, carrying gourds on his back, is speaking to a warrior in ornate armor who is seen from behind. Subtitles at the bottom of the screen indicate they are discussing a hidden treasure: \"a scale shed by the Old Loong King of Jing River upon his beheading.\""
+    },
+    {
+      "fused_score": 0.3368568420410156,
+      "bm25_score": 0.0,
+      "dense_score": 0.48122406005859375,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 46.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3359792351722717,
+      "bm25_score": 0.0,
+      "dense_score": 0.4799703359603882,
+      "metadata": {
+        "source_file": "206.How_to_Claim_Deluxe_Edition_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/66/How_To_Claim_Deluxe_Edition_Items_%282%29.png",
+        "alt_text": "How To Claim Deluxe Edition Items \\(2\\).png"
+      },
+      "document": "A dimly lit scene in a rocky, moss-covered area showcases an ornate, East Asian-style shrine. The shrine is surrounded by swirling white wisps of energy and mist on the ground. A small flame burns to the left, and subtitles at the bottom ask, \"What are you waiting for?\"."
+    },
+    {
+      "fused_score": 0.3301142394542694,
+      "bm25_score": 0.0,
+      "dense_score": 0.4715917706489563,
+      "metadata": {
+        "source_file": "63.Guangmou.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/29/Wukong_Bamboo_25.jpg",
+        "alt_text": "Wukong Bamboo 25.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a lush bamboo forest. The player character, a monkey-like figure with a tail and a staff on their back, is in a combat stance facing an enemy named \"Guangmou\" and a shadowy creature. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3298628985881805,
+      "bm25_score": 0.0,
+      "dense_score": 0.47123271226882935,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 59.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/76/Wukong_LowerHollow_59.jpg"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, capturing a boss battle in a gloomy, cavernous setting. A large, black, amorphous monster named \"Zhu Bajie\" hovers menacingly over the player character. The game's user interface, showing health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.32774949073791504,
+      "bm25_score": 0.0,
+      "dense_score": 0.4682135581970215,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c2/Wukong_LowerHollow_43.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 43.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a nighttime combat scene in a traditional East Asian-style courtyard. A character, enveloped in golden, fiery energy, is fighting a large, demonic-looking boss identified as \"Zhu Bajie.\" The boss is unleashing a burst of red and black energy from its shadowy form, which has glowing red eyes. The scene is lit by lanterns on the surrounding buildings, and pink petals are floating in the air. The game's user interface, including health bars and ability icons, is visible on screen."
+    },
+    {
+      "fused_score": 0.3262755751609802,
+      "bm25_score": 0.0,
+      "dense_score": 0.46610796451568604,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b2/Wukong_Snowhill_8.jpg",
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "alt_text": "Wukong Snowhill 8.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a snowy, mountainous landscape with traditional East Asian architecture in the background. In the center, a player character is engaged in combat with a large, grey-skinned humanoid monster wielding a heavy, bladed club. The game's user interface is visible, displaying health bars, ability icons, and a notification that a \"New Lesser Yaoguai Anecdote\" has been recorded."
+    },
+    {
+      "fused_score": 0.32520887851715086,
+      "bm25_score": 0.0,
+      "dense_score": 0.4645841121673584,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/ba/Wukong_BlackWind_15.jpg",
+        "alt_text": "Wukong BlackWind 15.jpg",
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game depicting a combat scene in a dark, torch-lit, and leafy environment. A character in the foreground is engaged with a large, muscular, beast-like enemy identified by a health bar as the \"Black Wind King.\" Subtitles at the bottom of the screen display dialogue from the enemy, which reads: \"Burn, rob, and kill. Such are the deeds of you monkeys.\""
+    },
+    {
+      "fused_score": 0.32518142461776733,
+      "bm25_score": 0.0,
+      "dense_score": 0.4645448923110962,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/27/Furnace_Valley_Walkthrough_%2850%29.png",
+        "source_file": "135.Cloudy_Mist,_Misty_Cloud.md",
+        "alt_text": "Furnace Valley Walkthrough \\(50\\).png"
+      },
+      "document": "This is a screenshot from a video game, depicting a boss encounter in a dark and misty environment. A robed, ghoulish figure holding an ornate staff confronts the viewer, with traditional East Asian architecture visible in the background. At the bottom of the screen, two boss health bars are labeled \"Cloudy Mist\" and \"Misty Cloud,\" above the dialogue, \"Halt! Intruders...to the Princess' palace face death.\""
+    },
+    {
+      "fused_score": 0.32387515306472775,
+      "bm25_score": 0.0,
+      "dense_score": 0.46267879009246826,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 60.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/01/Wukong_LowerHollow_60.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, showing a player character confronting a boss in a gloomy, cavernous setting. The player character, viewed from behind, is armed with a long weapon and stands in a dark, viscous liquid. In front of them is a large, amorphous boss identified by a health bar as \"Zhu Bajie,\" which is emerging from the liquid and has a glowing spot. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3235788345336914,
+      "bm25_score": 0.0,
+      "dense_score": 0.46225547790527344,
+      "metadata": {
+        "alt_text": "Zodiac Village 2.jpg",
+        "source_file": "462.Elder_Armourworm_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/07/Zodiac_Village_2.jpg"
+      },
+      "document": "This is a dimly lit, atmospheric scene set in a misty forest. In the background, a traditional East Asian-style building with a tiled roof is approached by stone stairs, its entrance and a nearby tree illuminated by glowing lanterns. The foreground features a large, ornate, glowing censer, beside which a figure is kneeling. The ground is muddy and uneven, surrounded by dense, gnarled trees."
+    },
+    {
+      "fused_score": 0.3230841636657715,
+      "bm25_score": 0.0,
+      "dense_score": 0.4615488052368164,
+      "metadata": {
+        "alt_text": "Wukong YellowFlower 16.jpg",
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/74/Wukong_YellowFlower_16.jpg"
+      },
+      "document": "From an over-the-shoulder perspective, a character wearing ornate armor with a glowing artifact on their back stands in a forested area. In a clearing ahead, in front of traditional East Asian-style buildings, several figures in dark attire are scattered on the ground, while a few others remain standing in combat stances."
+    },
+    {
+      "fused_score": 0.32299600243568416,
+      "bm25_score": 0.0,
+      "dense_score": 0.461422860622406,
+      "metadata": {
+        "alt_text": "Secrets Wukong \\(2\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/89/Secrets_Wukong_%282%29.png",
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md"
+      },
+      "document": "This is a screenshot from a video game, showing a warrior character confronting a large, monstrous boss named \"Black Loong.\" The battle takes place in a desolate, rocky landscape with a stone lantern in the background. The boss is a crouched, reptilian creature holding a large, spiked mace, while the player character is seen from behind, ready for combat."
+    },
+    {
+      "fused_score": 0.32255185842514034,
+      "bm25_score": 0.0,
+      "dense_score": 0.460788369178772,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 40.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e0/Wukong_LowerHollow_40.jpg"
+      },
+      "document": "This is a screenshot from a video game showing an intense combat scene in a courtyard with cherry blossom trees. A monkey-like warrior, presumably the player character, is in a low stance facing a large, pig-like enemy named Zhu Bajie. The enemy is surrounded by a cloud of blue energy and flying debris, suggesting a powerful attack or impact. Subtitles at the bottom of the screen show Zhu Bajie saying, \"Darn it! Did you see all of that? You think I'm a bad joke, don't you?\". The image includes various user interface elements, such as health bars and ability icons."
+    },
+    {
+      "fused_score": 0.32210541963577266,
+      "bm25_score": 0.0,
+      "dense_score": 0.4601505994796753,
+      "metadata": {
+        "alt_text": "Wukong Bitter 21.jpg",
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/22/Wukong_Bitter_21.jpg"
+      },
+      "document": "This is a dimly lit, atmospheric scene set in a misty forest. A stone staircase leads up to a traditional East Asian-style building with a tiled roof and glowing lanterns. In the foreground, a large, ornate censer glows with an orange light, and a furry, tailed, humanoid creature is hunched over it. Another dark, indistinct figure is crouched near the bottom of the stairs."
+    },
+    {
+      "fused_score": 0.321124130487442,
+      "bm25_score": 0.0,
+      "dense_score": 0.4587487578392029,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/09/Wukong_Lanxi_30.jpg",
+        "source_file": "28.Village_of_Lanxi_Walkthrough.md",
+        "alt_text": "Wukong Lanxi 30.jpg"
+      },
+      "document": "This is a third-person video game screenshot set in a dark, misty, and overgrown environment with traditional East Asian-style architecture. The player character, wearing a grassy cloak, is walking towards a wooden building. Inside an open doorway, a cauldron-like object emitting a golden glow is highlighted by a red dashed circle. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3207866311073303,
+      "bm25_score": 0.0,
+      "dense_score": 0.45826661586761475,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 54.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9e/Wukong_LowerHollow_54.jpg"
+      },
+      "document": "This is a screenshot from a third-person perspective video game set in a dark, rocky cavern. The player's character, wearing ornate armor, stands on ground covered in a thick, black, viscous liquid. In the distance, a large, shiny, monstrous creature named \"Zhu Bajie\" emerges from the liquid, appearing to be a boss enemy. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.32057217359542844,
+      "bm25_score": 0.0,
+      "dense_score": 0.45796024799346924,
+      "metadata": {
+        "alt_text": "Wukong Sahali 12.jpg",
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c0/Wukong_Sahali_12.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a desolate, rocky landscape with ruined East Asian-style architecture. A character, seen from behind, confronts a large, anthropomorphic guard wielding a sword under a dilapidated stone gateway. According to the subtitles, the guard is speaking, saying, \"I am the vanguard of the Yellow Wind King. I patrol this land by royal decree.\" In the distant background, a pagoda and a large Buddha statue are visible."
+    },
+    {
+      "fused_score": 0.15438168291692117,
+      "bm25_score": 0.5146056097230706,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "311.Ashen_Slumber.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/55/Ashen_Slumber.jpg",
+        "alt_text": "Ashen Slumber.jpg"
+      },
+      "document": "This is a screenshot of a video game's \"Set Spells\" menu, specifically showing the \"Transformations\" skill tree. The selected ability is \"Ashen Slumber,\" a high-cost spell that has been \"Awakened.\" The description explains that it transforms the user into a \"rat guai\" that can slash enemies and breathe fire, inflicting a status effect called \"Scorch Bane.\""
+    },
+    {
+      "fused_score": 0.09204989117175794,
+      "bm25_score": 0.30683297057252645,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "39.Chapter_5_Secret_-_Bishui_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0c/Bishui_Cave_Walkthrough_%288%29.png",
+        "alt_text": "Bishui Cave Walkthrough \\(8\\).png"
+      },
+      "document": "In a dark and desolate rocky environment, a character viewed from behind, wearing intricate armor and carrying a staff, walks across ashen ground towards a large wooden chest."
+    },
+    {
+      "fused_score": 0.08674405711197342,
+      "bm25_score": 0.2891468570399114,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/62/Wukong_Bamboo_35.jpg",
+        "alt_text": "Wukong Bamboo 35.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a dark, forested environment. The player's character, armed with a staff, is on a rickety wooden bridge and is confronting a hostile, beast-like creature further ahead. The game's user interface, including health bars and ability icons, is visible, along with subtitles at the bottom that read, \"Come, come! Help a big brother and give them a drubbing!\""
+    },
+    {
+      "fused_score": 0.08401847926609955,
+      "bm25_score": 0.28006159755366516,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "139.Flint_Vanguard.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5c/Field_Fire_Walkthrough_%2825%29.png",
+        "alt_text": "Field Fire Walkthrough \\(25\\).png"
+      },
+      "document": "In a desolate and rocky landscape under an overcast sky, a large, hunched creature made of dark stone with glowing fiery cracks looms over a smaller, armored humanoid figure. The ground is dark and ashen, with jagged mountains visible in the distance."
+    },
+    {
+      "fused_score": 0.08050636340531989,
+      "bm25_score": 0.2683545446843996,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "140.Mother_of_Flamlings.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c5/Field_Fire_Walkthrough_%2833%29.png",
+        "alt_text": "Field Fire Walkthrough \\(33\\).png"
+      },
+      "document": "A high-angle shot from a video game depicts a character wearing a conical hat traversing a dark, desolate, and rocky landscape. The ashen ground features patches of glowing red embers, with a large red arrow pointing to one such patch in the center of the image."
+    },
+    {
+      "fused_score": 0.08050636340531989,
+      "bm25_score": 0.2683545446843996,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "144.Yaksha_King.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b7/Field_Fire_Walkthrough_%2863%29.png",
+        "alt_text": "Field Fire Walkthrough \\(63\\).png"
+      },
+      "document": "In a dark, volcanic landscape, a large, red-skinned creature with long white hair is struck by a massive, horizontal slash of fiery orange energy. A smaller, ornately armored figure is crouched on the ashen ground to the right, with other figures partially visible in the background on the left."
+    },
+    {
+      "fused_score": 0.08050636340531989,
+      "bm25_score": 0.2683545446843996,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "37.Furnace_Valley_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/65/Furnace_Valley_Walkthrough_%2816%29.png",
+        "alt_text": "Furnace Valley Walkthrough \\(16\\).png"
+      },
+      "document": "A figure wearing a conical hat and carrying a staff stands on a high, ashen path overlooking a dark, volcanic cavern. The desolate landscape is illuminated by glowing streams of molten lava and dotted with stone lanterns. Further down the path, a second, muscular figure is hunched over."
+    },
+    {
+      "fused_score": 0.07942136568258167,
+      "bm25_score": 0.26473788560860556,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Yellow_35.jpg",
+        "alt_text": "Wukong Yellow 35.jpg"
+      },
+      "document": "This is a screenshot from a video game, set within the weathered stone courtyard of a temple or ruin. In the center, a warrior with monkey-like features, clad in ornate armor and holding a staff, stands ready. To the right, a large, anthropomorphic pig-like creature sits on the ground. The background is dominated by a massive, carved statue and walls filled with smaller figures in niches. Subtitles at the bottom read, \"It's the right time now. I'm taking it to the right place to give it a try.\""
+    },
+    {
+      "fused_score": 0.07940001139873183,
+      "bm25_score": 0.26466670466243947,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "470.Nine-Capped_Lingzhi_Guai_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/87/Nine-Capped_Location.jpg",
+        "alt_text": "Nine-Capped Location.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game, showing a character holding a staff in a dark, volcanic landscape. A river of molten lava flows through a chasm, and on the ashen ground ahead are two glowing, mushroom-like objects. The game's user interface is visible in the corners of the screen."
+    },
+    {
+      "fused_score": 0.07727609088861116,
+      "bm25_score": 0.25758696962870387,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "37.Furnace_Valley_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e1/Furnace_Valley_Walkthrough_%28104%29.png",
+        "alt_text": "Furnace Valley Walkthrough \\(104\\).png"
+      },
+      "document": "This is a screenshot from a video game set in a dark, cavernous environment. A character stands on ashen ground near a river of lava on the left. A large red arrow points up a central stone staircase towards a faint, floating wisp-like object, which is circled in red to highlight it as a point of interest."
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.07243225198733053,
+      "bm25_score": 0.24144083995776844,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f8/Woods_Ember_Walkthrough_%28104%29.png",
+        "alt_text": "Woods Ember Walkthrough \\(104\\).png"
+      },
+      "document": "In a dark and rocky volcanic landscape, two figures are positioned within a canyon illuminated by rivers of molten lava. The foreground is dominated by a character seen from behind, wearing an ornate mask and carrying a long staff, who appears to be walking across the ashen ground. In the distance, a smaller figure stands near the glowing lava flow."
+    },
+    {
+      "fused_score": 0.0715354514413205,
+      "bm25_score": 0.23845150480440164,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "138.Nine-Capped_Lingzhi_Guai.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2f/Field_Fire_Walkthrough_.png",
+        "alt_text": "Field Fire Walkthrough .png"
+      },
+      "document": "This is a video game screenshot showing a character from a third-person perspective in a dark, volcanic landscape. The character, wearing a conical hat and carrying a weapon on their back, stands on ashen ground before a small, illuminated shrine. In the background, a river of glowing lava flows through a rocky canyon, and a red circular user interface element highlights something in the distance."
+    },
+    {
+      "fused_score": 0.06815984015281897,
+      "bm25_score": 0.22719946717606324,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "146.Bishui_Golden-Eyed_Beast.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c0/Bishui_Cave_Walkthrough_%2839%29.png",
+        "alt_text": "Bishui Cave Walkthrough \\(39\\).png"
+      },
+      "document": "This is a dramatic fantasy scene set within a dark cavern that features a stark contrast between fire and ice. A large, horned monster wreathed in flames stands on dark, ashen ground, leaving a fiery trail. In the foreground, a smaller, armored figure stands in a pool of molten lava, facing the creature. The background is dominated by massive, sharp ice formations and a frozen structure."
+    },
+    {
+      "fused_score": 0.06702394420116595,
+      "bm25_score": 0.22341314733721981,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Black-myth-wukong-celestial-nonary-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-nonary-pill.jpg"
+      },
+      "document": "A decorative object is shown against a solid black background. It features a textured, golden sphere that appears to be floating above a bowl shaped like a lotus flower. The lotus bowl has layered petals with a rustic, multi-toned finish in shades of dark blue, black, and bronze."
+    },
+    {
+      "fused_score": 0.06583005128826978,
+      "bm25_score": 0.2194335042942326,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "146.Bishui_Golden-Eyed_Beast.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c8/Bishui_Cave_Walkthrough_%2837%29.png",
+        "alt_text": "Bishui Cave Walkthrough \\(37\\).png"
+      },
+      "document": "This is a digitally rendered image of a dark, cavernous landscape illuminated by fire and lava. In the foreground, a figure wearing a conical hat stands on the dark, ashen ground. The center of the scene is marked by intersecting lines of fire. In the background, a river of molten lava flows, from which a large, fiery, rock-like creature appears to be emerging. To the right, a massive, partially lit stone statue of a robed figure looms in the darkness."
+    },
+    {
+      "fused_score": 0.06411708281500741,
+      "bm25_score": 0.21372360938335805,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "377.Crafting_Materials.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/31/Black-myth-wukong-celestial-ribbon.jpg",
+        "alt_text": "Black-myth-wukong-celestial-ribbon.jpg"
+      },
+      "document": "This is a digital illustration of a mat with a blue and purple gradient, partially rolled up against a solid black background."
+    },
+    {
+      "fused_score": 0.0621877679581444,
+      "bm25_score": 0.20729255986048134,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d5/Wukong_BlackWind_10.jpg",
+        "alt_text": "Wukong BlackWind 10.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game, set in a dark, leaf-strewn clearing at night. The player's character is confronting a swirling vortex of dark energy and white light particles. An on-screen health bar identifies this entity as the \"Black Wind King,\" with a line of dialogue below it that reads, \"I am the Black Wind!\"."
+    },
+    {
+      "fused_score": 0.06072867265414485,
+      "bm25_score": 0.2024289088471495,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b8/Black-myth-wukong-fire-date-seed.jpg",
+        "alt_text": "Black-myth-wukong-fire-date-seed.jpg"
+      },
+      "document": "Against a solid black background, a dark, footed tray with a metallic sheen holds five small, light-colored, round objects."
+    }
+  ]
+}

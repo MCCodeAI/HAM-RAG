@@ -1,0 +1,886 @@
+{
+  "question": "Can you give me an introduction to the Cold Iron Leaves in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "gemini-2.5-pro"
+  },
+  "filename": "386.Cold_Iron_Leaves-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8047384798526764,
+      "bm25_score": 1.0,
+      "dense_score": 0.7210549712181091,
+      "metadata": {
+        "source_file": "386.Cold_Iron_Leaves.md",
+        "h1_title": "Cold Iron Leaves",
+        "chunk_index": 1
+      },
+      "document": "The Cold Iron Leaves is one of the basic materials in Black Myth: Wukong. It is used for upgrades like many of the other materials in the game."
+    },
+    {
+      "fused_score": 0.44367846250534054,
+      "bm25_score": 0.0,
+      "dense_score": 0.6338263750076294,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "h1_title": "Forest of Wolves Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.42383279800415036,
+      "bm25_score": 0.0,
+      "dense_score": 0.6054754257202148,
+      "metadata": {
+        "chunk_index": 3,
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong Guide"
+      },
+      "document": "Welcome to IGN's Guide to Black Myth: Wukong, an Action RPG by developer Game Science set in the ancient realm of the classic Chinese tale, Journey to the West. As a Monkey Warrior destined to follow in the footsteps of the legendary Sun Wukong, you'll journey across ancient China and face off against countless fearsome Yaoguai creatures."
+    },
+    {
+      "fused_score": 0.4206736803054809,
+      "bm25_score": 0.0,
+      "dense_score": 0.6009624004364014,
+      "metadata": {
+        "chunk_index": 6,
+        "h1_title": "Walkthrough",
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "5.Walkthrough.md"
+      },
+      "document": "Chapter 1 of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.42010883092880247,
+      "bm25_score": 0.0,
+      "dense_score": 0.6001554727554321,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "h1_title": "Sandgate Village Walkthrough",
+        "chunk_index": 3
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.4175808191299438,
+      "bm25_score": 0.0,
+      "dense_score": 0.5965440273284912,
+      "metadata": {
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Snowhill Path Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 3 begins in the freezing mountain trail toward The New West. Below you'll find a guide for the first major area of The New West: Snowhill Path, as well as how to win your first encounter with Macaque Chief, and defeat the mighty Kang-Jin Loong."
+    },
+    {
+      "fused_score": 0.41695772409439086,
+      "bm25_score": 0.0,
+      "dense_score": 0.5956538915634155,
+      "metadata": {
+        "h1_title": "Chapter 3 - White Snow, Ice Cold",
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md",
+        "chunk_index": 1
+      },
+      "document": "White Snow, Ice Cold is the third Chapter of Black Myth Wukong, taking place in The New West where the Destined One must outwit the dangerous lord of the land, Yellowbrow, and escape his pagoda realm prison. This Walkthrough is divided up by the major regions in this chapter within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way."
+    },
+    {
+      "fused_score": 0.41493318676948543,
+      "bm25_score": 0.0,
+      "dense_score": 0.5927616953849792,
+      "metadata": {
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3,
+        "source_file": "423.Spirit_Locations.md"
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.4136716842651367,
+      "bm25_score": 0.0,
+      "dense_score": 0.5909595489501953,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "chunk_index": 1,
+        "h1_title": "Things Black Myth Wukong Doesn't Tell You"
+      },
+      "document": "Black Myth: Wukong comes with an in-game journal with some hints and tips but even if you read the know-how and wisdom sections, there’s plenty that the game lets you figure out on your own. To give you a helping hand, here are some things that Black Myth: Wukong doesn’t tell you."
+    },
+    {
+      "fused_score": 0.4125615119934082,
+      "bm25_score": 0.0,
+      "dense_score": 0.5893735885620117,
+      "metadata": {
+        "source_file": "5.Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Walkthrough"
+      },
+      "document": "IGN's Walkthrough for Black Myth: Wukong will guide you through the legendary adventure of the Destined One, following in the footsteps of Sun Wukong and his Journey to the West, and features and in-depth walkthrough for every main chapter and region within, where to find treasure and gear, and how to seek out and defeat the many Yaoguai Bosses."
+    },
+    {
+      "fused_score": 0.4103732109069824,
+      "bm25_score": 0.0,
+      "dense_score": 0.586247444152832,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "7.Chapter_1_-_Black_Cloud,_Red_Fire.md",
+        "h1_title": "Chapter 1 - Black Cloud, Red Fire"
+      },
+      "document": "Black Cloud, Red Fire is the first Chapter of Black Myth Wukong, taking place on Black Wind Mountain where the Destined One starts his adventure. This Walkthrough is divided up by the major regions in this chapter within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way."
+    },
+    {
+      "fused_score": 0.40983510613441465,
+      "bm25_score": 0.0,
+      "dense_score": 0.5854787230491638,
+      "metadata": {
+        "h2_title": "Chapter 1 Walkthrough Sections",
+        "h1_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "7.Chapter_1_-_Black_Cloud,_Red_Fire.md",
+        "chunk_index": 2
+      },
+      "document": "**Chapter 1** of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.40841238498687743,
+      "bm25_score": 0.0,
+      "dense_score": 0.5834462642669678,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "h2_title": "Beginner's Guide and Getting Started",
+        "chunk_index": 5,
+        "source_file": "1.black-myth-wukong.md"
+      },
+      "document": "Black Myth: Wukong throws you into the action with only a brief tutorial. So, to help you understand some of the gameplay mechanics and features, we've compiled a list of handy beginner tips and tricks, as well as things that the game doesn't explain to you."
+    },
+    {
+      "fused_score": 0.40659700632095336,
+      "bm25_score": 0.0,
+      "dense_score": 0.5808528661727905,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "chunk_index": 8,
+        "source_file": "1.black-myth-wukong.md",
+        "h2_title": "Walkthrough"
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.4063829243183136,
+      "bm25_score": 0.0,
+      "dense_score": 0.580547034740448,
+      "metadata": {
+        "chunk_index": 2,
+        "h1_title": "Chapter 3 - White Snow, Ice Cold",
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md",
+        "h2_title": "Chapter 3 Walkthrough Sections"
+      },
+      "document": "Chapter 3 of Black Myth: Wukong takes place in the frigid mountains of The New West, where the devious Yellowbrow has taken control of one of the Great Sage's six senses for his own ends."
+    },
+    {
+      "fused_score": 0.4045710504055023,
+      "bm25_score": 0.0,
+      "dense_score": 0.5779586434364319,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Woods of Ember Walkthrough",
+        "source_file": "36.Woods_of_Ember_Walkthrough.md"
+      },
+      "document": "Chapter 5 of Black Myth: Wukong begins in the Woods of Ember, with The Destined One and Zhu Bajie jumping straight into a fight. Below, you'll find a Walkthrough for the first major area of The Flaming Mountains called Woods of Ember, as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.3990625381469726,
+      "bm25_score": 0.0,
+      "dense_score": 0.5700893402099609,
+      "metadata": {
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "chunk_index": 3,
+        "h1_title": "Snowhill Path Walkthrough"
+      },
+      "document": "In Black Myth Wukong's third chapter, the Destined One will travel far from the arid deserts to the snowy mountaintops of The New West, where you'll spy an odd character masquerading as a statue."
+    },
+    {
+      "fused_score": 0.3984215438365936,
+      "bm25_score": 0.0,
+      "dense_score": 0.5691736340522766,
+      "metadata": {
+        "chunk_index": 2,
+        "h1_title": "Chapter 2 Walkthrough Sections",
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md"
+      },
+      "document": "Chapter 2 of Black Myth: Wukong takes place in the arid badlands of the Yellow Wind Ridge, where a mysterious Rat Sage has taken control of the region with his Yaoguai army."
+    },
+    {
+      "fused_score": 0.3966949939727783,
+      "bm25_score": 0.0,
+      "dense_score": 0.5667071342468262,
+      "metadata": {
+        "h1_title": "Chapter 5 - Golden Child, Crimson Blood",
+        "h2_title": "Chapter 5 Walkthrough Sections",
+        "source_file": "35.Chapter_5_-_Golden_Child,_Crimson_Blood.md",
+        "chunk_index": 2
+      },
+      "document": "Chapter 5 of Black Myth: Wukong takes place in The Flaming Mountains, where lava flows and the paths are covered in ash. With the help of familiar faces, the Destined One treads the treacherous path to come face to face with the Bull King."
+    },
+    {
+      "fused_score": 0.39565754532814024,
+      "bm25_score": 0.0,
+      "dense_score": 0.5652250647544861,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "280.Frostsprout_Twig.md",
+        "h1_title": "Frostsprout Twig"
+      },
+      "document": "The Frostsprout Twig Curios item in Black Myth: Wukong can be found within Chapter 3 of the game. While well-hidden, you will want to pick this up as it is locked behind a secret boss that will open additional areas in the Pagoda Realm."
+    },
+    {
+      "fused_score": 0.2954773260366942,
+      "bm25_score": 0.984924420122314,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "251.Loongscale_Set.md",
+        "h1_title": "Loongscale Set",
+        "chunk_index": 7
+      },
+      "document": "* 5 Silk, 2 Cold Iron Leaves, 4,500 Will - headgear\n  * 1 Silk, 1 Cold Iron Leaves, 2,000 Will - arms\n  * 2 Silk, 1 Cold Iron Leaves 2,700 Will - legs"
+    },
+    {
+      "fused_score": 0.29238817514779253,
+      "bm25_score": 0.9746272504926418,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "250.Insect_Set.md",
+        "h1_title": "Insect Set",
+        "chunk_index": 7
+      },
+      "document": "* 4 Silk, 2 Cold Iron Leaves, 3,600 Will - headgear\n  * 1 Deathstinger (Material) 5 Cold Iron Leaves, 2 Fine Gold Thread, 8,000 Will - body\n  * 1 Silk, 1 Cold Iron Leaves, 2,100 Will - arms\n  * 2 Silk, 1 Cold Iron Leaves 3,000 Will - legs"
+    },
+    {
+      "fused_score": 0.2871413254418552,
+      "bm25_score": 0.9571377514728507,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "h1_title": "Woods of Ember Walkthrough",
+        "h2_title": "Camp of Seasons",
+        "h3_title": "Tip!",
+        "chunk_index": 34
+      },
+      "document": "Once the area is clear, open the chest that the Bull Soldier was guarding. This will give you Cold Iron Leaves and Will."
+    },
+    {
+      "fused_score": 0.2831786828387036,
+      "bm25_score": 0.9439289427956787,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "252.Iron_Set.md",
+        "h1_title": "Iron Set",
+        "chunk_index": 7
+      },
+      "document": "* 4 Cold Iron Leaves, 2 Fine Gold Thread, 1 The Duskveil's Horn, 6,400 Will - headgear\n  * 5 Cold Iron Leaves, 2 Fine Gold Thread, 8,000 Will - body\n  * 1 Cold Iron Leaves, 1 Fine Gold Thread, 4,800 Will - arms\n  * 2 Silk, 1 Cold Iron Leaves, 4,500 Will - legs"
+    },
+    {
+      "fused_score": 0.2831786828387036,
+      "bm25_score": 0.9439289427956787,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "257.Golden_Set.md",
+        "h1_title": "Golden Set",
+        "chunk_index": 7
+      },
+      "document": "* 4 Cold Iron Leaves, 1 Fine Gold Thread, 6,000 Will - headgear\n  * 5 Cold Iron Leaves, 2 Fine Gold Thread, 8,000 Will - body\n  * 1 Cold Iron Leaves, 1 Fine Gold Thread, 3,600 Will - arms\n  * 2 Cold Iron Leaves, 1 Fine Gold Thread, 4,800 Will - legs"
+    },
+    {
+      "fused_score": 0.2831786828387036,
+      "bm25_score": 0.9439289427956787,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "258.Non-Pure_Set.md",
+        "h1_title": "Non-Pure Set",
+        "chunk_index": 7
+      },
+      "document": "* 4 Cold Iron Leaves, 2 Fine Gold Thread, 7,200 Will - headgear\n  * 5 Cold Iron Leaves, 2 Fine Gold Thread, 8,100 Will - body\n  * 1 Cold Iron Leaves, 1 Fine Gold Thread, 3,600 Will - arms\n  * 2 Cold Iron Leaves, 1 Fine Gold Thread, 5,400 Will - legs"
+    },
+    {
+      "fused_score": 0.2831786828387036,
+      "bm25_score": 0.9439289427956787,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "261.Centipede_Set.md",
+        "h1_title": "Centipede Set",
+        "chunk_index": 7
+      },
+      "document": "* 4 Cold Iron Leaves, 2 Fine Gold Thread, 7,500 Will - headgear\n  * 5 Cold Iron Leaves, 2 Fine Gold Thread, 8,400 Will - body\n  * 1 Cold Iron Leaves, 1 Fine Gold Thread, 4,000 Will - arms\n  * 2 Cold Iron Leaves, 1 Fine Gold Thread, 6,000 Will - legs"
+    },
+    {
+      "fused_score": 0.2831786828387036,
+      "bm25_score": 0.9439289427956787,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "265.Yaksha_Outrage_Set.md",
+        "h1_title": "Yaksha Outrage Set",
+        "chunk_index": 7
+      },
+      "document": "* 4 Cold Iron Leaves 2 Fine Gold Thread, 8,100 Will - headgear\n  * 5 Cold Iron Leaves, 2 Fine Gold Thread, 9,000 Will - body\n  * 1 Cold Iron Leaves, 1 Fine Gold Thread, 4,800 Will - arms\n  * 2 Cold Iron Leaves, 1 Fine Gold Thread, 7,200 Will - legs"
+    },
+    {
+      "fused_score": 0.274432208596502,
+      "bm25_score": 0.9147740286550068,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "h1_title": "How to Unlock the Zodiac Village and Upgrade Armor",
+        "h2_title": "How to Upgrade Armor",
+        "chunk_index": 15
+      },
+      "document": "Rarity        | Materials Required for Upgrade                               \n---|---  \n **Uncommon**  |Will,  Silk\n**Rare**|Will, Silk, Cold Iron Leaves\n**Epic**|Will, Cold Iron Leaves, Fine Gold Thread\n**Legendary**|Will, Cold Iron Leaves, Fine Gold Thread"
+    },
+    {
+      "fused_score": 0.22557873238778858,
+      "bm25_score": 0.7519291079592954,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "113.Elder_Amourworm.md",
+        "h1_title": "Elder Amourworm",
+        "chunk_index": 2
+      },
+      "document": "* Rewards: Proto-Amourworm, Cold Iron Leaves, Silk, 1562 Experience, 1465 Will"
+    },
+    {
+      "fused_score": 0.22557873238778858,
+      "bm25_score": 0.7519291079592954,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "386.Cold_Iron_Leaves.md",
+        "h1_title": "Cold Iron Leaves",
+        "chunk_index": 2
+      },
+      "document": "Cold Iron Leaves can be found throughout the game's six chapters in the following locations:"
+    },
+    {
+      "fused_score": 0.22557873238778858,
+      "bm25_score": 0.7519291079592954,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "99.Lang-Li-Guhh-Lang.md",
+        "h1_title": "Lang-Li-Guhh-Lang",
+        "chunk_index": 2
+      },
+      "document": "* **Rewards:** Tadpole, Cold Iron Leaves, Random Materials, 1270 Experience, 904 Will"
+    },
+    {
+      "fused_score": 0.21974852317099405,
+      "bm25_score": 0.7324950772366469,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "100.Non-Able.md",
+        "h1_title": "Non-Able",
+        "chunk_index": 2
+      },
+      "document": "* **Rewards:** Non-Able Spirit, Blood of the Iron Bull, Cold Iron Leaves, Random Materials, 1847 Experience, 1182 Will"
+    },
+    {
+      "fused_score": 0.21974852317099405,
+      "bm25_score": 0.7324950772366469,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "106.Non-Void.md",
+        "h1_title": "Non-Void",
+        "chunk_index": 2
+      },
+      "document": "* **Rewards:** Non-Void Spirit, Blood of the Iron Bull, Cold Iron Leaves, Random Materials, 1847 Experience, 1195 Will"
+    },
+    {
+      "fused_score": 0.2154810166443504,
+      "bm25_score": 0.7182700554811681,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "98.Non-White.md",
+        "h1_title": "Non-White",
+        "chunk_index": 2
+      },
+      "document": "* **Rewards:** Non-White Spirit, Blood of the Iron Bull, Cold Iron Leaves x2, Random Materials, 1847 Experience, 1188 Will"
+    },
+    {
+      "fused_score": 0.21479976219077754,
+      "bm25_score": 0.7159992073025918,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "102.Green-Capped_Martialist.md",
+        "h1_title": "Green-Capped Martialist",
+        "chunk_index": 2
+      },
+      "document": "* Rewards: Spell-Binder Spell, Cold Iron Leaves, Random Materials, 1847 Experience, 1190 Will"
+    },
+    {
+      "fused_score": 0.21138068881774497,
+      "bm25_score": 0.7046022960591499,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "h1_title": "Snow Fox Questline",
+        "h2_title": "Where to Find the Snow Fox",
+        "h3_title": "Yaoguai Chief Boss - Non-Void",
+        "chunk_index": 21
+      },
+      "document": "When he's down, you'll earn 1x Tonifying Decoction, 2x Cold Iron Leaves, Blood of the Iron Bull, 1,201 Will, and you'll be able to absorb the spirit of Non-Void."
+    },
+    {
+      "fused_score": 0.20043359567711017,
+      "bm25_score": 0.6681119855903672,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "92.Captain_Lotus-Vision.md",
+        "h1_title": "Captain Lotus-Vision",
+        "chunk_index": 2
+      },
+      "document": "* **Rewards:** Spirit of Captain Lotus-Vision, Frostsprout Twig, Mind Core, Cold Iron Leaves, 1847 Experience, 1198 Will"
+    },
+    {
+      "fused_score": 0.20043359567711017,
+      "bm25_score": 0.6681119855903672,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "97.Apramana_Bat.md",
+        "h1_title": "Apramana Bat",
+        "chunk_index": 2
+      },
+      "document": "* **Rewards:** Cold Iron Leaves x2, 1847 Experience, 1176 Will (First Encounter), Apramana Bat Spirit (Second Encounter)"
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6712713479995727,
+      "bm25_score": 1.0,
+      "dense_score": 0.5303876399993896,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.33474581241607665,
+      "bm25_score": 0.0,
+      "dense_score": 0.4782083034515381,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "alt_text": "Wukong Yellow 50.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/69/Wukong_Yellow_50.jpg"
+      },
+      "document": "This is a screenshot from a video game, set in a rocky, cavernous area with large, weathered statues carved into the cliffside. An elderly man with white hair and a yellow robe, carrying gourds on his back, is speaking to a warrior in ornate armor who is seen from behind. Subtitles at the bottom of the screen indicate they are discussing a hidden treasure: \"a scale shed by the Old Loong King of Jing River upon his beheading.\""
+    },
+    {
+      "fused_score": 0.33311777114868163,
+      "bm25_score": 0.0,
+      "dense_score": 0.47588253021240234,
+      "metadata": {
+        "alt_text": "Zodiac Village \\(9\\).png",
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4c/Zodiac_Village_%289%29.png"
+      },
+      "document": "A character with monkey-like features, dressed in ornate armor and a red and blue robe, stands on a snowy beach next to a turbulent sea. They are holding and looking at a large, unrolled scroll. The scene is viewed from over the shoulder of another character. Subtitles at the bottom read: \"The Painted Realm. A peaceful haven I built with my fellow deities.\""
+    },
+    {
+      "fused_score": 0.3325215458869934,
+      "bm25_score": 0.0,
+      "dense_score": 0.475030779838562,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 40.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e0/Wukong_LowerHollow_40.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game showing an intense combat scene in a courtyard with cherry blossom trees. A monkey-like warrior, presumably the player character, is in a low stance facing a large, pig-like enemy named Zhu Bajie. The enemy is surrounded by a cloud of blue energy and flying debris, suggesting a powerful attack or impact. Subtitles at the bottom of the screen show Zhu Bajie saying, \"Darn it! Did you see all of that? You think I'm a bad joke, don't you?\". The image includes various user interface elements, such as health bars and ability icons."
+    },
+    {
+      "fused_score": 0.32981345653533933,
+      "bm25_score": 0.0,
+      "dense_score": 0.4711620807647705,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f6/Wukong_YellowLoong_13.jpg",
+        "alt_text": "Wukong YellowLoong 13.jpg",
+        "source_file": "116.Yellow_Loong.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat scene in a dark, misty forest. The player character is facing a large, horned enemy named \"Yellow Loong,\" who is wielding a polearm and is surrounded by blue lightning. The game's user interface is visible, displaying the player's available items and special abilities."
+    },
+    {
+      "fused_score": 0.327409154176712,
+      "bm25_score": 0.0,
+      "dense_score": 0.4677273631095886,
+      "metadata": {
+        "alt_text": "Wukong Bamboo 25.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/29/Wukong_Bamboo_25.jpg",
+        "source_file": "63.Guangmou.md"
+      },
+      "document": "This is a screenshot from a third-person video game set in a lush bamboo forest. The player character, a monkey-like figure with a tail and a staff on their back, is in a combat stance facing an enemy named \"Guangmou\" and a shadowy creature. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.32680804729461665,
+      "bm25_score": 0.0,
+      "dense_score": 0.46686863899230957,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 46.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.32501690983772275,
+      "bm25_score": 0.0,
+      "dense_score": 0.4643098711967468,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/71/Wukong_Thunderclap_14.jpg",
+        "source_file": "105.Monk_from_the_Sea.md",
+        "alt_text": "Wukong Thunderclap 14.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a snowy courtyard with East Asian-style architecture. The player character, seen from behind, wears a shaggy cloak and wields a long spear with a glowing orange tip. In front of them, five shirtless figures kneel in the snow before a large, ornate censer. The game's user interface, showing health bars, abilities, and other stats, is visible on the screen."
+    },
+    {
+      "fused_score": 0.3204976975917816,
+      "bm25_score": 0.0,
+      "dense_score": 0.45785385370254517,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/ff/Wukong_Snowhill_38.jpg",
+        "alt_text": "Wukong Snowhill 38.jpg",
+        "source_file": "21.Snowhill_Path_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game, showing a confrontation in a vast, frozen, and snowy landscape. A monkey-like warrior character, seen from behind and wielding a long staff, stands on a cracked ice surface. They are facing a massive, serpentine ice dragon, identified by a health bar as \"Kang-Jin Loong,\" which is moving swiftly in the background. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3192515909671783,
+      "bm25_score": 0.0,
+      "dense_score": 0.45607370138168335,
+      "metadata": {
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "alt_text": "Wukong Snowhill 8.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b2/Wukong_Snowhill_8.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a snowy, mountainous landscape with traditional East Asian architecture in the background. In the center, a player character is engaged in combat with a large, grey-skinned humanoid monster wielding a heavy, bladed club. The game's user interface is visible, displaying health bars, ability icons, and a notification that a \"New Lesser Yaoguai Anecdote\" has been recorded."
+    },
+    {
+      "fused_score": 0.319167685508728,
+      "bm25_score": 0.0,
+      "dense_score": 0.45595383644104004,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/85/Secret_Bosses_Wukong_.png",
+        "alt_text": "Secret Bosses Wukong .png",
+        "source_file": "167.Secret_Bosses_in_Black_Myth_Wukong.md"
+      },
+      "document": "A warrior in East Asian attire is captured mid-action, wielding a long polearm with an ornate golden blade. The scene is set in a snowy mountain landscape, with a traditional building featuring a snow-covered tiled roof in the background. To the right, a large, gnarled, leafless tree stands against a steep, snow-covered cliff face."
+    },
+    {
+      "fused_score": 0.3184747457504272,
+      "bm25_score": 0.0,
+      "dense_score": 0.45496392250061035,
+      "metadata": {
+        "source_file": "105.Monk_from_the_Sea.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/76/Wukong_Thunderclap_22.jpg",
+        "alt_text": "Wukong Thunderclap 22.jpg"
+      },
+      "document": "This is a video game screenshot depicting a third-person perspective of a combat encounter in a snowy courtyard with East Asian-style architecture. The player character, wearing a shaggy, straw-like cloak and holding a glowing orange sword, is facing an enemy identified by a health bar as \"Monk from the Sea.\" The enemy is airborne, seemingly in mid-attack with large, circular weapons, kicking up a spray of snow. The game's user interface, showing health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3164903879165649,
+      "bm25_score": 0.0,
+      "dense_score": 0.4521291255950928,
+      "metadata": {
+        "alt_text": "Wukong BlackWind 15.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/ba/Wukong_BlackWind_15.jpg",
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game depicting a combat scene in a dark, torch-lit, and leafy environment. A character in the foreground is engaged with a large, muscular, beast-like enemy identified by a health bar as the \"Black Wind King.\" Subtitles at the bottom of the screen display dialogue from the enemy, which reads: \"Burn, rob, and kill. Such are the deeds of you monkeys.\""
+    },
+    {
+      "fused_score": 0.31492426395416256,
+      "bm25_score": 0.0,
+      "dense_score": 0.4498918056488037,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "alt_text": "Wukong Karma 17.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3f/Wukong_Karma_17.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a snowy, rocky forest. The player's character, wielding a glowing staff, is in combat with an enemy identified by a health bar as \"Old Ginseng Guai.\" Both figures are standing on a large patch of dark, tangled roots that contrasts with the snow-covered ground. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3145898103713989,
+      "bm25_score": 0.0,
+      "dense_score": 0.4494140148162842,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_LowerHollow_63.jpg",
+        "alt_text": "Wukong LowerHollow 63.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a curved sword, is facing a large, black, boar-like creature with glowing eyes named \"Zhu Bajie\" in a dark, rocky, and wet environment. The user interface displays a tutorial for light and heavy attacks, along with the boss's health bar at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.314107072353363,
+      "bm25_score": 0.0,
+      "dense_score": 0.4487243890762329,
+      "metadata": {
+        "source_file": "116.Yellow_Loong.md",
+        "alt_text": "Wukong YellowLoong 4.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/27/Wukong_YellowLoong_4.jpg"
+      },
+      "document": "This is a screenshot of a third-person video game, showing a combat encounter in a dark, lush forest. In the center, a large, monstrous creature with a grey body and tree-like roots, identified by a health bar as \"Yellow Loong,\" is being fought. The game's user interface is visible, displaying available items like \"Evil Repelling Medicament\" and \"Longevity Decoction,\" as well as special abilities such as \"Rock Solid\" and \"Immobilize.\""
+    },
+    {
+      "fused_score": 0.31309703588485716,
+      "bm25_score": 0.0,
+      "dense_score": 0.44728147983551025,
+      "metadata": {
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/74/Wukong_YellowFlower_16.jpg",
+        "alt_text": "Wukong YellowFlower 16.jpg"
+      },
+      "document": "From an over-the-shoulder perspective, a character wearing ornate armor with a glowing artifact on their back stands in a forested area. In a clearing ahead, in front of traditional East Asian-style buildings, several figures in dark attire are scattered on the ground, while a few others remain standing in combat stances."
+    },
+    {
+      "fused_score": 0.3130871474742889,
+      "bm25_score": 0.0,
+      "dense_score": 0.4472673535346985,
+      "metadata": {
+        "alt_text": "Woods Ember Walkthrough \\(53\\).png",
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0a/Woods_Ember_Walkthrough_%2853%29.png"
+      },
+      "document": "A dark and foggy scene depicts a rocky, open area dominated by a large, leafless tree with a glowing base and two small fires. To the left, a figure in red is in mid-air, leaping from the roof of a dark, East Asian-style building. On the ground near the tree, a large, bulky figure stands near a smaller, crouching one."
+    },
+    {
+      "fused_score": 0.3123488545417785,
+      "bm25_score": 0.0,
+      "dense_score": 0.44621264934539795,
+      "metadata": {
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "alt_text": "Wukong Snowhill 23.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/51/Wukong_Snowhill_23.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game. The scene takes place in a snowy courtyard in front of a large, traditional East Asian-style building.\n\nIn the foreground, the player character, a monkey-like figure in a yellow tunic holding a staff, is viewed from behind. In the middle ground, a combat encounter is underway, featuring a large, muscular, shirtless enemy with a red health bar above his head. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.31177082061767575,
+      "bm25_score": 0.0,
+      "dense_score": 0.4453868865966797,
+      "metadata": {
+        "alt_text": "Five Skandhas \\(21\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fc/Five_Skandhas_%2821%29.png",
+        "source_file": "159.Giant_Shigandang.md"
+      },
+      "document": "This is a screenshot from a video game, showing a character in ornate golden armor, resembling the Monkey King, floating on a cloud and holding a staff. The character is positioned on the left, overlooking a vast, dimly lit valley with steep, forested mountains. A large, red arrow has been added to the image, pointing towards a specific area on a dark cliff face in the distance."
+    },
+    {
+      "fused_score": 0.24932589920070358,
+      "bm25_score": 0.8310863306690119,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "386.Cold_Iron_Leaves.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8e/Cold_Iron_Leaves.jpg",
+        "alt_text": "Cold Iron Leaves.jpg"
+      },
+      "document": "This is a screenshot of a video game's inventory screen, showing the \"Materials\" section. The selected item is \"Cold Iron Leaves,\" an epic-rarity general armor material. The description states it is used for crafting armor, and the player currently holds 2 out of a possible 999."
+    },
+    {
+      "fused_score": 0.12443846098655621,
+      "bm25_score": 0.4147948699551874,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a3/Black-myth-wukong-Virtuous-Bamboo-Engraving.jpg",
+        "alt_text": "Black-myth-wukong-Virtuous-Bamboo-Engraving.jpg"
+      },
+      "document": "A close-up shot shows a vertical, rectangular block of dark, weathered wood against a black background. The surface of the wood is textured and features a carved design of bamboo stalks and leaves."
+    },
+    {
+      "fused_score": 0.11698341834164752,
+      "bm25_score": 0.3899447278054918,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "349.Soaks.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b0/Black-myth-wukong-guanyins-willow-leaf.jpg",
+        "alt_text": "Black-myth-wukong-guanyins-willow-leaf.jpg"
+      },
+      "document": "A still life image shows a light-colored, ribbed vase with a bulbous base set against a solid black background. A single plant with long, drooping green leaves emerges from the vase's narrow neck."
+    },
+    {
+      "fused_score": 0.09791818163343197,
+      "bm25_score": 0.3263939387781066,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/20240815103517_1.jpg",
+        "alt_text": "20240815103517 1.jpg"
+      },
+      "document": "A high-resolution digital image shows an anthropomorphic monkey-like creature lounging on a bamboo mat in a rocky, earth-toned grotto. The creature, which has dark fur and wears simple clothing with turquoise adornments, rests its head on its hand in a contemplative pose. It is surrounded by several large, ornate black pots, with sparse foliage and fallen leaves on the ground."
+    },
+    {
+      "fused_score": 0.09106815397081396,
+      "bm25_score": 0.30356051323604655,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "124.Daoist_Mi.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/33/Wukong_PurpleCloud_48.jpg",
+        "alt_text": "Wukong PurpleCloud 48.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a character in dark robes with a large, black, wing-like appendage on their back. This character is standing over a defeated opponent in green attire, identified by a health bar as \"Daoist Mi,\" who is lying on a cobblestone path scattered with autumn leaves. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.08674405711197342,
+      "bm25_score": 0.2891468570399114,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/62/Wukong_Bamboo_35.jpg",
+        "alt_text": "Wukong Bamboo 35.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a dark, forested environment. The player's character, armed with a staff, is on a rickety wooden bridge and is confronting a hostile, beast-like creature further ahead. The game's user interface, including health bars and ability icons, is visible, along with subtitles at the bottom that read, \"Come, come! Help a big brother and give them a drubbing!\""
+    },
+    {
+      "fused_score": 0.08401327216297846,
+      "bm25_score": 0.28004424054326155,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Secrets_Black_Myth_Wukong_.png",
+        "alt_text": "Secrets Black Myth Wukong .png"
+      },
+      "document": "A large, monstrous creature with a spiky, yellow-and-dark exoskeleton and sharp claws stands in a courtyard before a traditional East Asian-style building. The setting is autumnal, with a large tree bearing yellow leaves to the left, fallen leaves scattered on the ground, and misty mountains visible in the background."
+    },
+    {
+      "fused_score": 0.08401327216297846,
+      "bm25_score": 0.28004424054326155,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4c/The_Ledge_Purple_Cloud_Mountain_Meditation_Spots.jpg",
+        "alt_text": "The Ledge Purple Cloud Mountain Meditation Spots.jpg"
+      },
+      "document": "A figure in dark clothing sits on a rocky, sunlit clearing in a forest. The surrounding trees are adorned with autumn leaves in vibrant shades of orange, red, and green, set against a dark, hazy background. The scene is viewed from a distance, with out-of-focus orange leaves framing the foreground."
+    },
+    {
+      "fused_score": 0.07942136568258167,
+      "bm25_score": 0.26473788560860556,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Yellow_35.jpg",
+        "alt_text": "Wukong Yellow 35.jpg"
+      },
+      "document": "This is a screenshot from a video game, set within the weathered stone courtyard of a temple or ruin. In the center, a warrior with monkey-like features, clad in ornate armor and holding a staff, stands ready. To the right, a large, anthropomorphic pig-like creature sits on the ground. The background is dominated by a massive, carved statue and walls filled with smaller figures in niches. Subtitles at the bottom read, \"It's the right time now. I'm taking it to the right place to give it a try.\""
+    },
+    {
+      "fused_score": 0.07673231617016375,
+      "bm25_score": 0.2557743872338792,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "409.Blood_of_the_Iron_Bull.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c3/Blood_of_the_Iron_Bull.jpg",
+        "alt_text": "Blood of the Iron Bull.jpg"
+      },
+      "document": "This is a screenshot of a video game's inventory screen, showing the details of a selected item. The item is an \"Epic\" rarity \"Rare Material\" named \"Blood of the Iron Bull.\" The player currently holds one of this item, and its description reads, \"To cultivate a stronger spirit, this is what you need.\""
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.07424643190247225,
+      "bm25_score": 0.2474881063415742,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "377.Crafting_Materials.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/19/Cold_Iron_Leaves_.jpg",
+        "alt_text": "Cold Iron Leaves .jpg"
+      },
+      "document": "A close-up image shows a small cluster of dry, silvery-gray leaves with prominent veins resting on a dark, flat surface against a dark background."
+    },
+    {
+      "fused_score": 0.07311147548994044,
+      "bm25_score": 0.24370491829980148,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "385.Refined_Iron_Sand.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/96/Refined_Iron_Sand.jpg",
+        "alt_text": "Refined Iron Sand.jpg"
+      },
+      "document": "This is a screenshot of an inventory screen from a video game. The player is viewing the details of a selected item called \"Refined Iron Sand.\" It is categorized as an \"Epic\" rarity \"General Weapon Material\" used for crafting weapons. The player currently holds 5 of this item out of a possible 999. Other crafting materials are also visible in the inventory grid on the left."
+    },
+    {
+      "fused_score": 0.07180280498929072,
+      "bm25_score": 0.23934268329763572,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "349.Soaks.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8d/Laurel_Buds_.jpg",
+        "alt_text": "Laurel Buds .jpg"
+      },
+      "document": "A single plant branch with green leaves and several light-green, upright buds is laid horizontally in a shallow, dark wooden tray against a dark, muted background."
+    },
+    {
+      "fused_score": 0.071426246426076,
+      "bm25_score": 0.23808748808692004,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "409.Blood_of_the_Iron_Bull.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/35/Blade_Monk_Spirit.png",
+        "alt_text": "Blade Monk Spirit.png"
+      },
+      "document": "This is a screenshot from a third-person action video game set in a dark cave. The player character, holding a staff with fiery ends, is positioned to collect a glowing blue item. A user interface element indicates that taking the item will grant the player a material called \"Blood of the Iron Bull\" and 400 \"Will.\" In the background, another figure is hunched over near some large pots."
+    },
+    {
+      "fused_score": 0.06903920246822,
+      "bm25_score": 0.2301306748940667,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "443.Enslaved_Yaksha_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Enslaved_Yaksha_Location.png",
+        "alt_text": "Enslaved Yaksha Location.png"
+      },
+      "document": "This is a screenshot from a dark fantasy video game. A player character, viewed from behind, stands in a dimly lit, rocky cavern, wielding a staff with flaming ends. The character faces a large, ornate iron gate that blocks the path forward. On the other side of the gate, a glowing blue, humanoid figure is visible. The game's user interface is displayed on the screen, showing health bars, inventory items, and ability icons."
+    },
+    {
+      "fused_score": 0.06842477167556175,
+      "bm25_score": 0.2280825722518725,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "155.Cloudtreading_Deer.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/65/Foothills_Walkthrough_%28139%29.png",
+        "alt_text": "Foothills Walkthrough \\(139\\).png"
+      },
+      "document": "A dark and misty landscape depicts a barren, rocky valley. The scene is framed by gnarled trees with vibrant red leaves, which stand in stark contrast to the rugged, fog-shrouded mountains in the background."
+    },
+    {
+      "fused_score": 0.06827858577717844,
+      "bm25_score": 0.2275952859239281,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d6/Wukong_YellowFlower_X.jpg",
+        "alt_text": "Wukong YellowFlower X.jpg"
+      },
+      "document": "This is a screenshot from a fantasy action video game. In a dark, watery, and rocky environment, a player character wielding a flaming sword confronts a large, anthropomorphic tiger creature. The game's user interface is visible, showing the player has recently acquired several items, including a \"Tiger Tendon Belt,\" \"Will,\" \"Tiny Piece of Gold,\" and \"Refined Iron Sand.\""
+    },
+    {
+      "fused_score": 0.06736830241057858,
+      "bm25_score": 0.22456100803526194,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/06/Black-myth-wukong-fragrant-jade-flower-icon.jpg",
+        "alt_text": "Black-myth-wukong-fragrant-jade-flower-icon.jpg"
+      },
+      "document": "A still-life photograph shows a single plant stem with two vibrant pink flowers at the top. The stem is adorned with numerous green, serrated leaves and is set against a dark, muted brown background."
+    }
+  ]
+}

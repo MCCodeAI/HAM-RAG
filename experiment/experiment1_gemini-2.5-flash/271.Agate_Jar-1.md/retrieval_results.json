@@ -1,0 +1,517 @@
+{
+  "question": "Can you give me an introduction to the Agate Jar in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "271.Agate_Jar-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8416030168533324,
+      "bm25_score": 1.0,
+      "dense_score": 0.7737185955047607,
+      "metadata": {
+        "source_file": "271.Agate_Jar.md",
+        "h1_title": "Agate Jar",
+        "chunk_index": 1
+      },
+      "document": "The Agate Jar is one of the Curios items you can find throughout Black Myth: Wukong. It is one of the strongest early-game Curios' thanks to its effect."
+    },
+    {
+      "fused_score": 0.7384633929874744,
+      "bm25_score": 0.9397473240382958,
+      "dense_score": 0.652198851108551,
+      "metadata": {
+        "source_file": "271.Agate_Jar.md",
+        "h1_title": "Agate Jar",
+        "h2_title": "Black Myth: Wukong Agate Jar Location",
+        "chunk_index": 4
+      },
+      "document": "The Agate Jar can be found in a box in the arena after fighting the Black Wind King in Black Wind Cave \\- Cave Interior in Black Wind Mountain. Simply defeat the Black Wind King and head over to this box in the arena to get the Agate Jar."
+    },
+    {
+      "fused_score": 0.6168096081707278,
+      "bm25_score": 0.6061608646622629,
+      "dense_score": 0.6213733553886414,
+      "metadata": {
+        "source_file": "392.Samadhi_Wind_Agate.md",
+        "h1_title": "Samadhi Wind Agate",
+        "chunk_index": 1
+      },
+      "document": "Samadhi Wind Agate is one of the unique materials in Black Myth: Wukong. It is used for weapon and armor crafting to craft unique gear unlocked upon defeating a boss."
+    },
+    {
+      "fused_score": 0.6150616234386769,
+      "bm25_score": 0.7475067595126916,
+      "dense_score": 0.5582994222640991,
+      "metadata": {
+        "source_file": "271.Agate_Jar.md",
+        "h1_title": "Agate Jar",
+        "chunk_index": 2
+      },
+      "document": "With the Agate Jar equipped, you will get a flat-out, moderate defense buff, which is incredibly useful early on in the game."
+    },
+    {
+      "fused_score": 0.6146420682227306,
+      "bm25_score": 0.6445520403503355,
+      "dense_score": 0.6018235087394714,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "h1_title": "Black Wind Cave Walkthrough",
+        "h2_title": "Yaoguai King Boss Fight - Black Wind King",
+        "chunk_index": 29
+      },
+      "document": "You should also look to the right of where the Black Wind King was standing next to the holder for his spear at the start of the battle, where you can find a small wooden table next to two bells with a box. Open it to find an **Agate Jar** — a Curio you can equip."
+    },
+    {
+      "fused_score": 0.4060829758644104,
+      "bm25_score": 0.0,
+      "dense_score": 0.5801185369491577,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "328.Jade_Lotus_Gourd.md",
+        "h1_title": "Jade Lotus Gourd"
+      },
+      "document": "The Jade Lotus Gourd will likely be the first high-level Gourd you find in Black Myth: Wukong. It is of an Epic variety, and it comes with one of the more unique effects when compared with other Gourds."
+    },
+    {
+      "fused_score": 0.39733415246009823,
+      "bm25_score": 0.0,
+      "dense_score": 0.5676202178001404,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Glazed Reliquary",
+        "source_file": "274.Glazed_Reliquary.md"
+      },
+      "document": "The Glazed Reliquary is one of the Curios items in Chapter 2 of Black Myth: Wukong. Unlike some of the other Curios' in this chapter, this one can easily be missed as it is in a rather well-hidden area."
+    },
+    {
+      "fused_score": 0.3961015224456787,
+      "bm25_score": 0.0,
+      "dense_score": 0.565859317779541,
+      "metadata": {
+        "h1_title": "Gall Gem",
+        "source_file": "350.Gall_Gem.md",
+        "chunk_index": 4,
+        "h2_title": "Black Myth: Wukong Gall Gem Location"
+      },
+      "document": "The Gall Gem Soak in Black Myth: Wukong can be found in Bamboo Grove \\- Marsh of White Mist Shrine in Black Wind Mountain after talking to the Shen Monkey Vendor upon freeing him from the enemy attacking him."
+    },
+    {
+      "fused_score": 0.38820815086364746,
+      "bm25_score": 0.0,
+      "dense_score": 0.5545830726623535,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "332.Stained_Jade_Gourd.md",
+        "h1_title": "Stained Jade Gourd"
+      },
+      "document": "The Stained Jade Gourd is one of the Epic Gourds within Black Myth: Wukong. It has a different style of perk compared to the other Gourds in the game, built for those who enjoy fast-movement-based builds. Unfortunately, with only 7 uses, it can't be upgraded at the Shen Monkey Vendor."
+    },
+    {
+      "fused_score": 0.38288701772689815,
+      "bm25_score": 0.0,
+      "dense_score": 0.5469814538955688,
+      "metadata": {
+        "source_file": "279.Fine_China_Tea_Bowl.md",
+        "h1_title": "Fine China Tea Bowl",
+        "chunk_index": 1
+      },
+      "document": "The Fine China Tea Bowl is one of the Curios items found in Chapter 3 of Black Myth: Wukong. While found along the main progression path, the Curios is actually rather easy to miss as it is in the confusing and stressful Pagoda Realm area."
+    },
+    {
+      "fused_score": 0.38255131244659424,
+      "bm25_score": 0.0,
+      "dense_score": 0.546501874923706,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "414.Collectibles.md",
+        "h1_title": "Collectibles"
+      },
+      "document": "Black Myth: Wukong is full of collectibles that you can seek out to empower yourself or your Gourd. These collectibles can be tricky to get your hands on, especially if you want all of them. In this Black Myth Collectibles Hub, we will have directions to each and every collectible in the game so you can take down any foe necessary."
+    },
+    {
+      "fused_score": 0.37847328186035156,
+      "bm25_score": 0.0,
+      "dense_score": 0.5406761169433594,
+      "metadata": {
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md",
+        "h1_title": "How to Increase Gourd Uses and Healing Amount",
+        "chunk_index": 1
+      },
+      "document": "In Black Myth: Wukong the Gourd serves as a multi-purpose item. Not only does it enable you to absorb Spirits and gain larger amounts of Will, but it also acts as your health potion. As you progress through the story, you’ll be able to increase the Gourd’s uses and the healing amount with the help of an NPC. Here’s our guide on how to improve your Gourd and replenish your health faster and more effectively in no time."
+    },
+    {
+      "fused_score": 0.37812213897705077,
+      "bm25_score": 0.0,
+      "dense_score": 0.5401744842529297,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "chunk_index": 1,
+        "h1_title": "Curios"
+      },
+      "document": "Curios in Black Myth: Wukong act as accessories, equipment you can equip to boost your stats or unlock new buffs. Most of these can be found in boxes throughout the game's chapters. However, some are dropped by bosses or unlocked in other, more unique ways."
+    },
+    {
+      "fused_score": 0.377467668056488,
+      "bm25_score": 0.0,
+      "dense_score": 0.5392395257949829,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "210.How_to_Find_All_Purple_Talisman_Altars_in_Chapter_4.md",
+        "h1_title": "How to Find All Purple Talisman Altars in Chapter 4"
+      },
+      "document": "Chapter 4 of Black Myth: Wukong has plenty of secrets to discover and one of these involves collecting the purple talismans you can find hanging from altars in the Webbed Hollow and Temple of the Yellow Flowers. Collecting them all will prompt cutscenes and a meeting with a hidden boss, so here's everything you need to do to uncover this extra content."
+    },
+    {
+      "fused_score": 0.37731299996376033,
+      "bm25_score": 0.0,
+      "dense_score": 0.5390185713768005,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Gall Gem",
+        "source_file": "350.Gall_Gem.md"
+      },
+      "document": "The Gall Gem is likely to be the first of the Soaks you find in Black Myth: Wukong during your exploration of Black Wind Mountain. The Gall Gem is one of the most basic Soaks, giving you a slight buff, although not quite as drastic of a buff as many of the others you will find later on."
+    },
+    {
+      "fused_score": 0.3740581274032593,
+      "bm25_score": 0.0,
+      "dense_score": 0.5343687534332275,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Jade Moon Rabbit",
+        "source_file": "292.Jade_Moon_Rabbit.md"
+      },
+      "document": "The Jade Moon Rabbit is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    },
+    {
+      "fused_score": 0.3735963344573974,
+      "bm25_score": 0.0,
+      "dense_score": 0.5337090492248535,
+      "metadata": {
+        "h1_title": "Qing-Tian Gourd",
+        "source_file": "336.Qing-Tian_Gourd.md",
+        "chunk_index": 1
+      },
+      "document": "The Qian-Tian Gourd is the most unique Gourd in Black Myth: Wukong, with an ability unlike any of the other Gourds. It's strength and one-of-a-kind nature mean it can't be upgraded at all at the Shen Monkey Vendor."
+    },
+    {
+      "fused_score": 0.3705724418163299,
+      "bm25_score": 0.0,
+      "dense_score": 0.5293892025947571,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "h2_title": "Gourds, Gear, and Key Items",
+        "chunk_index": 18,
+        "source_file": "1.black-myth-wukong.md"
+      },
+      "document": "There is much treasure to find in Black Myth: Wukong, and much of it can improve your abilities. Find or craft new armor and weapons, upgrade and swap between Gourd Soaks and Drinks, and harness the power of mysterious Key Items with our guides."
+    },
+    {
+      "fused_score": 0.3704743921756744,
+      "bm25_score": 0.0,
+      "dense_score": 0.5292491316795349,
+      "metadata": {
+        "h1_title": "Old Rattle-Drum",
+        "source_file": "180.Old_Rattle-Drum.md",
+        "chunk_index": 1
+      },
+      "document": "The Old Rattle-Drum is one of the more well-hidden Key Items in Black Myth: Wukong. However, it is one of the more important optional ones, as it unlocks a secret area, a hidden boss, and one of the Gourds in the game."
+    },
+    {
+      "fused_score": 0.3700810670852661,
+      "bm25_score": 0.0,
+      "dense_score": 0.5286872386932373,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "303.Daoist's Basket of Fire and Water.md",
+        "h1_title": "Daoist's Basket of Fire and Water"
+      },
+      "document": "The Daoist's Basket of Fire and Water is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7881805658340454,
+      "bm25_score": 1.0,
+      "dense_score": 0.6974008083343506,
+      "metadata": {
+        "source_file": "271.Agate_Jar.md",
+        "h1_title": "Agate Jar",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4b/Agate_Jar_2.jpg",
+        "alt_text": "Agate Jar 2.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe Agate Jar is an equippable \"Curios\" item found in the game Black Myth: Wukong. It is considered a strong item for the early stages of the game because it provides a moderate, flat-rate defense buff to the player.\n\nImage Summary:\nThis image displays the in-game equipment menu, specifically showing the \"Agate Jar\" item. The jar is highlighted in the \"Curios Obtained\" inventory, and its description confirms that it \"Moderately increases Defense.\" A 3D model of the ornate, white and red jar is shown, along with a stats panel indicating a numerical increase to the defense stat.\n\nFollowing Text Summary:\nThe text explains that \"Curios\" items in Black Myth: Wukong, such as the Agate Jar, cannot be upgraded to enhance their effects. Consequently, players are advised to replace them with better items as they find them."
+    },
+    {
+      "fused_score": 0.7812623811403494,
+      "bm25_score": 0.9510770879320243,
+      "dense_score": 0.7084846496582031,
+      "metadata": {
+        "source_file": "271.Agate_Jar.md",
+        "h1_title": "Agate Jar",
+        "h2_title": "Black Myth: Wukong Agate Jar Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a3/Agate_Jar_1.jpg",
+        "alt_text": "Agate Jar 1.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes an item called the \"Agate Jar\" from the game \"Black Myth: Wukong.\" It explains that this item provides a useful defense buff early in the game and details its location: inside a box in the Black Wind Cave arena, which becomes accessible after defeating the Black Wind King.\n\nImage Summary:\nThis screenshot from \"Black Myth: Wukong\" visually guides the player to the Agate Jar's location. It depicts the player character standing on a weathered wooden platform, looking towards a small, glowing box on a table. Based on the context, this box is the one in the arena that contains the Agate Jar.\n\nFollowing Text Summary:\nThe subsequent text serves as a call to action, encouraging the reader to look at other available guides for the game, which cover the locations of different items, weapons, and gear sets."
+    },
+    {
+      "fused_score": 0.5522546647582447,
+      "bm25_score": 0.5058530961785038,
+      "dense_score": 0.5721410512924194,
+      "metadata": {
+        "source_file": "169.Key_Items.md",
+        "h1_title": "Key Items",
+        "h2_title": "Black Myth: Wukong Key Items Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2d/Black-myth-wukong-special-made-bone-strengthening-pellet.jpg",
+        "alt_text": "Black-myth-wukong-special-made-bone-strengthening-pellet.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a guide about \"Key Items\" in the game \"Black Myth: Wukong.\" It explains that these items are crucial for game progression, unlocking new areas, bosses, and loot. The text sets up a table that will list each Key Item with its image, rarity, description, location, and use.\n\nImage Summary:\nBased on the context, this image serves as the visual representation for the first entry in the \"Key Items\" table. It shows a light green, round, and ornate jar with a lid, which is topped by a red, folded paper-like object. This image is intended to help players identify this specific Key Item within the game.\n\nFollowing Text Summary:\nThere is no following text provided. The image is the last element in the provided context, appearing directly after the table headers."
+    },
+    {
+      "fused_score": 0.5460997954481398,
+      "bm25_score": 0.4780186068592983,
+      "dense_score": 0.5752774477005005,
+      "metadata": {
+        "source_file": "392.Samadhi_Wind_Agate.md",
+        "h1_title": "Samadhi Wind Agate",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b3/Wukong_Yellow_52.jpg",
+        "alt_text": "Wukong Yellow 52.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes \"Samadhi Wind Agate,\" a unique crafting material in the game \"Black Myth: Wukong.\" This material is used to craft special gear, such as the Rat Sage Staff. To acquire it, the player must defeat a boss named Yellow Wind Sage at a location called Yellow Wind Ridge.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" illustrating the boss battle described in the text. It shows a player character facing a large enemy identified by a health bar as \"Yellow Wind Sage.\" The confrontation takes place in a barren, sandy environment, with a prominent golden energy effect between the two figures, depicting an attack or a magical barrier. The image's purpose is to visually show the boss that must be defeated to obtain the Samadhi Wind Agate.\n\nFollowing Text Summary:\nThe following text serves as a navigational guide, encouraging readers to explore other related content. It points them towards comprehensive guides for \"Black Myth: Wukong,\" covering locations for all weapons, armor, and various other collectible items and abilities within the game."
+    },
+    {
+      "fused_score": 0.3935602843761444,
+      "bm25_score": 0.0,
+      "dense_score": 0.5622289776802063,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Gall Gem Location",
+        "h1_title": "Gall Gem",
+        "alt_text": "Gall Gem 1.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e8/Gall_Gem_1.jpg",
+        "source_file": "350.Gall_Gem.md",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text describes an item called the \"Gall Gem\" from the game \"Black Myth: Wukong.\" This item, known as a \"Soak,\" provides a temporary poison resistance buff when the player heals using their Gourd. The text specifies that the Gall Gem is found along"
+    },
+    {
+      "fused_score": 0.38563044667243956,
+      "bm25_score": 0.0,
+      "dense_score": 0.5509006381034851,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c9/20240815101010_1.jpg",
+        "h2_title": "How to Gain Guidance to Absorb Spirits",
+        "alt_text": "20240815101010 1.jpg",
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md",
+        "h1_title": "How to Increase Gourd Uses and Healing Amount",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text explains that in the game *Black Myth: Wukong*, the Gourd is a key item used for healing and absorbing Spirits. Early in the game, players will be unable to absorb spirits and will receive a notification stating they \"Cannot absorb Spirits without guidance,\" indicating the need to find a way to unlock this ability.\n\nImage Summary:\nSet within a bamboo forest, the image depicts a monkey-like character observing an elderly man. The man, who has white hair and a beard, is standing at a wooden table, holding a large brush over a scroll. Based on the context, this image likely shows the player character meeting the non-player character (NPC) who will provide the \"guidance\" needed to upgrade the Gourd for Spirit Absorption.\n\nFollowing Text Summary:\nThis text provides the solution, explaining that players must find a \"strange man with a giant gourd on his back\" in the Bamboo Grove. Speaking to this man will upgrade the player's Gourd, enabling them to absorb spirits from defeated enemies. The text also notes that any previously encountered spirits can be retrieved at a Shrine after receiving this upgrade."
+    },
+    {
+      "fused_score": 0.3846416890621185,
+      "bm25_score": 0.0,
+      "dense_score": 0.5494881272315979,
+      "metadata": {
+        "source_file": "203.How_to_Defeat_the_Stone_Vanguard_With_Another_Boss.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/eb/Wukong_Shigandang_1.jpg",
+        "alt_text": "Wukong Shigandang 1.jpg",
+        "h1_title": "How to Defeat the Stone Vanguard With Another Boss",
+        "h2_title": "Where to Find the Stone Vanguard and Shigandang Boss",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide on how to defeat the Stone Vanguard boss in the game \"Black Myth Wukong\" by summoning another boss. It directs the player to the Rockrest Flat area, where the Stone Vanguard is located, and points out a large, noticeable rock on the left side of the area's entrance.\n\nImage Summary:\nThis image shows a character in a video game standing before a large, distinctive rock formation with faces carved into it. Based on the context, this is the specific rock mentioned in the guide, located in the Rockrest Flat area. An on-screen prompt \"Deliever\" indicates that the player can interact with this rock, which serves as a visual cue for the next step in the strategy to summon the Shigandang boss.\n\nFollowing Text Summary:\nThe following text explains that interacting with the rock shown in the image reveals an inscription. This inscription confirms that the rock is actually the Shigandang Yaoguai King Boss, who has been sealed away and can be released by using six \"items of divinity.\""
+    },
+    {
+      "fused_score": 0.38385549783706663,
+      "bm25_score": 0.0,
+      "dense_score": 0.5483649969100952,
+      "metadata": {
+        "h3_title": "",
+        "h1_title": "Stone Essence",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Stone_Essence_2.jpg",
+        "source_file": "176.Stone_Essence.md",
+        "alt_text": "Stone Essence 2.jpg",
+        "h2_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Stone Essence\" as a hidden Key Item from the game \"Black Myth: Wukong.\" It is obtained by defeating a secret boss in an area called Fright Cliff and is required to assist a character known as the Man-In-Stone.\n\nImage Summary:\nThis image displays the \"Stone Essence\" item within a video game's inventory screen. The item is a glowing, blueish cluster of crystals. The on-screen text describes it as a \"Rare Key Item\" and confirms it is an \"azure gravel obtained from the shattered remains of the Mother of Stones,\" visually representing the item discussed in the surrounding text.\n\nFollowing Text Summary:\nThis text provides a guide on how to acquire the Stone Essence. It specifies that the player must go to a cave in the Fright Cliff area and defeat a boss named the \"Mother of Stones,\" who will then drop the item."
+    },
+    {
+      "fused_score": 0.38135410547256465,
+      "bm25_score": 0.0,
+      "dense_score": 0.544791579246521,
+      "metadata": {
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/ff/SkandaOfFeeling.jpg",
+        "alt_text": "SkandaOfFeeling.jpg",
+        "h1_title": "Key Items",
+        "source_file": "169.Key_Items.md",
+        "h2_title": "Black Myth: Wukong Key Items Locations"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a guide about \"Key Items\" in the video game \"Black Myth: Wukong.\" It explains that these items are essential for progression and then sets up a table to list each Key Item with its corresponding image, rarity, description, location, and use.\n\nImage Summary:\nBased on the preceding text, this image is the visual entry for the first item in a table of \"Key Items.\" It shows a spherical, stone-like object with a large crack on its side, from which dark, gnarled, root-like structures are emerging. The image serves to help players visually identify this specific in-game item.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.379718804359436,
+      "bm25_score": 0.0,
+      "dense_score": 0.5424554347991943,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Plaguebane Gourd Location",
+        "h3_title": "",
+        "source_file": "329.Plaguebane_Gourd.md",
+        "h1_title": "Plaguebane Gourd",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1c/Old_Rattle-Drum_Spot_2.jpg",
+        "alt_text": "Old Rattle-Drum Spot 2.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Plaguebane Gourd,\" a unique item in the game \"Black Myth: Wukong\" that boosts attack power but reduces health recovery. It then begins a guide on how to find this item, explaining that the player must first acquire the \"Old Rattle-Drum\" and use it at two specific locations in the Yellow Sand Formation area to follow the voice of a boy.\n\nImage Summary:\nThis in-game screenshot shows the player character standing in a dimly lit, dusty, and rocky environment with wooden structures to the left. Based on the accompanying guide, this image serves as a visual aid, likely depicting one of the specific locations, such as the yard near the Valley of Despair, that the player must visit to use the Old Rattle-Drum and progress the quest to find the Plaguebane Gourd.\n\nFollowing Text Summary:\nThe text provides the final steps for the quest. The player must travel to a third location, a well in Sandgate Village, and use the drum again. This summons the boy, who leads the player down the well to fight the \"Mad Tiger\" boss. Upon defeating the boss, the player can open a chest to receive the Plaguebane Gourd."
+    },
+    {
+      "fused_score": 0.37815409898757935,
+      "bm25_score": 0.0,
+      "dense_score": 0.5402201414108276,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fe/Stone_Essence_1.jpg",
+        "h3_title": "",
+        "h2_title": "",
+        "alt_text": "Stone Essence 1.jpg",
+        "source_file": "176.Stone_Essence.md",
+        "h1_title": "Stone Essence"
+      },
+      "document": "Preceding Text Summary:\nThe text provides instructions on how to find a key item called the \"Stone Essence\" in the game *Black Myth: Wukong*. It explains that this item is dropped by a secret boss, the Mother of Stones, who is located at the end of a cave pathway in an area called Fright Cliff.\n\nImage Summary:\nThis image serves as a visual guide, showing the location described in the text. It depicts a video game character standing at the entrance of a dark, torch-lit cave within a rocky, cliff-like environment. This is the specific pathway at Fright Cliff that the player must enter to find the boss and obtain the Stone Essence.\n\nFollowing Text Summary:\nThe following text transitions the guide from how to acquire the Stone Essence to its purpose, anticipating that the player now has the item and needs to know where to use it."
+    },
+    {
+      "fused_score": 0.3781102061271667,
+      "bm25_score": 0.0,
+      "dense_score": 0.5401574373245239,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/85/Buddha%27s_Eyeball.jpg",
+        "alt_text": "Buddha's Eyeball.jpg",
+        "h1_title": "Key Items",
+        "h3_title": "",
+        "source_file": "169.Key_Items.md",
+        "h2_title": "Black Myth: Wukong Key Items Locations"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces a guide to \"Key Items\" in the game \"Black Myth: Wukong.\" It explains that these items are essential for progression, unlocking new areas, bosses, and loot. The text sets up a table format to list each key item, starting with an image, followed by details like its name, rarity, description, location, and use.\n\nImage Summary:\nBased on the context, this image serves as the visual entry for the first Key Item in the guide's table. It displays a spherical, weathered object that appears to be made of stone or bone, featuring a distinct circular indentation on its surface. This image is intended to visually identify a specific collectible item within the game.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.378015661239624,
+      "bm25_score": 0.0,
+      "dense_score": 0.5400223731994629,
+      "metadata": {
+        "h1_title": "Consumable Items",
+        "h3_title": "",
+        "alt_text": "Black-myth-wukong-celestial-jade-lotus-pill.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a4/Black-myth-wukong-celestial-jade-lotus-pill.jpg",
+        "h2_title": "Black Myth: Wukong Consumables Locations",
+        "source_file": "375.Consumable_Items.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a section about \"Consumable Items\" in the game \"Black Myth: Wukong.\" It explains that these items are drinks that provide temporary buffs and can be found or crafted. The text then sets up a table to list each consumable, starting with a column for its image, followed by details like its name, effect, and location.\n\nImage Summary:\nBased on the context, this image is the visual representation for the first entry in a list of consumable items. It displays an ornate, rectangular container, possibly made of wood, with gold-colored accents, red braided ropes, and a tassel. Inside the container rests a cracked, reddish-gold spherical object. This entire assembly represents one of the consumable items available in the game.\n\nFollowing Text Summary:\nThere is no text following the image, which suggests that the detailed information for this specific item (its name, rarity, effect, etc.) would appear next in the table format described by the preceding text."
+    },
+    {
+      "fused_score": 0.3765765845775604,
+      "bm25_score": 0.0,
+      "dense_score": 0.5379665493965149,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Plaguebane Gourd Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Old_Rattle-Drum_Spot_1.jpg",
+        "h3_title": "",
+        "alt_text": "Old Rattle-Drum Spot 1.jpg",
+        "source_file": "329.Plaguebane_Gourd.md",
+        "h1_title": "Plaguebane Gourd"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Plaguebane Gourd,\" a unique item in *Black Myth: Wukong* that halves health recovery in exchange for a temporary attack boost. To obtain it, the player must first find the \"Old Rattle-Drum\" key item by following a boy's voice to three locations. The text provides directions to the first of these locations, a small square area in Windrest Hamlet where the player can use the drum.\n\nImage Summary:\nThis image depicts a gameplay scene from *Black Myth: Wukong*, showing the player character in a desolate, black-and-white courtyard. A \"Use\" prompt is visible, indicating an interaction point. Subtitles at the bottom read, \"I'm here, little monkey.\" According to the surrounding text, this is the first location where the player uses the Old Rattle-Drum, with the monochrome visual style and the boy's voice confirming they are in the correct place to advance the quest for the Plaguebane Gourd.\n\nFollowing Text Summary:\nThe text confirms that the black-and-white screen and the boy's voice shown in the image are the correct cues for the player. It then gives instructions for the second and third locations where the drum must be used. After using the drum at the final location, the player can enter a well, defeat a boss called the Mad Tiger, and open a chest to receive the Plaguebane Gourd."
+    },
+    {
+      "fused_score": 0.37581392526626584,
+      "bm25_score": 0.0,
+      "dense_score": 0.5368770360946655,
+      "metadata": {
+        "h1_title": "Fine China Tea Bowl",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1d/Fine_China_Tea_Bowl_1.jpg",
+        "source_file": "279.Fine_China_Tea_Bowl.md",
+        "h3_title": "",
+        "h2_title": "Black Myth: Wukong Fine China Tea Bowl Location",
+        "alt_text": "Fine China Tea Bowl 1.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes an in-game item called the \"Fine China Tea Bowl\" from the game \"Black Myth: Wukong.\" This item, a \"Curios,\" moderately increases the player's stamina recovery. The text provides specific instructions on how to find it in a confusing area called the Pagoda Realm, stating it is located in a box next to a statue on the lowest level of the area.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" serving as a visual guide for the accompanying text. It shows the player's character in a dark, rocky environment. A red dashed circle highlights a statue and a small box in the background, visually confirming the location of the \"Fine China Tea Bowl\" as described in the instructions.\n\nFollowing Text Summary:\nThe text that follows the image concludes the guide by encouraging the reader to explore other guides for the same game. It suggests looking up locations for other types of in-game items, such as Drinks, Soaks, Weapons, and Armor sets."
+    },
+    {
+      "fused_score": 0.37478544712066647,
+      "bm25_score": 0.0,
+      "dense_score": 0.5354077816009521,
+      "metadata": {
+        "h2_title": "Yellow Wind Ridge Awaken Wine Worm",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/88/Awaken_Wine_Worm_Yellow_Wind_Ridge.jpg",
+        "alt_text": "Awaken Wine Worm Yellow Wind Ridge.jpg",
+        "h3_title": "",
+        "h1_title": "Awaken Wine Worm Locations",
+        "source_file": "416.Awaken_Wine_Worm_Locations.md"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" detailing the locations of a collectible item called \"Awaken Wine Worms.\" These items, found in pots with a golden glow, increase the effectiveness of the player's healing gourd. This specific section focuses on finding the Awaken Wine Worm at a location named Yellow Wind Ridge.\n\nImage Summary:\nThis in-game screenshot shows a character from a third-person perspective standing in a dimly lit, rocky, cave-like area. In front of the character is a large, green pot that emits a prominent golden glow with sparkling particles from its lid. Based on the context, this image serves as a visual guide, showing the player the specific glowing pot that contains the \"Awaken Wine Worm\" at the Yellow Wind Ridge location.\n\nFollowing Text Summary:\nThis text provides precise instructions on how to reach the glowing vase shown in the image. It explains that the item is located in a small shack. To collect it, the player must drop down from a higher point and follow a path to get behind a wall, where they can then smash the vase."
+    },
+    {
+      "fused_score": 0.3744521617889404,
+      "bm25_score": 0.0,
+      "dense_score": 0.5349316596984863,
+      "metadata": {
+        "source_file": "329.Plaguebane_Gourd.md",
+        "h2_title": "Black Myth: Wukong Plaguebane Gourd Location",
+        "alt_text": "Old Rattle-Drum Spot 3.jpg",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/91/Old_Rattle-Drum_Spot_3.jpg",
+        "h1_title": "Plaguebane Gourd"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Plaguebane Gourd,\" a high-risk item in \"Black Myth: Wukong\" that halves health recovery in exchange for an attack boost. To find it, the player must complete a quest to obtain the \"Old Rattle-Drum\" and use it at three specific locations. The final location is a well in Sandgate Village, where using the drum summons a boy who leads the player down into it.\n\nImage Summary:\nThis in-game screenshot shows a player character in a desolate, rocky landscape with dry grass and gnarled trees. The character is on a path leading towards a structure built into a cliffside. Based on the context, this image likely illustrates the area near the well in Sandgate Village, which is the final location the player must visit to find the Plaguebane Gourd.\n\nFollowing Text Summary:\nThe text confirms that after going down the well, the player must defeat a boss called the \"Mad Tiger.\" Upon its defeat, a chest containing the Plaguebane Gourd will become accessible. The text concludes by mentioning other available guides for similar in-game items."
+    },
+    {
+      "fused_score": 0.37444460988044737,
+      "bm25_score": 0.0,
+      "dense_score": 0.534920871257782,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Key Items Locations",
+        "alt_text": "The Spirit of Captain Wise-Voice .jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/23/The_Spirit_of_Captain_Wise-Voice_.jpg",
+        "h3_title": "",
+        "source_file": "169.Key_Items.md",
+        "h1_title": "Key Items"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a guide for the video game \"Black Myth: Wukong.\" It explains that \"Key Items\" are crucial for game progression, unlocking new areas, bosses, and loot. The text then introduces a table that will list each Key Item, its location, and its use, with the first column being an image of the item.\n\nImage Summary:\nBased on the context, this image illustrates the first \"Key Item\" in the guide's list. It shows an ornate, dark metal object, possibly an incense burner or decorative vessel, with two tiers. The top is adorned with a small, stylized lion-like creature, and the hollow, filigreed base has a faint light glowing from within. The image serves to visually identify this specific in-game item for the player.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.3738569378852844,
+      "bm25_score": 0.0,
+      "dense_score": 0.5340813398361206,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location",
+        "source_file": "330.Fiery_Gourd.md",
+        "alt_text": "Wukong Mindcliff 9.jpg",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/Wukong_Mindcliff_9.jpg",
+        "h1_title": "Fiery Gourd"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Fiery Gourd,\" an item in the game \"Black Myth: Wukong.\" It details the gourd's abilities, which include granting immunity to chill effects and temporarily increasing stamina. The text then begins a guide on how to find it, stating its location is in Mindfulness Cliff and instructing the player to drop down from a shrine and navigate through caves and cliffs.\n\nImage Summary:\nThis image serves as a visual aid for the \"Black Myth: Wukong\" guide. It shows a player character in a snowy, rocky environment, illustrating the path described in the text. A red circle highlights a glowing green object on a ledge, indicating the location of an important item. A red arrow points to the game's user interface, likely showing where the Fiery Gourd will appear once collected or an associated ability.\n\nFollowing Text Summary:\nThe text confirms that the path shown in the image leads to a chest containing the Fiery Gourd. It also notes that another key item, the \"Skandha of Thought,\" is located nearby. The section concludes by promoting other guides for finding similar customization items within the game."
+    },
+    {
+      "fused_score": 0.3728635907173157,
+      "bm25_score": 0.0,
+      "dense_score": 0.5326622724533081,
+      "metadata": {
+        "h3_title": "",
+        "h1_title": "Skandha of Feeling",
+        "alt_text": "Skanda of Feeling.jpg",
+        "source_file": "178.Skandha_of_Feeling.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/45/Skanda_of_Feeling.jpg",
+        "h2_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Skandha of Feeling\" as a rare and hard-to-find Key Item in the game \"Black Myth: Wukong.\" It is obtained early in the game but can only be used in the final chapter. The item's description hints that it was once hidden inside a Buddha's head and holds an unrevealed secret.\n\nImage Summary:\nThis image is a screenshot of the game's inventory screen, showcasing the \"Skandha of Feeling.\" The item is highlighted, displaying its \"Rare\" status, its classification as a \"Key Item,\" and its descriptive text. A 3D model of the item, which appears as a gnarled, organic sphere, is shown on the right, providing a visual reference for the article's subject.\n\nFollowing Text Summary:\nThis text provides instructions on how to obtain the \"Skandha of Feeling.\" The player must first collect six \"Buddha's Eyeballs\" throughout the Yellow Wind Ridge area. Doing so allows them to summon and defeat a secret boss named Shigandang, who will then drop the item."
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "question": "Can you give me an introduction to the Stone Spirit in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "382.Stone_Spirit-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8283747434616089,
+      "bm25_score": 1.0,
+      "dense_score": 0.7548210620880127,
+      "metadata": {
+        "source_file": "384.Yaoguai_Core.md",
+        "h1_title": "Yaoguai Core",
+        "chunk_index": 1
+      },
+      "document": "The Stone Spirit is one of the basic materials in Black Myth: Wukong."
+    },
+    {
+      "fused_score": 0.7525067749458092,
+      "bm25_score": 0.8631865590272804,
+      "dense_score": 0.7050725817680359,
+      "metadata": {
+        "source_file": "382.Stone_Spirit.md",
+        "h1_title": "Stone Spirit",
+        "chunk_index": 1
+      },
+      "document": "The Stone Spirit is one of the basic materials in Black Myth: Wukong. It is used for upgrades like many of the other materials in the game."
+    },
+    {
+      "fused_score": 0.6383776951632105,
+      "bm25_score": 0.6134973528654056,
+      "dense_score": 0.649040699005127,
+      "metadata": {
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.6279343147429458,
+      "bm25_score": 0.6588130856065725,
+      "dense_score": 0.6147005558013916,
+      "metadata": {
+        "source_file": "176.Stone_Essence.md",
+        "h1_title": "Stone Essence",
+        "chunk_index": 1
+      },
+      "document": "The Stone Essence is one of the more hidden Key Items in Black Myth: Wukong. It is dropped by a secret boss found in Fright Cliff and you will need it to help the Man-In-Stone within the same area."
+    },
+    {
+      "fused_score": 0.6231715775103427,
+      "bm25_score": 0.6061124922736012,
+      "dense_score": 0.6304826140403748,
+      "metadata": {
+        "source_file": "76.Man-in-Stone.md",
+        "h1_title": "Man-in-Stone",
+        "chunk_index": 1
+      },
+      "document": "The Man-in-Stone is a optional Character questline culminating in a boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located in a crevice of the Fright Cliff, you'll have to help the man trapped in stone recover an item, and then beat him up to earn your reward."
+    },
+    {
+      "fused_score": 0.6047995142511299,
+      "bm25_score": 0.5988443667265345,
+      "dense_score": 0.6073517203330994,
+      "metadata": {
+        "source_file": "160.The_Stone_Monkey.md",
+        "h1_title": "The Stone Monkey",
+        "chunk_index": 1
+      },
+      "document": "The Stone Monkey is one of the main and final bosses you'll fight Chapter 6 of Black Myth: Wukong. This multi-phase battle is a challenging fight that brings you toward the conclusion of the game."
+    },
+    {
+      "fused_score": 0.4574522256851196,
+      "bm25_score": 0.0,
+      "dense_score": 0.6535031795501709,
+      "metadata": {
+        "source_file": "465.Father_of_Stones_Spirit.md",
+        "h1_title": "Father of Stones Spirit",
+        "chunk_index": 1
+      },
+      "document": "The **Father of Stones** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Father of Stones offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about the Father of Stones, including where to find him, how to defeat him, and what power his Spirit gives you."
+    },
+    {
+      "fused_score": 0.44862045645713805,
+      "bm25_score": 0.0,
+      "dense_score": 0.6408863663673401,
+      "metadata": {
+        "h1_title": "Man-in-Stone Questline",
+        "chunk_index": 1,
+        "source_file": "50.Man-in-Stone_Questline.md"
+      },
+      "document": "The Man-in-Stone is a character, boss, and later merchant you can meet in Chapter 2 of Black Myth Wukong. This character will ask you to retrieve an item from a nearby cave, and if defeated in a fight, will grant you a Transformation Spell, and then begin to sell you items later on."
+    },
+    {
+      "fused_score": 0.4311323642730713,
+      "bm25_score": 0.0,
+      "dense_score": 0.615903377532959,
+      "metadata": {
+        "chunk_index": 4,
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations"
+      },
+      "document": "| Black Myth: Wukong Spirits                                   |                                                              |                                                              |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Wandering Wight Spirit | Baw-Li-Guhh-Lang Spirit | Guangmou Spirit |\n| Wolf Assassin Spirit | Rat Archer Spirit | Earth Wolf Spirit |\n| Rat Imperial Guard Spirit | Tiger's Acolyte Spirit | Spearbone Spirit |\n| Poisestone Spirit | Rat Governor Spirit | Civet Sergeant Spirit |\n| Gore-Eye Daoist Spirit | Swift Bat Spirit | Fungiman Spirit |\n| Falcon Hermit Spirit | Red-Haired Yaksha Spirit | Mountain Patroller Spirit |\n| Crow Diviner Spirit | Enslaved Yaksha Spirit | Non-White Spirit |\n| Non-Pure Spirit | Non-Able Spirit | Non-Void Spirit |\n| Blade Monk Spirit | Old Ginseng Guai Spirit | Clay Vajra Spirit |\n| Apramana Bat Spirit | Scorpion Prince Spirit | Centipede Guai Spirit |\n| Dragonfly Guai Spirit | Commander Beetle Spirit | Snake Sheriff Spirit |\n| Snake Herbalist Spirit | Fungiwoman Spirit | Verdant Glow Spirit |\n| Beetle Captain Spirit | Lantern Holder Spirit | Elder Armourworm Spirit |\n| Puppet Spider Spirit | Puppet Tick Spirit | Father of Stones Spirit |\n| Charface Spirit | Turtle Treasure Spirit | Flint Chief Spirit |\n| Misty Cloud, Cloudy Mist Spirit | Nine-Capped Linzhi Guai Spirit | Flint Vanguard Spirit |\n| Mother of Flamlings Spirit | Top Takes Bottom, Bottom Takes Top Spirit | Bull Governor Spirit |\n| Earth Rakshasa Spirit | Mad Tiger Spirit | Baw-Baw-Lang-Lang Spirit |"
+    },
+    {
+      "fused_score": 0.42741715908050537,
+      "bm25_score": 0.0,
+      "dense_score": 0.6105959415435791,
+      "metadata": {
+        "h1_title": "Son of Stones",
+        "source_file": "158.Son_of_Stones.md",
+        "chunk_index": 1
+      },
+      "document": "Son of Stone is one of the optional Yaoguai Chiefs you can fight in Chapter 6 of Black Myth: Wukong. You can take on this boss as one of the last in the Foothills of Chapter 6 before you head off to the Water Curtain Cave."
+    },
+    {
+      "fused_score": 0.4267306864261627,
+      "bm25_score": 0.0,
+      "dense_score": 0.6096152663230896,
+      "metadata": {
+        "source_file": "131.Father_of_Stones.md",
+        "h1_title": "Father of Stones",
+        "chunk_index": 1
+      },
+      "document": "Father of Stones is a Yaoguai Chief you'll fight soon after you reach the Heights of Ember in Chapter 5 of Black Myth: Wukong."
+    },
+    {
+      "fused_score": 0.4259241342544555,
+      "bm25_score": 0.0,
+      "dense_score": 0.6084630489349365,
+      "metadata": {
+        "h1_title": "Poisestone Spirit",
+        "source_file": "433.Poisestone_Spirit.md",
+        "chunk_index": 1
+      },
+      "document": "**Poisestone** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Poisestone offers up her Spirit for you to absorb, allowing you to use some of her powers for a short time. On this page, we will go over everything you need to know about Poisestone, including where to find her, how to defeat her, and what power her Spirit gives you."
+    },
+    {
+      "fused_score": 0.4217335760593414,
+      "bm25_score": 0.0,
+      "dense_score": 0.6024765372276306,
+      "metadata": {
+        "source_file": "75.Mother_of_Stones.md",
+        "h1_title": "Mother of Stones",
+        "chunk_index": 1
+      },
+      "document": "The Mother of Stones is an optional Yaoguai Chief miniboss that you can encounter in Chapter 2 of Black Myth Wukong. As an optional foe, you can seek out this boss as part of the Man-in-Stone's Quest, and gain the ability to turn into a Rock Guai yourself by defeating her."
+    },
+    {
+      "fused_score": 0.41396633386611936,
+      "bm25_score": 0.0,
+      "dense_score": 0.5913804769515991,
+      "metadata": {
+        "h1_title": "Stone Vanguard",
+        "chunk_index": 1,
+        "source_file": "77.Stone_Vanguard.md"
+      },
+      "document": "The Stone Vanguard is a required Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located near the end of the Fright Cliff area, imposing Rock Guai sports a formidable defense and exploding attacks."
+    },
+    {
+      "fused_score": 0.4135190188884735,
+      "bm25_score": 0.0,
+      "dense_score": 0.5907414555549622,
+      "metadata": {
+        "h1_title": "Spirit Locations",
+        "source_file": "423.Spirit_Locations.md",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong allows you to absorb the **Spirits** of some enemies. This power can then be channeled for a small amount of time to perform a move to assist in battle. Each chapter is filled with Spirits to collect, and many of them can be tricky to find. Here, you will find the locations of each and every spirit in the game, including notes on how to defeat them and what powers they share with you."
+    },
+    {
+      "fused_score": 0.41286842823028563,
+      "bm25_score": 0.0,
+      "dense_score": 0.5898120403289795,
+      "metadata": {
+        "source_file": "424.Wandering_Wight_Spirit.md",
+        "chunk_index": 1,
+        "h1_title": "Wandering Wight Spirit"
+      },
+      "document": "**Wandering Wight** is the first Spirit you will encounter in Black Myth: Wukong and the hardest battle you will face at that point in your adventure. Wandering Wight is a large baby-like boss with a big head and hard-hitting attacks. Here, we will review Wandering Wight's location, attacks, and Spirit Power."
+    },
+    {
+      "fused_score": 0.41023702621459956,
+      "bm25_score": 0.0,
+      "dense_score": 0.5860528945922852,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "478.Best_Spirits_to_Use.md",
+        "h1_title": "Best Spirits to Use"
+      },
+      "document": "Picking the right Spirit to use in your loadout for Black Myth: Wukong can be as important as Weapons and Armor. After unlocking the Gourd in Chapter 1, you can start to capture the spirits of enemies and use them in battle. But if you're searching for tips on what the best spirits to use are, here's what we'd recommend."
+    },
+    {
+      "fused_score": 0.4081326723098755,
+      "bm25_score": 0.0,
+      "dense_score": 0.5830466747283936,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "h1_title": "Forest of Wolves Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.40807121396064755,
+      "bm25_score": 0.0,
+      "dense_score": 0.5829588770866394,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong Guide",
+        "chunk_index": 3
+      },
+      "document": "Welcome to IGN's Guide to Black Myth: Wukong, an Action RPG by developer Game Science set in the ancient realm of the classic Chinese tale, Journey to the West. As a Monkey Warrior destined to follow in the footsteps of the legendary Sun Wukong, you'll journey across ancient China and face off against countless fearsome Yaoguai creatures."
+    },
+    {
+      "fused_score": 0.4005424618721008,
+      "bm25_score": 0.0,
+      "dense_score": 0.572203516960144,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "chunk_index": 8,
+        "source_file": "1.black-myth-wukong.md",
+        "h2_title": "Walkthrough"
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7156690494408338,
+      "bm25_score": 0.9454259528683717,
+      "dense_score": 0.6172018051147461,
+      "metadata": {
+        "source_file": "477.Baw-Baw-Lang-Lang_Spirit.md",
+        "h1_title": "Baw-Baw-Lang-Lang Spirit",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/92/Baw-Baw-Lang-Lang_ice.jpg",
+        "alt_text": "Baw-Baw-Lang-Lang ice.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a character named \"Baw-Baw-Lang-Lang\" from the game \"Black Myth: Wukong.\" It explains that this character is a \"Spirit\" that can be channeled by the player. The method for acquiring this Spirit is described as unique and different from the usual \"defeat-and-collect\" tactic. The text serves as an introduction to a guide on how to obtain the Spirit and what abilities it provides.\n\nImage Summary:\nBased on the context, this image is a screenshot from the game \"Black Myth: Wukong\" and likely depicts the \"Baw-Baw-Lang-Lang Spirit.\" The image shows a blue-grey, wolf-like creature on all fours in a grassy area. A large cloud of white mist or smoke is erupting from its back, obscuring its head and upper body. The presence of a user interface with health bars and ability icons confirms it is a scene from a video game.\n\nFollowing Text Summary:\nThere is no text following the image to provide additional context."
+    },
+    {
+      "fused_score": 0.44740409851074214,
+      "bm25_score": 0.0,
+      "dense_score": 0.6391487121582031,
+      "metadata": {
+        "h2_title": "Father of Stones Spirit",
+        "source_file": "465.Father_of_Stones_Spirit.md",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6f/Father_of_Stones_Spirit.png",
+        "h1_title": "Father of Stones Spirit",
+        "alt_text": "Father of Stones Spirit.png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Father of Stones\" as an enemy in the game \"Black Myth: Wukong.\" It explains that after defeating this foe, the player can absorb its spirit to gain access to its powers for a short time. This section specifically focuses on the \"Father of Stones Spirit.\"\n\nImage Summary:\nThis image displays the \"Father of Stones Spirit\" within the game's \"Equipment\" menu. It details the spirit's abilities: an active power called \"Brute Force\" that allows the player to transform and damage foes with roars, and a passive \"Equipped Effect\" that slightly increases Critical Hit Chance and Critical Damage. The screen also shows a video demonstration of the ability and the corresponding changes to the player's statistics when the spirit is equipped.\n\nFollowing Text Summary:\nThe text elaborates on the abilities shown in the image. It describes the \"Brute Force\" power as a useful tool for creating space when overwhelmed by enemies. It also reiterates the benefit of the equipped effect, which boosts critical hit stats, and notes that this bonus can be further enhanced through the game's Skill Tree."
+    },
+    {
+      "fused_score": 0.4415904641151428,
+      "bm25_score": 0.0,
+      "dense_score": 0.6308435201644897,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/ca/Water_Curtain_Cave_Walkthrough_%284%29.png",
+        "h3_title": "",
+        "alt_text": "Water Curtain Cave Walkthrough \\(4\\).png",
+        "h1_title": "The Stone Monkey",
+        "source_file": "160.The_Stone_Monkey.md",
+        "h2_title": "Peak of Innocence"
+      },
+      "document": "Preceding Text Summary:\nThe provided text is from a guide for the game \"Black Myth: Wukong.\" It introduces \"The Stone Monkey\" as a major boss in Chapter 6 and sets the scene for the \"Peak of Innocence\" section of the game.\n\nImage Summary:\nThis image illustrates the beginning of the \"Peak of Innocence\" section. It shows a character, presumably the player, walking up a rocky, sunlit path on a peak. Further up the path, another character stands next to a large, mysterious-looking round stone, which is the objective the player is heading towards.\n\nFollowing Text Summary:\nThe text instructs the player to ascend the peak to find a character named Zhu Bajie standing near a mysterious stone. Interacting with this stone will transport the player to a different realm, where they will meet an \"Old Monkey\" for the next stage of the narrative."
+    },
+    {
+      "fused_score": 0.43334561586380005,
+      "bm25_score": 0.0,
+      "dense_score": 0.6190651655197144,
+      "metadata": {
+        "h2_title": "",
+        "source_file": "465.Father_of_Stones_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Father_of_Stones.jpg",
+        "alt_text": "Father of Stones.jpg",
+        "h3_title": "",
+        "h1_title": "Father of Stones Spirit"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for the video game \"Black Myth: Wukong\" about a foe named the \"Father of Stones.\" It explains that players can fight this enemy and, upon defeating it, absorb its Spirit to gain temporary powers. The guide will cover the foe's location, the fight strategy, and the abilities its Spirit provides.\n\nImage Summary:\nThis image is a screenshot from the game, visually depicting the \"Father of Stones\" fight described in the text. It shows a player character in the foreground facing a large, dark, muscular monster in a gloomy, rocky environment. An on-screen health bar at the bottom explicitly labels the creature as the \"Father of Stones,\" illustrating the confrontation that the guide is about.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.42974118590354915,
+      "bm25_score": 0.0,
+      "dense_score": 0.6139159798622131,
+      "metadata": {
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/eb/Wukong_Shigandang_1.jpg",
+        "alt_text": "Wukong Shigandang 1.jpg",
+        "h1_title": "How to Defeat the Stone Vanguard With Another Boss",
+        "source_file": "203.How_to_Defeat_the_Stone_Vanguard_With_Another_Boss.md",
+        "h2_title": "Where to Find the Stone Vanguard and Shigandang Boss"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide on how to defeat the Stone Vanguard boss in the game \"Black Myth Wukong\" by summoning another boss. It directs the player to the Rockrest Flat area, where the Stone Vanguard is located, and points out a large, noticeable rock on the left side of the area's entrance.\n\nImage Summary:\nThis image shows a character in a video game standing before a large, distinctive rock formation with faces carved into it. Based on the context, this is the specific rock mentioned in the guide, located in the Rockrest Flat area. An on-screen prompt \"Deliever\" indicates that the player can interact with this rock, which serves as a visual cue for the next step in the strategy to summon the Shigandang boss.\n\nFollowing Text Summary:\nThe following text explains that interacting with the rock shown in the image reveals an inscription. This inscription confirms that the rock is actually the Shigandang Yaoguai King Boss, who has been sealed away and can be released by using six \"items of divinity.\""
+    },
+    {
+      "fused_score": 0.42937644124031066,
+      "bm25_score": 0.0,
+      "dense_score": 0.6133949160575867,
+      "metadata": {
+        "source_file": "76.Man-in-Stone.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/32/Wukong_Fright_35.jpg",
+        "alt_text": "Wukong Fright 35.jpg",
+        "h3_title": "",
+        "h1_title": "Man-in-Stone",
+        "h2_title": "Man-in-Stone Boss Fight and Guide"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional quest and boss fight in the game \"Black Myth Wukong\" featuring a character named \"Man-in-Stone.\" It explains that players will encounter this character in a location called Fright Cliff, and after helping him, they must defeat him in a fight to earn rewards, including a transformation spell.\n\nImage Summary:\nThis image is a screenshot from the \"Man-in-Stone Boss Fight,\" visually illustrating the encounter described in the guide. It depicts a player character in combat with a large, rocky enemy, identified by a health bar as the \"Man-in-Stone.\" The scene is set in a dark, rocky crevice, and an explosion of light and debris suggests an attack is in progress.\n\nFollowing Text Summary:\nThe text provides a strategy for defeating the Man-in-Stone, describing him as a relatively easy boss. It recommends immobilizing him and using a charged strike. After being defeated, the character surrenders, allowing the player to obtain the \"Azure Dust Transformation Spell\" as a reward."
+    },
+    {
+      "fused_score": 0.4256417095661163,
+      "bm25_score": 0.0,
+      "dense_score": 0.6080595850944519,
+      "metadata": {
+        "source_file": "77.Stone_Vanguard.md",
+        "h3_title": "Secret - Get Help from the Shigandang",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/eb/Wukong_Shigandang_1.jpg",
+        "h1_title": "Stone Vanguard",
+        "alt_text": "Wukong Shigandang 1.jpg",
+        "h2_title": "Stone Vanguard Boss Fight and Guide"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Stone Vanguard,\" a mandatory boss in the game \"Black Myth Wukong.\" It describes the boss's attacks and the rewards for defeating it. The guide then introduces a sub-section titled \"Secret - Get Help from the Shigandang,\" indicating that a hidden method for assistance in this boss fight is about to be explained.\n\nImage Summary:\nThis image displays a player character standing before a large, unique rock formation with multiple faces carved into its surface. An on-screen prompt, \"Deliver,\" indicates that an interaction is possible. Based on the surrounding text, this is the specific rock the player must interact with to summon the secret boss, Shigandang, for assistance against the Stone Vanguard.\n\nFollowing Text Summary:\nThe text explains the secret depicted in the image. If the player has collected six \"Buddha Eyeballs,\" they can interact with the carved rock to summon the \"Shigandang\" boss. Shigandang will fight and defeat the Stone Vanguard for the player, but will then turn and attack the player. The text warns that Shigandang is a much tougher opponent. The guide then continues with detailed strategies for fighting the Stone Vanguard directly, describing its various attacks and effective counters."
+    },
+    {
+      "fused_score": 0.424581104516983,
+      "bm25_score": 0.0,
+      "dense_score": 0.6065444350242615,
+      "metadata": {
+        "h1_title": "Stone Vanguard",
+        "h3_title": "Secret - Get Help from the Shigandang",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a8/Wukong_Fright_45.jpg",
+        "h2_title": "Stone Vanguard Boss Fight and Guide",
+        "alt_text": "Wukong Fright 45.jpg",
+        "source_file": "77.Stone_Vanguard.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Stone Vanguard,\" a mandatory boss in \"Black Myth Wukong\" found at Fright Cliff. It is described as a large rock monster with strong defenses and explosive attacks. A secret is revealed: players can summon another boss, the \"Shigandang,\" to fight and defeat the Stone Vanguard for them, though the Shigandang will then turn on the player. The text begins to describe the Stone Vanguard's initial leaping and slamming attacks.\n\nImage Summary:\nThis image captures the beginning of the \"Stone Vanguard\" boss fight. A player character is shown in a combat stance, facing a large, formidable creature made of rock in a barren, canyon-like environment. The creature, identified by its health bar at the bottom of the screen as the \"Stone Vanguard,\" has large, glowing front limbs, visually representing the boss described in the guide.\n\nFollowing Text Summary:\nThe text provides a detailed strategy guide for defeating the Stone Vanguard. It warns players to watch for its glowing arms, which signal delayed explosive attacks. The guide suggests using specific abilities like the \"Thrust Stance\" and \"Pillar Stance\" to safely attack and counter the boss's tremors. It also describes other attack patterns, including one where the boss summons smaller exploding rock creatures to assist it."
+    },
+    {
+      "fused_score": 0.4239983558654785,
+      "bm25_score": 0.0,
+      "dense_score": 0.6057119369506836,
+      "metadata": {
+        "alt_text": "Wandering Wight Spirit Power.jpg",
+        "source_file": "424.Wandering_Wight_Spirit.md",
+        "h3_title": "",
+        "h2_title": "Wandering Wight Spirit",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/76/Wandering_Wight_Spirit_Power.jpg",
+        "h1_title": "Wandering Wight Spirit"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a character named \"Wandering Wight,\" described as the first and most challenging spirit boss encountered in the game \"Black Myth: Wukong.\" It outlines that the following sections will cover the boss's location, the fight itself, and the \"Wandering Wight Spirit\" power that can be obtained.\n\nImage Summary:\nThis image displays the \"Wandering Wight\" spirit within the game's \"Equipment\" menu. The selected spirit is described as \"Epic\" and grants an ability called \"Faithful Kowtow,\" which allows the player to transform into the Wandering Wight and ram foes with their head for massive damage. The menu also indicates that equipping this spirit significantly increases the player's defense and offers a video demonstration of the ability.\n\nFollowing Text Summary:\nThe text explains that the \"Wandering Wight's\" spirit power, \"Faithful Kowtow,\" is one of the best in the game. It allows the player to take the form of the spirit and ram its head into enemies. This power is also useful for destroying a specific wall to reveal a secret area. The text also notes that if the player misses acquiring this spirit, it can be cultivated later at a \"Keeper's Shrine.\""
+    },
+    {
+      "fused_score": 0.42293549776077266,
+      "bm25_score": 0.0,
+      "dense_score": 0.6041935682296753,
+      "metadata": {
+        "h2_title": "Father of Stones Boss Fight and Guide",
+        "h3_title": "",
+        "alt_text": "Woods Ember Walkthrough \\(55\\).png",
+        "h1_title": "Father of Stones",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/cf/Woods_Ember_Walkthrough_%2855%29.png",
+        "source_file": "131.Father_of_Stones.md"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces a boss character named \"Father of Stones\" from the game \"Black Myth: Wukong.\" It specifies that this character is a \"Yaoguai Chief\" encountered in Chapter 5 and that the section is a guide for the boss fight.\n\nImage Summary:\nThis image visually introduces the \"Father of Stones\" boss. It shows a large, muscular, stone-like creature standing in a desolate, foggy courtyard. As described in the text, the creature is holding a skeleton in one of its arms, setting the scene for the boss encounter detailed in the guide.\n\nFollowing Text Summary:\nThe following text provides a detailed strategy guide for defeating the \"Father of Stones.\" It advises using pure attack power and exploiting the boss's slow, one-armed attacks. The guide describes his specific moves, such as leaps, fiery kicks, and a damaging roar, and recommends baiting these attacks to create openings for heavy combos that can knock him down."
+    },
+    {
+      "fused_score": 0.42207015752792354,
+      "bm25_score": 0.0,
+      "dense_score": 0.6029573678970337,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/49/Wukong_Shigan_Secret1.jpg",
+        "h1_title": "Stone Vanguard",
+        "h3_title": "Secret - Get Help from the Shigandang",
+        "alt_text": "Wukong Shigan Secret1.jpg",
+        "source_file": "77.Stone_Vanguard.md",
+        "h2_title": "Stone Vanguard Boss Fight and Guide"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Stone Vanguard, a mandatory boss fight in Chapter 2 of \"Black Myth Wukong.\" This large rock monster is difficult to defeat due to its strong defense and explosive attacks. The guide then reveals a secret: players struggling with the Stone Vanguard can get help from another monster, the Shigandang, found within the same boss arena.\n\nImage Summary:\nThis image illustrates the secret encounter described in the text. From the player character's perspective, we see two large, rock-like monsters in a desolate, grassy arena with ruins in the background. The massive creature on the left is the summoned Shigandang, and the creature in the distance on the right is the Stone Vanguard boss. The scene captures the moment before the two monsters begin to fight each other, with the player observing.\n\nFollowing Text Summary:\nThe text explains how to summon the Shigandang by using six \"Buddha Eyeballs\" on a specific rock. The Shigandang will defeat the Stone Vanguard for the player but will then become hostile, presenting an even greater challenge. The guide then provides a detailed breakdown of the Stone Vanguard's various attacks—such as slams, detonations, and summoning smaller monsters—and offers strategies for players who choose to fight it directly."
+    },
+    {
+      "fused_score": 0.4208403646945953,
+      "bm25_score": 0.0,
+      "dense_score": 0.601200520992279,
+      "metadata": {
+        "h3_title": "Guangmou",
+        "h2_title": "Best Spirits to Use in Black Myth: Wukong",
+        "source_file": "478.Best_Spirits_to_Use.md",
+        "alt_text": "Best Spirits \\(2\\).png",
+        "h1_title": "Best Spirits to Use",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ad/Best_Spirits_%282%29.png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"Spirits\" in the game \"Black Myth: Wukong,\" which are captured enemies that players can transform into to use special moves and gain stat boosts. It provides a list of recommended Spirits and specifically introduces one named \"Guangmou.\"\n\nImage Summary:\nThis image is a screenshot from the game's \"Equipment\" menu, displaying the character model for the Spirit named \"Guangmou.\" The character has a fierce, beast-like face with white markings, wears a bulky straw garment, holds a fan, and has a white snake coiled on its body.\n\nFollowing Text Summary:\nThis text describes the abilities of the \"Guangmou\" Spirit. Its special attack, \"Veiled Vipers,\" summons four snakes to inflict poison damage. Using this Spirit also provides the player with increased poison damage and poison resistance, making it a useful tool for weakening enemies over time."
+    },
+    {
+      "fused_score": 0.4197896897792816,
+      "bm25_score": 0.0,
+      "dense_score": 0.5996995568275452,
+      "metadata": {
+        "h3_title": "The Stone Monkey Phase One",
+        "h1_title": "The Stone Monkey",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/01/Water_Curtain_Cave_Walkthrough_%2818%29.png",
+        "source_file": "160.The_Stone_Monkey.md",
+        "alt_text": "Water Curtain Cave Walkthrough \\(18\\).png",
+        "h2_title": "Stone Monkey Boss Fight and Guide"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Stone Monkey\" as a final, two-phase boss in Chapter 6 of the game \"Black Myth: Wukong.\" It advises players on how to prepare for the fight, recommending items that boost attack strength and noting that the boss is resistant to elemental damage. The guide suggests a build focused on high physical and critical attack strength.\n\nImage Summary:\nThis image visually depicts the \"Stone Monkey Phase One\" boss fight. It shows the player character, an armored monkey-like figure with a staff, confronting the larger, rock-textured Stone Monkey boss in a shallow body of water. The boss is in an aggressive, lunging pose, splashing water and initiating combat in a fantastical, rocky landscape.\n\nFollowing Text Summary:\nThis text details the Stone Monkey's attack patterns during the first phase of the battle. The boss uses punch combos and a ground-pound attack that creates a shockwave. As its health lowers, it gains new abilities, such as disappearing and reappearing, sending out shockwaves with its punches, and performing a dangerous grab attack. The player's objective is to dodge these moves to build up \"Focus\" for powerful staff attacks."
+    },
+    {
+      "fused_score": 0.4195138573646545,
+      "bm25_score": 0.0,
+      "dense_score": 0.5993055105209351,
+      "metadata": {
+        "alt_text": "Stone Essence 3.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b2/Stone_Essence_3.jpg",
+        "h3_title": "",
+        "h2_title": "Where To Use The Stone Essence in Black Myth: Wukong",
+        "h1_title": "Stone Essence",
+        "source_file": "176.Stone_Essence.md"
+      },
+      "document": "Preceding Text Summary:\nThe text explains how to obtain a key item called \"Stone Essence\" by defeating a secret boss in the \"Fright Cliff\" area of the game \"Black Myth: Wukong.\" It then states that this item is to be given to a character known as the \"Man-In-Stone,\" who is located on a central path within the same area.\n\nImage Summary:\nThis in-game screenshot serves as a visual guide for the \"Stone Essence\" quest. It depicts a player character in a rocky, canyon-like environment. A large red arrow points towards a specific path between the rocks, indicating the location of the \"Man-In-Stone\" mentioned in the text.\n\nFollowing Text Summary:\nThe text describes the consequences of giving the Stone Essence to the Man-In-Stone. After he stands up, the player must kill him to obtain a reward, the \"Azure Dust Transformation Spells.\""
+    },
+    {
+      "fused_score": 0.41847795248031616,
+      "bm25_score": 0.0,
+      "dense_score": 0.5978256464004517,
+      "metadata": {
+        "alt_text": "Water Curtain Cave Walkthrough \\(15\\).png",
+        "h1_title": "The Stone Monkey",
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Water_Curtain_Cave_Walkthrough_%2815%29.png",
+        "source_file": "160.The_Stone_Monkey.md",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Stone Monkey\" as a challenging, multi-phase final boss in Chapter 6 of the game \"Black Myth: Wukong.\" It sets the stage for a guide on how to defeat this boss.\n\nImage Summary:\nThis image visually depicts the \"Stone Monkey Boss Fight\" mentioned in the text. It shows a player character in ornate armor facing a large, monstrous, ape-like creature, the Stone Monkey, across a body of water. The scene is set at sunset in a surreal landscape, illustrating the confrontation that the guide will detail.\n\nFollowing Text Summary:\nThe text provides strategic advice for the two-phase boss fight. It recommends specific medicines and suggests players use a build focused on high physical attack strength, as the Stone Monkey is resistant to elemental attacks."
+    },
+    {
+      "fused_score": 0.41442620754241943,
+      "bm25_score": 0.0,
+      "dense_score": 0.5920374393463135,
+      "metadata": {
+        "source_file": "80.Shigandang.md",
+        "alt_text": "Wukong Shigandang 1.jpg",
+        "h3_title": "Secret - Defeat the Stone Vanguard with the Shigandang",
+        "h1_title": "Shigandang",
+        "h2_title": "Shigandang Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/eb/Wukong_Shigandang_1.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a secret optional boss named Shigandang, which can be fought in Chapter 2 of \"Black Myth Wukong\" after collecting six Buddha Statue Eyeballs. It notes that Shigandang is a more difficult fight than another boss, the Stone Vanguard. The text then introduces a secret method for defeating the Stone Vanguard by using the Shigandang.\n\nImage Summary:\nThis image shows a player character in a rocky, arid environment standing before a large, unusual rock formation composed of clustered stones and several large, carved faces. A user interface prompt on the screen says \"Deliver,\" indicating an interaction is possible. Based on the context, this is the dormant Shigandang boss, and the player is about to \"deliver\" the required items to awaken it.\n\nFollowing Text Summary:\nThe text explains the secret interaction: if the player has the six Buddha Eyeballs but has not yet defeated the Stone Vanguard, they can summon Shigandang. Shigandang will then fight and defeat the Stone Vanguard for the player before turning its aggression toward them. The rest of the text provides a detailed guide on Shigandang's attack patterns and strategies for the ensuing boss fight."
+    },
+    {
+      "fused_score": 0.41423398852348325,
+      "bm25_score": 0.0,
+      "dense_score": 0.5917628407478333,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a6/Water_Curtain_Cave_Walkthrough_%2826%29.png",
+        "h1_title": "The Stone Monkey",
+        "source_file": "160.The_Stone_Monkey.md",
+        "h3_title": "The Stone Monkey Phase One",
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "alt_text": "Water Curtain Cave Walkthrough \\(26\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Stone Monkey, a final boss in \"Black Myth: Wukong.\" It advises players on preparing for the two-phase fight, recommending a build focused on high physical attack strength as the boss is resistant to elemental damage. The guide describes the first phase, where the Stone Monkey attacks with punch combos and a ground-pound that creates a localized shockwave of rocks, which players should dodge to build focus.\n\nImage Summary:\nThis image illustrates the first phase of the boss fight against the Stone Monkey. A smaller, armored character, presumably the player, stands in shallow water facing the much larger, rock-like Stone Monkey boss. The boss is captured mid-attack, with its arm extended and pieces of rock flying through the air, visually representing the \"shockwave of rocks\" attack described in the guide.\n\nFollowing Text Summary:\nThis text details the progression of the fight once the Stone Monkey's health is below 70%. The boss gains new abilities, including disappearing and reappearing, sending out shockwaves along the ground, and pulling up rocks from the water. It also introduces two more dangerous attacks: a grab move and a berserk phase with rapid fist slams. The player's objective is to dodge these attacks to build focus for powerful counter-attacks."
+    },
+    {
+      "fused_score": 0.4121146559715271,
+      "bm25_score": 0.0,
+      "dense_score": 0.5887352228164673,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Fright_43.jpg",
+        "source_file": "77.Stone_Vanguard.md",
+        "h2_title": "Stone Vanguard Boss Fight and Guide",
+        "h3_title": "Secret - Get Help from the Shigandang",
+        "alt_text": "Wukong Fright 43.jpg",
+        "h1_title": "Stone Vanguard"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Stone Vanguard, a mandatory boss fight in Chapter 2 of \"Black Myth Wukong.\" It describes the boss as a large rock monster that uses powerful tremor and shockwave attacks. The text also reveals a secret: players can summon another boss, the Shigandang, to fight and defeat the Stone Vanguard on their behalf, though the Shigandang will then attack the player.\n\nImage Summary:\nThis image is a gameplay screenshot from the \"Stone Vanguard Boss Fight.\" It captures a dynamic moment where the large, rock-like Stone Vanguard is slamming its massive arm down. The motion blur emphasizes the force of the attack, which appears to be striking the player character, who is engulfed in a fiery, red impact. The boss's name and health bar are displayed at the bottom of the screen, confirming the identity of the creature being fought.\n\nFollowing Text Summary:\nThis text provides a detailed guide on the Stone Vanguard's attack patterns and how to counter them. It warns of attacks with delayed explosions, which are signaled by the boss's glowing arms, and an attack where it summons smaller exploding rock monsters. The text suggests specific strategies and abilities to use against these moves and reiterates the secret method for summoning the much more difficult Shigandang boss in the same arena."
+    },
+    {
+      "fused_score": 0.4118880987167358,
+      "bm25_score": 0.0,
+      "dense_score": 0.5884115695953369,
+      "metadata": {
+        "h2_title": "How to Gain Guidance to Absorb Spirits",
+        "alt_text": "8 ForestofWolves 7.mp4.00 04 31 28.Still005.jpg",
+        "h3_title": "",
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/50/8_ForestofWolves_7.mp4.00_04_31_28.Still005.jpg",
+        "h1_title": "How to Increase Gourd Uses and Healing Amount"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for the game \"Black Myth: Wukong,\" explaining how to upgrade an item called the Gourd. The Gourd is used for both healing and absorbing \"Spirits\" to gain \"Will.\" This section of the guide specifically addresses how to get the \"guidance\" required to begin absorbing these spirits.\n\nImage Summary:\nThis image serves as a visual example of the game's spirit absorption mechanic. A character in a forest is shown interacting with a glowing purple spirit, which has been left behind by a defeated enemy. As a result, the player is shown receiving rewards on the right side of the screen, including \"Will\" and a \"Stone Spirit,\" demonstrating the successful use of the Gourd after gaining the necessary guidance.\n\nFollowing Text Summary:\nThe text provides a step-by-step solution for the player. To absorb spirits, the player must find a specific character with a large gourd on his back, located near the Snake Trail Shrine. Speaking to this character will upgrade the player's Gourd, enabling them to absorb spirits from defeated enemies to gain \"Will\" and harness special \"Spirit Attacks.\""
+    },
+    {
+      "fused_score": 0.411734014749527,
+      "bm25_score": 0.0,
+      "dense_score": 0.5881914496421814,
+      "metadata": {
+        "source_file": "131.Father_of_Stones.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/36/Woods_Ember_Walkthrough_%2856%29.png",
+        "h2_title": "Father of Stones Boss Fight and Guide",
+        "h3_title": "",
+        "h1_title": "Father of Stones",
+        "alt_text": "Woods Ember Walkthrough \\(56\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a boss character named \"Father of Stones\" from the game \"Black Myth: Wukong.\" It explains that this boss is encountered in Chapter 5 and provides initial strategic advice for the fight, recommending players use pure, heavy attack power rather than elemental damage.\n\nImage Summary:\nThis image visually depicts the boss fight described in the text. A player character, wearing a wide-brimmed hat and holding a weapon, stands in a combat-ready pose facing a large, hulking, stone-like creature, the \"Father of Stones.\" The confrontation takes place in a desolate, rocky courtyard, setting the scene for the battle detailed in the guide.\n\nFollowing Text Summary:\nThe text provides a detailed guide on the \"Father of Stones'\" attack patterns, noting that he is limited to one-armed attacks. It describes his moves, such as arm swings, leaps, a rolling attack, fiery kicks, and a damaging roar. The recommended strategy is to bait these slow attacks, exploit the recovery time to land combos, and knock him over for additional damage."
+    }
+  ]
+}

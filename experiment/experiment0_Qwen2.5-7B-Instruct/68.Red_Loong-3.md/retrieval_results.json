@@ -1,0 +1,758 @@
+{
+  "question": "Can you give a introduction to Red Loong in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "Qwen2.5-7B-Instruct-Local"
+  },
+  "filename": "68.Red_Loong-3.md",
+  "difficulty": "3",
+  "doc_difficulty": "3",
+  "text_results": [
+    {
+      "fused_score": 0.7976065842636147,
+      "bm25_score": 0.9801872466430794,
+      "dense_score": 0.7193577289581299,
+      "metadata": {
+        "source_file": "68.Red_Loong.md",
+        "h1_title": "Red Loong",
+        "chunk_index": 1
+      },
+      "document": "Red Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Hidden away in the Forest of Wolves, you won't be able to encounter this boss until you obtain a Key Item later in the game, and this boss is and appropriate challenging fight far stronger than anything else in Black Wind Mountain. Red Loong is one of four Loong Dragons that can be defeated to earn powerful weapon crafting materials."
+    },
+    {
+      "fused_score": 0.6952131682229492,
+      "bm25_score": 0.7925794500749817,
+      "dense_score": 0.6534847617149353,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "h1_title": "Black Loong",
+        "chunk_index": 1
+      },
+      "document": "Black Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Hidden beyond a waterfall of sand in the Fright Cliff, you won't be able to encounter this boss until you obtain a Key Item elswhere in this chapter, Black Loong is one of four Loong Dragons that can be defeated to earn powerful weapon crafting materials."
+    },
+    {
+      "fused_score": 0.6910345755182266,
+      "bm25_score": 0.924075948583603,
+      "dense_score": 0.5911597013473511,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 1 Secrets",
+        "h2_title": "Red Loong",
+        "h3_title": "Relevant Guide Pages",
+        "chunk_index": 16
+      },
+      "document": "* How to Find the Loong Scales and Red Loong\n  * Red Loong Boss Guide"
+    },
+    {
+      "fused_score": 0.45163471102714536,
+      "bm25_score": 0.0,
+      "dense_score": 0.6451924443244934,
+      "metadata": {
+        "source_file": "96.Chen_Loong.md",
+        "chunk_index": 1,
+        "h1_title": "Chen Loong"
+      },
+      "document": "Chen Loong is a character and possible boss fight first found in Chapter 3 of Black Myth Wukong. Though initially hostile, you can perform a task after defeating him in combat to unlock a Painted Realm where you can quickly access multiple merchants and services."
+    },
+    {
+      "fused_score": 0.44433768987655636,
+      "bm25_score": 0.0,
+      "dense_score": 0.6347681283950806,
+      "metadata": {
+        "source_file": "116.Yellow_Loong.md",
+        "h1_title": "Yellow Loong",
+        "chunk_index": 1
+      },
+      "document": "Yellow Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 4 of Black Myth Wukong. Hiding across several rope bridges outside the middle of the Webbed Hollow, this boss can't be activated until you obtain a Key Item in the previous chapter. Yellow Loong is the final of four Loong Dragons that can be defeated to earn powerful weapon crafting materials."
+    },
+    {
+      "fused_score": 0.4319839358329773,
+      "bm25_score": 0.0,
+      "dense_score": 0.6171199083328247,
+      "metadata": {
+        "h1_title": "Cyan Loong",
+        "source_file": "95.Cyan_Loong.md",
+        "chunk_index": 1
+      },
+      "document": "Cyan Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 3 of Black Myth Wukong. Hiding on the far side of Turtle Island this frozen boss can't be activated until you obtain a Key Item in the previous chapter. Cyan Loong is one of four Loong Dragons that can be defeated to earn powerful weapon crafting materials."
+    },
+    {
+      "fused_score": 0.4316244900226593,
+      "bm25_score": 0.0,
+      "dense_score": 0.6166064143180847,
+      "metadata": {
+        "h1_title": "Chapter 1 Secrets",
+        "chunk_index": 15,
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h2_title": "Red Loong"
+      },
+      "document": "Though Red Loong can be found in Chapter 1, you'll actually **need to wait until Chapter 2 before you can access the secret boss.** Once you've collected the Loong Scales from Chapter 2, return to the Keeper's Shrine called Outside the Forest and head to the nearby waterfall. With the Scales in your possession, you can now enter the waterfall and fight Red Loong."
+    },
+    {
+      "fused_score": 0.4308736801147461,
+      "bm25_score": 0.0,
+      "dense_score": 0.6155338287353516,
+      "metadata": {
+        "source_file": "68.Red_Loong.md",
+        "chunk_index": 11,
+        "h2_title": "Yaoguai King Boss Battle - Red Loong",
+        "h1_title": "Red Loong"
+      },
+      "document": "The Red Loong is a fearsome red dragon imbued with the power of electricity, which is both his greatest strength and weakness once you know how to exploit it. It’s important to note that while you can face this boss once you find the required Key Item early in Chapter 2, you may want to wait until after completing Chapter 2, or even starting Chapter 3, due to the difficulty of this encounter. In particular, it’s a good idea to stock up on medicine to increase your shock resistance, and buy the Thunderbolt Horn Soak from the Shen Monkey as well."
+    },
+    {
+      "fused_score": 0.42302470207214354,
+      "bm25_score": 0.0,
+      "dense_score": 0.6043210029602051,
+      "metadata": {
+        "h2_title": "Red Loong",
+        "source_file": "167.Secret_Bosses_in_Black_Myth_Wukong.md",
+        "h1_title": "Secret Bosses in Chapter 1",
+        "chunk_index": 5
+      },
+      "document": "After collecting the Loong Scales in Chapter 2, return to Chapter 1 to find Red Loong. From the Outside the Forest Keeper's Shrine in Forest of Wolves, head to the nearby waterfalls. With the Scales in your possession, you can now enter the waterfall and fight Red Loong."
+    },
+    {
+      "fused_score": 0.4224213421344757,
+      "bm25_score": 0.0,
+      "dense_score": 0.6034590601921082,
+      "metadata": {
+        "h2_title": "Black Loong Boss Fight and Guide",
+        "source_file": "87.Black_Loong.md",
+        "h1_title": "Black Loong",
+        "chunk_index": 11
+      },
+      "document": "The Black Loong is a fearsome dragon standing on two legs and wielding a pair of giant maces imbued with his electricity, which he can employ to create different kinds of shockwaves that deal incredible damage. Though you can face him early on in Chapter 2 once you find the Loong Scales, it’s recommended you wait until you’ve completed Chapter 2 or even started Chapter 3 before taking him on."
+    },
+    {
+      "fused_score": 0.4135007858276367,
+      "bm25_score": 0.0,
+      "dense_score": 0.5907154083251953,
+      "metadata": {
+        "source_file": "204.How_to_Unlock_the_Secret_Loong_Dragon_Bosses.md",
+        "h1_title": "How to Unlock the Secret Loong Dragon Bosses",
+        "chunk_index": 1
+      },
+      "document": "Chapter 1 of Black Myth: Wukong has more than one secret boss for you to find, and one of these is a Dragon that's tucked away behind a waterfall. Getting to the boss, however, requires finding a key item that you can't get until Chapter 2. This isn't the only Loong boss you can find in the game, so if you want to access the secret area, and know the whereabouts of the Loong Dragon Bosses, here's everything you need to know."
+    },
+    {
+      "fused_score": 0.4051169157028198,
+      "bm25_score": 0.0,
+      "dense_score": 0.5787384510040283,
+      "metadata": {
+        "source_file": "68.Red_Loong.md",
+        "h2_title": "Where to Find Red Loong",
+        "chunk_index": 3,
+        "h1_title": "Red Loong"
+      },
+      "document": "While the Red Loong Dragon can be found in Chapter 1’s Black Wind Mountain, you will not be able to access and challenge this secret boss until at least Chapter 2, when you begin to explore the Yellow Wind Ridge."
+    },
+    {
+      "fused_score": 0.4030556201934814,
+      "bm25_score": 0.0,
+      "dense_score": 0.5757937431335449,
+      "metadata": {
+        "h1_title": "Jiao-Loong of Waves",
+        "source_file": "150.Jiao-Loong_of_Waves.md",
+        "chunk_index": 1
+      },
+      "document": "Jiao-Loong of Waves is one of the optional Yaoguai Chiefs you can fight in Chapter 6 of Black Myth: Wukong. This water-based dragon is a fan of quick moves and tail whips to try and catch you off guard."
+    },
+    {
+      "fused_score": 0.4015646398067474,
+      "bm25_score": 0.0,
+      "dense_score": 0.5736637711524963,
+      "metadata": {
+        "h2_title": "Yaoguai King Boss Battle - Red Loong",
+        "source_file": "68.Red_Loong.md",
+        "chunk_index": 17,
+        "h1_title": "Red Loong"
+      },
+      "document": "Red Loong can also employ a deadly extended combo, first lunging at you with two claw swipes to create lightning spots, and then leaping into the air to feint around to the other side of you while swinging his tail below — all while finally landing behind you to attack as the lightning detonates on the other side."
+    },
+    {
+      "fused_score": 0.394373345375061,
+      "bm25_score": 0.0,
+      "dense_score": 0.5633904933929443,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "h1_title": "Forest of Wolves Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.3936074316501617,
+      "bm25_score": 0.0,
+      "dense_score": 0.5622963309288025,
+      "metadata": {
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.3929676055908203,
+      "bm25_score": 0.0,
+      "dense_score": 0.5613822937011719,
+      "metadata": {
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "h2_title": "Yaoguai King Boss Fight - Cyan Loong",
+        "chunk_index": 39,
+        "h1_title": "Bitter Lake Walkthrough"
+      },
+      "document": "While the Cyan Loong is a bit smaller than Black Loong, he is much more ferocious, and can use his lightning powers to quickly deal double damage and tear you to pieces -- especially if you choose to face him after arriving on Turtle Island. You'll likely want to at least craft all three pieces of the Loongscale Armor unlocked by defeating Kang-Jin Star, as it boasts a reduction from being shocked which can help you survive. You should also have the Loongwreathe or Kang-Jin Staff, and have a good set of spells equipped that compliment your attacks -- we reccomend Immobilize and Rock Solid, but you can also try using the Ring of Fire to buff yourself up in since the arena is small."
+    },
+    {
+      "fused_score": 0.3908909976482391,
+      "bm25_score": 0.0,
+      "dense_score": 0.5584157109260559,
+      "metadata": {
+        "h1_title": "Sandgate Village Walkthrough",
+        "chunk_index": 3,
+        "source_file": "14.Sandgate_Village_Walkthrough.md"
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.39078977704048157,
+      "bm25_score": 0.0,
+      "dense_score": 0.5582711100578308,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Red Boy",
+        "source_file": "143.Red_Boy.md"
+      },
+      "document": "Red Boy is one of the Yaoguai Kings you'll need to fight at the end of Chapter 5 in Black Myth: Wukong. This agile fighter will use flames and duplicates to try and overwhelm you during this heated altercation at the end of the chapter."
+    },
+    {
+      "fused_score": 0.39033678770065305,
+      "bm25_score": 0.0,
+      "dense_score": 0.5576239824295044,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Guide",
+        "chunk_index": 3,
+        "source_file": "1.black-myth-wukong.md"
+      },
+      "document": "Welcome to IGN's Guide to Black Myth: Wukong, an Action RPG by developer Game Science set in the ancient realm of the classic Chinese tale, Journey to the West. As a Monkey Warrior destined to follow in the footsteps of the legendary Sun Wukong, you'll journey across ancient China and face off against countless fearsome Yaoguai creatures."
+    },
+    {
+      "fused_score": 0.3,
+      "bm25_score": 1.0,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "173.Loong_Scales.md",
+        "h1_title": "Loong Scales",
+        "h2_title": "Where To Use The Loong Scales in Black Myth: Wukong",
+        "chunk_index": 7
+      },
+      "document": "The Loong Scales can be used in the following spots in Black Myth: Wukong:"
+    },
+    {
+      "fused_score": 0.2881087012524214,
+      "bm25_score": 0.9603623375080713,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "h1_title": "Things Black Myth Wukong Doesn't Tell You",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong comes with an in-game journal with some hints and tips but even if you read the know-how and wisdom sections, there’s plenty that the game lets you figure out on your own. To give you a helping hand, here are some things that Black Myth: Wukong doesn’t tell you."
+    },
+    {
+      "fused_score": 0.2753413871661561,
+      "bm25_score": 0.917804623887187,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "All PS5 Exclusive Trophies and Achievements in Black Myth: Wukong",
+        "h3_title": "The Sire and Sons",
+        "chunk_index": 261
+      },
+      "document": "**Find and defeat all four of the hidden Loong bosses. These are: Red Loong (Chapter 1), Black Loong (Chapter 2), Cyan Loong (Chapter 3), and Yellow Loong (Chapter 4).**"
+    },
+    {
+      "fused_score": 0.26595982141486885,
+      "bm25_score": 0.8865327380495629,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "321.Wind_Tamer.md",
+        "h1_title": "Wind Tamer",
+        "chunk_index": 1
+      },
+      "document": "The Wind Tamer is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.26595982141486885,
+      "bm25_score": 0.8865327380495629,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "322.Weaver's_Needle.md",
+        "h1_title": "Weaver's Needle",
+        "chunk_index": 1
+      },
+      "document": "Weaver's Needle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.26595982141486885,
+      "bm25_score": 0.8865327380495629,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "323.Plantain_Fan.md",
+        "h1_title": "Plantain Fan",
+        "chunk_index": 1
+      },
+      "document": "Plantain Fan is one of the Vessels you can find in Black Myth: Wukong. Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.2622457921356749,
+      "bm25_score": 0.8741526404522496,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "315.Golden_Lining.md",
+        "h1_title": "Golden Lining",
+        "h2_title": "Black Myth: Wukong Golden Lining Location",
+        "chunk_index": 4
+      },
+      "document": "Golden Lining can be found in Relief of the Fallen Loong Shrine in The Webbed Hollow upon defeating Yellow Loong after you have killed Red Loong, Black Loong, and Cyan Loong. This requires you to have the Loong Scales."
+    },
+    {
+      "fused_score": 0.25872386890253124,
+      "bm25_score": 0.8624128963417709,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "276.Boshan_Censer.md",
+        "h1_title": "Boshan Censer",
+        "h2_title": "Black Myth: Wukong Boshan Censer Location",
+        "chunk_index": 4
+      },
+      "document": "The Boshan Censer can be found upon defeating Red Loong in the Forest of Wolves \\- Outside the Forest area in Black Wind Mountain. Red Loong is located behind the waterfall in Black Wind Mountain, and you will need to obtain the Loong Scales in Yellow Wind Ridge first to enter this secret area."
+    },
+    {
+      "fused_score": 0.24741185703964347,
+      "bm25_score": 0.824706190132145,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "315.Golden_Lining.md",
+        "h1_title": "Golden Lining",
+        "h2_title": "Black Myth: Wukong Golden Lining Location",
+        "chunk_index": 7
+      },
+      "document": "Secondly, head to the Forest of Wolves in Black Wind Mountain and head through the waterfall to defeat Red Loong."
+    },
+    {
+      "fused_score": 0.2450408917383007,
+      "bm25_score": 0.8168029724610024,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "320.Fireproof_Mantle.md",
+        "h1_title": "Fireproof Mantle",
+        "chunk_index": 1
+      },
+      "document": "The Fireproof Mantle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you powerful, active abilities that completely change combat for a brief moment, enhancing your power, defense, and more."
+    },
+    {
+      "fused_score": 0.2449283142915424,
+      "bm25_score": 0.8164277143051414,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "391.Thunder_Tail.md",
+        "h1_title": "Thunder Tail",
+        "chunk_index": 3
+      },
+      "document": "To obtain the Thunder Tail, you need to defeat Red Loong in Forest of Wolves in Black Wind Mountain. You need the Loong Scales to be able to trigger this fight."
+    },
+    {
+      "fused_score": 0.2434975240902495,
+      "bm25_score": 0.811658413634165,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "440.Red-Haired_Yaksha_Spirit.md",
+        "h1_title": "Red-Haired Yaksha Spirit",
+        "chunk_index": 1
+      },
+      "document": "**Red-Haired Yaksha** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Red-Haired Yaksha offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about Red-Haired Yaksha, including where to find him, how to defeat him, and what power his Spirit gives you."
+    },
+    {
+      "fused_score": 0.24237583192129522,
+      "bm25_score": 0.8079194397376508,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "234Stormflash_Loong_Staff.md",
+        "h1_title": "Stormflash Loong Staff",
+        "chunk_index": 1
+      },
+      "document": "The Stormflash Loong Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.2377431225162941,
+      "bm25_score": 0.7924770750543136,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "chunk_index": 4
+      },
+      "document": "| Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Black Wind Mountain | Yellow Wind Ridge | The New West |\n| The Webbed Hollow | Flaming Mountains |                                                              |"
+    },
+    {
+      "fused_score": 0.23731107152409447,
+      "bm25_score": 0.791036905080315,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "346.Loong_Balm.md",
+        "h1_title": "Loong Balm",
+        "chunk_index": 1
+      },
+      "document": "Loong Balm is the final of the Drinks in Black Myth: Wukong that can be found in the world. The last one, the A Thousand Days Inebriation, is purchased from the Shen Monkey Vendor."
+    },
+    {
+      "fused_score": 0.23731107152409447,
+      "bm25_score": 0.791036905080315,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "358.Stranded_Loong's_Whisker.md",
+        "h1_title": "Stranded Loong's Whisker",
+        "chunk_index": 1
+      },
+      "document": "The Stranded Loong's Whisker is one of the Epic Soaks for your Gourds in Black Myth: Wukong. The Soak's ability is powerful, and definitely one of the stronger ones in the game."
+    },
+    {
+      "fused_score": 0.23245364814981878,
+      "bm25_score": 0.7748454938327293,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "406.Loong_Pearl.md",
+        "h1_title": "Loong Pearl",
+        "chunk_index": 1
+      },
+      "document": "The Loong Pearl is one of the advanced materials in Black Myth: Wukong. It is used for upgrades like many of the other materials in the game and can be found several times in one playthrough."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6746102929115295,
+      "bm25_score": 1.0,
+      "dense_score": 0.5351575613021851,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.48384349054526177,
+      "bm25_score": 0.3067630233509967,
+      "dense_score": 0.559735119342804,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/81/Wukong_BlackLoong_3.jpg",
+        "alt_text": "Wukong BlackLoong 3.jpg"
+      },
+      "document": "This is a screenshot from a video game featuring a large, monstrous creature with a dark, beastly face, identified by the on-screen text as \"Black Loong.\" The creature is in a dynamic pose, surrounded by crackling white lightning and glowing particles against a hazy, orange-brown background. A vertical banner with Chinese characters is also visible on the left."
+    },
+    {
+      "fused_score": 0.47881051787478957,
+      "bm25_score": 0.2991668147757066,
+      "dense_score": 0.5558006763458252,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/89/Secrets_Wukong_%282%29.png",
+        "alt_text": "Secrets Wukong \\(2\\).png"
+      },
+      "document": "This is a screenshot from a video game, showing a warrior character confronting a large, monstrous boss named \"Black Loong.\" The battle takes place in a desolate, rocky landscape with a stone lantern in the background. The boss is a crouched, reptilian creature holding a large, spiked mace, while the player character is seen from behind, ready for combat."
+    },
+    {
+      "fused_score": 0.4600620533588558,
+      "bm25_score": 0.2919377173195381,
+      "dense_score": 0.5321153402328491,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b2/Wukong_BlackLoong_6.jpg",
+        "alt_text": "Wukong BlackLoong 6.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle in a rocky, cavernous environment. A large, dark, dragon-like creature named \"Black Loong\" is in the center, unleashing a powerful electrical attack with arcs of lightning. In the foreground, the player's character is visible, along with the game's user interface showing health bars and ability icons."
+    },
+    {
+      "fused_score": 0.4596291057064071,
+      "bm25_score": 0.31549165374502036,
+      "dense_score": 0.5214022994041443,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_BlackLoong_11.jpg",
+        "alt_text": "Wukong BlackLoong 11.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character facing a large, monstrous enemy named \"Black Loong.\" The confrontation takes place in a desolate, rocky landscape with a ruined pagoda in the background. The game's user interface, including health bars and ability icons, is visible, and red arrows have been added to the image, pointing to different parts of the terrain."
+    },
+    {
+      "fused_score": 0.45535989783423697,
+      "bm25_score": 0.2884526180630776,
+      "dense_score": 0.5268915891647339,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/85/Wukong_BlackLoong_9.jpg",
+        "alt_text": "Wukong BlackLoong 9.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting an intense boss battle in a rocky, dimly lit environment. A player character, wielding a long weapon with a flaming tip, is engaged in combat with a large, monstrous creature identified by a health bar as \"Black Loong.\" The monster is shown mid-attack, with its fist glowing and emitting electrical energy that crackles across the ground."
+    },
+    {
+      "fused_score": 0.4552462650544975,
+      "bm25_score": 0.27530638814221947,
+      "dense_score": 0.5323633551597595,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fa/Wukong_BlackLoong_4.jpg",
+        "alt_text": "Wukong BlackLoong 4.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle against a large, monstrous creature named \"Black Loong.\" The creature, which has dark, scaly skin and a glowing eye, is crouched and smashing its fists into the ground. The impact creates bursts of white and blue electrical energy, causing the rocky floor to fracture with glowing orange cracks. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.44220021746772087,
+      "bm25_score": 0.2884526180630776,
+      "dense_score": 0.5080920457839966,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1a/Wukong_BlackLoong_5.jpg",
+        "alt_text": "Wukong BlackLoong 5.jpg"
+      },
+      "document": "This video game screenshot captures a dramatic boss battle in a barren, rocky landscape. From a third-person perspective, a player character confronts a colossal creature named \"Black Loong,\" which is unleashing a massive, explosive burst of blue and white lightning. The game's user interface, including the boss's health bar, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.44148259331005735,
+      "bm25_score": 0.2633062061077331,
+      "dense_score": 0.5178439021110535,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5f/Wukong_BlackLoong_10.jpg",
+        "alt_text": "Wukong BlackLoong 10.jpg"
+      },
+      "document": "This is a video game screenshot depicting a boss battle in a dusty, orange-hued environment. In the foreground, a player character is seen from behind, facing a large, monstrous enemy named \"Black Loong,\" whose health bar is displayed at the bottom of the screen. The boss is partially obscured by dust and is surrounded by crackling white energy. The screen also features various user interface elements, including health bars and ability icons."
+    },
+    {
+      "fused_score": 0.43353885827725824,
+      "bm25_score": 0.2955080607952573,
+      "dense_score": 0.4926949143409729,
+      "metadata": {
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/87/Wukong_Snowhill_40.jpg",
+        "alt_text": "Wukong Snowhill 40.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a dramatic battle in a vast, frozen, mountainous landscape. A massive, white, winged dragon-like creature named \"Kang-Jin Loong\" is unleashing a powerful lightning attack across a frozen body of water. In the foreground, a warrior character with a tail, clad in yellow and black, is running to evade the electrifying blast."
+    },
+    {
+      "fused_score": 0.42537353538223094,
+      "bm25_score": 0.25497086520817497,
+      "dense_score": 0.49840325117111206,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/76/Wukong_BlackLoong_14.jpg",
+        "alt_text": "Wukong BlackLoong 14.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, capturing a boss battle. The player's character is facing a large, dark, monstrous creature identified by a health bar as \"Black Loong.\" The fight takes place in a rocky, canyon-like environment, with the scene filled with sparks and glowing blue energy emanating from the monster's hands as it prepares an attack. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.40339570641517636,
+      "bm25_score": 0.0,
+      "dense_score": 0.5762795805931091,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/ea/Wukong_RedLoong_17.jpg",
+        "alt_text": "Wukong RedLoong 17.jpg",
+        "source_file": "68.Red_Loong.md"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, showing a character in combat with a large, monstrous boss named \"Red Loong.\" The creature has a gnarled, root-like appearance and is surrounded by glowing blue magical particles in a dimly lit environment. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.39843769073486324,
+      "bm25_score": 0.0,
+      "dense_score": 0.5691967010498047,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/51/Wukong_RedLoong_8.jpg",
+        "source_file": "68.Red_Loong.md",
+        "alt_text": "Wukong RedLoong 8.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a boss battle in a dark, foggy environment. A player character, armed with a long polearm, is facing a large, winged, monstrous enemy named \"Red Loong\" which is hovering in the air. The game's user interface, including health bars and ability icons, is visible at the bottom and sides of the screen."
+    },
+    {
+      "fused_score": 0.38133883476257324,
+      "bm25_score": 0.0,
+      "dense_score": 0.5447697639465332,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/11/Wukong_RedLoong_10.jpg",
+        "alt_text": "Wukong RedLoong 10.jpg",
+        "source_file": "68.Red_Loong.md"
+      },
+      "document": "This is a screenshot from a third-person perspective video game, showing a player character in combat with a large, red, dragon-like creature named \"Red Loong.\" The battle takes place in a dark, rocky environment and is filled with bright flashes of light, sparks, and other magical particle effects. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.37379018068313596,
+      "bm25_score": 0.0,
+      "dense_score": 0.53398597240448,
+      "metadata": {
+        "alt_text": "Wukong YellowLoong 13.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f6/Wukong_YellowLoong_13.jpg",
+        "source_file": "116.Yellow_Loong.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat scene in a dark, misty forest. The player character is facing a large, horned enemy named \"Yellow Loong,\" who is wielding a polearm and is surrounded by blue lightning. The game's user interface is visible, displaying the player's available items and special abilities."
+    },
+    {
+      "fused_score": 0.37212926149368286,
+      "bm25_score": 0.0,
+      "dense_score": 0.5316132307052612,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b8/Wukong_RedLoong_15.jpg",
+        "source_file": "68.Red_Loong.md",
+        "alt_text": "Wukong RedLoong 15.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in combat with a large, monstrous creature in a dark, cavernous setting. The enemy, identified by a health bar as \"Red Loong,\" is a bipedal beast with a long, serpentine tail. The scene is dynamic, with motion blur and red visual effects indicating an attack in progress. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3695284843444824,
+      "bm25_score": 0.0,
+      "dense_score": 0.527897834777832,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/60/Wukong_RedLoong_11.jpg",
+        "alt_text": "Wukong RedLoong 11.jpg",
+        "source_file": "68.Red_Loong.md"
+      },
+      "document": "This video game screenshot captures a chaotic boss battle against a massive, dark, dragon-like creature identified by its health bar as \"Red Loong.\" The fight is set in a dark, rocky environment filled with intense visual effects, including arcs of blue lightning and glowing red and yellow particles from attacks. The game's user interface, displaying the boss's health and player abilities, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.36450700759887694,
+      "bm25_score": 0.0,
+      "dense_score": 0.5207242965698242,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f8/Wukong_RedLoong_13.jpg",
+        "alt_text": "Wukong RedLoong 13.jpg",
+        "source_file": "68.Red_Loong.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character facing a massive, serpentine creature in a dark, foggy environment. The player character is holding a glowing orb of energy, while the large creature, identified by a health bar as \"Red Loong,\" lies on the ground with its health nearly depleted, suggesting the end of a boss battle."
+    },
+    {
+      "fused_score": 0.3545317709445953,
+      "bm25_score": 0.0,
+      "dense_score": 0.506473958492279,
+      "metadata": {
+        "source_file": "116.Yellow_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Wukong_YellowLoong_17.jpg",
+        "alt_text": "Wukong YellowLoong 17.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a combat encounter in a dark, lush forest. In the foreground, a player character is facing a humanoid enemy named \"Yellow Loong,\" who is levitating in mid-air with a glowing chest and holding a curved weapon. The game's user interface, including health bars and ability icons, is visible around the edges of the screen."
+    },
+    {
+      "fused_score": 0.3490200877189636,
+      "bm25_score": 0.0,
+      "dense_score": 0.4986001253128052,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/20/Wukong_Bitter_8.jpg",
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "alt_text": "Wukong Bitter 8.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a dramatic boss battle. A player character, seen from behind in a red tunic, confronts a large, serpentine monster named \"Chen Loong\" in a turbulent, dark sea. The monster is in the midst of a powerful attack, wreathed in blue lightning that also crackles across the water and from the stormy sky above. The setting is a bleak, coastal area with snow-covered rocks in the background."
+    },
+    {
+      "fused_score": 0.08674405711197342,
+      "bm25_score": 0.2891468570399114,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/62/Wukong_Bamboo_35.jpg",
+        "alt_text": "Wukong Bamboo 35.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a dark, forested environment. The player's character, armed with a staff, is on a rickety wooden bridge and is confronting a hostile, beast-like creature further ahead. The game's user interface, including health bars and ability icons, is visible, along with subtitles at the bottom that read, \"Come, come! Help a big brother and give them a drubbing!\""
+    },
+    {
+      "fused_score": 0.08354379367600519,
+      "bm25_score": 0.27847931225335065,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9c/Wukong_BlackLoong_12.jpg",
+        "alt_text": "Wukong BlackLoong 12.jpg"
+      },
+      "document": "This is a screenshot of a video game, showing a dynamic combat scene in a dark, rocky environment. In the center, two figures are engaged in a fight amidst streaks of bright blue energy and flying sparks. The game's user interface is visible, featuring a large health bar for an enemy named \"Black Loong\" at the bottom of the screen, along with player stats and ability icons."
+    },
+    {
+      "fused_score": 0.07991169586626193,
+      "bm25_score": 0.2663723195542064,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/40/Wukong_Bitter_12.jpg",
+        "alt_text": "Wukong Bitter 12.jpg"
+      },
+      "document": "This is a screenshot from a fantasy action video game, capturing a dynamic combat scene. A player character, dressed in red and black, is in mid-air, striking a large, serpentine monster with a polearm that crackles with blue lightning. The battle takes place on a dark, rocky shoreline next to water. The scene is filled with visual effects, including sparks, electrical arcs, and a glowing golden Chinese character floating in the air. The game's user interface is visible, showing the monster's name, \"Chen Loong,\" above its health bar."
+    },
+    {
+      "fused_score": 0.07986212867229057,
+      "bm25_score": 0.26620709557430194,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/21/Wukong_BlackLoong_8.jpg",
+        "alt_text": "Wukong BlackLoong 8.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a chaotic boss battle. In the center, a large, green-skinned monster, identified by a health bar as \"Black Loong,\" is engaged in combat. The scene is filled with motion blur and bright electrical or magical effects, set within a desolate, rocky landscape with glowing, cracked ground. The game's user interface, showing health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.07986212867229057,
+      "bm25_score": 0.26620709557430194,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/68/Wukong_BlackLoong_7.jpg",
+        "alt_text": "Wukong BlackLoong 7.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting an intense combat scene. A player character, seen from behind, is fighting a large, green, serpentine dragon-like creature identified by a health bar as \"Black Loong.\" The battle is filled with dynamic effects, including bright white lightning arcing across the screen and orange sparks from weapon impacts. The setting is a barren, rocky landscape with pagoda-like structures in the background under a sepia-toned sky."
+    },
+    {
+      "fused_score": 0.07942136568258167,
+      "bm25_score": 0.26473788560860556,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Yellow_35.jpg",
+        "alt_text": "Wukong Yellow 35.jpg"
+      },
+      "document": "This is a screenshot from a video game, set within the weathered stone courtyard of a temple or ruin. In the center, a warrior with monkey-like features, clad in ornate armor and holding a staff, stands ready. To the right, a large, anthropomorphic pig-like creature sits on the ground. The background is dominated by a massive, carved statue and walls filled with smaller figures in niches. Subtitles at the bottom read, \"It's the right time now. I'm taking it to the right place to give it a try.\""
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.07258576540666818,
+      "bm25_score": 0.24195255135556062,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "349.Soaks.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c3/Black-myth-wukong-flame-mediator.jpg",
+        "alt_text": "Black-myth-wukong-flame-mediator.jpg"
+      },
+      "document": "A digital illustration shows a shallow, dark, stone-like bowl against a black background. Inside the bowl are several lumpy, glistening red pieces of various sizes."
+    },
+    {
+      "fused_score": 0.07193673558687526,
+      "bm25_score": 0.23978911862291755,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2b/Wukong_BlackLoong_13.jpg",
+        "alt_text": "Wukong BlackLoong 13.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a large, rock-like monster controlled by the player in a cavernous environment. The user interface on the left displays the creature's available moves, including \"Light Attack 'Earth Shatter',\" \"Heavy Attack 'Mountain Splitter',\" and \"Spell 'Rockfall'.\" Additional on-screen elements show a health bar for a character named \"Black Loong\" and options to use an ability called \"Skullcrusher\" or to \"De-Transform.\""
+    }
+  ]
+}

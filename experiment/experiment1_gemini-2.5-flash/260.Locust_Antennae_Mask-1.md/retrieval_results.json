@@ -1,0 +1,516 @@
+{
+  "question": "Can you give me an introduction to the Locust Antennae Mask in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "260.Locust_Antennae_Mask-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8522910118103026,
+      "bm25_score": 1.0,
+      "dense_score": 0.7889871597290039,
+      "metadata": {
+        "source_file": "260.Locust_Antennae_Mask.md",
+        "h1_title": "Locust Antennae Mask",
+        "chunk_index": 1
+      },
+      "document": "The Locust Antennae Mask is a unique piece of Armor and Gear in Black Myth: Wukong. It comes with some basic defense, and a unique ability that no other piece of armor has."
+    },
+    {
+      "fused_score": 0.6328354352605312,
+      "bm25_score": 0.7347157974680162,
+      "dense_score": 0.5891724228858948,
+      "metadata": {
+        "source_file": "260.Locust_Antennae_Mask.md",
+        "h1_title": "Locust Antennae Mask",
+        "chunk_index": 4
+      },
+      "document": "The Locust Antennae Mask is obtained upon defeating any Grasshopper Guai enemy in The Verdure Bridge in Chapter 4 - The Webbed Hollow. Simply farm the enemy until it drops."
+    },
+    {
+      "fused_score": 0.6209713846574838,
+      "bm25_score": 0.7196771999632703,
+      "dense_score": 0.5786688923835754,
+      "metadata": {
+        "source_file": "30.Webbed_Hollow_-_Middle_Hollow_Walkthrough.md",
+        "h1_title": "Webbed Hollow - Middle Hollow Walkthrough",
+        "h2_title": "Verdure Bridge",
+        "chunk_index": 6
+      },
+      "document": "A Grasshopper Guai will spring out of a cocoon as you cross, and defeating it will drop the **Locust Antennae Mask** (if you don't get it, you may have to defeat the other Grasshoppers trapped in cocoons back in the Upper Hollow)."
+    },
+    {
+      "fused_score": 0.560948148631758,
+      "bm25_score": 0.4481297640790756,
+      "dense_score": 0.6092988848686218,
+      "metadata": {
+        "source_file": "249.Snout_Mask.md",
+        "h1_title": "Snout Mask",
+        "chunk_index": 1
+      },
+      "document": "The Snout Mask is a Rare unique piece of Armor and Gear in Black Myth: Wukong It comes with some basic defense, and a rather unique ability that no other piece of armor has."
+    },
+    {
+      "fused_score": 0.5348177525040572,
+      "bm25_score": 0.4481297640790756,
+      "dense_score": 0.571969747543335,
+      "metadata": {
+        "source_file": "242.Gray_Wolf_Mask.md",
+        "h1_title": "Gray Wolf Mask",
+        "chunk_index": 1
+      },
+      "document": "The Gray Wolf Mask is a unique piece of Armor and Gear in Black Myth: Wukong It comes with some basic defense, and a rather unique ability that no other piece of armor has."
+    },
+    {
+      "fused_score": 0.5022580949232436,
+      "bm25_score": 0.43632319495593735,
+      "dense_score": 0.5305159091949463,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "h1_title": "Things Black Myth Wukong Doesn't Tell You",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong comes with an in-game journal with some hints and tips but even if you read the know-how and wisdom sections, there’s plenty that the game lets you figure out on your own. To give you a helping hand, here are some things that Black Myth: Wukong doesn’t tell you."
+    },
+    {
+      "fused_score": 0.47776455494392744,
+      "bm25_score": 0.34544818310700626,
+      "dense_score": 0.5344715714454651,
+      "metadata": {
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.47665116998184553,
+      "bm25_score": 0.34544818310700626,
+      "dense_score": 0.5328810214996338,
+      "metadata": {
+        "source_file": "414.Collectibles.md",
+        "h1_title": "Collectibles",
+        "chunk_index": 3
+      },
+      "document": "Black Myth Wukong Collectibles"
+    },
+    {
+      "fused_score": 0.3847245097160339,
+      "bm25_score": 0.0,
+      "dense_score": 0.549606442451477,
+      "metadata": {
+        "h1_title": "Insect Set",
+        "source_file": "250.Insect_Set.md",
+        "chunk_index": 1
+      },
+      "document": "The Insect Set of Armor and Gear in Black Myth: Wukong consists of three Epic pieces and one Legendary piece. It is high-end, early game gear. The Insect Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.3841531097888946,
+      "bm25_score": 0.0,
+      "dense_score": 0.5487901568412781,
+      "metadata": {
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Forest of Wolves Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.3817311584949493,
+      "bm25_score": 0.0,
+      "dense_score": 0.5453302264213562,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "chunk_index": 8,
+        "h2_title": "Walkthrough"
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.37990856170654297,
+      "bm25_score": 0.0,
+      "dense_score": 0.5427265167236328,
+      "metadata": {
+        "h1_title": "Sandgate Village Walkthrough",
+        "chunk_index": 3,
+        "source_file": "14.Sandgate_Village_Walkthrough.md"
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.3798792719841003,
+      "bm25_score": 0.0,
+      "dense_score": 0.5426846742630005,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "chunk_index": 1,
+        "h1_title": "Curios"
+      },
+      "document": "Curios in Black Myth: Wukong act as accessories, equipment you can equip to boost your stats or unlock new buffs. Most of these can be found in boxes throughout the game's chapters. However, some are dropped by bosses or unlocked in other, more unique ways."
+    },
+    {
+      "fused_score": 0.3775855779647827,
+      "bm25_score": 0.0,
+      "dense_score": 0.5394079685211182,
+      "metadata": {
+        "chunk_index": 3,
+        "h1_title": "Black Myth: Wukong Guide",
+        "source_file": "1.black-myth-wukong.md"
+      },
+      "document": "Welcome to IGN's Guide to Black Myth: Wukong, an Action RPG by developer Game Science set in the ancient realm of the classic Chinese tale, Journey to the West. As a Monkey Warrior destined to follow in the footsteps of the legendary Sun Wukong, you'll journey across ancient China and face off against countless fearsome Yaoguai creatures."
+    },
+    {
+      "fused_score": 0.37147295475006104,
+      "bm25_score": 0.0,
+      "dense_score": 0.5306756496429443,
+      "metadata": {
+        "source_file": "216.Willow_Wood_Staff.md",
+        "h1_title": "Willow Wood Staff",
+        "chunk_index": 5
+      },
+      "document": "For even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.37056685090065,
+      "bm25_score": 0.0,
+      "dense_score": 0.5293812155723572,
+      "metadata": {
+        "source_file": "27.Chapter_4_-_Rosy_Cheeks,_Gray_Hair.md",
+        "h1_title": "Chapter 4 - Rosy Cheeks, Gray Hair",
+        "h2_title": "Chapter 4 Walkthrough Sections",
+        "chunk_index": 2
+      },
+      "document": "Chapter 4 of Black Myth: Wukong takes place in the darkened caves of The Webbed Hollow, where insect guai run rampant under the control of a mysterious lady that holds one of the Great Sage's Senses that the Destined One seeks."
+    },
+    {
+      "fused_score": 0.36942104697227474,
+      "bm25_score": 0.0,
+      "dense_score": 0.5277443528175354,
+      "metadata": {
+        "h1_title": "Loongscale Set",
+        "source_file": "251.Loongscale_Set.md",
+        "chunk_index": 1
+      },
+      "document": "The Loongscale Set of Armor and Gear in Black Myth: Wukong consists of three Epic pieces. It is high-end, early game gear. The Loongscale Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.36932487487792964,
+      "bm25_score": 0.0,
+      "dense_score": 0.5276069641113281,
+      "metadata": {
+        "chunk_index": 6,
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "5.Walkthrough.md",
+        "h1_title": "Walkthrough"
+      },
+      "document": "Chapter 1 of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.3689407706260681,
+      "bm25_score": 0.0,
+      "dense_score": 0.5270582437515259,
+      "metadata": {
+        "h1_title": "Knot of Voidness",
+        "chunk_index": 4,
+        "source_file": "411.Knot_of_Voidness.md"
+      },
+      "document": "For even more guides and tips on finding all te items in the game, be sure to check out our guide on all the Black Myth: Wukong Weapons locations and Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.3683183431625366,
+      "bm25_score": 0.0,
+      "dense_score": 0.5261690616607666,
+      "metadata": {
+        "source_file": "378.Tiny_Piece_of_Gold.md",
+        "h1_title": "Tiny Piece of Gold",
+        "chunk_index": 6
+      },
+      "document": "For even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Weapons locations and Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6516147764561764,
+      "bm25_score": 0.6683836089366649,
+      "dense_score": 0.6444281339645386,
+      "metadata": {
+        "source_file": "249.Snout_Mask.md",
+        "h1_title": "Snout Mask",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c4/Snout_Mask.jpg",
+        "alt_text": "Snout Mask.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe \"Snout Mask\" is a rare piece of armor in the game \"Black Myth: Wukong.\" It provides a small amount of defense and has a unique effect: the user's attack is moderately increased for a short time after using a gourd. Conversely, if the gourd is not used for a long time, the user's attack is moderately reduced.\n\nImage Summary:\nThis image is a screenshot of the equipment menu from the video game, showcasing the \"Snout Mask.\" The screen displays the mask's statistics, confirming it is a \"Rare\" piece of headgear with a unique effect related to using a \"gourd\" to alter attack power. A character model on the right is shown wearing the mask, which resembles a stylized boar's head with large, red-accented tusks.\n\nFollowing Text Summary:\nThis text explains how to acquire the Snout Mask in the game. It is obtained by defeating a \"boar man\" in Chapter 2 after providing him with three specific items. The text also notes that armor can be upgraded later in the game and refers the player to other guides for finding more items."
+    },
+    {
+      "fused_score": 0.5999914144211845,
+      "bm25_score": 0.6146940703967667,
+      "dense_score": 0.5936902761459351,
+      "metadata": {
+        "source_file": "206.How_to_Claim_Deluxe_Edition_Items.md",
+        "h1_title": "How to Claim Deluxe Edition Items",
+        "h2_title": "What Do You Get in the Black Myth: Wukong Deluxe Edition?",
+        "h3_title": "Armor",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/60/How_To_Claim_Deluxe_Edition_Items_%284%29.png",
+        "alt_text": "How To Claim Deluxe Edition Items \\(4\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a guide for the game \"Black Myth: Wukong,\" explaining the contents of the Deluxe Edition. It specifically begins to list the \"Folk Opera\" armor set, which includes a mask, armor, bracers, and buskins, as part of the bonus items.\n\nImage Summary:\nThis image visually showcases the \"Folk Opera\" armor set mentioned in the text. It features a character in a desolate, rocky landscape wearing the complete, ornate armor, which includes a distinctive red mask, a blue and gold chest piece, and matching red bracers and leg coverings. The character is holding a staff-like weapon.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.5938646377034983,
+      "bm25_score": 0.7235483331508111,
+      "dense_score": 0.5382859110832214,
+      "metadata": {
+        "source_file": "169.Key_Items.md",
+        "h1_title": "Key Items",
+        "h2_title": "Black Myth: Wukong Key Items Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/55/Arhat_Gold_Piece_.jpg",
+        "alt_text": "Arhat Gold Piece .jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a guide on \"Key Items\" for the game \"Black Myth: Wukong\". It explains that these items are crucial for game progression, unlocking new areas, bosses, and loot. The text sets up a table that will list each key item, its location, and its use, with the first column being an image of the item.\n\nImage Summary:\nBased on the context of the preceding text, this image serves as the visual representation for the first entry in a table of \"Key Items\". The image itself shows a broken, weathered stone mask or a fragment of a face. It has a single intact eye with a green iris, while the rest of the object appears damaged and incomplete.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.5904555863537158,
+      "bm25_score": 0.6811388354823873,
+      "dense_score": 0.5515913367271423,
+      "metadata": {
+        "source_file": "242.Gray_Wolf_Mask.md",
+        "h1_title": "Gray Wolf Mask",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/13/Gray_Wolf_Mask.jpg",
+        "alt_text": "Gray Wolf Mask.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Gray Wolf Mask,\" a unique piece of armor from the game \"Black Myth: Wukong.\" It has 10 Defense and a special effect that significantly increases damage dealt to enemies at critical health. This item is obtained by defeating a mandatory boss in Chapter 1 and cannot be crafted.\n\nImage Summary:\nThis image is a screenshot of a video game's \"Equipment\" menu, displaying the \"Grey Wolf Mask.\" The interface confirms the mask's attributes described in the text, showing its 10 Defense and its unique effect. On the right, a character is shown wearing the stylized, snarling white wolf mask, while the inventory on the left shows it selected in the \"Headgear\" slot.\n\nFollowing Text Summary:\nThis text provides further context, explaining that armor can be upgraded later in the game. It also directs the reader to other guides for finding various in-game items, such as weapons, spells, and consumables, placing the mask within a larger system of game items and progression."
+    },
+    {
+      "fused_score": 0.5757247428496669,
+      "bm25_score": 0.6947097713417446,
+      "dense_score": 0.5247311592102051,
+      "metadata": {
+        "source_file": "152.Feng-Tail_General.md",
+        "h1_title": "Feng-Tail General",
+        "h2_title": "Feng-Tail General Boss Fight and Guides",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3e/Foothills_Walkthrough_%2824%29.png",
+        "alt_text": "Foothills Walkthrough \\(24\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Feng-Tail General,\" a character from Chapter 6 of \"Black Myth: Wukong.\" This encounter is described not as a traditional boss fight, but as a test of the player's stamina and health to ensure they are prepared for the journey ahead.\n\nImage Summary:\nThe image shows the Feng-Tail General, a massive, insect-like creature, silhouetted against a dark, cloudy sky. It is perched on a rocky cliff in a mountainous, forested landscape, visually establishing the character's imposing scale and appearance before the guide details the encounter.\n\nFollowing Text Summary:\nThe text explains that the encounter with the Feng-Tail General is a two-part skill check. The first part tests the player's stamina as they must hold onto the creature's antennae while it jumps. The second part tests health and fire resistance, requiring the player to interact with its flaming antennae. Successfully completing these tests rewards the player with an item."
+    },
+    {
+      "fused_score": 0.5128330154380318,
+      "bm25_score": 0.48494829176568877,
+      "dense_score": 0.5247836112976074,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/94/Black-myth-wukong-bishui-beast-staff.jpg",
+        "alt_text": "Black-myth-wukong-bishui-beast-staff.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is an introduction to a weapons guide for the game \"Black Myth: Wukong.\" It explains that players can unlock and craft new weapons by defeating bosses and collecting materials. The text sets up a detailed table that will list each weapon's stats, effects, and how to obtain it, beginning with the first chapter of the game.\n\nImage Summary:\nBased on the context of a weapons guide, this image serves as a visual header for the \"Black Myth: Wukong Weapons Locations\" section. It showcases a character in ornate armor holding a detailed weapon, likely a staff with a golden, beast-like head, representing the type of equipment players can acquire in the game.\n\nFollowing Text Summary:\nThere is no text following the image, indicating that it is immediately followed by the weapon information table described in the preceding text."
+    },
+    {
+      "fused_score": 0.3968860030174255,
+      "bm25_score": 0.0,
+      "dense_score": 0.5669800043106079,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c0/Bishui_Cave_Walkthrough_%2839%29.png",
+        "alt_text": "Bishui Cave Walkthrough \\(39\\).png",
+        "h2_title": "",
+        "source_file": "264.Bull_King's_Set.md",
+        "h3_title": "",
+        "h1_title": "Bull King's Set"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Bull King's Set,\" a high-end, four-piece mythical armor set in the game \"Black Myth: Wukong.\" It details the individual stats and resistances of each piece (Mask, Armor, Bracers, Greaves) and the set bonuses granted for wearing multiple pieces. The text states that the set is found in the secret Bishui Cave within Chapter 5 and becomes craftable after defeating the \"Bishui Golden-Eyed Beast.\"\n\nImage Summary:\nBased on the context, this image depicts the player character confronting the \"Bishui Golden-Eyed Beast\" in the Bishui Cave. The scene shows a large, fiery, bull-like monster in a cavernous area characterized by both flowing lava and large ice crystals. This battle is a necessary step for the player to acquire the materials needed to craft the Bull King's Set.\n\nFollowing Text Summary:\nThe text provides the specific crafting recipes for each piece of the Bull King's Set, listing required materials like \"The Bull King's Iron Horn,\" which is presumably obtained from the beast in the image. It confirms the armor is of mythical quality and cannot be upgraded, and also mentions a video guide for finding the secret area where this encounter takes place."
+    },
+    {
+      "fused_score": 0.3796962738037109,
+      "bm25_score": 0.0,
+      "dense_score": 0.5424232482910156,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "h3_title": "",
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong",
+        "h2_title": "",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is the main heading for the document, identifying the subject as \"Black Myth: Wukong\".\n\nImage Summary:\nThis image serves as a title banner for a \"Wiki Guide\" about the game \"Black Myth: Wukong.\" It features a character with monkey-like features wearing ornate, dark armor with gold embellishments. Based on the context, this character is the \"Monkey Warrior\" protagonist of the game.\n\nFollowing Text Summary:\nThe following text introduces the guide for \"Black Myth: Wukong,\" an action RPG releasing on August 20, 2024. It explains that players will control a Monkey Warrior in a world based on the Chinese tale \"Journey to the West,\" fighting creatures called Yaoguai and collecting relics."
+    },
+    {
+      "fused_score": 0.3766129672527313,
+      "bm25_score": 0.0,
+      "dense_score": 0.538018524646759,
+      "metadata": {
+        "alt_text": "Wukong YellowFlower 66.jpg",
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md",
+        "h2_title": "Hundred-Eyed Daoist Master Boss Fight and Guide",
+        "h1_title": "Hundred-Eyed Daoist Master",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b4/Wukong_YellowFlower_66.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Hundred-Eyed Daoist Master,\" a mandatory boss in a game called \"Black Myth Wukong.\" He is described as a centipede demon who uses a large sword, electrical attacks, and poison. The guide provides initial strategies, recommending specific items and noting that on the first attempt, the boss is aided by spiders. If the player is defeated, the boss's health is permanently reduced for future attempts.\n\nImage Summary:\nThis image is a screenshot from the \"Hundred-Eyed Daoist Master\" boss fight. It depicts the player character on the ground, clashing with the large, centipede-like boss in a grassy, forested arena. The boss, with a humanoid upper body and a multi-legged lower body, looms over the player in an aggressive posture. User interface elements, including the boss's health bar at the bottom, confirm this is a moment of active gameplay.\n\nFollowing Text Summary:\nThe text provides a detailed guide to the boss's attack patterns and strategies for defeating him. It describes his various sword, electrical, and poison attacks, as well as a burrowing maneuver. The guide details a final phase where the boss discards his sword, creates a golden dome that limits the player's stamina, and fights with powerful fists and tail attacks. It emphasizes the importance of specific items and abilities to overcome this challenging final stage of the battle."
+    },
+    {
+      "fused_score": 0.3757081568241119,
+      "bm25_score": 0.0,
+      "dense_score": 0.5367259383201599,
+      "metadata": {
+        "alt_text": "Wukong Snowhill 36.jpg",
+        "h1_title": "Starlit Cloud-Bidden Antler",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9a/Wukong_Snowhill_36.jpg",
+        "h2_title": "",
+        "source_file": "396.Starlit_Cloud-Bidden_Antler.md"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a unique crafting material in the game \"Black Myth: Wukong\" called \"Starlit Cloud-Bidden Antler.\" It explains that this item is obtained by defeating a boss named Kang-Jin Loong in a snowy location and is used to craft a specific weapon, the Kang-JIn Staff.\n\nImage Summary:\nBased on the context, the image visually represents the boss battle required to obtain the \"Starlit Cloud-Bidden Antler.\" It shows a player character, viewed from behind, confronting a large, white, dragon-like creature, presumably the boss Kang-Jin Loong, in a snowy, mountainous environment. The scene illustrates the in-game encounter described in the text.\n\nFollowing Text Summary:\nThe text serves as a navigational guide, directing the reader to other resources and guides for \"Black Myth: Wukong.\" It suggests checking out related articles on topics like weapons, armor, and other collectible items, indicating this content is part of a larger game guide."
+    },
+    {
+      "fused_score": 0.3753054857254028,
+      "bm25_score": 0.0,
+      "dense_score": 0.5361506938934326,
+      "metadata": {
+        "alt_text": "Wukong Turtle 35.jpg",
+        "source_file": "397.Mountain-Shaking_Claw.md",
+        "h2_title": "",
+        "h3_title": "",
+        "h1_title": "Mountain-Shaking Claw",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9d/Wukong_Turtle_35.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a unique crafting material in the game \"Black Myth: Wukong\" called the \"Mountain-Shaking Claw.\" To obtain this item, which is used to craft the Golden Loong Staff, the player must defeat a boss named Cyan Loong.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle described in the text. The player character is in the foreground, facing a large, dark, monstrous creature identified by its health bar as \"Cyan Loong.\" The fight takes place in a stormy, desolate landscape, and this encounter is necessary to acquire the \"Mountain-Shaking Claw\" material.\n\nFollowing Text Summary:\nThe text serves as a navigational guide, directing the reader to other resources and guides for \"Black Myth: Wukong,\" covering topics like weapons, armor, and various other in-game items."
+    },
+    {
+      "fused_score": 0.37442579269409176,
+      "bm25_score": 0.0,
+      "dense_score": 0.5348939895629883,
+      "metadata": {
+        "alt_text": "Keeness of Tiger .jpg",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/61/Keeness_of_Tiger_.jpg",
+        "source_file": "169.Key_Items.md",
+        "h2_title": "Black Myth: Wukong Key Items Locations",
+        "h1_title": "Key Items"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is from a guide for the game \"Black Myth: Wukong,\" focusing on \"Key Items.\" It explains that these items are essential for game progression, unlocking new areas and content. The text introduces a table that will list each Key Item, its location, and its use, with columns for an image, name, rarity, and other details.\n\nImage Summary:\nBased on the context, this image serves as the visual representation for the first \"Key Item\" listed in the guide's table. It displays a stylized, metallic mask or face of a mythical, lion-like creature. This image would be followed by text in the table describing the item's name, rarity, location, and purpose within the game.\n\nFollowing Text Summary:\nThere is no following text, which indicates that this image is the first entry in the table, and the details corresponding to this specific Key Item would appear in the subsequent columns of the same row."
+    },
+    {
+      "fused_score": 0.3726724565029144,
+      "bm25_score": 0.0,
+      "dense_score": 0.532389223575592,
+      "metadata": {
+        "h1_title": "Elder Armourworm Spirit",
+        "h3_title": "",
+        "h2_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a3/Elder_Armorworm.jpg",
+        "source_file": "462.Elder_Armourworm_Spirit.md",
+        "alt_text": "Elder Armorworm.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for the video game \"Black Myth: Wukong\" about a foe named the Elder Armourworm. It explains that players can fight this creature and, upon its defeat, cultivate its \"Spirit\" to temporarily use its powers. The guide will cover the creature's location, the fight itself, and how to obtain its Spirit.\n\nImage Summary:\nThis image is a screenshot from the video game, visually depicting the \"Elder Armourworm Fight\" mentioned in the text. It shows a player character in combat with a large, worm-like creature identified by a health bar as the \"Elder Armourworm.\" The scene takes place in a dark, rocky environment with lush foliage in the background, and the game's user interface is visible on screen.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.3719362080097198,
+      "bm25_score": 0.0,
+      "dense_score": 0.5313374400138855,
+      "metadata": {
+        "source_file": "155.Cloudtreading_Deer.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1f/Foothills_Walkthrough_%2852%29.png",
+        "alt_text": "Foothills Walkthrough \\(52\\).png",
+        "h2_title": "Cloudtreading Deer Boss Fight and Guide",
+        "h1_title": "Cloudtreading Deer",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Cloudtreading Deer,\" a boss character from Chapter 6 of \"Black Myth: Wukong.\" It states that this is a guide for a two-phase boss fight where the player will face frost and poison attacks to acquire a piece of armor.\n\nImage Summary:\nThis image visually introduces the \"Cloudtreading Deer\" boss. The creature is shown in a dark, forested setting with red-leafed trees in the background. It has large antlers, light-colored fur, dark feather-like features on its back, and a beak-like snout, matching the description of a unique \"Yaoguai Chief.\"\n\nFollowing Text Summary:\nThe text provides a detailed guide for the two-phase boss fight. The first phase involves the deer using frost attacks, horn sweeps, and tornadoes, which can be countered with specific items and strategies. The second phase begins when the deer bleeds, creating pools of poison and launching blood projectiles, at which point an ally joins the fight to assist the player."
+    },
+    {
+      "fused_score": 0.3716743111610412,
+      "bm25_score": 0.0,
+      "dense_score": 0.5309633016586304,
+      "metadata": {
+        "h3_title": "",
+        "alt_text": "Old Rattle-Drum Spot 1.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Old_Rattle-Drum_Spot_1.jpg",
+        "h1_title": "Plaguebane Gourd",
+        "source_file": "329.Plaguebane_Gourd.md",
+        "h2_title": "Black Myth: Wukong Plaguebane Gourd Location"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Plaguebane Gourd,\" a unique item in *Black Myth: Wukong* that halves health recovery in exchange for a temporary attack boost. To obtain it, the player must first find the \"Old Rattle-Drum\" key item by following a boy's voice to three locations. The text provides directions to the first of these locations, a small square area in Windrest Hamlet where the player can use the drum.\n\nImage Summary:\nThis image depicts a gameplay scene from *Black Myth: Wukong*, showing the player character in a desolate, black-and-white courtyard. A \"Use\" prompt is visible, indicating an interaction point. Subtitles at the bottom read, \"I'm here, little monkey.\" According to the surrounding text, this is the first location where the player uses the Old Rattle-Drum, with the monochrome visual style and the boy's voice confirming they are in the correct place to advance the quest for the Plaguebane Gourd.\n\nFollowing Text Summary:\nThe text confirms that the black-and-white screen and the boy's voice shown in the image are the correct cues for the player. It then gives instructions for the second and third locations where the drum must be used. After using the drum at the final location, the player can enter a well, defeat a boss called the Mad Tiger, and open a chest to receive the Plaguebane Gourd."
+    },
+    {
+      "fused_score": 0.37134657502174373,
+      "bm25_score": 0.0,
+      "dense_score": 0.5304951071739197,
+      "metadata": {
+        "h3_title": "",
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Wukong_YellowFlower_68.jpg",
+        "h2_title": "Hundred-Eyed Daoist Master Boss Fight and Guide",
+        "alt_text": "Wukong YellowFlower 68.jpg",
+        "h1_title": "Hundred-Eyed Daoist Master"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces the \"Hundred-Eyed Daoist Master,\" a mandatory boss in the game \"Black Myth Wukong.\" He is described as a centipede demon who wields a large sword imbued with electrical power and can also use poison. The text provides initial strategies, explaining that spider allies will assist the player in the first attempt, and their defeat permanently lowers the boss's health for subsequent tries. It also begins to detail his attack patterns, such as sword sweeps and lightning blasts from paper talismans.\n\nImage Summary:\nThis image is a screenshot from the \"Hundred-Eyed Daoist Master Boss Fight and Guide,\" visually depicting the boss in combat. The creature is a large, muscular humanoid with grey hair and tattoos, fused to the body of a giant centipede, as described in the text. He is shown in an aggressive pose, holding a sword, with a paper talisman floating above him, which the guide notes is used for electrical attacks. The user interface at the bottom, along with the boss's health bar labeled \"Hundred-Eyed Daoist Master,\" confirms this is a scene from the described battle.\n\nFollowing Text Summary:\nThe following text provides a detailed breakdown of the Hundred-Eyed Daoist Master's extensive move set. It describes numerous sword combos, poison sprays, and electrical attacks. A significant mechanic detailed is the boss's ability to burrow underground to launch surprise grab attacks. The guide explains that the fight has a final phase where the boss stops using his sword, creates a golden dome that weakens the player, and attacks with powerful electric fists and tail slams, making the fight significantly harder."
+    },
+    {
+      "fused_score": 0.37121539711952206,
+      "bm25_score": 0.0,
+      "dense_score": 0.5303077101707458,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2c/Wukong_YellowFlower_65.jpg",
+        "h2_title": "Hundred-Eyed Daoist Master Boss Fight and Guide",
+        "h3_title": "",
+        "h1_title": "Hundred-Eyed Daoist Master",
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md",
+        "alt_text": "Wukong YellowFlower 65.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Hundred-Eyed Daoist Master,\" a mandatory boss in the game \"Black Myth Wukong.\" He is described as a centipede demon who uses a large sword with electrical powers, as well as poison attacks. The text recommends specific items and completing a certain area to acquire a key item, the \"Weaver's Needle Vessel,\" which is crucial for the final phase of the fight.\n\nImage Summary:\nThis image is a screenshot from the \"Hundred-Eyed Daoist Master\" boss fight. It depicts the player character facing the large, multi-legged centipede-demon boss in a field of yellow flowers. The boss, identified by the health bar at the bottom, wields a large sword. To the left, another spider-like creature is engaged in the battle, which the context explains is one of the \"Violet Spider's daughters\" who initially assist the player.\n\nFollowing Text Summary:\nThe text provides a detailed guide for the boss fight shown in the image. It explains that the spider creatures, \"the Spider Sisters,\" will help the player during the first attempt. The guide then breaks down the boss's various attacks, including sword combos, electrical blasts, and burrowing moves, offering strategies to counter them. It also describes the fight's final phase, where the boss's abilities change and the previously mentioned \"Weaver's Needle Vessel\" becomes essential for victory."
+    },
+    {
+      "fused_score": 0.37063944935798643,
+      "bm25_score": 0.0,
+      "dense_score": 0.5294849276542664,
+      "metadata": {
+        "h1_title": "Yin-Yang Daoist Robe",
+        "source_file": "262.Yin-Yang_Daoist_Robe.md",
+        "h2_title": "",
+        "h3_title": "",
+        "alt_text": "Furnace Valley Walkthrough \\(83\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fe/Furnace_Valley_Walkthrough_%2883%29.png"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Yin-Yang Daoist Robe,\" a unique piece of armor in the game \"Black Myth: Wukong.\" It details the robe's defensive stats and its special ability, which shifts between a defensive \"Yang state\" at high health and an offensive \"Yin state\" at low health. The text also explains that the robe is obtained by defeating a specific boss in Chapter 5.\n\nImage Summary:\nThis image likely serves as a visual aid for the accompanying article. It depicts two figures in a desolate, misty landscape with a reflective, water-like surface. The figure in the foreground wears dark, intricate armor, while the figure in the background wears a light-colored robe, possibly representing the \"Yin\" and \"Yang\" theme of the armor discussed in the text. The scene may be illustrating the boss encounter required to obtain the Yin-Yang Daoist Robe.\n\nFollowing Text Summary:\nThis text provides additional gameplay information, noting that armor can be upgraded. It also directs the reader to other guides for \"Black Myth: Wukong\" that cover the locations of different types of items, such as weapons, spells, and consumables."
+    },
+    {
+      "fused_score": 0.36725531816482543,
+      "bm25_score": 0.0,
+      "dense_score": 0.5246504545211792,
+      "metadata": {
+        "alt_text": "Wukong YellowFlower 74.jpg",
+        "h3_title": "",
+        "h2_title": "Hundred-Eyed Daoist Master Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/68/Wukong_YellowFlower_74.jpg",
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md",
+        "h1_title": "Hundred-Eyed Daoist Master"
+      },
+      "document": "**Preceding Text Summary:**\nThe text introduces the Hundred-Eyed Daoist Master, a mandatory boss in the game *Black Myth Wukong*. It provides a detailed guide for the initial phase of the fight, explaining the boss's various attacks, which include sword strikes, electrical blasts, and poison sprays. A key mechanic described is the boss's ability to burrow underground and attack the player, with a lightning strike signaling his emergence for a powerful, unblockable grab.\n\n**Image Summary:**\nThis image is a screenshot from the boss fight against the Hundred-Eyed Daoist Master, showing the player's perspective in a large field of yellow flowers. A red arrow highlights a flash of lightning in the background, indicating the location of an incoming attack from the boss. According to the guide, this visual cue warns the player that the boss is about to leap from the ground, requiring a well-timed dodge to avoid major damage.\n\n**Following Text Summary:**\nThe text continues the boss fight guide, detailing more of the Hundred-Eyed Daoist Master's advanced attacks, such as throwing his electrified sword and unleashing a barrage of electric talismans. It then describes the final phase of the fight, which triggers at low health. In this phase, the boss creates a golden dome that weakens the player and switches to even more powerful attacks. The guide provides strategies for surviving this final stage, emphasizing the need to use a specific item to counter the boss's curse and to carefully dodge his devastating final moves."
+    },
+    {
+      "fused_score": 0.3671420395374298,
+      "bm25_score": 0.0,
+      "dense_score": 0.524488627910614,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3d/Foothills_Walkthrough_%2877%29.png",
+        "alt_text": "Foothills Walkthrough \\(77\\).png",
+        "h1_title": "Emerald-Armed Mantis",
+        "h3_title": "",
+        "h2_title": "Emerald-Armed Mantis Boss Fight and Guide",
+        "source_file": "157.Emerald-Armed_Mantis.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Emerald-Armed Mantis,\" a main boss in Chapter 6 of \"Black Myth: Wukong.\" To initiate the fight, the player must follow the mantis into the mouth of a character named Zhu Bajie, leading to a battle that takes place inside his stomach.\n\nImage Summary:\nThis image depicts the start of the \"Emerald-Armed Mantis\" boss fight. A player character, clad in ornate armor, stands in a pool of dark liquid, confronting a much larger, green, insect-like creature. The setting is a dark, fleshy, and organic-looking cavern, consistent with the described location inside Zhu Bajie's stomach.\n\nFollowing Text Summary:\nThis text provides a guide for the two-phase boss fight against the Emerald-Armed Mantis. It details the mantis's attacks, which involve its blade-like arms, and explains how the fight intensifies when the mantis's health drops. The guide suggests various strategies and abilities to counter the boss's erratic movements and attacks, and notes the reward for defeating it."
+    }
+  ]
+}

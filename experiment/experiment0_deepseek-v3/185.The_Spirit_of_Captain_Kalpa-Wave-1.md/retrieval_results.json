@@ -1,0 +1,751 @@
+{
+  "question": "What is the Spirit of Captain Kalpa-Wave in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "deepseek-v3"
+  },
+  "filename": "185.The_Spirit_of_Captain_Kalpa-Wave-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8457440912723542,
+      "bm25_score": 1.0,
+      "dense_score": 0.779634416103363,
+      "metadata": {
+        "source_file": "185.The_Spirit_of_Captain_Kalpa-Wave.md",
+        "h1_title": "The Spirit of Captain Kalpa-Wave",
+        "chunk_index": 1
+      },
+      "document": "The Spirit of Captain Kalpa-Wave is one of the later-area Key Items in The New West in Black Myth: Wukong. It has an effect on unlocking one of the more powerful Weapons in the game."
+    },
+    {
+      "fused_score": 0.7540660818732342,
+      "bm25_score": 0.8478372164291016,
+      "dense_score": 0.7138784527778625,
+      "metadata": {
+        "source_file": "185.The_Spirit_of_Captain_Kalpa-Wave.md",
+        "h1_title": "The Spirit of Captain Kalpa-Wave",
+        "chunk_index": 3
+      },
+      "document": "The Spirit of Captain Kalpa-Wave can be found at Longevity Road in Valley of Ecstasy in The New West. From the Shrine, head forwards towards the frozen enemies and up towards the large temple. Upon reaching the temple, you can find Captain Kalpa-Wave, whom you can defeat to get the item."
+    },
+    {
+      "fused_score": 0.7293588486436164,
+      "bm25_score": 0.7987501711061122,
+      "dense_score": 0.699619710445404,
+      "metadata": {
+        "source_file": "104.Captain_Kalpa-Wave.md",
+        "h1_title": "Captain Kalpa-Wave",
+        "chunk_index": 1
+      },
+      "document": "Captain Kalpa-Wave is an required miniboss fight, and one of four \"Captains\" that you can encounter in Chapter 3 of Black Myth Wukong. Guarding the entrance to the New Thunderclap Temple, you will have to defeat him to gain access to the final region of The New West."
+    },
+    {
+      "fused_score": 0.7032893827311169,
+      "bm25_score": 0.8013374774826798,
+      "dense_score": 0.6612687706947327,
+      "metadata": {
+        "source_file": "185.The_Spirit_of_Captain_Kalpa-Wave.md",
+        "h1_title": "The Spirit of Captain Kalpa-Wave",
+        "h2_title": "Where to use The Spirit of Captain Kalpa-Wave in Black Myth: Wukong",
+        "chunk_index": 4
+      },
+      "document": "The Spirit of Captain Kalpa-Wave can be used in conjunction with The Spirit of Captain Lotus-Vision, The Spirit of Captain-Wise Voice, and The Spirit of Captain Void-Illusion in The New West at the prisoner in the first cell at the base of the Pagoda Realm. With all of these items, you can return to the prisoner to obtain the Chubai Spearhead."
+    },
+    {
+      "fused_score": 0.6934709368045322,
+      "bm25_score": 0.9021892341955476,
+      "dense_score": 0.6040202379226685,
+      "metadata": {
+        "source_file": "104.Captain_Kalpa-Wave.md",
+        "h1_title": "Captain Kalpa-Wave",
+        "h2_title": "Where to Find Captain Kalpa-Wave",
+        "h3_title": "Captain Kalpa-Wave Miniboss Fight and Guide",
+        "chunk_index": 16
+      },
+      "document": "Beyond this, Kalpa-Wave doesn't have too many other variations on his moves, so as long as you avoid those blood pools, you'll be able to cut him down to size, and gain the Spirit of Captain Kalpa-Wave to add to your collection."
+    },
+    {
+      "fused_score": 0.6598929038397441,
+      "bm25_score": 0.8013374774826798,
+      "dense_score": 0.5992738008499146,
+      "metadata": {
+        "source_file": "182.The_Spirit_of_Captain_Wise-Voice.md",
+        "h1_title": "The Spirit of Captain Wise-Voice",
+        "h2_title": "Where to use The Spirit of Captain Wise-Voice in Black Myth: Wukong",
+        "chunk_index": 4
+      },
+      "document": "The Spirit of Captain Wise-Voice can be used in conjunction with The Spirit of Captain Lotus-Vision, The Spirit of Captain Void-Illusion, and The Spirit of Captain Kalpa-Wave in The New West at the prisoner in the first cell at the base of the Pagoda Realm. With all of these items, you can return to the prisoner to obtain the Chubai Spearhead."
+    },
+    {
+      "fused_score": 0.6512453010431896,
+      "bm25_score": 0.8013374774826798,
+      "dense_score": 0.5869200825691223,
+      "metadata": {
+        "source_file": "183The_Spirit_of_Captain_Void-Illusion.md",
+        "h1_title": "The Spirit of Captain Void-Illusion",
+        "h2_title": "Where to use The Spirit of Captain Void-Illusion in Black Myth: Wukong",
+        "chunk_index": 4
+      },
+      "document": "The Spirit of Captain Void-Illusion can be used in conjunction with The Spirit of Captain Lotus-Vision, The Spirit of Captain Wise-Voice, and The Spirit of Captain Kalpa-Wave in The New West at the prisoner in the first cell at the base of the Pagoda Realm. With all of these items, you can return to the prisoner to obtain the Chubai Spearhead."
+    },
+    {
+      "fused_score": 0.6308825488295313,
+      "bm25_score": 0.6072634045965662,
+      "dense_score": 0.6410050392150879,
+      "metadata": {
+        "source_file": "183The_Spirit_of_Captain_Void-Illusion.md",
+        "h1_title": "The Spirit of Captain Void-Illusion",
+        "chunk_index": 1
+      },
+      "document": "The Spirit of Captain Void-Illusion is one of the Key Items in Black Myth: Wukong's The New West region. This is the only Spirit in The New West that isn't obtained by killing a boss."
+    },
+    {
+      "fused_score": 0.5969415467851303,
+      "bm25_score": 0.6038285632507479,
+      "dense_score": 0.5939899682998657,
+      "metadata": {
+        "source_file": "460.Beetle_Captain_Spirit.md",
+        "h1_title": "Beetle Captain Spirit",
+        "chunk_index": 1
+      },
+      "document": "The **Beetle Captain** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Beetle Captain offers up its Spirit for you to absorb, allowing you to use some of its powers for a short time. On this page, we will go over everything you need to know about the Beetle Captain, including where to find it, how to defeat it, and what power its Spirit gives you."
+    },
+    {
+      "fused_score": 0.588190180909204,
+      "bm25_score": 0.6254695880796103,
+      "dense_score": 0.5722132921218872,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "All Hidden Trophies and Achievements in Black Myth: Wukong",
+        "h3_title": "Corrupted Captains",
+        "chunk_index": 157
+      },
+      "document": "**Collect the spirits of the four captains in Chapter 3. These are: The Spirit of Captain-Wise Voice, the Spirit of Captain Void-Illusion, the Spirit of Captain Lotus-Vision, and the Spirit of Captain Kapla-Wave. Return to the prisoner in the cell in the Pagoda Realm and give him back the spirits.**"
+    },
+    {
+      "fused_score": 0.5870788937173655,
+      "bm25_score": 0.4619852719579708,
+      "dense_score": 0.6406904458999634,
+      "metadata": {
+        "source_file": "182.The_Spirit_of_Captain_Wise-Voice.md",
+        "h1_title": "The Spirit of Captain Wise-Voice",
+        "chunk_index": 1
+      },
+      "document": "The Spirit of Captain Wise-Voice is one of the Key Items found within The New West's Pagoda Realm in Black Myth: Wukong. It is unlocked upon defeating a mandatory boss within the Pagoda Realm, but it can be tricky to know what the item is used for at first glance."
+    },
+    {
+      "fused_score": 0.4577730357646942,
+      "bm25_score": 0.0,
+      "dense_score": 0.6539614796638489,
+      "metadata": {
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3,
+        "source_file": "423.Spirit_Locations.md"
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.4307410836219787,
+      "bm25_score": 0.0,
+      "dense_score": 0.6153444051742554,
+      "metadata": {
+        "h1_title": "Spirit Locations",
+        "chunk_index": 1,
+        "source_file": "423.Spirit_Locations.md"
+      },
+      "document": "Black Myth: Wukong allows you to absorb the **Spirits** of some enemies. This power can then be channeled for a small amount of time to perform a move to assist in battle. Each chapter is filled with Spirits to collect, and many of them can be tricky to find. Here, you will find the locations of each and every spirit in the game, including notes on how to defeat them and what powers they share with you."
+    },
+    {
+      "fused_score": 0.4182904481887817,
+      "bm25_score": 0.0,
+      "dense_score": 0.597557783126831,
+      "metadata": {
+        "h2_title": "The Four Captains",
+        "chunk_index": 48,
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 3 Secrets"
+      },
+      "document": "Captain Lotus-Vision forms part of a larger questline in Black Myth: Wukong, that also involves the NPC in the sealed cell. There are actually four captains you can fight in this chapter; two of them are unmissable, but Captain Lotus-Vision and Captain Void-Illusion need to be found. When you have the souls of all four of them, you can return to the NPC in the cell and receive a unique weapon."
+    },
+    {
+      "fused_score": 0.4079707443714142,
+      "bm25_score": 0.0,
+      "dense_score": 0.5828153491020203,
+      "metadata": {
+        "chunk_index": 5,
+        "h1_title": "Baw-Baw-Lang-Lang Spirit",
+        "source_file": "477.Baw-Baw-Lang-Lang_Spirit.md",
+        "h2_title": "How to Get the Baw-Baw-Lang-Lang Spirit"
+      },
+      "document": "Defeating Baw-Li-Guh-Yang will provide you with his Spirit and an item called a **Tadpole**. Unlike the other Spirits that cost Will and eventually a Knot of Voidness to upgrade, Baw-Li-Guhh-Yang requires Tadpoles. There are six frog bosses in Black Myth: Wukong, and each one yields a Tadpole when defeated."
+    },
+    {
+      "fused_score": 0.4075698256492615,
+      "bm25_score": 0.0,
+      "dense_score": 0.5822426080703735,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "478.Best_Spirits_to_Use.md",
+        "h1_title": "Best Spirits to Use"
+      },
+      "document": "Picking the right Spirit to use in your loadout for Black Myth: Wukong can be as important as Weapons and Armor. After unlocking the Gourd in Chapter 1, you can start to capture the spirits of enemies and use them in battle. But if you're searching for tips on what the best spirits to use are, here's what we'd recommend."
+    },
+    {
+      "fused_score": 0.40317277908325194,
+      "bm25_score": 0.0,
+      "dense_score": 0.5759611129760742,
+      "metadata": {
+        "h2_title": "Walkthrough",
+        "chunk_index": 8,
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong Wiki Sections"
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.40265374183654784,
+      "bm25_score": 0.0,
+      "dense_score": 0.5752196311950684,
+      "metadata": {
+        "h2_title": "Where To Use The Spirit of Captain Lotus-Vision in Black Myth: Wukong",
+        "source_file": "181.The_Spirit_of_Captain_Lotus-Vision.md",
+        "chunk_index": 5,
+        "h1_title": "The Spirit of Captain Lotus-Vision"
+      },
+      "document": "The Spirit of Captain Lotus Vision isn't used. Instead, possession of it will cause the purple-sealed gates within the Pagoda Realm to unlock, allowing you to enter them to find secrets, gear, enemies, and even Ashen Slumber, one of the Transformation Spells."
+    },
+    {
+      "fused_score": 0.4018563687801361,
+      "bm25_score": 0.0,
+      "dense_score": 0.5740805268287659,
+      "metadata": {
+        "h1_title": "The Spirit of Captain Lotus-Vision",
+        "chunk_index": 2,
+        "source_file": "181.The_Spirit_of_Captain_Lotus-Vision.md"
+      },
+      "document": "The Spirit of Captain Lotus-Vision can be found in the Pagoda Realm in The New West. Specifically, right next to the Upper Pagoda Shrine. Once you spawn at the shrine, turn around and look down to find a small gap in the rocks with some enemies kneeling."
+    },
+    {
+      "fused_score": 0.39764999747276303,
+      "bm25_score": 0.0,
+      "dense_score": 0.5680714249610901,
+      "metadata": {
+        "chunk_index": 4,
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations"
+      },
+      "document": "| Black Myth: Wukong Spirits                                   |                                                              |                                                              |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Wandering Wight Spirit | Baw-Li-Guhh-Lang Spirit | Guangmou Spirit |\n| Wolf Assassin Spirit | Rat Archer Spirit | Earth Wolf Spirit |\n| Rat Imperial Guard Spirit | Tiger's Acolyte Spirit | Spearbone Spirit |\n| Poisestone Spirit | Rat Governor Spirit | Civet Sergeant Spirit |\n| Gore-Eye Daoist Spirit | Swift Bat Spirit | Fungiman Spirit |\n| Falcon Hermit Spirit | Red-Haired Yaksha Spirit | Mountain Patroller Spirit |\n| Crow Diviner Spirit | Enslaved Yaksha Spirit | Non-White Spirit |\n| Non-Pure Spirit | Non-Able Spirit | Non-Void Spirit |\n| Blade Monk Spirit | Old Ginseng Guai Spirit | Clay Vajra Spirit |\n| Apramana Bat Spirit | Scorpion Prince Spirit | Centipede Guai Spirit |\n| Dragonfly Guai Spirit | Commander Beetle Spirit | Snake Sheriff Spirit |\n| Snake Herbalist Spirit | Fungiwoman Spirit | Verdant Glow Spirit |\n| Beetle Captain Spirit | Lantern Holder Spirit | Elder Armourworm Spirit |\n| Puppet Spider Spirit | Puppet Tick Spirit | Father of Stones Spirit |\n| Charface Spirit | Turtle Treasure Spirit | Flint Chief Spirit |\n| Misty Cloud, Cloudy Mist Spirit | Nine-Capped Linzhi Guai Spirit | Flint Vanguard Spirit |\n| Mother of Flamlings Spirit | Top Takes Bottom, Bottom Takes Top Spirit | Bull Governor Spirit |\n| Earth Rakshasa Spirit | Mad Tiger Spirit | Baw-Baw-Lang-Lang Spirit |"
+    },
+    {
+      "fused_score": 0.24243388614893557,
+      "bm25_score": 0.8081129538297853,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "104.Captain_Kalpa-Wave.md",
+        "h1_title": "Captain Kalpa-Wave",
+        "chunk_index": 2
+      },
+      "document": "* **Rewards:** Spirit of Captain Kalpa-Wave, Mind Core, Refined Iron Sand, Random Materials, 1847 Experience, 1190 Will"
+    },
+    {
+      "fused_score": 0.21211079651630282,
+      "bm25_score": 0.7070359883876761,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "104.Captain_Kalpa-Wave.md",
+        "h1_title": "Captain Kalpa-Wave",
+        "h2_title": "Where to Find Captain Kalpa-Wave",
+        "chunk_index": 3
+      },
+      "document": "Captain Kalpa-Wave is one of the four captains you can find in Chapter 3, and is one of two that are required to defeat to progress the story."
+    },
+    {
+      "fused_score": 0.17272551073684037,
+      "bm25_score": 0.5757517024561346,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "h1_title": "New Thunderclap Temple Walkthrough",
+        "h2_title": "Temple Entrance",
+        "chunk_index": 5
+      },
+      "document": "With Captain Kalpa-Wave defeated, you can head through the temple entrance to find the Temple Entrance Shrine to the left. There's a large entry courtyard area here, with another gate straight ahead, and some optional spots to explore on both sides."
+    },
+    {
+      "fused_score": 0.16957676514422793,
+      "bm25_score": 0.5652558838140931,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "104.Captain_Kalpa-Wave.md",
+        "h1_title": "Captain Kalpa-Wave",
+        "h2_title": "Where to Find Captain Kalpa-Wave",
+        "h3_title": "Captain Kalpa-Wave Miniboss Fight and Guide",
+        "chunk_index": 14
+      },
+      "document": "Be especially careful if Captain Kalpa-Wave starts to jump up and down repeatedly. On the third jump, all pools of blood will explode into explosive lotus flowers, meaning you'll need to either be on the move, or use your Pillar Stance to rise above the attacks."
+    },
+    {
+      "fused_score": 0.16303661507250136,
+      "bm25_score": 0.5434553835750046,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "104.Captain_Kalpa-Wave.md",
+        "h1_title": "Captain Kalpa-Wave",
+        "h2_title": "Where to Find Captain Kalpa-Wave",
+        "h3_title": "Captain Kalpa-Wave Miniboss Fight and Guide",
+        "chunk_index": 6
+      },
+      "document": "As the last of the four captains, Kalpa-Wave looks scarier than he actually is, especially once you learn his tricks."
+    },
+    {
+      "fused_score": 0.14936891037877947,
+      "bm25_score": 0.49789636792926495,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "384.Yaoguai_Core.md",
+        "h1_title": "Yaoguai Core",
+        "chunk_index": 1
+      },
+      "document": "The Stone Spirit is one of the basic materials in Black Myth: Wukong."
+    },
+    {
+      "fused_score": 0.14849773392373497,
+      "bm25_score": 0.49499244641244994,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "104.Captain_Kalpa-Wave.md",
+        "h1_title": "Captain Kalpa-Wave",
+        "h2_title": "Where to Find Captain Kalpa-Wave",
+        "h3_title": "Captain Kalpa-Wave Miniboss Fight and Guide",
+        "chunk_index": 8
+      },
+      "document": "What really makes Kalpa-Wave unique is his ability to spew blood out. Lots of it. This can take on many forms, and you'll need to know how to deal with each of them."
+    },
+    {
+      "fused_score": 0.13676618988002612,
+      "bm25_score": 0.45588729960008706,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "460.Beetle_Captain_Spirit.md",
+        "h1_title": "Beetle Captain Spirit",
+        "chunk_index": 2
+      },
+      "document": "* Beetle Captain Location\n* Beetle Captain Fight\n* Beetle Captain Spirit"
+    },
+    {
+      "fused_score": 0.1345647237666567,
+      "bm25_score": 0.44854907922218906,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "414.Collectibles.md",
+        "h1_title": "Collectibles",
+        "chunk_index": 4
+      },
+      "document": "| Black Myth Wukong Collectibles                               | Black Myth Wukong Collectibles                               | Black Myth Wukong Collectibles                               |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Spirit Locations | Meditation Spots | Luojia Fragrant Vine Locations |\n| Awaken Wine Worm Locations | Celestial Jade Lotus Pill Locations | Celestial Nonary Pill Locations |\n| Celestial Taiyi Pill Locations |                                                              |                                                              |"
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6739147245883941,
+      "bm25_score": 1.0,
+      "dense_score": 0.5341638922691345,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.5699846750174339,
+      "bm25_score": 0.797779720913826,
+      "dense_score": 0.47235822677612305,
+      "metadata": {
+        "source_file": "104.Captain_Kalpa-Wave.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c6/Wukong_Longevity_21.jpg",
+        "alt_text": "Wukong Longevity 21.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a player character in a combat encounter within a bleak, snowy mountain landscape. The character, viewed from behind and wearing a shaggy cloak, is facing a large, monstrous creature with a glowing orange body and dark, spiky appendages. A health bar at the bottom of the screen identifies the enemy as \"Captain Kalpa Wave.\""
+    },
+    {
+      "fused_score": 0.43171124289125573,
+      "bm25_score": 0.3337479376028106,
+      "dense_score": 0.4736955165863037,
+      "metadata": {
+        "source_file": "181.The_Spirit_of_Captain_Lotus-Vision.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/70/The_Spirit_of_Captain_Lotus-Vision_2.jpg",
+        "alt_text": "The Spirit of Captain Lotus-Vision 2.jpg"
+      },
+      "document": "This is a screenshot of a video game's inventory screen, showing the \"Key Items\" section. The player has highlighted an \"Epic\" rarity item called \"The Spirit of Captain Lotus-Vision.\" The item's description calls it a \"unique cluster of will that cannot be cultivated\" and suggests exploring its potential. A detailed 3D model of the item, which appears to be an ornate censer, is displayed on the right."
+    },
+    {
+      "fused_score": 0.4106992335380237,
+      "bm25_score": 0.25952974003590495,
+      "dense_score": 0.475486159324646,
+      "metadata": {
+        "source_file": "2.Essential_Tips_and_Tricks-1.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f8/Tips_and_Tricks_%283%29.png",
+        "alt_text": "Tips and Tricks \\(3\\).png"
+      },
+      "document": "This is a screenshot of a video game menu for upgrading \"Spirits.\" The player has selected an \"Epic\" spirit named \"Guangmou.\" The menu displays the spirit's details, including its high Qi cost, its equipped effect (moderately increases Poison Damage and Poison Resistance), and a potential upgrade to reduce its Qi cost. The player has 2630 \"Will\" and can spend 1500 to \"Cultivate\" (upgrade) the spirit."
+    },
+    {
+      "fused_score": 0.3617738842964172,
+      "bm25_score": 0.0,
+      "dense_score": 0.5168198347091675,
+      "metadata": {
+        "source_file": "104.Captain_Kalpa-Wave.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b8/Wukong_Longevity_24.jpg",
+        "alt_text": "Wukong Longevity 24.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle in a bleak, snowy mountain landscape. A player character, seen from behind, wields a weapon and confronts a colossal, monstrous enemy named \"Captain Kalpa-Wave.\" The giant creature has a humanoid lower body, an ornate golden mask and armor, and numerous large, red tentacles sprouting from its upper body. The rocky ground is stained with a red substance."
+    },
+    {
+      "fused_score": 0.349503493309021,
+      "bm25_score": 0.0,
+      "dense_score": 0.49929070472717285,
+      "metadata": {
+        "alt_text": "Misty Cloud Spirit.jpg",
+        "source_file": "469.Misty_Cloud,_Cloudy_Mist_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bd/Misty_Cloud_Spirit.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, showing the \"Spirits\" section. The player has highlighted an \"Epic\" spirit named \"Misty Cloud, Cloudy Mist.\" The item's description details its high Qi cost, its \"Torch Aloft\" ability, and its passive effect of reducing the mana cost of \"Cloud Step.\" A video demo of the ability is displayed, and the player's character stats are visible on the right."
+    },
+    {
+      "fused_score": 0.34184085130691527,
+      "bm25_score": 0.0,
+      "dense_score": 0.48834407329559326,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 40.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e0/Wukong_LowerHollow_40.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game showing an intense combat scene in a courtyard with cherry blossom trees. A monkey-like warrior, presumably the player character, is in a low stance facing a large, pig-like enemy named Zhu Bajie. The enemy is surrounded by a cloud of blue energy and flying debris, suggesting a powerful attack or impact. Subtitles at the bottom of the screen show Zhu Bajie saying, \"Darn it! Did you see all of that? You think I'm a bad joke, don't you?\". The image includes various user interface elements, such as health bars and ability icons."
+    },
+    {
+      "fused_score": 0.33847174048423767,
+      "bm25_score": 0.0,
+      "dense_score": 0.48353105783462524,
+      "metadata": {
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "alt_text": "Zodiac Village \\(9\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4c/Zodiac_Village_%289%29.png"
+      },
+      "document": "A character with monkey-like features, dressed in ornate armor and a red and blue robe, stands on a snowy beach next to a turbulent sea. They are holding and looking at a large, unrolled scroll. The scene is viewed from over the shoulder of another character. Subtitles at the bottom read: \"The Painted Realm. A peaceful haven I built with my fellow deities.\""
+    },
+    {
+      "fused_score": 0.33767286539077757,
+      "bm25_score": 0.0,
+      "dense_score": 0.48238980770111084,
+      "metadata": {
+        "alt_text": "Centipede Guai Spirit.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0e/Centipede_Guai_Spirit.jpg",
+        "source_file": "453.Centipede_Guai_Spirit.md"
+      },
+      "document": "This is a screenshot of a video game's equipment menu, focused on the \"Spirits\" section. The player has selected an \"Epic\" spirit named \"Centipede Guai.\" Its description indicates it has a high Qi cost and grants the \"Rolling Ball\" ability, which lets the player transform to attack foes. It also provides a passive effect that slightly increases movement speed. A video demonstrating the ability is playing in a small window."
+    },
+    {
+      "fused_score": 0.33667701482772827,
+      "bm25_score": 0.0,
+      "dense_score": 0.4809671640396118,
+      "metadata": {
+        "source_file": "439.Falcon_Hermit_Spirit.md",
+        "alt_text": "Falcon Hermit Power.png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/13/Falcon_Hermit_Power.png"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, showing the \"Spirits\" section. The player has highlighted the \"Falcon Hermit,\" a \"Rare\" spirit with a high Qi cost. Its ability, \"Frosty Wind,\" summons a gust of wind to deal frost damage and freeze enemies. Equipping it also provides a passive boost that moderately increases frost damage. A video demo of the ability is displayed, along with the player's character stats on the right."
+    },
+    {
+      "fused_score": 0.33388189077377317,
+      "bm25_score": 0.0,
+      "dense_score": 0.47697412967681885,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 59.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/76/Wukong_LowerHollow_59.jpg"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, capturing a boss battle in a gloomy, cavernous setting. A large, black, amorphous monster named \"Zhu Bajie\" hovers menacingly over the player character. The game's user interface, showing health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.33352211117744446,
+      "bm25_score": 0.0,
+      "dense_score": 0.47646015882492065,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c2/Wukong_LowerHollow_43.jpg",
+        "alt_text": "Wukong LowerHollow 43.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a nighttime combat scene in a traditional East Asian-style courtyard. A character, enveloped in golden, fiery energy, is fighting a large, demonic-looking boss identified as \"Zhu Bajie.\" The boss is unleashing a burst of red and black energy from its shadowy form, which has glowing red eyes. The scene is lit by lanterns on the surrounding buildings, and pink petals are floating in the air. The game's user interface, including health bars and ability icons, is visible on screen."
+    },
+    {
+      "fused_score": 0.3327135562896728,
+      "bm25_score": 0.0,
+      "dense_score": 0.47530508041381836,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_LowerHollow_63.jpg",
+        "alt_text": "Wukong LowerHollow 63.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a curved sword, is facing a large, black, boar-like creature with glowing eyes named \"Zhu Bajie\" in a dark, rocky, and wet environment. The user interface displays a tutorial for light and heavy attacks, along with the boss's health bar at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.33079729080200193,
+      "bm25_score": 0.0,
+      "dense_score": 0.4725675582885742,
+      "metadata": {
+        "alt_text": "Turtle Treasure Spirit.png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/53/Turtle_Treasure_Spirit.png",
+        "source_file": "467.Turtle_Treasure_Spirit.md"
+      },
+      "document": "This is a screenshot of a video game's equipment menu, specifically showing the 'Spirits' inventory. The player has highlighted a 'Rare' spirit named \"Turtle Treasure.\" The description indicates it has a high Qi cost, grants an active ability called \"Skyward\" for an aerial attack, and provides a passive effect that moderately increases damage from certain heavy attacks. A small window shows a video demonstration of the ability."
+    },
+    {
+      "fused_score": 0.33007389307022095,
+      "bm25_score": 0.0,
+      "dense_score": 0.4715341329574585,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg",
+        "alt_text": "Wukong LowerHollow 46.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3300667583942413,
+      "bm25_score": 0.0,
+      "dense_score": 0.4715239405632019,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/21/Fungiman_attack.png",
+        "alt_text": "Fungiman attack.png",
+        "source_file": "438.Fungiman_Spirit.md"
+      },
+      "document": "This is a screenshot of an equipment menu in a video game, showing the \"Spirits\" section. The player has selected a \"Rare\" spirit named \"Fungiman.\" The description details its \"Whirl\" ability, a spinning staff attack with a high Qi cost. Equipping this spirit also provides a passive effect that \"moderately increases the recovery speed of Might.\" A video window demonstrates the ability, and the player has the option to equip it."
+    },
+    {
+      "fused_score": 0.32956979274749754,
+      "bm25_score": 0.0,
+      "dense_score": 0.4708139896392822,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7a/Wukong_BlackWind_11.jpg",
+        "alt_text": "Wukong BlackWind 11.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a dark, outdoor environment at night. In the center, a monkey-like warrior is drinking from a gourd, surrounded by a faint green glow and smoke. The game's user interface is visible, including a large health bar for an enemy named \"Black Wind King,\" indicating a boss battle is in progress."
+    },
+    {
+      "fused_score": 0.32834463119506835,
+      "bm25_score": 0.0,
+      "dense_score": 0.46906375885009766,
+      "metadata": {
+        "source_file": "160.The_Stone_Monkey.md",
+        "alt_text": "Water Curtain Cave Walkthrough .png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/df/Water_Curtain_Cave_Walkthrough_.png"
+      },
+      "document": "A low-angle, close-up shot shows a warrior with monkey-like features wearing ornate, golden armor with red and green details. He has a serious expression and wears a golden headdress with two green feathers. The character is holding a dark staff and is dramatically lit from above against a dark, indistinct background."
+    },
+    {
+      "fused_score": 0.3282426595687866,
+      "bm25_score": 0.0,
+      "dense_score": 0.4689180850982666,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 50.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f1/Wukong_LowerHollow_50.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game depicting a dramatic boss battle. A heavily armored character is in combat with a large, monstrous, pig-like creature identified by a health bar as \"Zhu Bajie.\" Their weapons are clashing, creating a bright explosion of fire and sparks in a dark, murky environment."
+    },
+    {
+      "fused_score": 0.3280654191970825,
+      "bm25_score": 0.0,
+      "dense_score": 0.46866488456726074,
+      "metadata": {
+        "source_file": "448.Blade_Monk_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/eb/Blade_Monk_Power.png",
+        "alt_text": "Blade Monk Power.png"
+      },
+      "document": "This is a screenshot of a video game's equipment menu, specifically the \"Spirits\" section. The player has selected a \"Rare\" spirit called \"Blade Monk.\" The central panel details its \"Slaughter\" ability, high Qi cost, and an equipped effect that temporarily increases attack power after defeating an enemy. A video demonstration of the ability and the character's stats are also displayed on the screen."
+    },
+    {
+      "fused_score": 0.11752949048513525,
+      "bm25_score": 0.3917649682837842,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "460.Beetle_Captain_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e6/Beetle_Captain_Power.jpg",
+        "alt_text": "Beetle Captain Power.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, specifically in the \"Spirits\" section. The player is viewing the details of a \"Rare\" spirit named \"Beetle Captain.\" Its ability, \"Airborne Sting,\" allows the player to evade and attack, and it provides a passive effect that moderately increases maximum stamina. A video demonstrates the ability, and a stat panel on the right shows the changes that would occur if the spirit were equipped."
+    },
+    {
+      "fused_score": 0.10635841523121484,
+      "bm25_score": 0.35452805077071614,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "325.Gourds.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/98/Black-myth-wukong-xiang-river-goddess-gourd.jpg",
+        "alt_text": "Black-myth-wukong-xiang-river-goddess-gourd.jpg"
+      },
+      "document": "A teal, gourd-shaped vessel is displayed against a dark background. It is decorated with stylized, light-colored wave or cloud patterns. A blue cord is tied around its middle, from which hangs a small, metallic charm with a tassel."
+    },
+    {
+      "fused_score": 0.10362656427707091,
+      "bm25_score": 0.34542188092356974,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "182.The_Spirit_of_Captain_Wise-Voice.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/76/The_Spirit_of_Captain_Wise_Voice.jpg",
+        "alt_text": "The Spirit of Captain Wise Voice.jpg"
+      },
+      "document": "This is a screenshot of a video game's inventory screen, showing the details of a selected item. The item is an \"Epic\" quality \"Key Item\" called \"The Spirit of Captain Wise-Voice.\" Its description reads, \"A unique cluster of will that cannot be cultivated. Why not gather it and explore its potential elsewhere?\" A 3D model of the item, an ornate censer, is displayed on the right."
+    },
+    {
+      "fused_score": 0.09213317674862204,
+      "bm25_score": 0.30711058916207346,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e9/Wukong_Turtle_7.jpg",
+        "alt_text": "Wukong Turtle 7.jpg"
+      },
+      "document": "This is a screenshot from a video game, capturing a combat scene in a snowy, mountainous environment. A character holding an ornate staff is shown mid-air, enveloped by a large, arching wave of blue, lightning-like energy. Video game interface elements, such as health bars and ability icons, are visible on the screen."
+    },
+    {
+      "fused_score": 0.08223435511443537,
+      "bm25_score": 0.2741145170481179,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b3/Wukong_Yellow_52.jpg",
+        "alt_text": "Wukong Yellow 52.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game, showing a player character in combat with a large, imposing enemy named \"Yellow Wind Sage\". The battle takes place in a barren, rocky desert landscape. A large, swirling wave of golden energy is visible in the foreground, and the screen displays a user interface with health bars, ability icons, and button prompts."
+    },
+    {
+      "fused_score": 0.07887024405802717,
+      "bm25_score": 0.26290081352675726,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "452.Scorpion_Prince_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e6/Scorpion_Prince_Spirit.jpg",
+        "alt_text": "Scorpion Prince Spirit.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, specifically the \"Spirits\" section. The player is viewing the details of a \"Rare\" spirit named \"Scorpion Prince.\"\n\nThe spirit's ability is called \"Deathsting,\" which deals area-of-effect poison damage. Its passive \"Equipped Effect\" is to moderately increase poison damage. The player has the options to equip the spirit or watch a demo of its ability."
+    },
+    {
+      "fused_score": 0.07591213914262677,
+      "bm25_score": 0.25304046380875594,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f6/Old_Gensing_Guai_Power.png",
+        "alt_text": "Old Gensing Guai Power.png"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, specifically the \"Spirits\" section. The player is viewing the details of an \"Epic\" rarity spirit called \"Old Ginseng Guai.\" According to the description, this spirit allows the player to summon \"Ginsenglings\" to attack foes and provides a passive effect that moderately increases the maximum health of summoned minions. The interface also shows various player stats and options to equip the spirit or watch a demonstration."
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.07497480491057683,
+      "bm25_score": 0.24991601636858946,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "435.Civet_Sergeant_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/18/Civet_Power.png",
+        "alt_text": "Civet Power.png"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, specifically the \"Spirits\" section. The player has highlighted a \"Rare\" spirit named \"Civet Sergeant.\" The description indicates that its ability, \"Heart Ripper,\" allows the player to take its form and hurl blades at a foe. When equipped, this spirit provides a passive effect that \"Slightly increases Attack.\" The menu also shows the player's stats, a video demo of the ability, and the option to equip the spirit."
+    },
+    {
+      "fused_score": 0.07497480491057683,
+      "bm25_score": 0.24991601636858946,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "445.Non-Pure_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c6/Non_pure_power.png",
+        "alt_text": "Non pure power.png"
+      },
+      "document": "This is a screenshot of the \"Equipment\" menu from a video game, showing the \"Spirits\" section. The player has highlighted an \"Epic\" spirit named \"Non-Pure.\" The description explains that this spirit allows the player to take its form and attack with a monk's spade. It also provides a passive \"Equipped Effect\" that increases damage reduction. A grid of other available spirits is visible on the left, and a video demo of the \"Non-Pure\" spirit's ability is playing."
+    },
+    {
+      "fused_score": 0.07361141623998925,
+      "bm25_score": 0.24537138746663084,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "464.Puppet_Tick_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/05/Puppet_Tick_SPirit.png",
+        "alt_text": "Puppet Tick SPirit.png"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, focusing on the \"Spirits\" section. The player has highlighted a \"Rare\" spirit named \"Puppet Tick.\" Its ability, \"Bursting Spiders,\" summons Stone Spiders that poison nearby foes upon death. The spirit also has a passive equipped effect that reduces the Mana cost for an ability called \"A Pluck of Many.\" The interface shows options to equip the spirit or watch a demo, alongside the player's character statistics."
+    },
+    {
+      "fused_score": 0.07272970795624463,
+      "bm25_score": 0.2424323598541488,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "458.Fungiwoman_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/03/Fungiwoman_Power.jpg",
+        "alt_text": "Fungiwoman Power.jpg"
+      },
+      "document": "This is a screenshot of a video game's equipment menu, specifically the \"Spirits\" section. The player has highlighted the \"Fungiwoman\" spirit, which is described as an \"Epic\" item with a high \"Qi Cost.\" Its ability, named \"Aloft,\" allows the player to take the form of the Fungiwoman, drift through the air, and attack foes with spores that can also return to recover the player's health. The spirit also has an equipped effect that significantly increases a maximum stat. Options to watch a demo or equip the spirit are available."
+    },
+    {
+      "fused_score": 0.06987087597890987,
+      "bm25_score": 0.23290291992969955,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "475.Earth_Rakshasa_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9e/Shield_Spirit.jpg",
+        "alt_text": "Shield Spirit.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game. The player is viewing the details of a \"Rare\" spirit named \"Earth Rakshasa.\" Its ability, \"Bulwark Shield,\" allows the user to smash the ground with a heavy shield to damage foes and then plant it to block attacks. The spirit also has a passive effect that moderately increases damage reduction after being hit."
+    },
+    {
+      "fused_score": 0.06927302969017386,
+      "bm25_score": 0.23091009896724624,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "425.Baw-Li-Guhh-Lang_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/97/Spirit_Power_Baw_Li_Guhh_Lang.jpg",
+        "alt_text": "Spirit Power Baw Li Guhh Lang.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, showing a selection of \"Spirits.\" The player has highlighted an \"Epic\" spirit named \"Baw-Li-Guhh-Lang,\" a large frog-like creature. The description details its \"Tongue Whip\" attack and a passive effect that reduces stamina cost for jumps. A video window demonstrates the spirit's attack in-game."
+    },
+    {
+      "fused_score": 0.06868532748163271,
+      "bm25_score": 0.2289510916054424,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "443.Enslaved_Yaksha_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/55/Enslaved_yaksha.png",
+        "alt_text": "Enslaved yaksha.png"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, specifically the \"Spirits\" section. The player is viewing the details of a \"Rare\" spirit named \"Enslaved Yaksha.\" Its ability is called \"Mutilate,\" which allows the player to transform and stagger a foe. The spirit also has an \"Equipped Effect\" that grants a moderate amount of Focus when the player is hit."
+    },
+    {
+      "fused_score": 0.06702394420116595,
+      "bm25_score": 0.22341314733721981,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Black-myth-wukong-celestial-nonary-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-nonary-pill.jpg"
+      },
+      "document": "A decorative object is shown against a solid black background. It features a textured, golden sphere that appears to be floating above a bowl shaped like a lotus flower. The lotus bowl has layered petals with a rustic, multi-toned finish in shades of dark blue, black, and bronze."
+    }
+  ]
+}

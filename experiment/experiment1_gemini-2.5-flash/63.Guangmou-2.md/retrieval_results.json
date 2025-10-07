@@ -1,0 +1,523 @@
+{
+  "question": "Where is the Guangmou located in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "63.Guangmou-2.md",
+  "difficulty": "1",
+  "doc_difficulty": "3",
+  "text_results": [
+    {
+      "fused_score": 0.8128087580204009,
+      "bm25_score": 1.0,
+      "dense_score": 0.7325839400291443,
+      "metadata": {
+        "source_file": "63.Guangmou.md",
+        "h1_title": "Guangmou",
+        "chunk_index": 1
+      },
+      "document": "Guangmou is a required Yaoguai Chief miniboss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located along the main path through the Bamboo Grove, this boss is a ranged fighter who moves quickly to evade you while filling you with poison strikes."
+    },
+    {
+      "fused_score": 0.797774703382324,
+      "bm25_score": 0.9503600434424841,
+      "dense_score": 0.7323809862136841,
+      "metadata": {
+        "source_file": "426.Guangmou_Spirit.md",
+        "h1_title": "Guangmou Spirit",
+        "chunk_index": 1
+      },
+      "document": "**Guangmou** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Guangmou offers up his Spirit that you can absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about Guangmou, including where to find him, how to defeat him, and what power his Spirit gives you."
+    },
+    {
+      "fused_score": 0.6916127166966711,
+      "bm25_score": 0.7141867948307311,
+      "dense_score": 0.681938111782074,
+      "metadata": {
+        "source_file": "426.Guangmou_Spirit.md",
+        "h1_title": "Guangmou Spirit",
+        "chunk_index": 2
+      },
+      "document": "* Guangmou Location\n* Guangmou Fight\n* Guangmou Spirit"
+    },
+    {
+      "fused_score": 0.6572099306384745,
+      "bm25_score": 0.6927687056197139,
+      "dense_score": 0.6419704556465149,
+      "metadata": {
+        "source_file": "9.Bamboo_Grove_Walkthrough.md",
+        "h1_title": "Bamboo Grove Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "The Bamboo Grove is the second main region of Chapter 1's Black Wind Mountain in Black Myth: Wukong. Below you'll find a guide to the progressing through the grove and learning how to cultivate Spirits, accessing a secret realm, as well as how to defeat the many bosses of this area that include Baw-Li-Guhh-Lang, Guangmou, and the Whiteclad Noble."
+    },
+    {
+      "fused_score": 0.47735388278961177,
+      "bm25_score": 0.0,
+      "dense_score": 0.681934118270874,
+      "metadata": {
+        "chunk_index": 3,
+        "h2_title": "Guangmou Location",
+        "source_file": "426.Guangmou_Spirit.md",
+        "h1_title": "Guangmou Spirit"
+      },
+      "document": "Follow the path from the Snake Trail Keeper's Shrine and make your way down to the large, flat, open area filled with bamboo and skeleton enemies. At the edge of this area is a small gap in the rock wall that you can pass through. Guangmou will be waiting for you inside."
+    },
+    {
+      "fused_score": 0.47655096054077145,
+      "bm25_score": 0.0,
+      "dense_score": 0.6807870864868164,
+      "metadata": {
+        "source_file": "63.Guangmou.md",
+        "h1_title": "Guangmou",
+        "h2_title": "Where to Find Guangmou",
+        "chunk_index": 3
+      },
+      "document": "As a required boss fight, you won't be able to miss Guangmou as you advance through the Black Wind Mountain. You'll find him halfway through the Bamboo Grove once you reach Snake Way."
+    },
+    {
+      "fused_score": 0.46274302601814266,
+      "bm25_score": 0.0,
+      "dense_score": 0.6610614657402039,
+      "metadata": {
+        "chunk_index": 4,
+        "source_file": "350.Gall_Gem.md",
+        "h1_title": "Gall Gem",
+        "h2_title": "Black Myth: Wukong Gall Gem Location"
+      },
+      "document": "The Gall Gem Soak in Black Myth: Wukong can be found in Bamboo Grove \\- Marsh of White Mist Shrine in Black Wind Mountain after talking to the Shen Monkey Vendor upon freeing him from the enemy attacking him."
+    },
+    {
+      "fused_score": 0.4598339557647705,
+      "bm25_score": 0.0,
+      "dense_score": 0.6569056510925293,
+      "metadata": {
+        "source_file": "59.Guangzhi.md",
+        "chunk_index": 1,
+        "h1_title": "Guangzhi"
+      },
+      "document": "Guangzhi is an optional yet very important Yaoguai Chief miniboss fight that you can encounter in Chapter 1 of Black Myth Wukong. Though he is not found along the main path through the Black Wind Mountain, defeating him will earn you an extremely useful Transformation Spell that should not be missed."
+    },
+    {
+      "fused_score": 0.4583284974098205,
+      "bm25_score": 0.0,
+      "dense_score": 0.6547549962997437,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location",
+        "h1_title": "Fiery Gourd",
+        "chunk_index": 3,
+        "source_file": "330.Fiery_Gourd.md"
+      },
+      "document": "The Fiery Gourd in Black Myth: Wukong can be found in Mindfulness Cliff in the Valley of Ecstasy in The New West. From the Shrine, drop down into the area below and continue through the caves and cliffs."
+    },
+    {
+      "fused_score": 0.4520613312721252,
+      "bm25_score": 0.0,
+      "dense_score": 0.6458019018173218,
+      "metadata": {
+        "h2_title": "Blood of the Iron Bull Locations",
+        "h3_title": "Blood of the Iron Bull Location 3",
+        "source_file": "409.Blood_of_the_Iron_Bull.md",
+        "chunk_index": 9,
+        "h1_title": "Blood of the Iron Bull"
+      },
+      "document": "The next material location can be found by defeating Guangmou along the main path in the Bamboo Grove \\- Snake Trail location in Black Wind Mountain."
+    },
+    {
+      "fused_score": 0.45154554843902583,
+      "bm25_score": 0.0,
+      "dense_score": 0.6450650691986084,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "Chapter 6 of Black Myth: Wukong begins in the Foothills of Mount Huago with Zhu Bajie and the Destined One starting their ascent up the mountain after acquiring five of the Great Sage's relics. Below, you'll find a Walkthrough of the first major area of Mount Huaguo as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.44582328796386717,
+      "bm25_score": 0.0,
+      "dense_score": 0.6368904113769531,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "h1_title": "Crouching Tiger Temple Walkthrough",
+        "chunk_index": 3
+      },
+      "document": "The Crouching Tiger Temple is one of the two sub-regions you’ll need to explore in Chapter 2 of Black Myth Wukong in order to unlock the large sealed doors that lead to the end of the chapter. You can first reach this area by heading through the Sandgate Village and defeating the King of Flowing Sands and Second Rat Prince, taking the left path through the Valley of Despair and through a crack in the wall leading to a small canyon."
+    },
+    {
+      "fused_score": 0.4457596182823181,
+      "bm25_score": 0.0,
+      "dense_score": 0.6367994546890259,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "h1_title": "Chapter 1 Secret - Ancient Guanyin Temple Walkthrough"
+      },
+      "document": "The Ancient Guanyin Temple is a Secret Area found in Chapter 1's Black Wind Mountain of Black Myth Wukong. Below you'll find a guide to accessing the temple with all three bell locations, and how to defeat the secret Yaoguai King boss, Elder Jinchi."
+    },
+    {
+      "fused_score": 0.4395168602466583,
+      "bm25_score": 0.0,
+      "dense_score": 0.6278812289237976,
+      "metadata": {
+        "chunk_index": 2,
+        "source_file": "35.Chapter_5_-_Golden_Child,_Crimson_Blood.md",
+        "h2_title": "Chapter 5 Walkthrough Sections",
+        "h1_title": "Chapter 5 - Golden Child, Crimson Blood"
+      },
+      "document": "Chapter 5 of Black Myth: Wukong takes place in The Flaming Mountains, where lava flows and the paths are covered in ash. With the help of familiar faces, the Destined One treads the treacherous path to come face to face with the Bull King."
+    },
+    {
+      "fused_score": 0.4390905320644378,
+      "bm25_score": 0.0,
+      "dense_score": 0.6272721886634827,
+      "metadata": {
+        "chunk_index": 2,
+        "h1_title": "Chapter 4 - Rosy Cheeks, Gray Hair",
+        "source_file": "27.Chapter_4_-_Rosy_Cheeks,_Gray_Hair.md",
+        "h2_title": "Chapter 4 Walkthrough Sections"
+      },
+      "document": "Chapter 4 of Black Myth: Wukong takes place in the darkened caves of The Webbed Hollow, where insect guai run rampant under the control of a mysterious lady that holds one of the Great Sage's Senses that the Destined One seeks."
+    },
+    {
+      "fused_score": 0.4383613765239715,
+      "bm25_score": 0.0,
+      "dense_score": 0.6262305378913879,
+      "metadata": {
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md",
+        "h1_title": "Chapter 3 - White Snow, Ice Cold",
+        "chunk_index": 2,
+        "h2_title": "Chapter 3 Walkthrough Sections"
+      },
+      "document": "Chapter 3 of Black Myth: Wukong takes place in the frigid mountains of The New West, where the devious Yellowbrow has taken control of one of the Great Sage's six senses for his own ends."
+    },
+    {
+      "fused_score": 0.435502541065216,
+      "bm25_score": 0.0,
+      "dense_score": 0.622146487236023,
+      "metadata": {
+        "source_file": "5.Walkthrough.md",
+        "h1_title": "Walkthrough",
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "chunk_index": 6
+      },
+      "document": "Chapter 1 of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.43403000235557554,
+      "bm25_score": 0.0,
+      "dense_score": 0.6200428605079651,
+      "metadata": {
+        "chunk_index": 2,
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md",
+        "h1_title": "Chapter 2 Walkthrough Sections"
+      },
+      "document": "Chapter 2 of Black Myth: Wukong takes place in the arid badlands of the Yellow Wind Ridge, where a mysterious Rat Sage has taken control of the region with his Yaoguai army."
+    },
+    {
+      "fused_score": 0.4328841984272003,
+      "bm25_score": 0.0,
+      "dense_score": 0.6184059977531433,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "h1_title": "Woods of Ember Walkthrough"
+      },
+      "document": "Chapter 5 of Black Myth: Wukong begins in the Woods of Ember, with The Destined One and Zhu Bajie jumping straight into a fight. Below, you'll find a Walkthrough for the first major area of The Flaming Mountains called Woods of Ember, as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.43288131952285763,
+      "bm25_score": 0.0,
+      "dense_score": 0.6184018850326538,
+      "metadata": {
+        "source_file": "59.Guangzhi.md",
+        "h2_title": "Where to Find Guangzhi",
+        "chunk_index": 3,
+        "h1_title": "Guangzhi"
+      },
+      "document": "The Wolf Guai named Guangzhi is located partway through the Forest of Wolves, after you have defeated the Bullguard and reached the Outside the Forest Shrine."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7210904287870461,
+      "bm25_score": 0.8364802359129772,
+      "dense_score": 0.6716376543045044,
+      "metadata": {
+        "source_file": "426.Guangmou_Spirit.md",
+        "h1_title": "Guangmou Spirit",
+        "h2_title": "Guangmou Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/ce/Small_Cave_Entrance.jpg",
+        "alt_text": "Small Cave Entrance.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text provides instructions on how to find a foe named Guangmou in the game \"Black Myth: Wukong\". It directs the player to follow a path to a large, open area and then pass through a small gap in a rock wall, where Guangmou will be waiting.\n\nImage Summary:\nThis image visually illustrates the location described in the text. It shows a player character running through a misty, forested path towards a narrow gap between rock formations. A large, menacing figure, presumably the foe Guangmou, is visible guarding the entrance to the right, confirming this is the location of the upcoming encounter.\n\nFollowing Text Summary:\nThere is no following text to provide additional context."
+    },
+    {
+      "fused_score": 0.7079977810382843,
+      "bm25_score": 1.0,
+      "dense_score": 0.5828539729118347,
+      "metadata": {
+        "source_file": "63.Guangmou.md",
+        "h1_title": "Guangmou",
+        "h2_title": "Where to Find Guangmou",
+        "h3_title": "Guangmou Mini-Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5e/Wukong_Bamboo_28.jpg",
+        "alt_text": "Wukong Bamboo 28.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Guangmou, a mandatory mini-boss from the game \"Black Myth Wukong.\" He is described as a fast, ranged fighter who uses poison attacks and is located in the Bamboo Grove. The text begins a guide for the fight, explaining that Guangmou often starts by summoning homing projectiles, which the player can dodge or deflect.\n\nImage Summary:\nThis image provides a visual from the \"Guangmou Mini-Boss Fight and Guide.\" It depicts a combat scene in a forest environment where a player character, holding a staff, is fighting the boss, Guangmou. Guangmou, identified by a health bar, is surrounded by a green, misty effect, consistent with the guide's description of his poison-based attacks. The image illustrates the player engaging the boss at close range.\n\nFollowing Text Summary:\nThis text continues the detailed guide for the Guangmou fight. It describes his other attacks, such as a close-range poison spray after teleporting, a fast projectile line, a tornado-summoning orb, and an ability to call forth multiple poisonous snakes. The guide suggests that Guangmou is weak in close combat and advises players to press the attack, using specific abilities to stun him or remove poison effects to win the fight."
+    },
+    {
+      "fused_score": 0.7022972345597278,
+      "bm25_score": 0.8380358219963747,
+      "dense_score": 0.6441235542297363,
+      "metadata": {
+        "source_file": "426.Guangmou_Spirit.md",
+        "h1_title": "Guangmou Spirit",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c8/Guangmo.jpg",
+        "alt_text": "Guangmo.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a guide for the video game \"Black Myth: Wukong,\" focusing on a foe named Guangmou. It explains that after defeating Guangmou, the player can absorb his \"Spirit\" to temporarily gain his powers. The text serves as an introduction to a more detailed section about the character's location, fight, and the abilities his spirit grants.\n\nImage Summary:\nThis image visually introduces the character Guangmou in a dark, forested setting. He is a large, imposing figure with dark skin and is identified by both English subtitles and Chinese characters (广谋). The subtitles, \"Guangmou\" and \"please pass this message to my master:\", suggest this is a screenshot from a narrative moment in the game, likely showing the foe mentioned in the preceding text.\n\nFollowing Text Summary:\nThere is no following text to provide additional context."
+    },
+    {
+      "fused_score": 0.6879347261101812,
+      "bm25_score": 0.8440349685850445,
+      "dense_score": 0.6210346221923828,
+      "metadata": {
+        "source_file": "63.Guangmou.md",
+        "h1_title": "Guangmou",
+        "h2_title": "Where to Find Guangmou",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/54/Wukong_Bamboo_23.jpg",
+        "alt_text": "Wukong Bamboo 23.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Guangmou, a required miniboss found in the Bamboo Grove on Black Wind Mountain. He is described as a fast, ranged fighter who uses poison. The text also lists the rewards for defeating him and specifies his location as being on a path called Snake Way.\n\nImage Summary:\nThis image depicts a character running through a dark, misty bamboo forest, which serves as a visual guide for the \"Where to Find Guangmou\" section. The character is heading down a path between rocky cliffs toward what appears to be an entrance marked by large statues in the distance, illustrating the journey to the boss's location as described in the text.\n\nFollowing Text Summary:\nThis text provides detailed directions to find Guangmou. It instructs the player to follow a path from a Shrine, across a stream, and into a large, snake-patrolled bamboo forest. The entrance to Guangmou's grove is located on the far side of this forest, marked by two small statues."
+    },
+    {
+      "fused_score": 0.6571102646343474,
+      "bm25_score": 0.7786995859121495,
+      "dense_score": 0.6050005555152893,
+      "metadata": {
+        "source_file": "63.Guangmou.md",
+        "h1_title": "Guangmou",
+        "h2_title": "Where to Find Guangmou",
+        "h3_title": "Guangmou Mini-Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/da/Wukong_Bamboo_26.jpg",
+        "alt_text": "Wukong Bamboo 26.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a required mini-boss named Guangmou, found in the Bamboo Grove area of Black Myth Wukong. He is described as a fast, ranged fighter who uses poison. The guide explains how to locate him and advises the player to prepare for a tricky fight involving projectiles and poison, suggesting the purchase of anti-poison medicine.\n\nImage Summary:\nThis image depicts the start of the mini-boss fight against Guangmou in a dark bamboo forest. The player character is in the foreground, facing the boss who is in the distance. The image specifically illustrates one of Guangmou's attacks, showing him unleashing a cluster of glowing, ghostly projectiles that burst outwards, as described in the accompanying guide.\n\nFollowing Text Summary:\nThe text provides a detailed guide to defeating Guangmou. It describes his various attacks, including homing projectiles, a poison spray, a tornado-summoning orb, and the ability to summon poisonous snakes. The guide offers strategies for the player, such as deflecting projectiles, using specific abilities like \"Immobilize\" to counter his moves, and taking advantage of his lack of close-range melee attacks to be aggressive."
+    },
+    {
+      "fused_score": 0.6080594681385426,
+      "bm25_score": 0.7253817792346968,
+      "dense_score": 0.5577784776687622,
+      "metadata": {
+        "source_file": "199.How_to_Ring_the_Three_Bells_in_Chapter_1.md",
+        "h1_title": "How to Ring the Three Bells in Chapter 1",
+        "h2_title": "Bell 2",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e8/How_To_Ring_The_Three_Bells_%283%29.png",
+        "alt_text": "How To Ring The Three Bells \\(3\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe provided text is from a guide for the game \"Black Myth: Wukong.\" It explains how to complete a task in Chapter 1, which involves finding and ringing three bells. This specific section of the guide is about locating the second bell.\n\nImage Summary:\nThis image serves as a visual instruction for the guide. It shows a character in a misty, torch-lit bamboo forest. A large red arrow points up a set of stone stairs, indicating the path the player should take to proceed towards the second bell. A small shrine is visible to the left of the path.\n\nFollowing Text Summary:\nThe text provides step-by-step directions to find the second bell, which is located in the Bamboo Grove. It instructs the player to follow a path up the stairs, across a bridge, and eventually to an arena. To access the bell, the player must first defeat a boss named Yaoguai Chief Guangmou."
+    },
+    {
+      "fused_score": 0.608055334553462,
+      "bm25_score": 0.6804298336815229,
+      "dense_score": 0.5770376920700073,
+      "metadata": {
+        "source_file": "199.How_to_Ring_the_Three_Bells_in_Chapter_1.md",
+        "h1_title": "How to Ring the Three Bells in Chapter 1",
+        "h2_title": "Bell 2",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/08/How_To_Ring_The_Three_Bells_%285%29.png",
+        "alt_text": "How To Ring The Three Bells \\(5\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide on how to find the second of three bells in Chapter 1 of the game \"Black Myth: Wukong\". It directs the player from a shrine, across a bridge, and along a path that loops underneath it into a bamboo grove. The instructions then point the player towards a path that leads to an arena for a fight against a boss named Yaoguai Chief Guangmou.\n\nImage Summary:\nThis image visually illustrates the instructions from the guide. It shows the path in the bamboo area that the player is meant to follow. A large red arrow points the way forward along a stone path, which is lit by fires and passes between two large rock carvings, leading towards the boss arena mentioned in the text.\n\nFollowing Text Summary:\nThe following text describes the final step after the boss fight. Once the player has defeated Guangmou, they must take the stairs at the back of the arena to finally reach and ring the second bell."
+    },
+    {
+      "fused_score": 0.5937754050690804,
+      "bm25_score": 0.615525628394178,
+      "dense_score": 0.5844538807868958,
+      "metadata": {
+        "source_file": "63.Guangmou.md",
+        "h1_title": "Guangmou",
+        "h2_title": "Black Wind Mountain’s Secret - Ringing the Second Bell",
+        "h3_title": "Guangmou Mini-Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ab/Wukong_Bamboo_32.jpg",
+        "alt_text": "Wukong Bamboo 32.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is from a guide for a video game, introducing a mandatory mini-boss named Guangmou. This boss is encountered in a Bamboo Grove during a quest called \"Black Wind Mountain’s Secret - Ringing the Second Bell.\" The guide provides details on the boss's fighting style and the rewards for defeating it.\n\nImage Summary:\nThis image is a screenshot from the game, serving as a visual guide. It shows a player character running up a set of stone stairs in a misty bamboo forest, heading towards a structure at the top. A large red arrow highlights this path, indicating the direction the player should travel after the Guangmou mini-boss fight to find the second bell mentioned in the guide.\n\nFollowing Text Summary:\nAfter the boss is defeated, the player learns that Guangmou was involved in a plot to burn down a temple. The text then directs the player to proceed up a \"sloping stairway path\" to find and ring a second large bell, which seems to trigger an ominous event."
+    },
+    {
+      "fused_score": 0.5828774137345909,
+      "bm25_score": 0.5743799550824561,
+      "dense_score": 0.586519181728363,
+      "metadata": {
+        "source_file": "200.How_to_Unlock_the_Chapter_1_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 1 Secret Area",
+        "h2_title": "Bell 2",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/67/How_To_Ring_The_Three_Bells_%287%29.png",
+        "alt_text": "How To Ring The Three Bells \\(7\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" explaining how to find the second of three bells required to unlock a secret area in Chapter 1. It directs the player through a Bamboo Grove to an arena where they must defeat a boss named Yaoguai Chief Guangmou. After the fight, the player can climb stairs to reach and ring the bell.\n\nImage Summary:\nThis image visually depicts the destination described in the text. It shows a character from behind, having followed a path through a foggy bamboo forest, arriving at a large wooden structure. This structure is the arena where the boss fight takes place, and the stairs leading up to it are visible. The small fires mentioned in the guide can be seen lighting the path.\n\nFollowing Text Summary:\nThere is no following text to provide additional context."
+    },
+    {
+      "fused_score": 0.405754154920578,
+      "bm25_score": 0.0,
+      "dense_score": 0.5796487927436829,
+      "metadata": {
+        "alt_text": "Rat Imperial Guard Location.jpg",
+        "h2_title": "Rat Imperial Guard Location",
+        "h1_title": "Rat Imperial Guard Spirit",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/66/Rat_Imperial_Guard_Location.jpg",
+        "source_file": "430.Rat_Imperial_Guard_Spirit.md",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text provides instructions on how to find a foe called the \"Rat Imperial Guard\" in the game \"Black Myth: Wukong.\" To do so, the player must first go to Crouching Tiger Temple, defeat a different enemy, and then proceed through a town where the Rat Imperial Guard is located on a roof.\n\nImage Summary:\nThis image is a screenshot from the game, showing a player character with a staff approaching a large, traditional temple gate in a dark, wooded environment. Based on the context, this image likely illustrates the \"Crouching Tiger Temple,\" which is the starting point for the path to the Rat Imperial Guard, serving as a visual landmark for the player.\n\nFollowing Text Summary:\nThere is no text following the image."
+    },
+    {
+      "fused_score": 0.40460046529769894,
+      "bm25_score": 0.0,
+      "dense_score": 0.5780006647109985,
+      "metadata": {
+        "h1_title": "Guangzhi",
+        "source_file": "59.Guangzhi.md",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/16/Wukong_Wolves_30.jpg",
+        "h2_title": "Where to Find Guangzhi",
+        "alt_text": "Wukong Wolves 30.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional boss named Guangzhi, a Wolf Guai found in the Forest of Wolves. It states that to find him, one must first progress past a certain point in the area, specifically the Outside the Forest Shrine. Defeating Guangzhi yields significant rewards.\n\nImage Summary:\nThis image visually illustrates a key landmark on the path to find Guangzhi. It depicts a character in a dark, foggy forest approaching a small, guarded bridge lit by braziers, which is the location described in the surrounding text. The presence of on-screen interface elements confirms this is a scene from a video game.\n\nFollowing Text Summary:\nThe text provides step-by-step directions starting from the bridge shown in the image. It instructs the reader to cross the bridge and then head straight through a small archway to locate Guangzhi's lair."
+    },
+    {
+      "fused_score": 0.4031938076019287,
+      "bm25_score": 0.0,
+      "dense_score": 0.575991153717041,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3a/Old_Gensing_Guai_Location_3.png",
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "h3_title": "",
+        "h1_title": "Old Ginseng Guai Spirit",
+        "alt_text": "Old Gensing Guai Location 3.png",
+        "h2_title": "Old Ginseng Guai Location"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text provides instructions on how to find a foe named \"Old Ginseng Guai\" in the game \"Black Myth: Wukong\". It directs the player to a clearing near the \"Towers of Karma Keeper's Shrine,\" located in a small open area beneath a stone pagoda. The clearing is described as being filled with ginseng plants on frozen ground, with the foe being the plant in the very center.\n\nImage Summary:\nThis image visually illustrates the location described in the text. It shows a character in a snowy, forested clearing, which corresponds to the \"frozen ground\" and \"open area\" mentioned. In the background, a stone pagoda is visible through the trees, matching the description of the landmark. The image serves as a visual guide to help the player identify the correct location to find the Old Ginseng Guai.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.39417528510093686,
+      "bm25_score": 0.0,
+      "dense_score": 0.5631075501441956,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/88/Wukong_Sandgate_81.jpg",
+        "h1_title": "How to Defeat the Stone Vanguard With Another Boss",
+        "source_file": "203.How_to_Defeat_the_Stone_Vanguard_With_Another_Boss.md",
+        "h3_title": "",
+        "alt_text": "Wukong Sandgate 81.jpg",
+        "h2_title": "Where to Find the Stone Vanguard and Shigandang Boss"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for the game \"Black Myth Wukong,\" explaining a strategy to defeat the Stone Vanguard boss. This method involves summoning a second boss, the Shigandang Yaoguai King, to fight the Stone Vanguard. This specific section of the guide details where to find both of these bosses.\n\nImage Summary:\nThis image is a screenshot from the game, showing the player's character from a third-person perspective. The character is running through a desolate, rocky landscape with sparse grass and wooden structures, which, according to the context, is the \"Fright Cliff\" or \"Rockrest Flat\" area. The image illustrates the journey the player must take to find the location of the Stone Vanguard and Shigandang bosses, as described in the guide.\n\nFollowing Text Summary:\nThe text provides specific directions to the boss location, starting from Chapter 2's Yellow Wind Ridge. It instructs the player to travel through the \"Fright Cliff\" area to reach \"Rockrest Flat.\" Upon arrival, the player should look for an archway on the left, which leads to a field where the Stone Vanguard boss appears. The text also notes that a large rock to the left of the entrance is the sealed Shigandang boss."
+    },
+    {
+      "fused_score": 0.39336898326873776,
+      "bm25_score": 0.0,
+      "dense_score": 0.5619556903839111,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bf/Wukong_Sandgate_45.jpg",
+        "alt_text": "Wukong Sandgate 45.jpg",
+        "h1_title": "Dark Thunder",
+        "source_file": "316.Dark_Thunder.md",
+        "h2_title": "Black Myth: Wukong Dark Thunder Location",
+        "h3_title": "Horse Guai Yellow Wind Ridge Location"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a guide for the game \"Black Myth: Wukong.\" It explains that to acquire the \"Dark Thunder\" spell, the player must find a character called the \"Horse Guai\" in five different locations. The text provides specific instructions for finding the Horse Guai in the \"Yellow Wind Ridge\" area, stating it is tied to a post near a statue in Sandgate Village.\n\nImage Summary:\nThis image serves as a visual guide, illustrating the location of the \"Horse Guai\" in Yellow Wind Ridge as described in the text. It shows a player character on a wooden platform approaching a large, blue-skinned creature (the Horse Guai) who is tied to a post next to a large statue, confirming the instructions provided in the guide.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.39140790700912476,
+      "bm25_score": 0.0,
+      "dense_score": 0.5591541528701782,
+      "metadata": {
+        "alt_text": "Walkthrough1.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Walkthrough1.jpg",
+        "h1_title": "Walkthrough",
+        "source_file": "5.Walkthrough.md",
+        "h3_title": "",
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a walkthrough for a game titled \"Black Myth: Wukong.\" It explains that the game is structured into chapters and regions where the player, as the \"Destined One,\" will explore, fight creatures, and defeat bosses. The text then specifically introduces the start of the guide for \"Chapter 1 - Black Cloud, Red Fire.\"\n\nImage Summary:\nThis image serves as a visual header for the \"Chapter 1 - Black Cloud, Red Fire\" section of the walkthrough. It shows a character, presumably the player's character, viewed from behind and holding a staff. The character is standing at the entrance of a dark, cavernous area, looking towards a large, traditional-style building complex illuminated by torches. This scene likely depicts a key location the player will visit at the beginning of their journey.\n\nFollowing Text Summary:\nThis text provides an overview of Chapter 1, stating that it takes place on Black Wind Mountain, which is ruled by the Black Wind King. It then lists the main areas the player will navigate within this chapter: Forest of Wolves, Bamboo Grove, Black Wind Cave, and a secret location called the Ancient Guanyin Temple."
+    },
+    {
+      "fused_score": 0.38754992485046386,
+      "bm25_score": 0.0,
+      "dense_score": 0.553642749786377,
+      "metadata": {
+        "h1_title": "Guangzhi",
+        "source_file": "59.Guangzhi.md",
+        "h3_title": "Guangzhi Mini-Boss Fight and Guide",
+        "h2_title": "Black Wind Mountain’s Secret - Ringing the First Bell",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3e/Wukong_Wolves_42.jpg",
+        "alt_text": "Wukong Wolves 42.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for an optional mini-boss named Guangzhi, located on Black Wind Mountain in the game *Black Myth Wukong*. Defeating this boss is part of a secret objective titled \"Ringing the First Bell\" and yields significant rewards.\n\nImage Summary:\nThis image serves as a visual guide, showing the player character running towards a small shrine built into a cliff. A large red arrow points directly at a bell hanging within the shrine, indicating that this is the next objective after the mini-boss fight with Guangzhi.\n\nFollowing Text Summary:\nThe text explains that after defeating Guangzhi, the player can find this large bell where he was meditating. The player must interact with it, as it is the first of three bells that need to be rung to uncover a major secret within the game's first chapter."
+    },
+    {
+      "fused_score": 0.387437230348587,
+      "bm25_score": 0.0,
+      "dense_score": 0.5534817576408386,
+      "metadata": {
+        "h1_title": "Guangzhi",
+        "h2_title": "Where to Find Guangzhi",
+        "source_file": "59.Guangzhi.md",
+        "alt_text": "Wukong Wolves 37.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2f/Wukong_Wolves_37.jpg",
+        "h3_title": "Guangzhi Mini-Boss Fight and Guide"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Guangzhi, an optional mini-boss in a game called \"Black Myth Wukong.\" It explains where to find his lair and begins a detailed guide on how to fight him. The guide describes Guangzhi's intimidating appearance, his fiery twinblade, and several of his attack patterns, such as a charging combo, a spinning blade move, and a pogo jump attack, advising the player on when to dodge.\n\nImage Summary:\nThis image captures a moment from the mini-boss fight against Guangzhi, as described in the guide. In a dark, forested clearing, the boss Guangzhi stands in the background holding his signature fiery weapon. The player's character is in the foreground, mid-motion on the ground, seemingly dodging or recovering from an attack. A health bar at the bottom of the screen explicitly labels the boss as \"Guangzhi,\" illustrating the combat encounter detailed in the text.\n\nFollowing Text Summary:\nThe text continues the fight guide, detailing more of Guangzhi's attacks, including a high-speed dash and a powerful leaping slam. It offers further strategies for defeating him, emphasizing the use of an \"Immobilize\" spell. Upon victory, the player can pick up Guangzhi's weapon to learn the \"Red Tides\" Transformation Spell, which allows the player to transform into Guangzhi and use his abilities in future combat."
+    },
+    {
+      "fused_score": 0.38720316290855405,
+      "bm25_score": 0.0,
+      "dense_score": 0.5531473755836487,
+      "metadata": {
+        "alt_text": "Old Ginseng Guai.jpg",
+        "h2_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/00/Old_Ginseng_Guai.jpg",
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "h3_title": "",
+        "h1_title": "Old Ginseng Guai Spirit"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a foe named \"Old Ginseng Guai\" from the game \"Black Myth: Wukong.\" It explains that this guide will cover the foe's location, how to defeat it, and the powers its spirit grants to the player upon defeat.\n\nImage Summary:\nThis image is a screenshot from the game, depicting the player's confrontation with the foe, \"Old Ginseng Guai,\" whose name is displayed above a health bar. The scene is set in a snowy, wooded area in front of a stone pagoda, visually representing the \"Old Ginseng Guai Fight\" mentioned in the preceding text.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.3868437588214874,
+      "bm25_score": 0.0,
+      "dense_score": 0.5526339411735535,
+      "metadata": {
+        "h3_title": "",
+        "h1_title": "Red Loong",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/55/Wukong_Sandgate_63.jpg",
+        "alt_text": "Wukong Sandgate 63.jpg",
+        "source_file": "68.Red_Loong.md",
+        "h2_title": "Where to Find Red Loong"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Red Loong, a secret optional boss in the game \"Black Myth Wukong.\" Although located in a Chapter 1 area called Black Wind Mountain, the player cannot access this challenging fight until they have progressed to at least Chapter 2. Defeating Red Loong yields several rewards, including crafting materials and experience.\n\nImage Summary:\nThis image from a video game guide shows a player character running through a dry, rocky landscape with sparse vegetation. In the distance, there is a small shrine emitting a wisp of energy. Based on the context, this image serves as a visual guide, illustrating the path the player must take towards the \"Outside the Forest Shrine,\" a key landmark on the way to finding the secret boss, Red Loong.\n\nFollowing Text Summary:\nThe text provides a detailed walkthrough for accessing the Red Loong's lair. The player must first obtain a key item called the \"Loong Scales\" by luring an enemy to break a specific wall in the Valley of Despair. After acquiring the scales, the player must return to the Forest of Wolves, find a large waterfall near four statues, and use the item's power to evaporate the water, revealing the hidden path to the Red Loong."
+    },
+    {
+      "fused_score": 0.38645927906036376,
+      "bm25_score": 0.0,
+      "dense_score": 0.5520846843719482,
+      "metadata": {
+        "alt_text": "Wukong Tiger 1.jpg",
+        "h3_title": "",
+        "h2_title": "Where to Find the Tiger Vanguard",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/38/Wukong_Tiger_1.jpg",
+        "h1_title": "Tiger Vanguard",
+        "source_file": "78.Tiger_Vanguard.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Tiger Vanguard,\" a mandatory and difficult boss in Chapter 2 of a game titled \"Black Myth Wukong.\" This boss is located in the Crouching Tiger Temple, and defeating it is required to progress in the game.\n\nImage Summary:\nBased on the context, this image shows the entrance to the Crouching Tiger Temple, the location of the Tiger Vanguard boss. A character, presumably the player, stands at the bottom of a stone staircase leading up to a large, arched doorway. The entrance is flanked by two large, crouching statues of muscular, tiger-like figures, visually reinforcing the temple's name.\n\nFollowing Text Summary:\nThe text provides specific directions on how to reach the Crouching Tiger Temple, which is depicted in the image. The path starts at Sandgate Village and leads through the Valley of Despair to the temple's location."
+    }
+  ]
+}

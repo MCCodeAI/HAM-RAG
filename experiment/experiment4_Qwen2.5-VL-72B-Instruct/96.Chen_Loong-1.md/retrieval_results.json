@@ -1,0 +1,360 @@
+{
+  "question": "How do you defeat the boss Chen Loong in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 10,
+    "top_n": 10,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "Qwen2.5-VL-72B-Instruct"
+  },
+  "filename": "96.Chen_Loong-1.md",
+  "difficulty": "3",
+  "doc_difficulty": "3",
+  "text_results": [
+    {
+      "fused_score": 0.9584251214312265,
+      "bm25_score": 0.8614170714374221,
+      "dense_score": 1.0,
+      "metadata": {
+        "source_file": "96.Chen_Loong.md",
+        "h1_title": "Chen Loong",
+        "chunk_index": 1
+      },
+      "document": "Chen Loong is a character and possible boss fight first found in Chapter 3 of Black Myth Wukong. Though initially hostile, you can perform a task after defeating him in combat to unlock a Painted Realm where you can quickly access multiple merchants and services. \n\n  * **Rewards:** TBA"
+    },
+    {
+      "fused_score": 0.3447064599882197,
+      "bm25_score": 0.0,
+      "dense_score": 0.492437799983171,
+      "metadata": {
+        "h2_title": "Black Loong Boss Fight and Guide",
+        "chunk_index": 3,
+        "h1_title": "Black Loong",
+        "h1_content": "Black Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Hidden beyond a waterfall of sand in the Fright Cliff, you won't be able to encounter this boss until you obtain a Key Item elswhere in this chapter, Black Loong is one of four Loong Dragons that can be defeated to earn powerful weapon crafting materials.\n* **Rewards:** Tridacna Pendant, Thunderbone, Loong Pearl x1, Refined Iron Sand x2, Mind Core x1",
+        "source_file": "87.Black_Loong.md"
+      },
+      "document": "The Black Loong is a fearsome dragon standing on two legs and wielding a pair of giant maces imbued with his electricity, which he can employ to create different kinds of shockwaves that deal incredible damage. Though you can face him early on in Chapter 2 once you find the Loong Scales, it’s recommended you wait until you’ve completed Chapter 2 or even started Chapter 3 before taking him on.\nIn particular, it’s a good idea to stock up on medicine to increase your shock resistance, and buy the Thunderbolt Horn Soak from the Shen Monkey as well.\nAny time you see the Black Loong’s weapons flare to life and crackle, you can expect them to detonate with massive electrical explosions whenever they slam into the ground. In particular, he can use a large leaping slam to cause a sizable explosion you’ll need to avoid with a well-timed dodge. He’ll often end this slam by dragging his weapons around to his sides, so try to evade backwards or get around to his back before retaliating.\nHe also has a variety of melee swings - sometimes swinging both weapons in slow arcs to slam in the ground one after the other before a third and final electrical slam. Other times he’ll alternate slamming the ground with each weapon while it’s imbued on either side of his body.\nThe Black Loong has a particularly devastating but slow combo where he’ll begin to swing a weapon in the air above his head and then swing it down in a sweeping electrical arc in front of him, before doing the same as his other weapon. Thankfully the movements are very slow and easy to dodge if you aren’t using up all your stamina when attacking. They do however send out currents in front of him, so don’t think that just backpedaling will be enough to stop you from getting hurt.\nSometimes he’ll end the two sweeping electrical swings by finally bringing both weapons together in front of him, and create a shockwave with an expanding electrical ring as they connect that you’ll need to dodge or jump over — or even rise up on your Pillar Stance to retaliate with a heavy attack as it passes under you.\nAnother lengthy combo that can be hard to get away from will be when Black Loong starts to repeatedly pound the ground with alternate weapon slams, expelling electric blasts from each one. This can go on for up to nine slams, with the final attack being the one that causes the biggest explosion. If you try to interrupt him with Immobilize, be sure to follow up with a strong attack that can stagger, or he’ll simply keep the combo going.\nIf you spot the Black Loong raising his weapons high in a slow manner while they crackle to life, it’s a sign he’s going to bang them together slowly three times, causing explosions in the air that gradually increase in range. This is a good time to sprint to safety and use your medicines while you wait for the attack to end.\nHowever, the most dire of his attacks will come when he seems to emit even more electricity coming from his mouth and arcing around his body. Listen carefully to the drumbeat of the music, as he’ll start to pound the very earth in time with the drum beats, causing several rings of electric energy to expel outward.\nGetting hit by even a few of these will quickly deplete your healthbar, and you’ll have to stop everything to focus on evasion. While it is possible to get on top of your staff in the Pillar Stance, each electric ring will take a chunk out of your stamina, and this segment lasts far too long to wait out in this style.\nYou need to also be ready for his final slam, which he’ll do with both weapons, but won’t send out a ring. He’s being sneaky here to lure you into advancing on him, but will detonate his weapons after a pause to send out one final quick electric ring!\nOne method to evade reliably is to listen to the drum beats to anticipate the spacing of the rings, and then dodge parallel to Black Loong, moving from side to side as you evade, instead of toward the next ring or backward into a previous one. It will take a bit of practice, so having electric resistance augmented can help when you slip up.\nAnother cheekier way to evade this attack is to simply find some high ground. There are a few raised rocks in the arena — some that he may destroy over time — but can be used to get off the floor where the electric rings travel. There’s one large rock as you first enter the arena, two more near the back on either side of the stairs, and one more opposite the stairs in the far corner.\nFinally, Black Loong can also employ a sandstorm similar to the Yellow Wind Sage. He’ll start to spin his weapons around as he marches toward you, and a sandstorm vortex will spread out to capture you within. You’ll be essentially pulled into its grip, forcing you extremely close to Black Loong, at which point he’ll stop spinning his weapons and slam them outward from his body, causing a massive detonation that’s hard to dodge with low visibility and movement options.\nLuckily, just like the Yellow Wind Sage, you can negate this attack entirely by using the Wind Tamer Vessel gained from defeating the Fuban boss of the Chapter 2 Secret area. This will not only shatter the sandstorm, but stun him for several seconds as well!\nLearning the electric ring dance is arguably the hardest part of this fight, as is evading his sandstorm if you can’t dissipate it. Immobilize can help you get some breathing room, but it’s harder to stagger him out of attacks, and even Rock Solid deflections aren’t guaranteed to stop his assaults. However, the Azure Dust Transformation can reliably keep him stumbling with many of its attacks, and sometimes even knock him out of his attempts to create rings of electricity altogether! You can also try using the Pluck of Many to disorient him with attacks on all sides, and use that time wisely to charge up your strikes when he’s distracted.\nWhen the Black Loong falls, you’ll earn plenty of rewards, including a Loong Pearl, Mind Core, 2 Refined Iron Sand, 1576 Will, and 2770 Experience. In addition to this, you can find a gold chest nearby that contains a Tridacna Pendant curio, and a Thunderbone weapon material — one of two Loong materials needed to craft the Loongwreathe Staff!"
+    },
+    {
+      "fused_score": 0.3,
+      "bm25_score": 1.0,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "310.Ebon_Flow.md",
+        "h1_title": "Ebon Flow",
+        "h1_content": "Ebon Flow is one of the Transformation Spells you can find in Black Myth: Wukong. Focused on dodging and deflecting attacks to then follow those actions up with powerful attacks, Ebon Flow can easily be missed within The New West as it is a part of a long quest chain.\nThe spell allows you to transform into the Yin Tiger to ward off incoming blows by holding the sword horizontally, or dashing forward like a gale to close in on foes. Focus is then built up before transformation can be converted for use afterward. Ebon Flow's moveset is as follows:\n* **Light attack: Onslaught Blade - Raise the Great Iron Blade to strike the target, building up focus with each hit.** As Focus increases, enemies are more easily staggered with this series of attacks that raises your Great Iron Blade.\n* **Heavy attack: Rift Cleaver - Hold Heavy Attack to unleash a powerful cleave, deling massive damage.** The more Focus built up, the more devastating the damage becomes with this attack, which is a slow, powerful slam.\n* **Deflection: Blacksmith - Raise the blade to deflect assaults, build up Focus with each deflection, or dodge to switch to other moves.** This is one of the only defensive moves a Transformation Spell has, building Focus with each hit and allowing you to mitigate damage.",
+        "h2_title": "**Black Myth: Wukong Ebon Flow Location**",
+        "chunk_index": 2
+      },
+      "document": "As mentioned, finding Ebon Flow is long-winded, consisting of multiple steps across locations. To find the Ebon Flow Transformation in Black Myth: Wukong, you will need to:\n* Save Xu Dog from Lang-Li-Guhh-Baw in Sandgate Village in Yellow Wind Ridge and unlock the Cellar Shrine in Crouching Tiger Temple\n* Continue through Yellow Wind Ridge and into The New West until you step off Turtle Island at Bitter Lake\n* Defeat Chen Loong to the left of the North Shore Shrine in The New West\n* Upon defeating him, obtain the pill he asks for from Xu Dog in the Cellar of the Crouching Tiger Tiger in Yellow Wind Ridge\n* Return to Chen Loong and enter the Zodiac Village upon obtaining the Ruyi Scroll from him\n* Talk with Yin Tiger in the Zodiac Realm and challenge him to a duel. Succeed to obtain Ebon Flow\nTo save Xu Dog, you will need to head through the cave, just next to the Village Entrance Shrine in Sandgate Village in Yellow Wind Ridge.\nBeneath Xu Dog you can find a small pond with Lang-Li-Guhh-Baw, whom you will need to defeat.\nOnce you have killed Lang-Li-Guhh-Baw, talk to Xu Dog once again, and he will move to the Cellar location in Crouching Tiger Temple. This can only be accessed by interacting with the Tally in the Tiger Vanguard arena fight, and heading into the temple through the staircase that opens.\nYou will need to defeat the Tiger Vanguard and Stone Vanguard to obtain the Keeness of Tiger and Sterness of Stone in order to use the Tally. Both of these bosses are mandatory bosses within Yellow Wind Ridge.\nWith this area accessed, now you need to play through the majority of Chapter 3 - The New West, until you step off Turtle Island within Bitter Lake. Once off the island and at the North Shore Shrine, head to your left, along the coastline to find Chen Loong.\nDefeat him using our Chen Loong boss guide. Once defeated, he will become friendly and you will be able to talk to him. He will ask you for some medicine to help him. This can be obtained from Xu Dog by just talking with him back at the Cellar Shrine in the Crouching Tiger Temple. With it, you can then return to Chen Loong, who will give you Ruyi Scroll, teleporting you to the Zodiac Village.\nIn the Zodiac Village, you can talk to Yin Tiger, who is a blacksmith sitting amongst the other merchants.\nUpon talking to Yin Tiger, you can choose to have a duel, which starts a boss battle. Our breakdown of the Yin Tiger boss has a detailed overview of the moves to watch out for and tips to succeed. If you are successful at taking down Yin Tiger, you will obtain the Ebon Flow Transformation."
+    },
+    {
+      "fused_score": 0.2664673730109404,
+      "bm25_score": 0.8882245767031347,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "186.Special-made_Bone-Strengthening_Pellet.md",
+        "h1_title": "Special-made Bone-Strengthening Pellet",
+        "chunk_index": 1
+      },
+      "document": "The Special-made Bone-Strengthening Pellet is one of the Key Items you can find within Black Myth: Wukong. This Key Item is a part of a long quest within The New West, revolving around Chen Loong, one of the bosses and NPCs. \n\n_\"Cast to wilds, joy I've found--thanks abound!\"_\n\nThe Special-made Bone Strengthening Pellet can be found during Chen Loong's quest in The New West. Chen Loong is to the left of of the Shrine after stepping off Turtle Island in Bitter Lake. You will initially need to fight him, but after he has been defeated, he will ask you to get some medicine from Xu Dog. \n\nReturn to him in Yellow Wind Ridge in the Crouching Tiger Temple - Cellar location and he will give you the Special-made Bone-Strengthening Pellet."
+    },
+    {
+      "fused_score": 0.2584229128247172,
+      "bm25_score": 0.8614097094157239,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "h1_title": "Bitter Lake Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "The Bitter Lake is the third main region of Chapter 3 in The New West in Black Myth: Wukong. Below you'll find a guide for the Bitter Lake Region, including how to defeat Kang-Jin Star and the Cyan Loong on Turtle Island, and how to navigate the North Shore to unlock the Zodiac Village and defeat the Apramana Bat -- plus where to find the four Buddha Statues. \n\n* Yaoguai King - Kang-Jin Star\n* **Turtle Island**\n  - Yaoguai King - Cyan Loong\n* **North Shore of the Bitter Lake**\n  - Boss Fight - Chen Loong\n  - Yaoguai Chief - Apramana Bat\n* **Precept Corridor**\n\nLeaving the Warding Temple where you learned the Ring of Fire Spell from the Ancient Master, you'll have to slide down a long slope to reach a mountaintop where a giant pair of cymbals have been wedged into a mountain peak. \n\n\n\nAs you draw close, you'll hear a voice coming from the cymbals, who is arguing with a woman refusing to let the trapped person out. With a loud gong, the trapped \"Admiral\" will use the cymbal to awaken a giant turtle whose mountainous shell you're actually standing on. \n\nAs the turtle begins to swim through the Bitter Seal, the woman will become aware of your presence, starting this new region off with a bang of a boss fight."
+    },
+    {
+      "fused_score": 0.24234064901607763,
+      "bm25_score": 0.8078021633869255,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "187.Proto-Amourworm.md",
+        "h1_title": "Proto-Amourworm",
+        "chunk_index": 1
+      },
+      "document": "The Proto-Amourworm is one of the many Key Items you can find in the latter half of Black Myth: Wukong, specifically within The Webbed Hollow. The item is incredibly important to Chen Loong's questline in The New West. \n\n_\"Every boon has its bane, every loss leads to gain.\"_  \n\nYou can find the Proto-Amourworm In The Webbed Hollow at The Verdure Bridge Shrine. Head towards the lanterns that are nearby and go down the pathway to the right. Behind here you can find some chests and another area further back. In this back area you will find the Elder Amourworm and upon its defeat, it will drop the item."
+    },
+    {
+      "fused_score": 0.24002917912962682,
+      "bm25_score": 0.8000972637654228,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "186.Special-made_Bone-Strengthening_Pellet.md",
+        "h1_title": "Special-made Bone-Strengthening Pellet",
+        "h1_content": "The Special-made Bone-Strengthening Pellet is one of the Key Items you can find within Black Myth: Wukong. This Key Item is a part of a long quest within The New West, revolving around Chen Loong, one of the bosses and NPCs.\n_\"Cast to wilds, joy I've found--thanks abound!\"_\nThe Special-made Bone Strengthening Pellet can be found during Chen Loong's quest in The New West. Chen Loong is to the left of of the Shrine after stepping off Turtle Island in Bitter Lake. You will initially need to fight him, but after he has been defeated, he will ask you to get some medicine from Xu Dog.\nReturn to him in Yellow Wind Ridge in the Crouching Tiger Temple - Cellar location and he will give you the Special-made Bone-Strengthening Pellet.",
+        "h2_title": "Where to use the Special-made Bone-Strengthening Pellet in Black Myth: Wukong",
+        "chunk_index": 2
+      },
+      "document": "With the Pellet in your inventory, you can head back to Chen Loong and give it to him. He will then let you access the Zodiac Realm in The New West, by giving you the Ruyi Scroll.\nThat's it! This is one of the easier Key Items to follow the quest chain for, as it only consists of a few steps. Chen Loong's quest doesn't end there though, so be sure to continue helping him out and talking with him and the other NPCs in the Zodiac Realm."
+    },
+    {
+      "fused_score": 0.2352376474170538,
+      "bm25_score": 0.7841254913901794,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "h1_title": "How to Unlock the Zodiac Village and Upgrade Armor",
+        "h1_content": "If you're tired of hopping from shrine to shrine to see NPCs, or you're wondering how to upgrade armor in Black Myth: Wukong, then Zodiac Village is the place for you. This central hub for NPCs can be unlocked in Chapter 3 and will introduce a new smithing character to cater to all your armor and weapon needs, along with additional perks from those you've already met.\n* How to Unlock Zodiac Village\n* How to Upgrade Armor\n* Challenge Yin Tiger\n* Request Medicines from Xu Dog\n* How to Use Seeds and Harvest Ingredients",
+        "h2_title": "How to Unlock Zodiac Village in The Painted Realm",
+        "chunk_index": 2
+      },
+      "document": "In Chapter 3, you'll arrive at a snowy beach near the Bitter Lake accompanied by an NPC called Admiral Bajie. If you turn back on yourself from the North Shore of the Bitter Lake shrine and go right to the end, you'll see a hut in the distance.\nGo toward it, and as you get closer, you can see a dragon playing with lightning in the water to the left. As you approach the area, Admiral Bajie will tell you he sees a familiar face.\nHead into the water to meet Chen Loong, and a fight will automatically begin with Admiral Bajie helping you out. When it's done, he won't be very happy and he'll exclaim that only one of Xu Dog's pills can save him.\nTo progress Loong's questline, you'll need to go back to Xu Dog. If you've been following our Walkthrough, by the time you reach Chapter 3, Xu Dog will have moved to the Cellar underneath the Crouching Tiger Temple in Yellow Wind Ridge.\nThe option to talk to Xu Dog will appear when you approach him after the battle with Chen Loong, and he'll hand over a formula for **Fortifying Medicament and a Special-made-Bone-Strengthening Pellet**. Return to the beach where you fought Chen Loong, and you'll find him waiting by the hut.\nHand over the potion, and in exchange, he'll give you the Ruyi Scroll, which will take you to the Zodiac Village in the Painted Realm.\nNow you have the scroll, a number of NPCs you've already encountered in your journey will be reunited in the village. This will now act as a central hub where you can find Xu Dog, Shen Monkey, Chen Loong, and a new character - Yin Tiger."
+    },
+    {
+      "fused_score": 0.22413533920004097,
+      "bm25_score": 0.74711779733347,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "307.Transformation_Spells.md",
+        "h1_title": "Transformation Spells",
+        "h1_content": "Transformations are a subset of spells you have access to in Black Myth: Wukong. These spells allow you to turn into enemies and bosses you have faced for an extended period of time. In their form, you can perform several moves, including light attacks, heavy attacks using Focus, and occasionally a special attack like a self-destruct.\nUnlike other spells, these aren’t found on the main story path and need to be searched for throughout the game’s different chapters.",
+        "h2_title": "Black Myth: Wukong Transformation Spell Locations",
+        "chunk_index": 2
+      },
+      "document": "In addition to our Walkthrough, below, you can find a list of each of the Transformations in the game, how you can unlock them, as well as a link to a more detailed breakdown of each one via the links. That breakdown includes their movesets and step-by-step guides on where to go to unlock them.\nTransformation | Effect | Unlock Requirement | Collected\n---|---|---|---\nRed Tides | Transform into a wolf guai and inflict Scorch Bane on the enemy with each attack | Defeat Guangzhi in Forest of Wolves - Outside the Forest in the arena at the far end of the area, across the bridge in Black Wind Mountain | **Red Tides**\nAzure Dust | Transform into a rock guai, immune to all Four BanesIt builds up Might when hit | Found in Fright Cliff - Squall Hideout, after defeating both the Mother of Stones boss and the Man-In-Stone boss in Yellow Wind Ridge | **Azure Dust**\nEbon Flow | Transform into the Yin Tiger to ward off incoming blows by holding the sword horizontally, or dash forward like a gale to close in on foes Focus built up before transformation can be converted for use afterward. | After saving the Shen Monkey Vendor in Black Wind Mountain and Xu Dog in Yellow Wind Ridge, head to The New West. Once you get off turtle island go to your left to find Chen Loong. In Yellow Wind Ridge, talk to Xu Dog and then return to Chen Loong to fight him. This will give you access to Yin Tiger who you can fight to get the spell. | **Ebon Flow**\nAshen Slumber | Transform into a rat guai, slashing at the enemy while blowing fierce flames at them, inflicting Scorch BaneFocus built up before transformation can be converted for use afterwards | Found on a body in the first purple sealed cell in the Pagoda Realm - Lower Pagoda in The New West. It requires you to interact with a hut in Sandgate Village and then defeat Captain Lotus-Vision (secret boss) located in the area behind and beneath the Pagoda Realm - Upper Pagoda shrine | **Ashen Slumber**\nHoarfrost | Transforms into Monk from the Sea, weaving strikes with a blizzard's grace and launching attacks that inflict Frost BaneFocus built up before transformation can be converted for use afterwards | In The New West, head to the Thunderclap Temple and head towards the temple and up the ramp Eventually you will find Monk From The Sea you need to defeat on the overlook to get the spell | **Hoarfrost**\nUmbral Abyss | Transform into the Macaque Chief, immune to Frost, wielding a longsword that unleashes Frost BaneFocus built up before transformation can be converted for use afterwards | In The New West, you will come across the Macaque Chief several times. Upon defeating them for the third time during the Yellowbrow fight you will get the Transformation | **Umbral Abyss**\nViolet Hail (Transformation) | Transform into a worm guai, immune to Poison, inflicting Poison Bane on the enemy with each attack | In The Webbed Hollow, defeat Daoist Mi, in the Purple Cloud Mountain secret area after defeating the Venom Daoist two times to unlock the area | **Violet Hail (Transformation)**\nGolden Lining | Transform into Yellow Loong, gaining immunity to Shock and ability to see through the enemy. Each attack inflicts Thunder BaneFocus built up before transformation can be converted for use afterwards | In Relief of the Fallen Loong Shrine in The Webbed Hollow, you need to defeat Yellow Loong. First, you will need to defeat Red Loong, Black Loong, and Cyan Loong with the Loong Scales from the First Prince of Flowing Sands | **Golden Lining**\nDark Thunder | Transform into a horse guai, immune to Thunder Damage, inflicting Thunder Bane on the enemyFocus built up before transformation can be converted for use afterward. | Requires you to find the Horse Guai NPC in all five chapters of the game and beat the penultimate boss in Flaming Mountains Return to the Horse Guai's location in Flaming Mountains after the fight to get the Transformation | **Dark Thunder**\nAzure Dome | Transform into a stone monkey, gaining immunity to Shock and PoisonAbsorb and convert Frost and Scorch to empower yourselfRetain access to the Destined One's Spells, and convert any pre-transformation Focus for use afterward | Requires you to obtain the secret ending by visiting every secret zone in the game | **Azure Dome**"
+    },
+    {
+      "fused_score": 0.22279945954183605,
+      "bm25_score": 0.7426648651394535,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "462.Elder_Armourworm_Spirit.md",
+        "h1_title": "Elder Armourworm Spirit",
+        "h1_content": "The **Elder Armourworm** is a foe that you will face off against in Black Myth: Wukong. Once you complete the tasks necessary to cultivate the Spirit, the Elder Armourworm will allow you to use some of its powers for a short time. On this page, we will go over everything you need to know about the Elder Armourworm, including where to find it, how to defeat it, and what power its Spirit gives you.\n* Elder Armourworm Location\n* Elder Armourworm Fight\n* How to Get the Elder Armourworm Spirit",
+        "h2_title": "How to Get the Elder Armourworm Spirit",
+        "chunk_index": 4
+      },
+      "document": "The Elder Armourworm Spirit is the most unique one of all and has its own mini-side quest to complete before you can collect it. The first step to collecting the Elder Armourworm Spirit is to unlock the Zodiac Village. Fight the lightning dragon in the lake on the left side of the North Shore of the Bitter Lake to begin the quest. He will then ask you to visit the Xu Dog for medicine. Collect the medicine and bring it back to Chen Loong to complete the quest and unlock Zodiac Village.\nOnce unlocked, Zodiac Village is where you can find all of the 'shop' NCPs, like the Xu Dog, Shen Monkey, and a new blacksmith character named Yin Tiger. Chen Loong will also reside there.\nSpeak to Chen Loong and hand over an item called the Proto Armourworm. The Proto Armourworm will turn up in a small basket just above the seed baskets outside Chen Loong's hut. You need to feed the Proto Armourworm three Rice Cocoons to make it grow into a Spirit that you can absorb the next time you visit the village.\nYou can get Rice Cocoons from egg sacks throughout the Webbed Hollow!\n### Elder Armourworm Spirit\n* **Foul Spray**\n* Equipped Effect: Slightly increases Critical Hit Chance when in Poisoned state.\nThe Elder Armourworm's Spirit allows you to take the form of the great worm and flail about the arena, spraying poison everywhere. These poisonous pools deal Poison Bane to any enemies who make contact with them. They don't do any damage to you, though, so you don't have to worry about watching your step after the move is complete. If you do become poisoned for any other reason, however, the Elder Armourworm's equipped effect increases your Critical Hit Chance until the effect has worn off."
+    },
+    {
+      "fused_score": 0.22087995321486906,
+      "bm25_score": 0.7362665107162302,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "h1_title": "Shen Monkey Questline",
+        "h1_content": "The Shen Monkey is a friendly character and merchant you can meet in Chapter 1 of Black Myth Wukong. After being rescued, he will offer a variety of services to improve your healing Gourd, as well as selling new items as you progress through the game.",
+        "h2_title": "In the the Zodiac Village",
+        "chunk_index": 4
+      },
+      "document": "During Chapter 3, once you arrive at the North Shore of the Bitter Lake, you can fight an old dragon along the shore known as Chen Loong, who will then complain that his old bones are in need of medicine.\nTravel back to the Xu Dog in the Cellar below the Crouching Tiger Temple, and talk to him to receive the medicine that Chen Loong needs.\nAs a reward, Chen Loong will give you a special scroll to visit the Zodiac Village, where several merchants will now permanently reside, including the Shen Monkey. Since he stays at this location, be sure to visit him often to keep on top of upgrades and new purchases:\nChapter 1 Stock\n| Chapter 1 Stock                          | Chapter 1 Stock              | Chapter 1 Stock                  | Chapter 1 Stock                     |\n| ---------------------------------------- | ---------------------------- | -------------------------------- | ----------------------------------- |\n| Celestial Lotus Seeds (Soak) - 2400 Will |                              |                                  |                                     |\n| Chapter 3 Stock                          | Chapter 3 Stock              | Chapter 3 Stock                  | Chapter 3 Stock                     |\n| Jade Lotus Gourd - 7200 Will             | Awaken Wine Worm - 1500 Will | Luojia Fragrant Vine - 2000 Will | Thunderbolt Horn (Soak) - 3600 Will |\n| Chapter 4 Stock                          | Chapter 4 Stock              | Chapter 4 Stock                  | Chapter 4 Stock                     |\n| Pinebrew (Drink) - 6000 Will             | Awaken Wine Worm - 2500 Will | Luojia Fragrant Vine - 3000 Will |                                     |"
+    },
+    {
+      "fused_score": 0.20756566991072828,
+      "bm25_score": 0.0,
+      "dense_score": 0.2965223855867547,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "87.Black_Loong.md",
+        "h1_title": "Black Loong"
+      },
+      "document": "Black Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Hidden beyond a waterfall of sand in the Fright Cliff, you won't be able to encounter this boss until you obtain a Key Item elswhere in this chapter, Black Loong is one of four Loong Dragons that can be defeated to earn powerful weapon crafting materials. \n\n  * **Rewards:** Tridacna Pendant, Thunderbone, Loong Pearl x1, Refined Iron Sand x2, Mind Core x1"
+    },
+    {
+      "fused_score": 0.16559261884169735,
+      "bm25_score": 0.0,
+      "dense_score": 0.23656088405956766,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "68.Red_Loong.md",
+        "h1_title": "Red Loong"
+      },
+      "document": "Red Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Hidden away in the Forest of Wolves, you won't be able to encounter this boss until you obtain a Key Item later in the game, and this boss is and appropriate challenging fight far stronger than anything else in Black Wind Mountain. Red Loong is one of four Loong Dragons that can be defeated to earn powerful weapon crafting materials. \n\n  * **Rewards:** Boshan Censer, Thunder Tail, Loong Pearl x1, Mind Core x1, Silk x3, 1652 Experience, 1376 Will"
+    },
+    {
+      "fused_score": 0.15725168788651364,
+      "bm25_score": 0.0,
+      "dense_score": 0.2246452684093052,
+      "metadata": {
+        "source_file": "476.Mad_Tiger_Spirit.md",
+        "h1_content": "The **Mad Tiger** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Mad Tiger offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about the Mad Tiger, including where to find him, how to defeat him, and what power his Spirit gives you.\n* Mad Tiger Location\n* Mad Tiger Fight\n* Mad Tiger Spirit",
+        "h1_title": "Mad Tiger Spirit",
+        "h2_title": "Mad Tiger Fight",
+        "chunk_index": 3
+      },
+      "document": "The Mad Tiger is an extremely aggressive fighter with a plethora of moves ranging from punch combos, swipes, and leaps resulting in earth-shattering landings, rock showers, roars strong enough to knock you off your feet, and even a move where the boss picks up a massive boulder to obliterate you with. The Mad Tiger is a large enemy but extremely agile. **The key to this fight is Perfect Dodging.**\nMost swipe and punch moves are delivered in threes, often followed by a leap where the Mad Tiger soars into the air to crash back down on you. You will get a brief moment of reprieve when he lands to cast Immobilize, giving you time to land your own combo before he leaps back into action and you have to get back on the defensive.\nSome bosses in Black Myth: Wukong can be handled with pure aggression, but this is not one of them. Choosing your moments wisely is imperative in this fight, and try not to get greedy. If you've got one hit left in your combo, but the boss is recovering, leave it. Retreat and attack again once the Mad Tiger is done with its next combo.\nStock up on all medicines before heading into the fight to boost your stats, and don't hold back on your spells because the Mad Tiger certainly isn't going to hold back on you!"
+    },
+    {
+      "fused_score": 0.15280553933862087,
+      "bm25_score": 0.0,
+      "dense_score": 0.21829362762660126,
+      "metadata": {
+        "h1_title": "How to Unlock the Secret Loong Dragon Bosses",
+        "chunk_index": 1,
+        "source_file": "204.How_to_Unlock_the_Secret_Loong_Dragon_Bosses.md"
+      },
+      "document": "Chapter 1 of Black Myth: Wukong has more than one secret boss for you to find, and one of these is a Dragon that's tucked away behind a waterfall. Getting to the boss, however, requires finding a key item that you can't get until Chapter 2. This isn't the only Loong boss you can find in the game, so if you want to access the secret area, and know the whereabouts of the Loong Dragon Bosses, here's everything you need to know. \n\n  * How to Get the Loong Scales\n* How to Find the Chapter 1 Secret Dragon Boss\n* How to Find the Chapter 2 Secret Boss\n* How to Find Chapter 3 Dragon Boss\n* How to Find the Chapter 4 Secret Boss"
+    },
+    {
+      "fused_score": 0.09386704928030062,
+      "bm25_score": 0.0,
+      "dense_score": 0.13409578468614375,
+      "metadata": {
+        "h1_content": "Red Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Hidden away in the Forest of Wolves, you won't be able to encounter this boss until you obtain a Key Item later in the game, and this boss is and appropriate challenging fight far stronger than anything else in Black Wind Mountain. Red Loong is one of four Loong Dragons that can be defeated to earn powerful weapon crafting materials.\n* **Rewards:** Boshan Censer, Thunder Tail, Loong Pearl x1, Mind Core x1, Silk x3, 1652 Experience, 1376 Will",
+        "source_file": "68.Red_Loong.md",
+        "h1_title": "Red Loong",
+        "chunk_index": 3,
+        "h2_title": "Yaoguai King Boss Battle - Red Loong"
+      },
+      "document": "The Red Loong is a fearsome red dragon imbued with the power of electricity, which is both his greatest strength and weakness once you know how to exploit it. It’s important to note that while you can face this boss once you find the required Key Item early in Chapter 2, you may want to wait until after completing Chapter 2, or even starting Chapter 3, due to the difficulty of this encounter. In particular, it’s a good idea to stock up on medicine to increase your shock resistance, and buy the Thunderbolt Horn Soak from the Shen Monkey as well.\nRed Loong will use its electricity imbued attacks to wreak havoc on you, but can also perform a variety of powerful melee attacks. Be wary of his ability to fly over to you and slash at you as he pivots.\nOther times, he’ll slam down his front claws in quick succession, creating lightning spots that will detonate in the area after a short moment, requiring you to quickly dodge away or risk taking major shock damage. Take too much, and you’ll be taking double damage until you use medication to remove the effect.\nHe also has a wicked and electrified bladed tail that he can use to quickly spin around and slash you with, but can be deflected with a well-timed Rock Solid spell. There’s a few different ways he can use his tail, either for a slow rotating blade slash in front of him, or with a quick jab at your position.\nIf you try to attack from behind, he can even leap up to face you while slashing his tail below him in a retreating strike to stop you from pursuing him.\nHe can also use simple claw swipes, which more often than not will create more lightning spots that detonate after a short delay. Always dodge to the opposite side of his swipe so you can retaliate with attacks and not get shocked.\nRed Loong can also employ a deadly extended combo, first lunging at you with two claw swipes to create lightning spots, and then leaping into the air to feint around to the other side of you while swinging his tail below — all while finally landing behind you to attack as the lightning detonates on the other side.\nWith enough sustained damage, you can eventually stagger and knock down the Red Loong, which is your big moment to maximize your damage output.\nLook for the four electric pots that crackle and sparkle on the back of the dragon. You’ll want to aim a large heavy hit directly on these whenever possible. Targeting them isn’t always easy, as you can only really lock on to the center of his body, which may not specifically point you at the pots on his back.\nFor your best chance, we recommend swapping to the Pillar Stance, and unleashing a big charge attack when facing his back. With 2-3 Focus Points banked, you have a good chance of slamming your staff down right on his back and hitting one or more pots. Should you connect, you’ll deal a huge amount of damage to Red Loong in a single burst, causing an explosion in the process.\nBe wary though, if you are unable to cause this big damage hit, Red Loong will awaken and trigger his own electric explosion as he rises, and you’ll want to retreat well away before this happens.\nUnfortunately, there’s other times when he can detonate a similar explosion even when not getting back from a stun, and it’s hard to tell when this will happen, other than him remaining still and charging the pots on his back for a long moment.\nThe rest of this fight will rely on your ability to stagger him back into this state, and maximize the damage to the pots on his back. Make use of Spirits with big hits like the Wandering Wight, and the Azure Dust Transformation spell to score big hits that knock him back, and you’ll have a better chance of stunning him again.\nIf you find yourself struggling to hit the pots, make sure you attack him when he’s stunned where his back is facing, and not his belly, as you’ll get a better angle that way. You can also quickly take a Tiger Subduing Pellet right when he becomes stunned to maximize your damage output on his weak point.\nWhen the Red Loong finally falls as you explode his pots for good, you’ll earn plenty of rewards, including a Loong Pearl, Mind Core, 3 Silk, 1376 Will, and 1652 Experience. In addition to this, you can find a gold chest nearby that contains a Boshan Censer curio, and a Thunder Tail weapon material — one of two Loong materials needed to craft the Loongwreathe Staff!"
+    },
+    {
+      "fused_score": 0.05609239633475108,
+      "bm25_score": 0.0,
+      "dense_score": 0.08013199476393011,
+      "metadata": {
+        "h2_title": "Yaoguai Queen Boss Fight - Kang-Jin Loong",
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "chunk_index": 4,
+        "h1_title": "Snowhill Path Walkthrough",
+        "h1_content": "Black Myth: Wukong's Chapter 3 begins in the freezing mountain trail toward The New West. Below you'll find a guide for the first major area of The New West: Snowhill Path, as well as how to win your first encounter with Macaque Chief, and defeat the mighty Kang-Jin Loong.\n* **Jump to a Section:**\n* **Frost-Clad Pat**\n- Yaoguai Chief - Macaque Chief\n* **Mirrormere**\n- Yaoguai Queen - Kang-Jin Loong\nIn Black Myth Wukong's third chapter, the Destined One will travel far from the arid deserts to the snowy mountaintops of The New West, where you'll spy an odd character masquerading as a statue.\nOnce you've taken off your own disguise, you'll find yourself in a frozen cave full of giant statues with only one way forward. That way is blocked by a tough looking new enemy, the Monk Supporter.\nThese foes are fairly slow but durable, and will use the large stones they carry to try pummeling you with. Thankfully, they are fairly susceptible to being deflected with Rock Solid.\nHead up the stairs at the end of the path to reach a high ledge in the cave, and on the way down you'll meet another new enemy. These Cyan Bats like to cling to ceiling and drop down to ambush you. While they are way less durable than the Swift Bats of the Yellow Wind Ridge, they can dive at you with their spears, or send ice attack projectiles your way that will try to inflict you with frostbite. If they try to dart out of reach, use the Thrust Stance to chase them down.\nBe sure to look to the left as you head down from the ledge, and you'll find a small pool of water with some Jade Lotus, and another Monk Supporter guarding a**Small Chest** , likely containing some Cold Iron Leaves and other materials.\nHead upwards to a break in the cave as the snowy wind billows down, and prepare for the low visibility to mask another Cyan Bat hiding around the corner."
+      },
+      "document": "A majestic and terrifying Loong Dragon, Kang-Jin Loong will fly about the arena, making her a tricky foe to pin down. Even when she returns to a \"resting\" state, she'll usually be off the ground, and will regularly pull back her head out of reach. Expect her to deal a lot of shock damage, so stock up on shock-quelling medicine or you'll be taking double damage for a lot of this fight.\nKang-Jin Loong will often begin the fight by racing right at you headfirst, so be ready to dodge to the side. If you can time things right, Immobilize can pin her in place long enough to get some hits in.\nGet your hits in on her face when she returns to float in front of you, and be ready for the boss to whip around and prepare new attacks.\nIf she starts to rapidly fly in circles, dodge back and you'll avoid a whirlwind attack that has a fairly large range outside of her actual body.\nShe can also lunge toward you while clawing the ground on both sides of her body as she passes. Each spot she hits will erupt with a bolt of lightning, so you'll need to avoid her charging body without rolling into these spots on accident, and be ready for a secondary charge from above as she does it again.\nCertain times, her slamming attacks to create lightning strikes can end with her making a quick spin to emit a blast of lightning from her mouth. She'll pivot slowly to spread the breath in front of her, but this can be avoided by gaining height using the Pillar Stance.\nIf she slams a claw into the ground without flying around, it means she'll drag that claw towards you, building up energy to send an electric shockwave in your direction, but it can be easily dodged to the side.\nHowever, this is just part one of her attack, as after a delay she will slam down with her tail for a massive attack -- but it can be deflected with Rock Solid.\nAfter her tail slam, you'll have the opportunity to retaliate and hit her tail before the boss can re-orient her body, so make the most of these moments to use Spirit Attacks while its on the ground.\nAnother wild tail slam attack will come when the boss rapidly spins in a front circle while facing you, building up momentum from several rotations to finally slam their tail down from above.\nBe wary when Kang-Jin Loong begins to roar and emit lightning all around, as they can perform an attack to summon a series of lightning strikes along the ground. They'll track your position, so keep strafing and dodging to outpace them, and don't worry about fighting while in this evasive mode.\nOther times, with a particularly loud roar, the boss will summon a giant circle of lightning strikes all around them. They only hit a few times in different spots, and usually at a fair distance from the boss, so pursuing it and keeping close is often the way to go.\nMuch of this fight is about patience and waiting for the right time to strike back, as you don't want to waste time swinging wildly when there's no hope of reaching the boss. Let them come to you, and look for the right moments with stationary claw swipes or tail slams to deflect with Rock Solid for a better chance to stagger them.\nUsing the Pillar Stance is a great bet for this fight since you'll have both increased height and range on your strikes even if your lock-on isn't on the exact right spot that might cause your Thrust Stance to miss. Hit them hard enough with a few Focus Points banked, and you can often send her staggering to the ground.\nAny time you manage to knock the dragon to the ground, quickly capitalize on the moment with Spirit Attacks and as many hits as you can unleash, using Immobilize to keep her grounded for a long as possible.\nWhen you finally deplete the bosses health, you'll send her into the icy depths below the lake.\nUnfortunately, you'll also be sent deep down, and after a cutscene, you'll find yourself in a terrifying jail known as **The Pagoda Realm**."
+    },
+    {
+      "fused_score": 0.0016085560643769414,
+      "bm25_score": 0.0,
+      "dense_score": 0.002297937234824202,
+      "metadata": {
+        "source_file": "91.Kang-Jin_Loong.md",
+        "h1_title": "Kang-Jin Loong",
+        "h2_title": "Where to Find Kang-Jin Loong",
+        "chunk_index": 2,
+        "h1_content": "Kang-Jin Loong is a required Yaoguai King (or rather Queen) miniboss fight that you can encounter in Chapter 3 of Black Myth Wukong. Located upon the large lake of Mirrormere in Snowhill Path, she will be summoned to defend her master Goldenbrow, who holds the Sage's Relic you seek.\n* **Rewards:** Starlit Cloud-Bidden Antler"
+      },
+      "document": "As a required boss fight, you'll encounter Kang-Jin Loong when attempting to infiltrate the small temple on the frozen lake in Mirrormere at the end of the Snowhill Path.\n### Kang-Jin Loong Boss Fight and Guide\nA majestic and terrifying Loong Dragon, Kang-Jin Loong will fly about the arena, making her a tricky foe to pin down. Even when she returns to a \"resting\" state, she'll usually be off the ground, and will regularly pull back her head out of reach. Expect her to deal a lot of shock damage, so stock up on shock-quelling medicine or you'll be taking double damage for a lot of this fight.\nKang-Jin Loong will often begin the fight by racing right at you headfirst, so be ready to dodge to the side. If you can time things right, Immobilize can pin her in place long enough to get some hits in.\nGet your hits in on her face when she returns to float in front of you, and be ready for the boss to whip around and prepare new attacks.\nIf she starts to rapidly fly in circles, dodge back and you'll avoid a whirlwind attack that has a fairly large range outside of her actual body.\nShe can also lunge toward you while clawing the ground on both sides of her body as she passes. Each spot she hits will erupt with a bolt of lightning, so you'll need to avoid her charging body without rolling into these spots on accident, and be ready for a secondary charge from above as she does it again.\nCertain times, her slamming attacks to create lightning strikes can end with her making a quick spin to emit a blast of lightning from her mouth. She'll pivot slowly to spread the breath in front of her, but this can be avoided by gaining height using the Pillar Stance.\nIf she slams a claw into the ground without flying around, it means she'll drag that claw towards you, building up energy to send an electric shockwave in your direction, but it can be easily dodged to the side.\nHowever, this is just part one of her attack, as after a delay she will slam down with her tail for a massive attack -- but it can be deflected with Rock Solid.\nAfter her tail slam, you'll have the opportunity to retaliate and hit her tail before the boss can re-orient her body, so make the most of these moments to use Spirit Attacks while its on the ground.\nAnother wild tail slam attack will come when the boss rapidly spins in a front circle while facing you, building up momentum from several rotations to finally slam their tail down from above.\nBe wary when Kang-Jin Loong begins to roar and emit lightning all around, as they can perform an attack to summon a series of lightning strikes along the ground. They'll track your position, so keep strafing and dodging to outpace them, and don't worry about fighting while in this evasive mode.\nOther times, with a particularly loud roar, the boss will summon a giant circle of lightning strikes all around them. They only hit a few times in different spots, and usually at a fair distance from the boss, so pursuing it and keeping close is often the way to go.\nMuch of this fight is about patience and waiting for the right time to strike back, as you don't want to waste time swinging wildly when there's no hope of reaching the boss. Let them come to you, and look for the right moments with stationary claw swipes or tail slams to deflect with Rock Solid for a better chance to stagger them.\nUsing the Pillar Stance is a great bet for this fight since you'll have both increased height and range on your strikes even if your lock-on isn't on the exact right spot that might cause your Thrust Stance to miss. Hit them hard enough with a few Focus Points banked, and you can often send her staggering to the ground.\nAny time you manage to knock the dragon to the ground, quickly capitalize on the moment with Spirit Attacks and as many hits as you can unleash, using Immobilize to keep her grounded for a long as possible.\nWhen you finally deplete the bosses health, you'll send her into the icy depths below the lake."
+    },
+    {
+      "fused_score": 0.0,
+      "bm25_score": 0.0,
+      "dense_score": 0.0,
+      "metadata": {
+        "h1_content": "Jiao-Loong of Waves is one of the optional Yaoguai Chiefs you can fight in Chapter 6 of Black Myth: Wukong. This water-based dragon is a fan of quick moves and tail whips to try and catch you off guard.",
+        "h1_title": "Jiao-Loong of Waves",
+        "source_file": "150.Jiao-Loong_of_Waves.md",
+        "h2_title": "Jiao-Loong of Waves Boss Fight and Guides",
+        "chunk_index": 3
+      },
+      "document": "Jiao-Loong of Waves has a limited moveset, so you can quickly pick up on the attack patterns. It will mainly use its tale to try and whip you, either by spinning or flipping around to catch you with it.\nAs well as this, it will lunge and swipe at you, and occasionally sidestep or leap up and pounce on you in an attempt to bite you. With all of these attacks, simply dodging or jumping back should be enough to keep you out of harm's way.\nYou can generally stay close to this boss, but just watch out for its roar that will stun you for a few seconds. To combat Jiao-Loong of Waves, you'll want to use heavy attacks. It's not so steady on its feet, so you can easily knock it over or at least temporarily stun it. This will give you longer periods of time to give it a beatdown without interruption. If you use the Plantain Fan here, it'll be constantly knocked down on the floor, giving you even more time to attack.\nWhen its health has been knocked down past the halfway mark, it will start to dive into the water where you won't be able to reach it. It will move underneath the surface to try and dive up and attack you. Look for where the water is rippling to work out where it'll emerge.\nIt will dive in and out a few times, then its huge tail will appear from the water to try and hit you. This will appear almost tentacle-like, and there can be overlap which means you're dodging more than one at once.\nThankfully, with a limited range of attacks and a fairly straightforward way to avoid them, Jiao-Loong of Waves shouldn't require too much to take it down. Don't feel the need to conserve your spells during this fight; take advantage of them to quickly take down this miniboss."
+    }
+  ],
+  "img_results": [
+    {
+      "clip_score": 1.0,
+      "metadata": {
+        "alt_text": "WukongHeader.jpg",
+        "type": "img",
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "hash": "8064612283255342986"
+      },
+      "document": "WukongHeader.jpg"
+    },
+    {
+      "clip_score": 0.3353362915672156,
+      "metadata": {
+        "alt_text": "Black-myth-wukong-tri-point-double-edged-spear.jpg",
+        "source_file": "215.Weapons.md",
+        "type": "img",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Black-myth-wukong-tri-point-double-edged-spear.jpg",
+        "hash": "548769578450071844"
+      },
+      "document": "Black-myth-wukong-tri-point-double-edged-spear.jpg"
+    },
+    {
+      "clip_score": 0.3278631456290913,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "alt_text": "Black-myth-wukong-dark-iron-staff.jpg",
+        "type": "img",
+        "hash": "-1088756315644268042",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/88/Black-myth-wukong-dark-iron-staff.jpg"
+      },
+      "document": "Black-myth-wukong-dark-iron-staff.jpg"
+    },
+    {
+      "clip_score": 0.29120546515834306,
+      "metadata": {
+        "type": "img",
+        "alt_text": "Black-myth-wukong-jingubang.jpg",
+        "source_file": "215.Weapons.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2c/Black-myth-wukong-jingubang.jpg",
+        "hash": "5120852126299315696"
+      },
+      "document": "Black-myth-wukong-jingubang.jpg"
+    },
+    {
+      "clip_score": 0.2528362870226121,
+      "metadata": {
+        "hash": "-1452440893358468731",
+        "alt_text": "Water Curtain Cave Walkthrough .png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/df/Water_Curtain_Cave_Walkthrough_.png",
+        "source_file": "160.The_Stone_Monkey.md",
+        "type": "img"
+      },
+      "document": "Water Curtain Cave Walkthrough .png"
+    },
+    {
+      "clip_score": 0.23155390899522454,
+      "metadata": {
+        "hash": "-2270202068814057889",
+        "source_file": "87.Black_Loong.md",
+        "alt_text": "Wukong BlackLoong 3.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/81/Wukong_BlackLoong_3.jpg",
+        "type": "img"
+      },
+      "document": "Wukong BlackLoong 3.jpg"
+    },
+    {
+      "clip_score": 0.22338634764762236,
+      "metadata": {
+        "alt_text": "Main Page BMW .png",
+        "hash": "-2451997686713685255",
+        "source_file": "1.black-myth-wukong.md",
+        "type": "img",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3d/Main_Page_BMW_.png"
+      },
+      "document": "Main Page BMW .png"
+    },
+    {
+      "clip_score": 0.15428110735625875,
+      "metadata": {
+        "alt_text": "Endings Explained \\(15\\).png",
+        "source_file": "45.Endings_Explained.md",
+        "hash": "7014305691201346093",
+        "type": "img",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/72/Endings_Explained_%2815%29.png"
+      },
+      "document": "Endings Explained \\(15\\).png"
+    },
+    {
+      "clip_score": 0.015848850124431244,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/ca/Secret_Loong_Bosses_%2819%29.png",
+        "type": "img",
+        "alt_text": "Secret Loong Bosses \\(19\\).png",
+        "hash": "-8136039919472503188"
+      },
+      "document": "Secret Loong Bosses \\(19\\).png"
+    },
+    {
+      "clip_score": 0.0,
+      "metadata": {
+        "alt_text": "Wukong PurpleCloud 30.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/85/Wukong_PurpleCloud_30.jpg",
+        "hash": "-6705455677732018194",
+        "type": "img",
+        "source_file": "296.Celestial_Registry_Tablet.md"
+      },
+      "document": "Wukong PurpleCloud 30.jpg"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Q:
+Can you give me an introduction to the Virtuous Bamboo Engraving in Black Myth: Wukong?
+
+A:
+# Virtuous Bamboo Engraving in Black Myth: Wukong
+
+The Virtuous Bamboo Engraving is one of the many Curios items you can find in Black Myth: Wukong. Once found, it can be equipped from the Equipment menu. With the Virtuous Bamboo Engraving equipped, your Might recovery rate is slightly increased. 
+
+Curios items in Black Myth: Wukong cannot be upgraded, so they remain at their current power throughout the game. If you desire a better buff or something else to fit your build, you will need to switch it out.
+
+![Virtuous Bamboo Engraving](https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/88/Black-myth-wukong-dark-iron-staff.jpg)
+
+The Virtuous Bamboo Engraving Curios item can be found randomly by defeating Snake Heads enemies in The Webbed Hollow. The best spot to farm it is at the Temple of Yellow Flowers entrance. For even more guides and tips on finding all the items, be sure to check out additional resources. These include a breakdown of the Drinks locations, Soaks locations, where to find new Weapons, and all the Armor and Gear sets in the game.

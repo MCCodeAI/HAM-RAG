@@ -1,0 +1,834 @@
+{
+  "question": "Where is the Mother of Stones located in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "Llama-3.1-70B-Instruct"
+  },
+  "filename": "75.Mother_of_Stones-2.md",
+  "difficulty": "1",
+  "doc_difficulty": "2",
+  "text_results": [
+    {
+      "fused_score": 0.8286584615707397,
+      "bm25_score": 1.0,
+      "dense_score": 0.7552263736724854,
+      "metadata": {
+        "source_file": "75.Mother_of_Stones.md",
+        "h1_title": "Mother of Stones",
+        "chunk_index": 1
+      },
+      "document": "The Mother of Stones is an optional Yaoguai Chief miniboss that you can encounter in Chapter 2 of Black Myth Wukong. As an optional foe, you can seek out this boss as part of the Man-in-Stone's Quest, and gain the ability to turn into a Rock Guai yourself by defeating her."
+    },
+    {
+      "fused_score": 0.7305856506993587,
+      "bm25_score": 0.8936689433025703,
+      "dense_score": 0.6606928110122681,
+      "metadata": {
+        "source_file": "131.Father_of_Stones.md",
+        "h1_title": "Father of Stones",
+        "chunk_index": 1
+      },
+      "document": "Father of Stones is a Yaoguai Chief you'll fight soon after you reach the Heights of Ember in Chapter 5 of Black Myth: Wukong."
+    },
+    {
+      "fused_score": 0.6928673787776696,
+      "bm25_score": 0.823207154493884,
+      "dense_score": 0.637007474899292,
+      "metadata": {
+        "source_file": "465.Father_of_Stones_Spirit.md",
+        "h1_title": "Father of Stones Spirit",
+        "chunk_index": 1
+      },
+      "document": "The **Father of Stones** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Father of Stones offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about the Father of Stones, including where to find him, how to defeat him, and what power his Spirit gives you."
+    },
+    {
+      "fused_score": 0.4802386283874511,
+      "bm25_score": 0.0,
+      "dense_score": 0.6860551834106445,
+      "metadata": {
+        "h2_title": "Where to Find Shigandang",
+        "h1_title": "Shigandang",
+        "source_file": "80.Shigandang.md",
+        "chunk_index": 8
+      },
+      "document": "* Between the Squall Hideout and Rockrest Flat Shrines, you can find a large cave and tunnel leading to the Mother of Stones Yaoguai Chief fight. Take a right when looking at the boss to find a cave exit onto a small raised platform, and you'll find a statue head here."
+    },
+    {
+      "fused_score": 0.47455258369445796,
+      "bm25_score": 0.0,
+      "dense_score": 0.6779322624206543,
+      "metadata": {
+        "source_file": "75.Mother_of_Stones.md",
+        "h1_title": "Mother of Stones",
+        "h2_title": "Where to Find the Mother of Stones",
+        "chunk_index": 3
+      },
+      "document": "You can encounter the Mother of Stones boss while exploring the Fright Cliff area, which becomes available after defeating the King of Flowing Sands and his Second Rat Prince, and then heading right to cross a rope bridge."
+    },
+    {
+      "fused_score": 0.46010615825653073,
+      "bm25_score": 0.0,
+      "dense_score": 0.657294511795044,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Man-in-Stone",
+        "source_file": "76.Man-in-Stone.md"
+      },
+      "document": "The Man-in-Stone is a optional Character questline culminating in a boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located in a crevice of the Fright Cliff, you'll have to help the man trapped in stone recover an item, and then beat him up to earn your reward."
+    },
+    {
+      "fused_score": 0.45191192030906674,
+      "bm25_score": 0.0,
+      "dense_score": 0.6455884575843811,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "176.Stone_Essence.md",
+        "h1_title": "Stone Essence"
+      },
+      "document": "The Stone Essence is one of the more hidden Key Items in Black Myth: Wukong. It is dropped by a secret boss found in Fright Cliff and you will need it to help the Man-In-Stone within the same area."
+    },
+    {
+      "fused_score": 0.4468079566955566,
+      "bm25_score": 0.0,
+      "dense_score": 0.6382970809936523,
+      "metadata": {
+        "h3_title": "The Fifth Buddha’s Eyeball",
+        "h2_title": "Squall Hideout",
+        "chunk_index": 31,
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "h1_title": "Fright Cliff Walkthrough"
+      },
+      "document": "Upon reaching the end of the large cave system where you’ll find the Mother of Stones, look for a large opening to the right to exit back outside and onto a cliff edge. There’s a raised platform here, and you’ll find another statue head to harvest its Buddha Eyeball."
+    },
+    {
+      "fused_score": 0.44103103876113886,
+      "bm25_score": 0.0,
+      "dense_score": 0.6300443410873413,
+      "metadata": {
+        "h1_title": "Stone Essence",
+        "chunk_index": 2,
+        "source_file": "176.Stone_Essence.md"
+      },
+      "document": "The Stone Essence can be found at Fright Cliff - Rockrest Flat. Just before the Shrine, you will see a small pathway leading into a cave. At the end of this cave, you can find the Mother of Stones. Defeating her will cause her to drop the Stone Essence."
+    },
+    {
+      "fused_score": 0.4395961761474609,
+      "bm25_score": 0.0,
+      "dense_score": 0.6279945373535156,
+      "metadata": {
+        "h1_title": "Yaoguai Core",
+        "source_file": "384.Yaoguai_Core.md",
+        "chunk_index": 1
+      },
+      "document": "The Stone Spirit is one of the basic materials in Black Myth: Wukong."
+    },
+    {
+      "fused_score": 0.43891408443450924,
+      "bm25_score": 0.0,
+      "dense_score": 0.6270201206207275,
+      "metadata": {
+        "h2_title": "All 6 Black Myth: Wukong Buddha's Eyeball Locations",
+        "source_file": "177.Buddha's_Eyeball_Locations.md",
+        "h1_title": "Buddha's Eyeball Locations",
+        "chunk_index": 11,
+        "h3_title": "Black Myth: Wukong Buddha's Eyeball 5 Location"
+      },
+      "document": "Continue up the hill and you will find the Mother of Stones boss. Either fight her, or leave her for later. Take a right where the light is shining through the cave at the top, and you will find the Buddha statue with the eyeball on the cliff edge."
+    },
+    {
+      "fused_score": 0.4371541142463684,
+      "bm25_score": 0.0,
+      "dense_score": 0.624505877494812,
+      "metadata": {
+        "h1_title": "Water Curtain Cave and Birthstone Walkthrough",
+        "source_file": "43.Water_Curtain_Cave_and_Birthstone_Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "Water Curtain Cave is the second area of Chapter 6 of Black Myth: Wukong, while Birthstone is the final section of the game. After conquering a variety of bosses and obtaining Wukong's special armor, The Destined One is ready to complete his journey. Below, you'll find a Walkthrough of the final areas of Mount Huaguo as well as information on the bosses you'll encounter along the way."
+    },
+    {
+      "fused_score": 0.4363689243793487,
+      "bm25_score": 0.0,
+      "dense_score": 0.6233841776847839,
+      "metadata": {
+        "h1_title": "Son of Stones",
+        "chunk_index": 1,
+        "source_file": "158.Son_of_Stones.md"
+      },
+      "document": "Son of Stone is one of the optional Yaoguai Chiefs you can fight in Chapter 6 of Black Myth: Wukong. You can take on this boss as one of the last in the Foothills of Chapter 6 before you head off to the Water Curtain Cave."
+    },
+    {
+      "fused_score": 0.43339676856994624,
+      "bm25_score": 0.0,
+      "dense_score": 0.619138240814209,
+      "metadata": {
+        "h2_title": "Where to Find The Old Ginseng Guai",
+        "h1_title": "Old Ginseng Guai",
+        "chunk_index": 4,
+        "source_file": "101.Old_Ginseng_Guai.md"
+      },
+      "document": "In the forested fields of the Towers of Karma, head to the back wall to find the titular stone monuments, and follow the path past the Shrine to the far corner of this area where a large monument is located in a muddy field surrounded by Aged Ginseng plants. Pluck them all, and you'll find the one in the center is actually a boss!"
+    },
+    {
+      "fused_score": 0.4328162312507629,
+      "bm25_score": 0.0,
+      "dense_score": 0.6183089017868042,
+      "metadata": {
+        "h1_title": "How to Find All Buddha's Eyes Locations and Unlock Secret Boss",
+        "source_file": "202.How_to_Find_All_Buddha's_Eyes_Locations_and_Unlock_Secret_Boss.md",
+        "h2_title": "How to Find All Buddha's Eyes",
+        "h3_title": "Buddha’s Eyes 5",
+        "chunk_index": 13
+      },
+      "document": "Turn back on yourself, and take the path in the cave that goes in the opposite direction. You’ll come to a small body of water, but what you’ll probably first notice is the wooden structure and the enemies using ranged attacks on the right. Across from the body of water is a large opening, that will take you to Rockrest Flatt. But there’s actually another small path off to the left, with a set of stairs that leads up to a boss encounter with Mother of Stones."
+    },
+    {
+      "fused_score": 0.42718542814254756,
+      "bm25_score": 0.0,
+      "dense_score": 0.6102648973464966,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Man-in-Stone Questline",
+        "source_file": "50.Man-in-Stone_Questline.md"
+      },
+      "document": "The Man-in-Stone is a character, boss, and later merchant you can meet in Chapter 2 of Black Myth Wukong. This character will ask you to retrieve an item from a nearby cave, and if defeated in a fight, will grant you a Transformation Spell, and then begin to sell you items later on."
+    },
+    {
+      "fused_score": 0.42682231068611143,
+      "bm25_score": 0.0,
+      "dense_score": 0.6097461581230164,
+      "metadata": {
+        "chunk_index": 3,
+        "h1_title": "Snowhill Path Walkthrough",
+        "source_file": "21.Snowhill_Path_Walkthrough.md"
+      },
+      "document": "In Black Myth Wukong's third chapter, the Destined One will travel far from the arid deserts to the snowy mountaintops of The New West, where you'll spy an odd character masquerading as a statue."
+    },
+    {
+      "fused_score": 0.42581548690795895,
+      "bm25_score": 0.0,
+      "dense_score": 0.6083078384399414,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location",
+        "h1_title": "Fiery Gourd",
+        "chunk_index": 3,
+        "source_file": "330.Fiery_Gourd.md"
+      },
+      "document": "The Fiery Gourd in Black Myth: Wukong can be found in Mindfulness Cliff in the Valley of Ecstasy in The New West. From the Shrine, drop down into the area below and continue through the caves and cliffs."
+    },
+    {
+      "fused_score": 0.42554303407669064,
+      "bm25_score": 0.0,
+      "dense_score": 0.6079186201095581,
+      "metadata": {
+        "h1_title": "The Stone Monkey",
+        "source_file": "160.The_Stone_Monkey.md",
+        "chunk_index": 1
+      },
+      "document": "The Stone Monkey is one of the main and final bosses you'll fight Chapter 6 of Black Myth: Wukong. This multi-phase battle is a challenging fight that brings you toward the conclusion of the game."
+    },
+    {
+      "fused_score": 0.42469154596328734,
+      "bm25_score": 0.0,
+      "dense_score": 0.6067022085189819,
+      "metadata": {
+        "source_file": "350.Gall_Gem.md",
+        "h1_title": "Gall Gem",
+        "chunk_index": 4,
+        "h2_title": "Black Myth: Wukong Gall Gem Location"
+      },
+      "document": "The Gall Gem Soak in Black Myth: Wukong can be found in Bamboo Grove \\- Marsh of White Mist Shrine in Black Wind Mountain after talking to the Shen Monkey Vendor upon freeing him from the enemy attacking him."
+    },
+    {
+      "fused_score": 0.25421973310243023,
+      "bm25_score": 0.8473991103414342,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "472.Mother_of_Flamlings_Spirit.md",
+        "h1_title": "Mother of Flamlings Spirit",
+        "chunk_index": 1
+      },
+      "document": "The **Mother of Flamlings** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Mother of Flamlings offers up her Spirit for you to absorb, allowing you to use some of her powers for a short time. On this page, we will go over everything you need to know about the Mother of Flamlings, including where to find her, how to defeat her, and what power her Spirit gives you."
+    },
+    {
+      "fused_score": 0.2528940421642993,
+      "bm25_score": 0.8429801405476643,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "h2_title": "How to Get the Sobering Stone for the Yellow-Robed Squire - Method 2",
+        "chunk_index": 12
+      },
+      "document": "To help him, you'll need to beat the Mother of Stones boss you can find up the stairs to the left just before Rockrest Flat Keeper's Shrine. Defeating the Mother of Stones will grant you the Stone Essence key item you'll need to hand over to the Man-in-Stone."
+    },
+    {
+      "fused_score": 0.23900255249896746,
+      "bm25_score": 0.7966751749965583,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "h1_title": "Fright Cliff Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "Fright Cliff is one of two possible second main regions of Chapter 2 in the Yellow Wind Ridge of Black Myth: Wukong. Below you'll find a guide for the Fright Cliff Region and its side quests for the Man-in-Stone and Yellow-Robed Squire, as well as how to defeat its many bosses that include the Mother of Stones and Stone Vanguard to get the Sterness of Stone."
+    },
+    {
+      "fused_score": 0.23618842070242768,
+      "bm25_score": 0.7872947356747589,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "345.Sunset_of_the_Nine_Skies.md",
+        "h1_title": "Sunset of the Nine Skies",
+        "chunk_index": 1
+      },
+      "document": "Sunset of the Nine Skies is one of the Drinks in Black Myth: Wukong. It is one of the trickier ones to find, located towards the end of The Webbed Hollow."
+    },
+    {
+      "fused_score": 0.23551785558516036,
+      "bm25_score": 0.7850595186172012,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "140.Mother_of_Flamlings.md",
+        "h1_title": "Mother of Flamlings",
+        "chunk_index": 1
+      },
+      "document": "Mother of Flamlings one of the optional Yaoguai Chief boss fights Chapter 5 in Black Myth: Wukong. You'll need to summon her with Fire Ore to make her appear, then you're in for a fight against her and her Flamlings."
+    },
+    {
+      "fused_score": 0.23125295436501048,
+      "bm25_score": 0.7708431812167016,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "272.Back_Scratcher.md",
+        "h1_title": "Back Scratcher",
+        "chunk_index": 1
+      },
+      "document": "The Back Scratcher is one of the Curios items you can easily miss in Black Myth: Wukong, especially as it is actually located in a chapter you have already completed by the time you have access to it."
+    },
+    {
+      "fused_score": 0.22591899357070558,
+      "bm25_score": 0.753063311902352,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "h2_title": "How to Get the Sobering Stone for the Yellow-Robed Squire - Method 2",
+        "chunk_index": 13
+      },
+      "document": "For a detailed walkthrough of the area and how to find both the Man-in-Stone and the Mother of Stones boss, see our Fright Cliff walkthrough."
+    },
+    {
+      "fused_score": 0.2219759961349622,
+      "bm25_score": 0.7399199871165406,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "343.Pinebrew.md",
+        "h1_title": "Pinebrew",
+        "chunk_index": 1
+      },
+      "document": "Pinebrew is one of the Drinks in Black Myth: Wukong that you can find in the latter half of the game. Located after The New West, it has one of the more unique effects out of the entire collection of Drinks available."
+    },
+    {
+      "fused_score": 0.20937692883766226,
+      "bm25_score": 0.6979230961255409,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "120.Commander_Beetle.md",
+        "h1_title": "Commander Beetle",
+        "chunk_index": 1
+      },
+      "document": "The Commander Beetle is an optional Yaoguai Chief boss fight that you can find during Chapter 4 of Black Myth Wukong. Located between the Forest of Ferocity and the Temple Entrance itself, this boss trains a group of Daoists who will all try to stop you."
+    },
+    {
+      "fused_score": 0.20937692883766226,
+      "bm25_score": 0.6979230961255409,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "124.Daoist_Mi.md",
+        "h1_title": "Daoist Mi",
+        "chunk_index": 1
+      },
+      "document": "The Daoist Mi is an optional Yaoguai Chief boss fight that you can find during Chapter 4 of Black Myth Wukong. Located in the secret area of the Purple Cloud Mountain, the Daoist Mi will have a quest for you before you can face him in battle."
+    },
+    {
+      "fused_score": 0.20937692883766226,
+      "bm25_score": 0.6979230961255409,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "169.Key_Items.md",
+        "h1_title": "Key Items",
+        "h2_title": "Black Myth: Wukong Key Items Locations",
+        "chunk_index": 3
+      },
+      "document": "Below, you can find a list of all the Key Items in Black Myth: Wukong, where they are located, and the use for each of them. Clicking on each one will take you to a breakdown of where to find them in more detail. You can also use our Walkthrough. Additionally, you can also check each one off as you obtain them."
+    },
+    {
+      "fused_score": 0.20937692883766226,
+      "bm25_score": 0.6979230961255409,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "341.Bluebridge_Romance.md",
+        "h1_title": "Bluebridge Romance",
+        "chunk_index": 1
+      },
+      "document": "Bluebridge Romance is the third of the Black Myth: Wukong Drinks you will find in your playthrough. Located in the game's third location, each sip gives a solid healing boost and a nice extra buff to go along with it."
+    },
+    {
+      "fused_score": 0.20856630131600548,
+      "bm25_score": 0.695221004386685,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "chunk_index": 4
+      },
+      "document": "| Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Black Wind Mountain | Yellow Wind Ridge | The New West |\n| The Webbed Hollow | Flaming Mountains |                                                              |"
+    },
+    {
+      "fused_score": 0.20754145136899038,
+      "bm25_score": 0.6918048378966346,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "66.Black_Wind_King.md",
+        "h1_title": "Black Wind King",
+        "chunk_index": 1
+      },
+      "document": "The Black Wind King is a required Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located in the middle of Black Wind Cave, this is the first of two forms you'll fight the self-imposed King of Black Wind Mountain. Even in his human form, he can be incredibly powerful."
+    },
+    {
+      "fused_score": 0.2066324838556091,
+      "bm25_score": 0.6887749461853636,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "h1_title": "Fright Cliff Walkthrough",
+        "chunk_index": 2
+      },
+      "document": "* **Jump to A Section:**\n* **Squall Hideout**\n  - Yaoguai Chief - Mother of Stones\n* **Rockrest Flat**\n  - Yaoguai King - Stone Vanguard\n* **Rock Crash Platform**"
+    },
+    {
+      "fused_score": 0.2054891634276334,
+      "bm25_score": 0.6849638780921113,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "h1_title": "Yellowbrow",
+        "chunk_index": 1
+      },
+      "document": "Yellowbrow is a required Yaoguai King fight that you can encounter at the end of Chapter 3 in Black Myth Wukong. Located at the end of the New Thunderclap Temple, you'll have to defeat him twice in a drawn out battle to claim the Sage's Relic he guards."
+    },
+    {
+      "fused_score": 0.2054891634276334,
+      "bm25_score": 0.6849638780921113,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "112.The_Second_Sister.md",
+        "h1_title": "The Second Sister",
+        "chunk_index": 1
+      },
+      "document": "The Second Sister is a main Yaoguai Chief boss fight that you can encounter at the start of Chapter 4 of Black Myth Wukong. Located in the Village of Lanxi, the Second Sister is a large spider that guards the entrance to the Webbed Hollow."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.5234843704552599,
+      "bm25_score": 0.5298301092290707,
+      "dense_score": 0.5207647681236267,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/28/Chapter_2_Secret_Area_%2812%29.png",
+        "alt_text": "Chapter 2 Secret Area \\(12\\).png"
+      },
+      "document": "This is a screenshot from a third-person video game, showing a player character in a dark, rocky environment. The character is facing a large, formidable boss identified by a health bar as \"Mother of Stones.\" The boss appears as a massive, dark, rock-like creature with clusters of glowing, light-blue crystals protruding from its body."
+    },
+    {
+      "fused_score": 0.4940601972497891,
+      "bm25_score": 0.48555500234411525,
+      "dense_score": 0.49770528078079224,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/ff/Wukong_Fright_29.jpg",
+        "alt_text": "Wukong Fright 29.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a boss battle in a dark, cavernous environment. The player is facing a large, monstrous creature identified by a health bar as \"Mother of Stones.\" The creature has a dark, spiky body and a large cluster of glowing blue crystals on its back. Various user interface elements, such as health bars and ability icons, are visible on the screen."
+    },
+    {
+      "fused_score": 0.4845098581378477,
+      "bm25_score": 0.47982691608032163,
+      "dense_score": 0.4865168333053589,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d1/Wukong_Fright_30.jpg",
+        "alt_text": "Wukong Fright 30.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a chaotic boss fight in a dark environment. A large, monstrous creature, identified by a health bar as \"Mother of Stones,\" is in the center of the frame amidst motion blur and flying debris. The game's user interface shows that the boss has nearly full health, while another health bar at the top of the screen is critically low."
+    },
+    {
+      "fused_score": 0.4033486295056722,
+      "bm25_score": 0.26518209388268715,
+      "dense_score": 0.4625628590583801,
+      "metadata": {
+        "source_file": "465.Father_of_Stones_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Father_of_Stones.jpg",
+        "alt_text": "Father of Stones.jpg"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, showing a player character in ornate armor facing a large, muscular monster in a gloomy, rocky clearing. The creature, identified by a health bar as \"Father of Stones,\" is dark-skinned with a bulbous head and is holding a skeletal torso."
+    },
+    {
+      "fused_score": 0.353020304441452,
+      "bm25_score": 0.0,
+      "dense_score": 0.5043147206306458,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "alt_text": "Wukong Yellow 50.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/69/Wukong_Yellow_50.jpg"
+      },
+      "document": "This is a screenshot from a video game, set in a rocky, cavernous area with large, weathered statues carved into the cliffside. An elderly man with white hair and a yellow robe, carrying gourds on his back, is speaking to a warrior in ornate armor who is seen from behind. Subtitles at the bottom of the screen indicate they are discussing a hidden treasure: \"a scale shed by the Old Loong King of Jing River upon his beheading.\""
+    },
+    {
+      "fused_score": 0.33664530515670776,
+      "bm25_score": 0.0,
+      "dense_score": 0.4809218645095825,
+      "metadata": {
+        "source_file": "174.Keeness_of_Tiger.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d2/Keeness_of_Tiger_3.jpg",
+        "alt_text": "Keeness of Tiger 3.jpg"
+      },
+      "document": "This is a screenshot from a video game, viewed from a third-person perspective. A warrior character, holding a staff, stands waist-deep in a body of red, blood-like water. The character is facing a massive, weathered stone monument carved into a cliff, which features a giant, seated figure and a wide staircase. At the top of the stairs, a small, glowing figure is visible. The scene is set in a bleak, rocky canyon with other statues and an East Asian-style building in the background. The game's user interface is visible on the screen."
+    },
+    {
+      "fused_score": 0.32959386706352234,
+      "bm25_score": 0.0,
+      "dense_score": 0.4708483815193176,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "alt_text": "Wukong Sandgate 28.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/ff/Wukong_Sandgate_28.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game set in a rocky, outdoor environment. The player character, armed with a staff, stands on a wooden platform before a large, seated Buddha statue. To the right, a small table holds a turtle-shaped object, which is highlighted by a red dashed circle, alongside an on-screen prompt for an item called \"Shock-Quelling Powder.\""
+    },
+    {
+      "fused_score": 0.3293539583683014,
+      "bm25_score": 0.0,
+      "dense_score": 0.47050565481185913,
+      "metadata": {
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/21/Wukong_Bitter_62.jpg",
+        "alt_text": "Wukong Bitter 62.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a dark, rocky cave. In the background, a large, seated Buddha statue presides over the scene. At the statue's base, a character is engaged in combat with a pale, beast-like creature. The player's character, holding a long staff, is in the foreground. A large red arrow points to a smaller, standing statue in an alcove to the right of the main Buddha figure."
+    },
+    {
+      "fused_score": 0.32884681224823,
+      "bm25_score": 0.0,
+      "dense_score": 0.46978116035461426,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/48/Wukong_Bamboo_54.jpg",
+        "alt_text": "Wukong Bamboo 54.jpg",
+        "source_file": "64.Whiteclad_Noble.md"
+      },
+      "document": "A dimly lit scene depicts a grotto with a waterfall cascading down a mossy rock face. In the foreground, a body of water reflects the surroundings. On the right, a figure stands on the shore, while on the left, another figure kneels in the water near a small fire and stone lanterns. A subtitle at the bottom reads: \"The Guanyin Temple now lies in cinders, yet the Elder's soul endures.\""
+    },
+    {
+      "fused_score": 0.3278105318546295,
+      "bm25_score": 0.0,
+      "dense_score": 0.4683007597923279,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "alt_text": "Chapter 2 Secret Area \\(10\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1f/Chapter_2_Secret_Area_%2810%29.png"
+      },
+      "document": "From a third-person perspective, a character holding a staff stands in a dry, rocky canyon, facing a large, dark structure built into a cliff face. The building, which resembles an East Asian-style gate or temple, is surrounded by extensive wooden scaffolding that extends up the sides of the canyon. The ground is sandy with patches of dry, brown grass."
+    },
+    {
+      "fused_score": 0.3274342715740204,
+      "bm25_score": 0.0,
+      "dense_score": 0.4677632451057434,
+      "metadata": {
+        "alt_text": "The Purge Meditation Spot.jpg",
+        "source_file": "479.Meditation_Spots.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f4/The_Purge_Meditation_Spot.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a dark, volcanic landscape with a river of lava in the background. In the foreground, a character resembling a monkey warrior in ornate robes stands before a glowing meditation spot on the ground, with an on-screen prompt to \"Meditate.\" Nearby are a stone lantern and a small, shrine-like structure."
+    },
+    {
+      "fused_score": 0.3263331949710846,
+      "bm25_score": 0.0,
+      "dense_score": 0.46619027853012085,
+      "metadata": {
+        "source_file": "145.Top_Takes_Bottom,_Bottom_Takes_Top.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/23/Field_Fire_Walkthrough_%2823%29.png",
+        "alt_text": "Field Fire Walkthrough \\(23\\).png"
+      },
+      "document": "A wide shot from a video game shows a character with a staff on their back ascending a broken stone path within a vast, snowy mountain cavern. The path leads towards an ornate, multi-tiered East Asian-style temple built into the rockface. A second, robed figure stands on a ledge near the temple, next to a large, intricately carved golden sphere."
+    },
+    {
+      "fused_score": 0.3255850553512573,
+      "bm25_score": 0.0,
+      "dense_score": 0.4651215076446533,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Yellow_35.jpg",
+        "alt_text": "Wukong Yellow 35.jpg"
+      },
+      "document": "This is a screenshot from a video game, set within the weathered stone courtyard of a temple or ruin. In the center, a warrior with monkey-like features, clad in ornate armor and holding a staff, stands ready. To the right, a large, anthropomorphic pig-like creature sits on the ground. The background is dominated by a massive, carved statue and walls filled with smaller figures in niches. Subtitles at the bottom read, \"It's the right time now. I'm taking it to the right place to give it a try.\""
+    },
+    {
+      "fused_score": 0.32424198389053344,
+      "bm25_score": 0.0,
+      "dense_score": 0.4632028341293335,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/36/How-to-find-the-three-bells.png",
+        "alt_text": "How-to-find-the-three-bells.png",
+        "source_file": "199.How_to_Ring_the_Three_Bells_in_Chapter_1.md"
+      },
+      "document": "In a dark and misty cavern, a figure viewed from behind holds a long staff and looks towards an ancient, weathered Japanese-style temple. The stone structure is illuminated by a shaft of light and is surrounded by large, moss-covered rocks. To the left of the figure, a large, carved stone head lies on the ground."
+    },
+    {
+      "fused_score": 0.3241996347904205,
+      "bm25_score": 0.0,
+      "dense_score": 0.4631423354148865,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8b/Furnace_Valley_Walkthrough_%28115%29.png",
+        "source_file": "37.Furnace_Valley_Walkthrough.md",
+        "alt_text": "Furnace Valley Walkthrough \\(115\\).png"
+      },
+      "document": "This is a video game screenshot depicting a character from a third-person perspective in a snowy, mountainous environment. The character, wearing a wide-brimmed hat and carrying a staff, stands on a stone path with circular carvings, facing a bridge and stairs that lead up to an East Asian-style temple complex. A glowing object or point of interest at the top of the stairs is highlighted with a red dashed circle, situated in front of a large Buddha statue. The scene is dark and atmospheric, with intricate architecture built into the surrounding cliffs."
+    },
+    {
+      "fused_score": 0.32247270941734313,
+      "bm25_score": 0.0,
+      "dense_score": 0.46067529916763306,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c4/Wukong_Martial_1.jpg",
+        "source_file": "102.Green-Capped_Martialist.md",
+        "alt_text": "Wukong Martial 1.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game set in a dark, foggy cavern. The player character, wearing a shaggy cloak and holding an ornate staff, stands before a colossal, seated Buddha-like statue that is partially obscured by the mist. A few small lights are visible at the base of the distant statue."
+    },
+    {
+      "fused_score": 0.3221470594406128,
+      "bm25_score": 0.0,
+      "dense_score": 0.46021008491516113,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/52/Laurel_Buds.jpg",
+        "source_file": "352.Laurel_Buds.md",
+        "alt_text": "Laurel Buds.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game. A character, viewed from behind, stands on a wooden platform holding a staff. The character is facing a large, weathered stone statue of a seated Buddha, which rests on a low table. On the table, next to the statue, is a golden, turtle-shaped container and some candlesticks. The setting appears to be a rustic, outdoor area with dilapidated structures in the background."
+    },
+    {
+      "fused_score": 0.32148795723915097,
+      "bm25_score": 0.0,
+      "dense_score": 0.4592685103416443,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b4/Wukong_Bitter_67.jpg",
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "alt_text": "Wukong Bitter 67.jpg"
+      },
+      "document": "A warrior with monkey-like features, wearing ornate armor and holding a staff, stands in a snowy, mountainous landscape. The scene is dominated by massive stone sculptures carved into the rock, including a giant, laughing face and numerous seated figures. A traditional, snow-covered building is also visible, nestled into the mountainside."
+    },
+    {
+      "fused_score": 0.3213823139667511,
+      "bm25_score": 0.0,
+      "dense_score": 0.459117591381073,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fc/Five_Skandhas_%2821%29.png",
+        "source_file": "159.Giant_Shigandang.md",
+        "alt_text": "Five Skandhas \\(21\\).png"
+      },
+      "document": "This is a screenshot from a video game, showing a character in ornate golden armor, resembling the Monkey King, floating on a cloud and holding a staff. The character is positioned on the left, overlooking a vast, dimly lit valley with steep, forested mountains. A large, red arrow has been added to the image, pointing towards a specific area on a dark cliff face in the distance."
+    },
+    {
+      "fused_score": 0.3213431358337402,
+      "bm25_score": 0.0,
+      "dense_score": 0.4590616226196289,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3d/Woods_Ember_Walkthrough_%2848%29.png",
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "alt_text": "Woods Ember Walkthrough \\(48\\).png"
+      },
+      "document": "This is a screenshot from a video game set in a dark, foggy, and rocky valley. A character, seen from behind and holding a glowing weapon, stands at the bottom of the landscape. Ahead, a stone staircase leads up a cliff to a traditional East Asian-style pavilion. The scene is filled with bare, gnarled trees and stone statues. A large red arrow points to a specific spot on a rocky ledge to the left."
+    },
+    {
+      "fused_score": 0.3,
+      "bm25_score": 1.0,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.13952837661365503,
+      "bm25_score": 0.4650945887121834,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/15/Black-myth-wukong-thunderstone.jpg",
+        "alt_text": "Black-myth-wukong-thunderstone.jpg"
+      },
+      "document": "A close-up photograph shows a metallic ring with a dark finish against a black background. The ring is adorned with three dark, carved stones resembling closed flower buds, which are set on a lighter-colored, wider section of the band."
+    },
+    {
+      "fused_score": 0.13902774899811812,
+      "bm25_score": 0.46342582999372706,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/63/Wukong_Fright_28.jpg",
+        "alt_text": "Wukong Fright 28.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a fast-paced combat scene in a dark, cavernous environment. A character, glowing with bright blue and white energy, is in the middle of an attack, creating motion blur and particle effects. The target is a large, rocky enemy identified by a health bar at the bottom of the screen as \"Mother of Stones.\" Various user interface elements, such as health bars and ability icons, are visible."
+    },
+    {
+      "fused_score": 0.13593023825731265,
+      "bm25_score": 0.4531007941910422,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "176.Stone_Essence.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Stone_Essence_2.jpg",
+        "alt_text": "Stone Essence 2.jpg"
+      },
+      "document": "This is a screenshot of an inventory screen from a video game, showing the \"Key Items\" section. The selected item is a \"Rare\" key item called \"Stone Essence,\" which appears as a glowing blue crystal cluster. The description states it is a \"consolidated cluster of azure gravel obtained from the shattered remains of the Mother of Stones,\" and the player currently holds one out of a possible nine."
+    },
+    {
+      "fused_score": 0.10264681885513716,
+      "bm25_score": 0.3421560628504572,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/22/Wukong_Thunderclap_16.jpg",
+        "alt_text": "Wukong Thunderclap 16.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a snowy courtyard with East Asian-style architecture. A large, curved red arrow points from the player character, who is holding a spear, towards a small, ornate chest located in a shadowed alcove to the left."
+    },
+    {
+      "fused_score": 0.09578240913955645,
+      "bm25_score": 0.31927469713185486,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "22.Pagoda_Realm_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/70/Wukong_Pagoda_125.jpg",
+        "alt_text": "Wukong Pagoda 125.jpg"
+      },
+      "document": "This is a screenshot from a third-person perspective video game set in a snowy, mountainous environment with East Asian-style architecture. The player character, armed with a staff, is running through the snow towards a treasure chest, which is highlighted by a red dashed circle. The chest is located on a stone platform next to a large building."
+    },
+    {
+      "fused_score": 0.09501028076624769,
+      "bm25_score": 0.3167009358874923,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "153.Lang-Baw-Baw.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3a/Foothills_Walkthrough_%2831%29.png",
+        "alt_text": "Foothills Walkthrough \\(31\\).png"
+      },
+      "document": "In a dimly lit, rocky clearing, an armored warrior confronts a large, quadrupedal creature. The creature is positioned in the center of a circle formed by tall, jagged standing stones."
+    },
+    {
+      "fused_score": 0.09091834586961574,
+      "bm25_score": 0.30306115289871915,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "33.Chapter_4_Secret_-_Purple_Cloud_Mountain_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8c/Wukong_PurpleCloud_38.jpg",
+        "alt_text": "Wukong PurpleCloud 38.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in an East Asian-style environment. The player character, wearing a green tunic and wielding a large weapon with a red, glowing effect, stands on a cobblestone path. In front of them is a large, open-sided wooden building, and a red dashed circle highlights a wooden chest located in the shadows underneath it."
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.07471700110056412,
+      "bm25_score": 0.24905667033521375,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "472.Mother_of_Flamlings_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/56/Mother_of_Flamlings.jpg",
+        "alt_text": "Mother of Flamlings.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a boss battle in a dark, volcanic landscape. A player character in armor is facing a colossal, tree-like monster with multiple mask-like faces and glowing, gnarled limbs. A health bar at the bottom of the screen identifies the creature as \"Mother of Flamlings.\" The game's user interface, including health bars and ability icons, is visible."
+    },
+    {
+      "fused_score": 0.06977798128777113,
+      "bm25_score": 0.23259327095923713,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "472.Mother_of_Flamlings_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e5/Mother_of_Flamlings_Spirit.jpg",
+        "alt_text": "Mother of Flamlings Spirit.jpg"
+      },
+      "document": "This is a screenshot of the \"Spirits\" section within the equipment menu of a video game. The player is viewing the details of an Epic-rarity spirit named \"Mother of Flamlings.\" Its active ability allows the player to transform, summon allies, and breathe fire, while its passive effect moderately reduces the cooldown for all spells. The menu also shows that equipping this spirit would decrease the character's health while increasing another stat."
+    },
+    {
+      "fused_score": 0.06923107372353238,
+      "bm25_score": 0.23077024574510793,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/60/Wukong_Shigandang_2.jpg",
+        "alt_text": "Wukong Shigandang 2.jpg"
+      },
+      "document": "This is a digital image depicting a large, quadrupedal monster made of rock in a desolate, rocky landscape. The creature, identified by the on-screen text \"Shigandang\" and the corresponding Chinese characters \"石敢當\", has a formidable appearance with a body composed of fused stones and faces. The setting includes dry grass, bare trees, and rocky cliffs, with a structure visible in the background."
+    },
+    {
+      "fused_score": 0.06702394420116595,
+      "bm25_score": 0.22341314733721981,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Black-myth-wukong-celestial-nonary-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-nonary-pill.jpg"
+      },
+      "document": "A decorative object is shown against a solid black background. It features a textured, golden sphere that appears to be floating above a bowl shaped like a lotus flower. The lotus bowl has layered petals with a rustic, multi-toned finish in shades of dark blue, black, and bronze."
+    },
+    {
+      "fused_score": 0.06411708281500741,
+      "bm25_score": 0.21372360938335805,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "377.Crafting_Materials.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/31/Black-myth-wukong-celestial-ribbon.jpg",
+        "alt_text": "Black-myth-wukong-celestial-ribbon.jpg"
+      },
+      "document": "This is a digital illustration of a mat with a blue and purple gradient, partially rolled up against a solid black background."
+    },
+    {
+      "fused_score": 0.06326078064602754,
+      "bm25_score": 0.2108692688200918,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ab/Wukong_YellowFlower_2.jpg",
+        "alt_text": "Wukong YellowFlower 2.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game set in a rocky, forested environment. The player character, seen from behind, is wearing ornate dark clothing and carrying a large weapon on their back. The surrounding area is filled with large boulders, broken stones, and trees. A red circle highlights a section on a nearby tree trunk where glowing yellow leaves are clustered. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.0621877679581444,
+      "bm25_score": 0.20729255986048134,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d5/Wukong_BlackWind_10.jpg",
+        "alt_text": "Wukong BlackWind 10.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game, set in a dark, leaf-strewn clearing at night. The player's character is confronting a swirling vortex of dark energy and white light particles. An on-screen health bar identifies this entity as the \"Black Wind King,\" with a line of dialogue below it that reads, \"I am the Black Wind!\"."
+    }
+  ]
+}

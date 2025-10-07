@@ -1,0 +1,521 @@
+{
+  "question": "Can you give me an introduction to the Pinebrew in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "343.Pinebrew-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8317515313625334,
+      "bm25_score": 1.0,
+      "dense_score": 0.7596450448036194,
+      "metadata": {
+        "source_file": "343.Pinebrew.md",
+        "h1_title": "Pinebrew",
+        "chunk_index": 1
+      },
+      "document": "Pinebrew is one of the Drinks in Black Myth: Wukong that you can find in the latter half of the game. Located after The New West, it has one of the more unique effects out of the entire collection of Drinks available."
+    },
+    {
+      "fused_score": 0.651740228222554,
+      "bm25_score": 0.6315436134296825,
+      "dense_score": 0.6603959202766418,
+      "metadata": {
+        "source_file": "343.Pinebrew.md",
+        "h1_title": "Pinebrew",
+        "h2_title": "Black Myth: Wukong Pinebrew Location",
+        "chunk_index": 6
+      },
+      "document": "The Pinebrew Drink can be found at the Shen Monkey Vendor in Black Wind Mountain after completing Chapter 3 - The New West. Once you reach the first Shrine in Chapter 4, you can travel back to Black Wind Mountain and get the Drink from the Shen Monkey Vendor for 6,000 Will."
+    },
+    {
+      "fused_score": 0.6408775010377832,
+      "bm25_score": 0.8878122894865501,
+      "dense_score": 0.5350483059883118,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "h1_title": "Things Black Myth Wukong Doesn't Tell You",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong comes with an in-game journal with some hints and tips but even if you read the know-how and wisdom sections, there’s plenty that the game lets you figure out on your own. To give you a helping hand, here are some things that Black Myth: Wukong doesn’t tell you."
+    },
+    {
+      "fused_score": 0.600753333118942,
+      "bm25_score": 0.7029035950613902,
+      "dense_score": 0.5569746494293213,
+      "metadata": {
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.5533686972848915,
+      "bm25_score": 0.6310172204151229,
+      "dense_score": 0.5200907588005066,
+      "metadata": {
+        "source_file": "349.Soaks.md",
+        "h1_title": "Soaks",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong has a selection of Gourd Soaks you can equip that offers an additional buff to your Gourd. This buff can change how you use it, offering a boost to your attack, elemental resistance, as well as providing boosts to your overall health. Additionally, some of the Soaks have the ability to give your spells extra damage."
+    },
+    {
+      "fused_score": 0.4073421001434326,
+      "bm25_score": 0.0,
+      "dense_score": 0.5819172859191895,
+      "metadata": {
+        "h1_title": "Worryfree Brew",
+        "chunk_index": 1,
+        "source_file": "344.Worryfree_Brew.md"
+      },
+      "document": "Worryfree Brew is one of the nine total Drinks in Black Myth: Wukong. It is found in the second half of the game, specifically within The Webbed Hollow."
+    },
+    {
+      "fused_score": 0.40593318939208983,
+      "bm25_score": 0.0,
+      "dense_score": 0.5799045562744141,
+      "metadata": {
+        "h1_title": "Lambrew",
+        "source_file": "340.Lambrew.md",
+        "chunk_index": 1
+      },
+      "document": "Lambrew is the second of the Black Myth: Wukong Drinks you will likely find, after the Coconut Wine, which is available at the beginning of the game. This Drink offers a slight twist on the Coconut Wine allowing you to heal in a slightly different way."
+    },
+    {
+      "fused_score": 0.3997367024421692,
+      "bm25_score": 0.0,
+      "dense_score": 0.5710524320602417,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Bluebridge Romance",
+        "source_file": "341.Bluebridge_Romance.md"
+      },
+      "document": "Bluebridge Romance is the third of the Black Myth: Wukong Drinks you will find in your playthrough. Located in the game's third location, each sip gives a solid healing boost and a nice extra buff to go along with it."
+    },
+    {
+      "fused_score": 0.38975249528884887,
+      "bm25_score": 0.0,
+      "dense_score": 0.5567892789840698,
+      "metadata": {
+        "h1_title": "Forest of Wolves Walkthrough",
+        "chunk_index": 1,
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.38937773704528805,
+      "bm25_score": 0.0,
+      "dense_score": 0.5562539100646973,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "339.Coconut_Wine.md",
+        "h1_title": "Coconut Wine"
+      },
+      "document": "Coconut Wine is the default drink in Black Myth: Wukong, so it can't be found. It is given to you at the start of Chapter 1. Compared to the other Drinks in the game, it offers the most basic buff, but arguably the best for the Gourds."
+    },
+    {
+      "fused_score": 0.3860976636409759,
+      "bm25_score": 0.0,
+      "dense_score": 0.5515680909156799,
+      "metadata": {
+        "source_file": "338.Drinks.md",
+        "chunk_index": 1,
+        "h1_title": "Drinks"
+      },
+      "document": "Black Myth: Wukong has a selection of different Drinks you can equip that change the Gourd’s behavior. From restoring your health quickly, restoring it over time, or in alternative ways, the drink options allow you to pick an option that suits your playstyle."
+    },
+    {
+      "fused_score": 0.37790079712867736,
+      "bm25_score": 0.0,
+      "dense_score": 0.5398582816123962,
+      "metadata": {
+        "chunk_index": 3,
+        "h1_title": "Black Myth: Wukong Guide",
+        "source_file": "1.black-myth-wukong.md"
+      },
+      "document": "Welcome to IGN's Guide to Black Myth: Wukong, an Action RPG by developer Game Science set in the ancient realm of the classic Chinese tale, Journey to the West. As a Monkey Warrior destined to follow in the footsteps of the legendary Sun Wukong, you'll journey across ancient China and face off against countless fearsome Yaoguai creatures."
+    },
+    {
+      "fused_score": 0.3736489474773407,
+      "bm25_score": 0.0,
+      "dense_score": 0.5337842106819153,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "h2_title": "Beginner's Guide and Getting Started",
+        "source_file": "1.black-myth-wukong.md",
+        "chunk_index": 5
+      },
+      "document": "Black Myth: Wukong throws you into the action with only a brief tutorial. So, to help you understand some of the gameplay mechanics and features, we've compiled a list of handy beginner tips and tricks, as well as things that the game doesn't explain to you."
+    },
+    {
+      "fused_score": 0.3690787076950073,
+      "bm25_score": 0.0,
+      "dense_score": 0.5272552967071533,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "chunk_index": 3,
+        "h1_title": "Sandgate Village Walkthrough"
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.36843037009239193,
+      "bm25_score": 0.0,
+      "dense_score": 0.5263291001319885,
+      "metadata": {
+        "h1_title": "Loong Balm",
+        "source_file": "346.Loong_Balm.md",
+        "chunk_index": 1
+      },
+      "document": "Loong Balm is the final of the Drinks in Black Myth: Wukong that can be found in the world. The last one, the A Thousand Days Inebriation, is purchased from the Shen Monkey Vendor."
+    },
+    {
+      "fused_score": 0.36731973886489866,
+      "bm25_score": 0.0,
+      "dense_score": 0.5247424840927124,
+      "metadata": {
+        "chunk_index": 8,
+        "source_file": "340.Lambrew.md",
+        "h2_title": "Black Myth: Wukong Lambrew location",
+        "h1_title": "Lambrew"
+      },
+      "document": "There aren't too many Drinks in the game compared to the Soaks, so be sure to keep your eye out for them. For even more guides on these areas, check out our full Black Myth: Wukong walkthrough."
+    },
+    {
+      "fused_score": 0.36337689161300657,
+      "bm25_score": 0.0,
+      "dense_score": 0.519109845161438,
+      "metadata": {
+        "chunk_index": 2,
+        "h1_title": "Pinebrew",
+        "source_file": "343.Pinebrew.md"
+      },
+      "document": "With the Pinebrew Drink equipped, each sip of your Gourd will recover 35% of maximum health. Additionally, when your health is below half, using the gourd will grant you a considerable amount of Focus, key to performing some of the more powerful heavy attacks in the game with your weapon or as one of the Transformation Spells."
+    },
+    {
+      "fused_score": 0.36321988701820374,
+      "bm25_score": 0.0,
+      "dense_score": 0.5188855528831482,
+      "metadata": {
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md",
+        "h1_title": "How to Increase Gourd Uses and Healing Amount",
+        "chunk_index": 1
+      },
+      "document": "In Black Myth: Wukong the Gourd serves as a multi-purpose item. Not only does it enable you to absorb Spirits and gain larger amounts of Will, but it also acts as your health potion. As you progress through the story, you’ll be able to increase the Gourd’s uses and the healing amount with the help of an NPC. Here’s our guide on how to improve your Gourd and replenish your health faster and more effectively in no time."
+    },
+    {
+      "fused_score": 0.36278984546661375,
+      "bm25_score": 0.0,
+      "dense_score": 0.5182712078094482,
+      "metadata": {
+        "h1_title": "Woods of Ember Walkthrough",
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "Chapter 5 of Black Myth: Wukong begins in the Woods of Ember, with The Destined One and Zhu Bajie jumping straight into a fight. Below, you'll find a Walkthrough for the first major area of The Flaming Mountains called Woods of Ember, as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.3627183735370636,
+      "bm25_score": 0.0,
+      "dense_score": 0.518169105052948,
+      "metadata": {
+        "source_file": "9.Bamboo_Grove_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Bamboo Grove Walkthrough"
+      },
+      "document": "The Bamboo Grove is the second main region of Chapter 1's Black Wind Mountain in Black Myth: Wukong. Below you'll find a guide to the progressing through the grove and learning how to cultivate Spirits, accessing a secret realm, as well as how to defeat the many bosses of this area that include Baw-Li-Guhh-Lang, Guangmou, and the Whiteclad Noble."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.589052048244733,
+      "bm25_score": 0.774815708129467,
+      "dense_score": 0.5094390511512756,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "h2_title": "How to Find the Boar at Crouching Tiger Temple",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f4/Chapter_2_Secret_Area_%287%29.png",
+        "alt_text": "Chapter 2 Secret Area \\(7\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" explaining how to access a secret area in Chapter 2. It states that this requires completing a quest for an NPC described as a \"drunken boar.\" The guide is currently at the section titled \"How to Find the Boar at Crouching Tiger Temple.\"\n\nImage Summary:\nThis image serves as a visual reference for the guide, showing the player character encountering the boar NPC at the Crouching Tiger Temple. The large, anthropomorphic boar is slouched against a carved stone wall and is initiating a quest by asking the player, \"Help me score a tasty treat, will you?\".\n\nFollowing Text Summary:\nThe text provides instructions for the player after finding the boar shown in the image. It identifies the character as the \"Yellow-Robed Squire\" and explains that the player must give him a \"Jade Lotus\" as a treat. Once he receives the item, he will move from this location, allowing the quest to progress."
+    },
+    {
+      "fused_score": 0.3741198778152466,
+      "bm25_score": 0.0,
+      "dense_score": 0.5344569683074951,
+      "metadata": {
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md",
+        "h1_title": "How to Increase Gourd Uses and Healing Amount",
+        "h3_title": "",
+        "alt_text": "Wukong Shen1.jpg",
+        "h2_title": "How to Increase Gourd Uses and Healing Amount",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0f/Wukong_Shen1.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide on how to upgrade the \"Gourd,\" a healing item in the game \"Black Myth: Wukong.\" To do this, the player must first find a \"Luojia Fragrant Vine\" in the Bamboo Grove area. Afterward, they will encounter a character called the \"Shen Monkey\" on a bridge, who asks for help, triggering a cutscene.\n\nImage Summary:\nBased on the context, this image shows the \"Shen Monkey\" after he has led the player to his location. The monkey-like creature is seen resting in a dimly lit, cave-like area, sitting on a bamboo mat surrounded by large jars and rocks. This is the setting where the player will interact with him to upgrade their Gourd.\n\nFollowing Text Summary:\nThe text instructs the player to follow the Shen Monkey into the cave shown in the image. Speaking with him will unlock the ability to \"Upgrade Gourds,\" \"Upgrade Drinks,\" and \"Brew.\" This character will be the one the player must return to for all future Gourd-related upgrades."
+    },
+    {
+      "fused_score": 0.3737667322158813,
+      "bm25_score": 0.0,
+      "dense_score": 0.5339524745941162,
+      "metadata": {
+        "alt_text": "20240815101010 1.jpg",
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md",
+        "h2_title": "How to Gain Guidance to Absorb Spirits",
+        "h1_title": "How to Increase Gourd Uses and Healing Amount",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c9/20240815101010_1.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text explains that in the game *Black Myth: Wukong*, the Gourd is a key item used for healing and absorbing Spirits. Early in the game, players will be unable to absorb spirits and will receive a notification stating they \"Cannot absorb Spirits without guidance,\" indicating the need to find a way to unlock this ability.\n\nImage Summary:\nSet within a bamboo forest, the image depicts a monkey-like character observing an elderly man. The man, who has white hair and a beard, is standing at a wooden table, holding a large brush over a scroll. Based on the context, this image likely shows the player character meeting the non-player character (NPC) who will provide the \"guidance\" needed to upgrade the Gourd for Spirit Absorption.\n\nFollowing Text Summary:\nThis text provides the solution, explaining that players must find a \"strange man with a giant gourd on his back\" in the Bamboo Grove. Speaking to this man will upgrade the player's Gourd, enabling them to absorb spirits from defeated enemies. The text also notes that any previously encountered spirits can be retrieved at a Shrine after receiving this upgrade."
+    },
+    {
+      "fused_score": 0.36447346210479736,
+      "bm25_score": 0.0,
+      "dense_score": 0.5206763744354248,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong",
+        "alt_text": "WukongHeader.jpg",
+        "h2_title": "",
+        "h3_title": "",
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is the main heading for the document, identifying the subject as \"Black Myth: Wukong\".\n\nImage Summary:\nThis image serves as a title banner for a \"Wiki Guide\" about the game \"Black Myth: Wukong.\" It features a character with monkey-like features wearing ornate, dark armor with gold embellishments. Based on the context, this character is the \"Monkey Warrior\" protagonist of the game.\n\nFollowing Text Summary:\nThe following text introduces the guide for \"Black Myth: Wukong,\" an action RPG releasing on August 20, 2024. It explains that players will control a Monkey Warrior in a world based on the Chinese tale \"Journey to the West,\" fighting creatures called Yaoguai and collecting relics."
+    },
+    {
+      "fused_score": 0.36241325139999386,
+      "bm25_score": 0.0,
+      "dense_score": 0.5177332162857056,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/28/Wukong_Bitter_27.jpg",
+        "h1_title": "Bluebridge Romance",
+        "h3_title": "",
+        "h2_title": "Black Myth: Wukong Bluebridge Romance Location",
+        "source_file": "341.Bluebridge_Romance.md",
+        "alt_text": "Wukong Bitter 27.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes an in-game item called \"Bluebridge Romance,\" a \"Drink\" from the game \"Black Myth: Wukong.\" It explains that this item provides a significant healing boost and a temporary increase in movement speed. The text also details how to upgrade the Drink's potency and provides specific, step-by-step directions to find it in a location called the Bitter Lake.\n\nImage Summary:\nThis image serves as a visual guide, illustrating the instructions from the preceding text. It shows a character in a snowy, rocky environment next to a body of water. A large red arrow indicates the path to follow along the shoreline, while a red dashed circle in the distance highlights the location of the \"Bluebridge Romance Drink\" near a house on the other side of the lake.\n\nFollowing Text Summary:\nThe text concludes by advising the player that \"Drinks\" are less common than other items in the game and are worth looking for. It then directs the reader to a full walkthrough for more comprehensive guides on \"Black Myth: Wukong.\""
+    },
+    {
+      "fused_score": 0.35908452868461604,
+      "bm25_score": 0.0,
+      "dense_score": 0.5129778981208801,
+      "metadata": {
+        "alt_text": "Walkthrough1.jpg",
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "5.Walkthrough.md",
+        "h1_title": "Walkthrough",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Walkthrough1.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a walkthrough for a game titled \"Black Myth: Wukong.\" It explains that the game is structured into chapters and regions where the player, as the \"Destined One,\" will explore, fight creatures, and defeat bosses. The text then specifically introduces the start of the guide for \"Chapter 1 - Black Cloud, Red Fire.\"\n\nImage Summary:\nThis image serves as a visual header for the \"Chapter 1 - Black Cloud, Red Fire\" section of the walkthrough. It shows a character, presumably the player's character, viewed from behind and holding a staff. The character is standing at the entrance of a dark, cavernous area, looking towards a large, traditional-style building complex illuminated by torches. This scene likely depicts a key location the player will visit at the beginning of their journey.\n\nFollowing Text Summary:\nThis text provides an overview of Chapter 1, stating that it takes place on Black Wind Mountain, which is ruled by the Black Wind King. It then lists the main areas the player will navigate within this chapter: Forest of Wolves, Bamboo Grove, Black Wind Cave, and a secret location called the Ancient Guanyin Temple."
+    },
+    {
+      "fused_score": 0.3551538228988647,
+      "bm25_score": 0.0,
+      "dense_score": 0.5073626041412354,
+      "metadata": {
+        "source_file": "293.Virtuous_Bamboo_Engraving.md",
+        "alt_text": "Wukong YellowFlower 14.jpg",
+        "h1_title": "Virtuous Bamboo Engraving",
+        "h3_title": "",
+        "h2_title": "Black Myth: Wukong Virtuous Bamboo Engraving Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/86/Wukong_YellowFlower_14.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Virtuous Bamboo Engraving,\" an equippable item in the game \"Black Myth: Wukong\" that slightly increases the player's Might recovery rate. It explains that this item cannot be upgraded and provides its location, stating that the best place to acquire it is by defeating \"Snake Heads\" enemies at the entrance to the \"Temple of Yellow Flowers.\"\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" visually illustrating the location described in the text. It shows a player character in a forested area with stone paths and temple-like ruins, which corresponds to the \"Temple of Yellow Flowers entrance.\" A red circle highlights a specific spot in the scene, likely indicating the area where the player can find the enemies that drop the \"Virtuous Bamboo Engraving\" item.\n\nFollowing Text Summary:\nThe text concludes the guide by encouraging the reader to explore other guides for \"Black Myth: Wukong.\" It lists other available guides for finding items such as Drinks, Soaks, Weapons, and Armor sets in the game."
+    },
+    {
+      "fused_score": 0.3540743589401245,
+      "bm25_score": 0.0,
+      "dense_score": 0.5058205127716064,
+      "metadata": {
+        "h3_title": "",
+        "source_file": "219.Wind_Bear_Staff.md",
+        "h2_title": "Black Myth: Wukong Wind Bear Staff Location",
+        "h1_title": "Wind Bear Staff",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f8/Wukong_BlackWind_32.jpg",
+        "alt_text": "Wukong BlackWind 32.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text describes the \"Wind Bear Staff,\" a powerful early-game weapon in the game \"Black Myth: Wukong.\" It explains that this weapon becomes available to craft after the player defeats a mandatory boss named \"Black Bear Guai\" in Chapter 1 at Black Wind Mountain.\n\nImage Summary:\nThis image is a screenshot from the game, visually depicting the boss battle mentioned in the text. It shows a player character facing a large, monstrous bear-like creature identified by an on-screen health bar as \"Black Bear Guai.\" The fight takes place in a fiery, rocky area, illustrating the encounter required to unlock the Wind Bear Staff.\n\nFollowing Text Summary:\nThe following text provides the specific crafting recipe for the Wind Bear Staff. It lists the required materials (1 Flame Ebongold, 4 Yaoguai Core, 8 Stone Spirit) and the cost in \"Will\" (8,100) needed to create the weapon at an in-game Shrine."
+    },
+    {
+      "fused_score": 0.34963913559913634,
+      "bm25_score": 0.0,
+      "dense_score": 0.49948447942733765,
+      "metadata": {
+        "h3_title": "",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "alt_text": "Wukong Prologue 3.jpg",
+        "h1_title": "Prologue",
+        "h2_title": "Boss Fight - Erlang, the Sacred Divinity",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2a/Wukong_Prologue_3.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the game's prologue, where the player controls the mythical Sun Wukong in a rebellion against the Court of Heaven. This leads to a tutorial boss fight against Erlang Shen, the nephew of the Jade Emperor. The player is described as essentially invulnerable, and the fight is presented as an opportunity to learn the basic combat controls, such as locking on and using light and heavy attacks.\n\nImage Summary:\nThis image captures a moment from the tutorial boss fight described in the text. It shows the player character, Sun Wukong, on the ground while the boss, identified by the health bar at the bottom as \"Erlang, the Sacred Divinity,\" lunges forward with a long spear. The setting is a vast, cloud-filled expanse, and the on-screen interface elements confirm this is a gameplay scene.\n\nFollowing Text Summary:\nThe text provides a detailed guide for the fight against Erlang, explaining his attack patterns and how the fight evolves in phases as his health decreases. It introduces key game mechanics like dodging, parrying (\"Rock Solid\"), and using spells (\"Immobilize,\" \"A Pluck of Many\"). The text concludes the prologue's narrative: after the fight, Sun Wukong is incapacitated by a magical circlet and sealed in a mountain by Erlang, setting the stage for the main story centuries later."
+    },
+    {
+      "fused_score": 0.3465489029884338,
+      "bm25_score": 0.0,
+      "dense_score": 0.49506986141204834,
+      "metadata": {
+        "h2_title": "North Shore of the Bitter Lake",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/05/Wukong_Bitter_2.jpg",
+        "alt_text": "Wukong Bitter 2.jpg",
+        "h3_title": "",
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "h1_title": "Bitter Lake Walkthrough"
+      },
+      "document": "**Preceding Text Summary:**\nThe text introduces the \"North Shore of the Bitter Lake\" area in a walkthrough for the game \"Black Myth: Wukong.\" After arriving on the shore with a companion named Zhu Bajie, the guide advises the player to begin by exploring the optional areas to the left, facing away from the water.\n\n**Image Summary:**\nThis image visually depicts the initial gameplay on the North Shore. It shows the player character alongside their companion, Zhu Bajie, engaged in combat with several gaunt, humanoid enemies in a snowy, coastal environment. Zhu Bajie is shown emitting a green, misty aura, illustrating one of his support abilities mentioned in the text.\n\n**Following Text Summary:**\nThe text confirms that Zhu Bajie is now an active companion who can fight and use a \"healing mist\" to help the player. It instructs the player to proceed along the shore, defeating enemies referred to as \"Frozen Corpses,\" before moving toward a small building where the next boss fight will occur."
+    },
+    {
+      "fused_score": 0.3456836879253387,
+      "bm25_score": 0.0,
+      "dense_score": 0.49383383989334106,
+      "metadata": {
+        "h2_title": "Black Wind Mountain Celestial Nonary Pill",
+        "alt_text": "Black Mountain Nonary.jpg",
+        "h1_title": "Celestial Nonary Pill Locations",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/02/Black_Mountain_Nonary.jpg",
+        "source_file": "420.Celestial_Nonary_Pill_Locations.md"
+      },
+      "document": "**Preceding Text Summary:**\nThe text introduces \"Celestial Nonary Pills\" as items in the game \"Black Myth: Wukong\" that permanently increase a player's maximum stamina. It provides a list of locations where these pills can be found, with the current section focusing specifically on the one in the Black Wind Mountain area.\n\n**Image Summary:**\nThis image is a screenshot from the game, showing the player character, a monkey-like figure holding a staff, in the Black Wind Mountain location. The character is standing on a weathered wooden platform before an ornate table or altar that holds golden bowls. The setting is a dimly lit, rocky environment, visually representing the area where the Celestial Nonary Pill can be found.\n\n**Following Text Summary:**\nThe text provides step-by-step instructions for finding the pill. After defeating a boss named the Black Wind King, the player must continue up a hill, fight through an ambush, and climb to a place called Bodhi Peak. The Celestial Nonary Pill is located there, inside a golden chest on the left."
+    },
+    {
+      "fused_score": 0.34499270915985103,
+      "bm25_score": 0.0,
+      "dense_score": 0.4928467273712158,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4a/Wukong_Sandgate_1.jpg",
+        "h2_title": "",
+        "h3_title": "",
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "alt_text": "Wukong Sandgate 1.jpg",
+        "h1_title": "Sandgate Village Walkthrough"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a walkthrough for the \"Sandgate Village\" area in a game titled \"Black Myth: Wukong.\" It outlines the beginning of the game's second chapter, which takes place in Yellow Wind Ridge, and lists the various bosses players will encounter in this region.\n\nImage Summary:\nBased on the surrounding text, this image depicts the introductory scene to the Sandgate Village area. In a desolate, sandy landscape, a character lies on the ground, their back pierced by numerous arrows. In the background, a headless figure stands playing a long-necked stringed instrument. This scene illustrates the moment before the headless musician revives the fallen main character, setting the stage for the chapter.\n\nFollowing Text Summary:\nThe following text describes the transition to the game's second chapter, moving from a forest to the \"dry sands of the Yellow Wind Ridge.\" It explains that a headless man playing a Chinese lute (sanxian) introduces this new realm by reviving the main character, who has been turned into a \"pincushion full of arrows.\""
+    },
+    {
+      "fused_score": 0.34481947422027587,
+      "bm25_score": 0.0,
+      "dense_score": 0.4925992488861084,
+      "metadata": {
+        "h1_title": "How to Increase Gourd Uses and Healing Amount",
+        "h2_title": "How to Gain Guidance to Absorb Spirits",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/50/8_ForestofWolves_7.mp4.00_04_31_28.Still005.jpg",
+        "alt_text": "8 ForestofWolves 7.mp4.00 04 31 28.Still005.jpg",
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for the game \"Black Myth: Wukong,\" explaining how to upgrade an item called the Gourd. The Gourd is used for both healing and absorbing \"Spirits\" to gain \"Will.\" This section of the guide specifically addresses how to get the \"guidance\" required to begin absorbing these spirits.\n\nImage Summary:\nThis image serves as a visual example of the game's spirit absorption mechanic. A character in a forest is shown interacting with a glowing purple spirit, which has been left behind by a defeated enemy. As a result, the player is shown receiving rewards on the right side of the screen, including \"Will\" and a \"Stone Spirit,\" demonstrating the successful use of the Gourd after gaining the necessary guidance.\n\nFollowing Text Summary:\nThe text provides a step-by-step solution for the player. To absorb spirits, the player must find a specific character with a large gourd on his back, located near the Snake Trail Shrine. Speaking to this character will upgrade the player's Gourd, enabling them to absorb spirits from defeated enemies to gain \"Will\" and harness special \"Spirit Attacks.\""
+    },
+    {
+      "fused_score": 0.3433448493480682,
+      "bm25_score": 0.0,
+      "dense_score": 0.49049264192581177,
+      "metadata": {
+        "h2_title": "Where to Find the Drunken Boar",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8c/Wukong_Fright_59.jpg",
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "alt_text": "Wukong Fright 59.jpg",
+        "h3_title": "",
+        "h1_title": "Drunken Boar Questline"
+      },
+      "document": "Preceding Text Summary:\nThe text provides instructions on how to find a character known as the Drunken Boar (or Yellow-Robed Squire) to begin his questline. To find him, one must go to the Fright Cliff area, proceed past the Rockrest Flat Shrine, and enter a large dry field.\n\nImage Summary:\nThis image depicts the meeting with the Drunken Boar. A player character stands before a large, boar-like creature who is sitting on a rock in a dry, rocky landscape. A dialogue box at the bottom of the screen shows the boar asking the player to \"Go find something to sober me up...\", initiating his quest.\n\nFollowing Text Summary:\nThe text confirms that the boar-like creature found in the field is friendly but extremely inebriated. He asks the player for help finding something to sober him up and provides \"Windrest\" as a clue for where to find the necessary ingredient."
+    },
+    {
+      "fused_score": 0.3416334867477417,
+      "bm25_score": 0.0,
+      "dense_score": 0.48804783821105957,
+      "metadata": {
+        "alt_text": "Old Rattle-Drum Spot 1.jpg",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Old_Rattle-Drum_Spot_1.jpg",
+        "source_file": "329.Plaguebane_Gourd.md",
+        "h2_title": "Black Myth: Wukong Plaguebane Gourd Location",
+        "h1_title": "Plaguebane Gourd"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Plaguebane Gourd,\" a unique item in *Black Myth: Wukong* that halves health recovery in exchange for a temporary attack boost. To obtain it, the player must first find the \"Old Rattle-Drum\" key item by following a boy's voice to three locations. The text provides directions to the first of these locations, a small square area in Windrest Hamlet where the player can use the drum.\n\nImage Summary:\nThis image depicts a gameplay scene from *Black Myth: Wukong*, showing the player character in a desolate, black-and-white courtyard. A \"Use\" prompt is visible, indicating an interaction point. Subtitles at the bottom read, \"I'm here, little monkey.\" According to the surrounding text, this is the first location where the player uses the Old Rattle-Drum, with the monochrome visual style and the boy's voice confirming they are in the correct place to advance the quest for the Plaguebane Gourd.\n\nFollowing Text Summary:\nThe text confirms that the black-and-white screen and the boy's voice shown in the image are the correct cues for the player. It then gives instructions for the second and third locations where the drum must be used. After using the drum at the final location, the player can enter a well, defeat a boss called the Mad Tiger, and open a chest to receive the Plaguebane Gourd."
+    },
+    {
+      "fused_score": 0.3411668539047241,
+      "bm25_score": 0.0,
+      "dense_score": 0.4873812198638916,
+      "metadata": {
+        "h3_title": "",
+        "source_file": "329.Plaguebane_Gourd.md",
+        "alt_text": "Old Rattle-Drum Spot 2.jpg",
+        "h2_title": "Black Myth: Wukong Plaguebane Gourd Location",
+        "h1_title": "Plaguebane Gourd",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1c/Old_Rattle-Drum_Spot_2.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Plaguebane Gourd,\" a unique item in the game \"Black Myth: Wukong\" that boosts attack power but reduces health recovery. It then begins a guide on how to find this item, explaining that the player must first acquire the \"Old Rattle-Drum\" and use it at two specific locations in the Yellow Sand Formation area to follow the voice of a boy.\n\nImage Summary:\nThis in-game screenshot shows the player character standing in a dimly lit, dusty, and rocky environment with wooden structures to the left. Based on the accompanying guide, this image serves as a visual aid, likely depicting one of the specific locations, such as the yard near the Valley of Despair, that the player must visit to use the Old Rattle-Drum and progress the quest to find the Plaguebane Gourd.\n\nFollowing Text Summary:\nThe text provides the final steps for the quest. The player must travel to a third location, a well in Sandgate Village, and use the drum again. This summons the boy, who leads the player down the well to fight the \"Mad Tiger\" boss. Upon defeating the boss, the player can open a chest to receive the Plaguebane Gourd."
+    },
+    {
+      "fused_score": 0.3407503306865692,
+      "bm25_score": 0.0,
+      "dense_score": 0.4867861866950989,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location",
+        "source_file": "330.Fiery_Gourd.md",
+        "h1_title": "Fiery Gourd",
+        "alt_text": "Wukong Mindcliff 9.jpg",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/Wukong_Mindcliff_9.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Fiery Gourd,\" an item in the game \"Black Myth: Wukong.\" It details the gourd's abilities, which include granting immunity to chill effects and temporarily increasing stamina. The text then begins a guide on how to find it, stating its location is in Mindfulness Cliff and instructing the player to drop down from a shrine and navigate through caves and cliffs.\n\nImage Summary:\nThis image serves as a visual aid for the \"Black Myth: Wukong\" guide. It shows a player character in a snowy, rocky environment, illustrating the path described in the text. A red circle highlights a glowing green object on a ledge, indicating the location of an important item. A red arrow points to the game's user interface, likely showing where the Fiery Gourd will appear once collected or an associated ability.\n\nFollowing Text Summary:\nThe text confirms that the path shown in the image leads to a chest containing the Fiery Gourd. It also notes that another key item, the \"Skandha of Thought,\" is located nearby. The section concludes by promoting other guides for finding similar customization items within the game."
+    },
+    {
+      "fused_score": 0.34059520363807677,
+      "bm25_score": 0.0,
+      "dense_score": 0.486564576625824,
+      "metadata": {
+        "h1_title": "Celestial Taiyi Pill Locations",
+        "alt_text": "Black Mountain Taiyi.jpg",
+        "source_file": "421.Celestial_Taiyi_Pill_Locations.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/42/Black_Mountain_Taiyi.jpg",
+        "h2_title": "Black Wind Mountain Celestial Taiyi Pill",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"Celestial Taiyi Pills,\" which are collectible items in the game \"Black Myth: Wukong\" used to upgrade a player's maximum Mana. It then begins a guide for finding the specific pill located in the Black Wind Mountain area.\n\nImage Summary:\nBased on the surrounding text, this image from the game \"Black Myth: Wukong\" shows the location of the Celestial Taiyi Pill in Black Wind Mountain. The player character stands on a wooden platform within a temple area, looking at a wooden bench where the collectible item is located.\n\nFollowing Text Summary:\nThe text explains that to acquire the Celestial Taiyi Pill, the player must first defeat the \"Black Wind King\" boss. Afterward, the pill can be found by exploring the wooden platforms within the temple and locating it on a wooden bench."
+    },
+    {
+      "fused_score": 0.34058652520179744,
+      "bm25_score": 0.0,
+      "dense_score": 0.4865521788597107,
+      "metadata": {
+        "source_file": "155.Cloudtreading_Deer.md",
+        "h2_title": "Cloudtreading Deer Boss Fight and Guide",
+        "h3_title": "",
+        "h1_title": "Cloudtreading Deer",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8b/Foothills_Walkthrough_%2853%29.png",
+        "alt_text": "Foothills Walkthrough \\(53\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Cloudtreading Deer,\" a boss in the game \"Black Myth: Wukong.\" This is a two-phase fight where the boss uses frost and poison attacks. The guide advises players to be aggressive and use specific spells to close the distance the deer creates.\n\nImage Summary:\nThis image depicts the beginning of the boss fight against the Cloudtreading Deer. In a dark, snowy landscape, the player character stands in the foreground, facing the large, imposing deer creature in the distance. The setting and the space between the characters visually represent the frost-based, ranged nature of the encounter described in the guide.\n\nFollowing Text Summary:\nThe text details the boss's two-phase attack pattern. In the first phase, the deer uses frost attacks and summons tornadoes. In the second phase, it bleeds, creating pools of poison, but an ally named Zhu Bajie appears to assist the player. The guide offers strategies for both phases, such as using specific items and luring the deer to safer ground."
+    },
+    {
+      "fused_score": 0.34020196199417113,
+      "bm25_score": 0.0,
+      "dense_score": 0.4860028028488159,
+      "metadata": {
+        "h1_title": "Mountain-Shaking Claw",
+        "h2_title": "",
+        "source_file": "397.Mountain-Shaking_Claw.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9d/Wukong_Turtle_35.jpg",
+        "h3_title": "",
+        "alt_text": "Wukong Turtle 35.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a unique crafting material in the game \"Black Myth: Wukong\" called the \"Mountain-Shaking Claw.\" To obtain this item, which is used to craft the Golden Loong Staff, the player must defeat a boss named Cyan Loong.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle described in the text. The player character is in the foreground, facing a large, dark, monstrous creature identified by its health bar as \"Cyan Loong.\" The fight takes place in a stormy, desolate landscape, and this encounter is necessary to acquire the \"Mountain-Shaking Claw\" material.\n\nFollowing Text Summary:\nThe text serves as a navigational guide, directing the reader to other resources and guides for \"Black Myth: Wukong,\" covering topics like weapons, armor, and various other in-game items."
+    }
+  ]
+}

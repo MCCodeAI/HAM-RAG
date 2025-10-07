@@ -1,0 +1,521 @@
+{
+  "question": "Where is the Green-Capped Martialist located in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "102.Green-Capped_Martialist-2.md",
+  "difficulty": "2",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.7877409128826833,
+      "bm25_score": 0.831648716821266,
+      "dense_score": 0.768923282623291,
+      "metadata": {
+        "source_file": "102.Green-Capped_Martialist.md",
+        "h1_title": "Green-Capped Martialist",
+        "chunk_index": 1
+      },
+      "document": "The Green-Capped Martialist is an optional and secret Character Boss fight that you can encounter in Chapter 3 of Black Myth Wukong. This boss can only be fought by undertaking a Treasure Hunter's Quest that begins along the Bitter Lake and leads to the Valley of Ecstasy, where you'll have to uncover a secret Melon Field."
+    },
+    {
+      "fused_score": 0.5755612304320574,
+      "bm25_score": 0.505118207968156,
+      "dense_score": 0.605751097202301,
+      "metadata": {
+        "source_file": "138.Nine-Capped_Lingzhi_Guai.md",
+        "h1_title": "Nine-Capped Lingzhi Guai",
+        "chunk_index": 1
+      },
+      "document": "Nine-Capped Lingzhi Guai is untracked in the journal, but is a Yaoguai Chief you'll fight as head up the Flaming Mountains in Chapter 5 in Black Myth: Wukong. The optional boss has to be plucked from the ground and uses poisonous moves to attack."
+    },
+    {
+      "fused_score": 0.5705224092961728,
+      "bm25_score": 0.46120995156015937,
+      "dense_score": 0.61737060546875,
+      "metadata": {
+        "source_file": "124.Daoist_Mi.md",
+        "h1_title": "Daoist Mi",
+        "chunk_index": 1
+      },
+      "document": "The Daoist Mi is an optional Yaoguai Chief boss fight that you can find during Chapter 4 of Black Myth Wukong. Located in the secret area of the Purple Cloud Mountain, the Daoist Mi will have a quest for you before you can face him in battle."
+    },
+    {
+      "fused_score": 0.4534413695335388,
+      "bm25_score": 0.0,
+      "dense_score": 0.6477733850479126,
+      "metadata": {
+        "chunk_index": 2,
+        "h1_title": "Chapter 3 - White Snow, Ice Cold",
+        "h2_title": "Chapter 3 Walkthrough Sections",
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md"
+      },
+      "document": "Chapter 3 of Black Myth: Wukong takes place in the frigid mountains of The New West, where the devious Yellowbrow has taken control of one of the Great Sage's six senses for his own ends."
+    },
+    {
+      "fused_score": 0.4507157564163208,
+      "bm25_score": 0.0,
+      "dense_score": 0.6438796520233154,
+      "metadata": {
+        "chunk_index": 3,
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location",
+        "h1_title": "Fiery Gourd",
+        "source_file": "330.Fiery_Gourd.md"
+      },
+      "document": "The Fiery Gourd in Black Myth: Wukong can be found in Mindfulness Cliff in the Valley of Ecstasy in The New West. From the Shrine, drop down into the area below and continue through the caves and cliffs."
+    },
+    {
+      "fused_score": 0.4499853491783142,
+      "bm25_score": 0.0,
+      "dense_score": 0.6428362131118774,
+      "metadata": {
+        "h1_title": "Crouching Tiger Temple Walkthrough",
+        "chunk_index": 3,
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md"
+      },
+      "document": "The Crouching Tiger Temple is one of the two sub-regions you’ll need to explore in Chapter 2 of Black Myth Wukong in order to unlock the large sealed doors that lead to the end of the chapter. You can first reach this area by heading through the Sandgate Village and defeating the King of Flowing Sands and Second Rat Prince, taking the left path through the Valley of Despair and through a crack in the wall leading to a small canyon."
+    },
+    {
+      "fused_score": 0.4497809052467346,
+      "bm25_score": 0.0,
+      "dense_score": 0.642544150352478,
+      "metadata": {
+        "h1_title": "Snowhill Path Walkthrough",
+        "chunk_index": 3,
+        "source_file": "21.Snowhill_Path_Walkthrough.md"
+      },
+      "document": "In Black Myth Wukong's third chapter, the Destined One will travel far from the arid deserts to the snowy mountaintops of The New West, where you'll spy an odd character masquerading as a statue."
+    },
+    {
+      "fused_score": 0.44386429786682124,
+      "bm25_score": 0.0,
+      "dense_score": 0.634091854095459,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Gall Gem Location",
+        "h1_title": "Gall Gem",
+        "source_file": "350.Gall_Gem.md",
+        "chunk_index": 4
+      },
+      "document": "The Gall Gem Soak in Black Myth: Wukong can be found in Bamboo Grove \\- Marsh of White Mist Shrine in Black Wind Mountain after talking to the Shen Monkey Vendor upon freeing him from the enemy attacking him."
+    },
+    {
+      "fused_score": 0.4381699085235595,
+      "bm25_score": 0.0,
+      "dense_score": 0.6259570121765137,
+      "metadata": {
+        "h1_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "chunk_index": 12,
+        "h2_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "source_file": "198.How_to_Upgrade_Your_Health,_Magic,_and_Stamina.md",
+        "h3_title": "How to Upgrade Health, Mana, and Stamina with Xu Dog"
+      },
+      "document": "In Chapter 2 of Black Myth: Wukong, you can explore the Crouching Tiger Temple. You can even enter the Crouching Tiger Temple Cellar if you use the Sterness of Stone and Keeness of Tiger Key Items to unlock it."
+    },
+    {
+      "fused_score": 0.4323840618133545,
+      "bm25_score": 0.0,
+      "dense_score": 0.6176915168762207,
+      "metadata": {
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md",
+        "chunk_index": 2,
+        "h1_title": "Chapter 2 Walkthrough Sections"
+      },
+      "document": "Chapter 2 of Black Myth: Wukong takes place in the arid badlands of the Yellow Wind Ridge, where a mysterious Rat Sage has taken control of the region with his Yaoguai army."
+    },
+    {
+      "fused_score": 0.4323352873325348,
+      "bm25_score": 0.0,
+      "dense_score": 0.6176218390464783,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Foothills Walkthrough"
+      },
+      "document": "Chapter 6 of Black Myth: Wukong begins in the Foothills of Mount Huago with Zhu Bajie and the Destined One starting their ascent up the mountain after acquiring five of the Great Sage's relics. Below, you'll find a Walkthrough of the first major area of Mount Huaguo as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.4299463391304016,
+      "bm25_score": 0.0,
+      "dense_score": 0.6142090559005737,
+      "metadata": {
+        "chunk_index": 3,
+        "h2_title": "Where to Find the Whiteclad Noble",
+        "source_file": "64.Whiteclad_Noble.md",
+        "h1_title": "Whiteclad Noble"
+      },
+      "document": "As a required boss, you can't miss running into this character when exploring Black Wind Mountain. You'll find him guarding the end of the Marsh of White Mist in the Bamboo Grove, past where you save and befriend the Shen Monkey that can upgrade your Gourd."
+    },
+    {
+      "fused_score": 0.4297848284244537,
+      "bm25_score": 0.0,
+      "dense_score": 0.6139783263206482,
+      "metadata": {
+        "source_file": "83.Yellow-Robed_Squire.md",
+        "h1_title": "Yellow-Robed Squire",
+        "chunk_index": 1
+      },
+      "document": "The Yellow-Robed Squire is a optional Character questline culminating in a boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located at the far end of the Fright Cliff, you'll first have to fetch several items for this Drunken Boar before you can fight him to unlock a Secret Area."
+    },
+    {
+      "fused_score": 0.42709071636199947,
+      "bm25_score": 0.0,
+      "dense_score": 0.6101295948028564,
+      "metadata": {
+        "chunk_index": 2,
+        "h1_title": "Chapter 5 - Golden Child, Crimson Blood",
+        "source_file": "35.Chapter_5_-_Golden_Child,_Crimson_Blood.md",
+        "h2_title": "Chapter 5 Walkthrough Sections"
+      },
+      "document": "Chapter 5 of Black Myth: Wukong takes place in The Flaming Mountains, where lava flows and the paths are covered in ash. With the help of familiar faces, the Destined One treads the treacherous path to come face to face with the Bull King."
+    },
+    {
+      "fused_score": 0.4270152390003204,
+      "bm25_score": 0.0,
+      "dense_score": 0.6100217700004578,
+      "metadata": {
+        "h1_title": "Chapter 4 - Rosy Cheeks, Gray Hair",
+        "source_file": "27.Chapter_4_-_Rosy_Cheeks,_Gray_Hair.md",
+        "h2_title": "Chapter 4 Walkthrough Sections",
+        "chunk_index": 2
+      },
+      "document": "Chapter 4 of Black Myth: Wukong takes place in the darkened caves of The Webbed Hollow, where insect guai run rampant under the control of a mysterious lady that holds one of the Great Sage's Senses that the Destined One seeks."
+    },
+    {
+      "fused_score": 0.4258503675460815,
+      "bm25_score": 0.0,
+      "dense_score": 0.6083576679229736,
+      "metadata": {
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Snowhill Path Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 3 begins in the freezing mountain trail toward The New West. Below you'll find a guide for the first major area of The New West: Snowhill Path, as well as how to win your first encounter with Macaque Chief, and defeat the mighty Kang-Jin Loong."
+    },
+    {
+      "fused_score": 0.42533954977989197,
+      "bm25_score": 0.0,
+      "dense_score": 0.6076279282569885,
+      "metadata": {
+        "h1_title": "Crouching Tiger Temple Walkthrough",
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "The Crouching Tiger Temple is one of two possible second main regions of Chapter 2 in the Yellow Wind Ridge of Black Myth: Wukong. Below you'll find a guide for the Temple and its main boss fight against the Tiger Vanguard, as well as the secret Cellar beneath it once you have the Keeness of Tiger."
+    },
+    {
+      "fused_score": 0.42528994083404537,
+      "bm25_score": 0.0,
+      "dense_score": 0.6075570583343506,
+      "metadata": {
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "5.Walkthrough.md",
+        "h1_title": "Walkthrough",
+        "chunk_index": 6
+      },
+      "document": "Chapter 1 of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.42519568800926205,
+      "bm25_score": 0.0,
+      "dense_score": 0.607422411441803,
+      "metadata": {
+        "chunk_index": 6,
+        "source_file": "232.Jingubang.md",
+        "h2_title": "Black Myth: Wukong Jingubang Location",
+        "h1_title": "Jingubang"
+      },
+      "document": "Jingubang can be found in Chapter 6 in Mount Huaguo upon defeating Gold Armored Rhino, Cloudtreading Deer, Feng-Tail General, and Emerald-Armed Mantis. All of these are mandatory bosses. When defeated you can use the Somersault Cloud to head towards the trees with golden leaves and then the waterfall to progress the chapter as you reach the end."
+    },
+    {
+      "fused_score": 0.42408893704414363,
+      "bm25_score": 0.0,
+      "dense_score": 0.605841338634491,
+      "metadata": {
+        "source_file": "209.How_to_Unlock_the_Chapter_4_Secret_Area.md",
+        "chunk_index": 1,
+        "h1_title": "How to Unlock the Chapter 4 Secret Area"
+      },
+      "document": "The secrets continue into Chapter 4 of Black Myth: Wukong, with an entire hidden area called the Purple Cloud Mountain to discover. If you want to be able to access this, there are actions you'll need to take early on in the level, which involve defeating the Venom Doaist mini-boss. Want to know the right path to follow in the Webbed Hollow to get started? Here's how to do it."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7343575520632154,
+      "bm25_score": 0.9979554955553632,
+      "dense_score": 0.6213870048522949,
+      "metadata": {
+        "source_file": "102.Green-Capped_Martialist.md",
+        "h1_title": "Green-Capped Martialist",
+        "h2_title": "Green-Capped Martialist Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4e/Wukong_Martial_9.jpg",
+        "alt_text": "Wukong Martial 9.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Green-Capped Martialist,\" a secret boss in Chapter 3 of \"Black Myth Wukong.\" It explains how to find this boss and lists the rewards for defeating him. The text then begins a guide for the boss fight, detailing the Martialist's various attacks, which primarily involve a fiery chakram used for ranged beams, projectile rings, deceptive throws, and close-range combos, often combined with teleportation to confuse the player.\n\nImage Summary:\nThis image shows the \"Green-Capped Martialist\" boss fight in a rocky, cave-like setting. The character, identified by a health bar at the bottom of the screen, is a central figure wearing a wide-brimmed hat and wielding a large, glowing, circular weapon. This visual corresponds to the guide's description of the boss and his \"fiery chakram.\" The presence of on-screen elements like health bars and ability icons indicates this is a screenshot from a video game, illustrating the encounter described in the text.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, describing more of the Martialist's abilities, such as deflecting attacks and creating clones. It explains that when his health is low, he will use two chakrams simultaneously. The guide provides strategies for victory, emphasizing the need to slow him down and track his movements. After the fight, the Martialist flees, and the player is rewarded with the \"Spell-Binder Spell\" by a \"mischievous little monk\" who also provides a hint for a future objective."
+    },
+    {
+      "fused_score": 0.7226189880629095,
+      "bm25_score": 0.9953420258428366,
+      "dense_score": 0.6057376861572266,
+      "metadata": {
+        "source_file": "102.Green-Capped_Martialist.md",
+        "h1_title": "Green-Capped Martialist",
+        "h2_title": "Green-Capped Martialist Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/16/Wukong_Martial_7.jpg",
+        "alt_text": "Wukong Martial 7.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Green-Capped Martialist,\" an optional boss in \"Black Myth Wukong.\" It serves as a guide for the boss fight, detailing the character's location, rewards, and various attacks. The Martialist uses a fiery chakram for moves like creating fire beams, deceptive throws, ground-slicing attacks, and teleporting ambushes, requiring the player to be prepared for frequent fire damage and relentless combos.\n\nImage Summary:\nThis image is a screenshot from the \"Green-Capped Martialist\" boss fight, as indicated by the health bar at the bottom. It depicts the boss, a dark, spiky figure, in a rocky arena during combat. The central action is a large, flaming chakram creating a fiery trail on the ground, visually representing one of the fire-based attacks described in the accompanying guide.\n\nFollowing Text Summary:\nThis text continues the boss fight guide, describing more of the Martialist's attacks, including one where he sends his chakram spinning around the arena with a fiery trail. It details strategies for his later phases, such as when he uses two chakrams or creates clones. After the boss is defeated and flees, the player is rewarded with the \"Spell-Binder Spell\" by a monk and receives a hint for a future objective."
+    },
+    {
+      "fused_score": 0.7154420018196106,
+      "bm25_score": 1.0,
+      "dense_score": 0.5934885740280151,
+      "metadata": {
+        "source_file": "102.Green-Capped_Martialist.md",
+        "h1_title": "Green-Capped Martialist",
+        "h2_title": "Green-Capped Martialist Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a5/Wukong_Martial_5.jpg",
+        "alt_text": "Wukong Martial 5.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Green-Capped Martialist,\" an optional secret boss in the game \"Black Myth Wukong.\" It begins a guide for the boss fight, describing the Martialist as a strong fighter who uses a fiery chakram for various attacks. These moves include creating a fiery beam, throwing the chakram deceptively before dashing to it for a wide swing, and sending it spinning along the ground. The guide advises players to be prepared for fire damage and the boss's relentless nature.\n\nImage Summary:\nThis image is a screenshot from the \"Green-Capped Martialist\" boss fight. It shows the boss, a muscular figure in a wide-brimmed hat, in a dark, rocky environment. He is captured mid-attack, swinging a large, fiery chakram that leaves a trail of sparks and embers. The presence of a health bar at the bottom of the screen labeled \"Green-Capped Martialist\" confirms the character's identity and the context of a boss battle, visually representing one of the attacks described in the guide.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, detailing more of the Martialist's attacks, such as teleporting, creating clones, and using two chakrams simultaneously when his health is low. It provides strategies for players, emphasizing the need to track the chakrams and exploit moments of vulnerability. After the boss is defeated, he flees, and a monk appears to reward the player with the \"Spell-Binder Spell,\" which enhances physical power at the cost of locking spells."
+    },
+    {
+      "fused_score": 0.712800186193983,
+      "bm25_score": 0.969426371379032,
+      "dense_score": 0.6028175354003906,
+      "metadata": {
+        "source_file": "102.Green-Capped_Martialist.md",
+        "h1_title": "Green-Capped Martialist",
+        "h2_title": "Green-Capped Martialist Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/91/Wukong_Martial_3.jpg",
+        "alt_text": "Wukong Martial 3.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Green-Capped Martialist,\" an optional boss in \"Black Myth Wukong\" found via a specific quest. A guide for the fight begins, describing the boss as a strong fighter who uses a fiery chakram. The guide advises players to carry medicine for burns and details the boss's first attack: spinning his chakram to create a portal that shoots a fiery beam.\n\nImage Summary:\nThis image illustrates a moment from the \"Green-Capped Martialist Boss Fight.\" From a player's perspective, it shows the boss, a figure in a wide-brimmed hat, standing in a snowy, rocky area. The boss is surrounded by a ring of fiery projectiles, visually representing one of the chakram-based attacks described in the guide. A health bar at the bottom of the screen identifies the enemy as the \"Green-Capped Martialist.\"\n\nFollowing Text Summary:\nThe text continues the boss fight guide, explaining that after the initial fiery beam, a ring of projectiles—like the one shown in the image—will zoom toward the player. It then details the Martialist's other moves, which include deceptive chakram throws, teleportation, creating clones, and using two chakrams at once when his health is low. The guide provides strategies for defeating him and describes the rewards, including the \"Spell-Binder Spell,\" which is given by a monk after the boss flees."
+    },
+    {
+      "fused_score": 0.7086314762776665,
+      "bm25_score": 0.9581346197742797,
+      "dense_score": 0.601701557636261,
+      "metadata": {
+        "source_file": "102.Green-Capped_Martialist.md",
+        "h1_title": "Green-Capped Martialist",
+        "h2_title": "Green-Capped Martialist Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/22/Wukong_Martial_4.jpg",
+        "alt_text": "Wukong Martial 4.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Green-Capped Martialist,\" an optional secret boss in a game called \"Black Myth Wukong.\" It explains how to find this boss and lists the rewards for defeating him. The text then begins a guide for the boss fight, describing the Martialist as a strong fighter who uses a fiery chakram. It details his initial attacks, which include shooting a fiery beam from the chakram and launching a ring of projectiles.\n\nImage Summary:\nThis image is a screenshot from the \"Green-Capped Martialist Boss Fight.\" It depicts a combat scene in a dark, rocky environment from a third-person perspective. The player character is in the foreground, facing the boss who is in the mid-ground. The boss, identified by a health bar at the bottom of the screen, appears to be executing an attack, as indicated by a circular, fiery particle effect on the ground, consistent with the guide's description of his flaming chakram weapon.\n\nFollowing Text Summary:\nThe text continues the detailed guide for defeating the Green-Capped Martialist. It describes his various deceptive moves, including tricky chakram throws, teleportation, creating clones, and deflecting attacks. The guide explains that the boss becomes more difficult below half health, using two chakrams at once. After providing strategies to counter these moves, the text describes the fight's conclusion: the boss flees, and a monk appears to reward the player with a \"Spell-Binder Spell\" and a hint for a future quest."
+    },
+    {
+      "fused_score": 0.6516078964163433,
+      "bm25_score": 0.7226762822235858,
+      "dense_score": 0.621150016784668,
+      "metadata": {
+        "source_file": "102.Green-Capped_Martialist.md",
+        "h1_title": "Green-Capped Martialist",
+        "h2_title": "Where to Find the Green-Capped Martialist",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e8/Wukong_Karma_7.jpg",
+        "alt_text": "Wukong Karma 7.jpg"
+      },
+      "document": "Preceding Text Summary:\nTo find the secret boss, the \"Green-Capped Martialist,\" the player must follow a Treasure Hunter's quest. This involves first meeting the Treasure Hunter at the Bitter Lake and later finding him again in the Valley of Ecstasy, where he is discovered freezing from the cold while sitting in a large tree in the Towers of Karma area.\n\nImage Summary:\nThis image depicts a scene from the \"Where to Find the Green-Capped Martialist\" quest. In a snowy, forested area with stone towers, the player character stands before the Treasure Hunter, who is sitting in the snow surrounded by a magical circle of fire. The Treasure Hunter is speaking, providing a clue about a \"secret Melon Field\" where \"Buddha planted watermelons.\"\n\nFollowing Text Summary:\nThe text explains that the player must use a \"Circle of Fire Spell\" to warm the Treasure Hunter, who will then give more clues to a secret Melon Field. Following these clues leads the player to a cave with a large Buddha statue. As the player approaches, the Treasure Hunter reveals his true form as the Green-Capped Martialist and initiates the boss fight."
+    },
+    {
+      "fused_score": 0.6357179232670165,
+      "bm25_score": 0.7409966615283812,
+      "dense_score": 0.590598464012146,
+      "metadata": {
+        "source_file": "102.Green-Capped_Martialist.md",
+        "h1_title": "Green-Capped Martialist",
+        "h2_title": "Where to Find the Green-Capped Martialist",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/df/Wukong_Karma_6.jpg",
+        "alt_text": "Wukong Karma 6.jpg"
+      },
+      "document": "Preceding Text Summary:\nTo find the secret boss known as the Green-Capped Martialist, the player must begin a \"Treasure Hunter's Quest\" in Chapter 3. The quest starts by finding a Treasure Hunter on the North Shore of the Bitter Lake, saving him from bats, and speaking with him to learn about his search.\n\nImage Summary:\nThis image illustrates the second encounter with the Treasure Hunter in a guide on \"Where to Find the Green-Capped Martialist.\" The player character is shown in a snowy forest approaching the Treasure Hunter, who is sitting in a large, gnarled tree. The subtitle, \"Fire. I need fire...\", is the Treasure Hunter's plea for help, indicating he is freezing and requires assistance.\n\nFollowing Text Summary:\nAfter the scene depicted in the image, the player must use a fire spell to warm the Treasure Hunter. In gratitude, he provides more clues to a secret location. Following these clues leads to a cave where the Treasure Hunter reveals his true form as the Green-Capped Martialist and attacks, beginning the boss fight."
+    },
+    {
+      "fused_score": 0.6304387669682869,
+      "bm25_score": 0.6669363713663055,
+      "dense_score": 0.6147969365119934,
+      "metadata": {
+        "source_file": "102.Green-Capped_Martialist.md",
+        "h1_title": "Green-Capped Martialist",
+        "h2_title": "Where to Find the Green-Capped Martialist",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c4/Wukong_Martial_1.jpg",
+        "alt_text": "Wukong Martial 1.jpg"
+      },
+      "document": "Preceding Text Summary:\nTo find the secret boss, the \"Green-Capped Martialist,\" the player must follow a Treasure Hunter's quest. The final step of this quest directs the player to a cliff near the Brook of Bliss, from which they must drop down into a large, open cave that contains a large Buddha Statue.\n\nImage Summary:\nThis image shows the player character having arrived at the location described in the text. From a third-person perspective, the character stands in a large, dark, and foggy cave, facing a massive, seated Buddha statue in the distance. This area is the \"secret Melon Field\" and serves as the arena for the boss fight with the Green-Capped Martialist.\n\nFollowing Text Summary:\nThe following text reveals that upon entering this area and approaching, the Treasure Hunter the player has been assisting will reveal his true form as the boss and attack, initiating the fight."
+    },
+    {
+      "fused_score": 0.4406385898590088,
+      "bm25_score": 0.0,
+      "dense_score": 0.629483699798584,
+      "metadata": {
+        "h2_title": "Where to Find the Green-Capped Martialist",
+        "h1_title": "Green-Capped Martialist",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e8/Wukong_Brook_6.jpg",
+        "h3_title": "",
+        "source_file": "102.Green-Capped_Martialist.md",
+        "alt_text": "Wukong Brook 6.jpg"
+      },
+      "document": "Preceding Text Summary:\nTo find the secret boss, the \"Green-Capped Martialist,\" the player must follow a Treasure Hunter's quest. After first meeting the Treasure Hunter at Bitter Lake, the player must find him again in the \"Towers of Karma\" sub-region. He will be found freezing in a large tree to the left of a shrine, and the player must use a fire spell to warm him up.\n\nImage Summary:\nThis image displays a third-person view of a player character in a snowy, wintry landscape overlooking a small lake. Based on the context, this is the \"Towers of Karma\" area. The image serves as a visual guide, showing the location where the player needs to search for the freezing Treasure Hunter mentioned in the preceding text.\n\nFollowing Text Summary:\nAfter helping the Treasure Hunter, the player must follow his clues to a different location. By going down a hill and following a stream, the player will find a cliff. From there, they can drop into a hidden cave containing a large statue, which is the location of the boss fight where the Treasure Hunter reveals his true form and attacks."
+    },
+    {
+      "fused_score": 0.4285142719745636,
+      "bm25_score": 0.0,
+      "dense_score": 0.612163245677948,
+      "metadata": {
+        "source_file": "102.Green-Capped_Martialist.md",
+        "h1_title": "Green-Capped Martialist",
+        "h2_title": "Where to Find the Green-Capped Martialist",
+        "h3_title": "",
+        "alt_text": "Wukong Brook 11.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ac/Wukong_Brook_11.jpg"
+      },
+      "document": "Preceding Text Summary:\nTo find the secret \"Green-Capped Martialist\" boss, the player must follow a Treasure Hunter's quest. After helping the Treasure Hunter in the Towers of Karma, the player is directed to a secret location by following the Brook of Bliss' stream to its end.\n\nImage Summary:\nThis image illustrates the final step in locating the secret boss. It shows the player character standing on the edge of a snowy cliff next to a lit brazier, looking down into a dark area below. This is the specific spot the player must reach to find the entrance to the boss's lair.\n\nFollowing Text Summary:\nFrom this cliff, the player must look down and find a place to drop into a large cave. Inside the cave, the Treasure Hunter the player has been helping will reveal his true identity as the boss and initiate a fight."
+    },
+    {
+      "fused_score": 0.4197629451751709,
+      "bm25_score": 0.0,
+      "dense_score": 0.5996613502502441,
+      "metadata": {
+        "alt_text": "Wukong Bitter 18.jpg",
+        "h2_title": "Where to Find the Green-Capped Martialist",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9a/Wukong_Bitter_18.jpg",
+        "h1_title": "Green-Capped Martialist",
+        "source_file": "102.Green-Capped_Martialist.md",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional secret boss fight in Chapter 3 against the \"Green-Capped Martialist.\" To encounter this boss, the player must undertake a \"Treasure Hunter's Quest\" that starts at the Bitter Lake and leads to a secret area. The text also lists the rewards for defeating the boss.\n\nImage Summary:\nThis in-game screenshot shows a player character in a snowy, mountainous landscape, standing before a large, ornate East-Asian style gate. Based on the context, this image serves as a visual guide, illustrating a key location on the path to finding the Green-Capped Martialist, likely the gate mentioned in the first step of the quest.\n\nFollowing Text Summary:\nThe text provides a step-by-step guide to finding the boss. The player must first find a Treasure Hunter near a gate, save him from bats, and then find him again later, freezing in a tree. After helping him with a fire spell, the player follows his clues to a secret cave, where the Treasure Hunter reveals his true form as the boss and initiates the fight."
+    },
+    {
+      "fused_score": 0.41898301243782043,
+      "bm25_score": 0.0,
+      "dense_score": 0.5985471606254578,
+      "metadata": {
+        "h3_title": "",
+        "h2_title": "How to Find Emerald-Armed Mantis",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4a/Foothills_Walkthrough_%28143%29.png",
+        "h1_title": "Emerald-Armed Mantis",
+        "alt_text": "Foothills Walkthrough \\(143\\).png",
+        "source_file": "157.Emerald-Armed_Mantis.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Emerald-Armed Mantis,\" a key boss character in Chapter 6 of the game \"Black Myth: Wukong.\" It sets the stage for a guide on how to locate this enemy for a battle.\n\nImage Summary:\nThis image serves as a visual guide, showing a character on a cloud overlooking a vast, misty, and forested landscape. A red arrow directs the viewer's attention to a specific golden-leafed tree in the distance, indicating a key location within the game world.\n\nFollowing Text Summary:\nThe text provides instructions for finding the Emerald-Armed Mantis. After defeating other specific enemies, the player must locate the \"golden tree\" shown in the image, which will be surrounded by a slight fog. Approaching this tree will trigger the start of the encounter."
+    },
+    {
+      "fused_score": 0.4164607584476471,
+      "bm25_score": 0.0,
+      "dense_score": 0.5949439406394958,
+      "metadata": {
+        "h3_title": "",
+        "h2_title": "Black Wind Mountain Celestial Nonary Pill",
+        "h1_title": "Celestial Nonary Pill Locations",
+        "alt_text": "Black Mountain Nonary.jpg",
+        "source_file": "420.Celestial_Nonary_Pill_Locations.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/02/Black_Mountain_Nonary.jpg"
+      },
+      "document": "**Preceding Text Summary:**\nThe text introduces \"Celestial Nonary Pills\" as items in the game \"Black Myth: Wukong\" that permanently increase a player's maximum stamina. It provides a list of locations where these pills can be found, with the current section focusing specifically on the one in the Black Wind Mountain area.\n\n**Image Summary:**\nThis image is a screenshot from the game, showing the player character, a monkey-like figure holding a staff, in the Black Wind Mountain location. The character is standing on a weathered wooden platform before an ornate table or altar that holds golden bowls. The setting is a dimly lit, rocky environment, visually representing the area where the Celestial Nonary Pill can be found.\n\n**Following Text Summary:**\nThe text provides step-by-step instructions for finding the pill. After defeating a boss named the Black Wind King, the player must continue up a hill, fight through an ambush, and climb to a place called Bodhi Peak. The Celestial Nonary Pill is located there, inside a golden chest on the left."
+    },
+    {
+      "fused_score": 0.41594939827919003,
+      "bm25_score": 0.0,
+      "dense_score": 0.5942134261131287,
+      "metadata": {
+        "h2_title": "How to Find Feng-Tail General",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d3/Foothills_Walkthrough_.png",
+        "alt_text": "Foothills Walkthrough .png",
+        "source_file": "152.Feng-Tail_General.md",
+        "h3_title": "",
+        "h1_title": "Feng-Tail General"
+      },
+      "document": "Preceding Text Summary:\nThis text introduces a character named Feng-Tail General from \"Black Myth: Wukong.\" It explains that finding this character is a required task in Chapter 6 and serves as a test of the player's stamina and health, rather than a typical boss fight. The section is a guide on how to locate this character.\n\nImage Summary:\nThis image serves as a visual guide, showing a character flying on a cloud over a vast, mountainous landscape with forests and a body of water. A large red arrow points towards a specific area in the distance, indicating the direction the player should travel to find the Feng-Tail General.\n\nFollowing Text Summary:\nThis text provides the next steps in the guide. After defeating a \"Poison Chief,\" the player must fly left towards the water. There, they will find a giant creature. The instructions are to approach the creature, fly over to it after it jumps to a rock, and then land on its head."
+    },
+    {
+      "fused_score": 0.41109544038772583,
+      "bm25_score": 0.0,
+      "dense_score": 0.587279200553894,
+      "metadata": {
+        "source_file": "421.Celestial_Taiyi_Pill_Locations.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b8/The_New_West_Taiyi.jpg",
+        "alt_text": "The New West Taiyi.jpg",
+        "h2_title": "The New West Celestial Taiyi Pill",
+        "h3_title": "",
+        "h1_title": "Celestial Taiyi Pill Locations"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a collectible item called the \"Celestial Taiyi Pill\" from the game \"Black Myth: Wukong,\" which is used to upgrade the player's maximum Mana. It provides a list of locations where these pills can be found, with the current section focusing specifically on \"The New West Celestial Taiyi Pill.\"\n\nImage Summary:\nThis image serves as a visual guide, showing the location of \"The New West Celestial Taiyi Pill.\" In a snowy, rocky area, a character stands before a stone platform. On the platform rests a glowing golden item in a bowl, which is the collectible pill. An \"Open\" prompt indicates that the player can interact with and collect the item.\n\nFollowing Text Summary:\nThis text provides instructions on how to reach the location depicted in the image. To find the Celestial Taiyi Pill, the player must first defeat a boss named Captain Wise-Voice, proceed through a series of caves into a snowy area, and find the pill on a path to the right."
+    },
+    {
+      "fused_score": 0.4108894944190979,
+      "bm25_score": 0.0,
+      "dense_score": 0.5869849920272827,
+      "metadata": {
+        "h2_title": "Rat Imperial Guard Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/66/Rat_Imperial_Guard_Location.jpg",
+        "source_file": "430.Rat_Imperial_Guard_Spirit.md",
+        "h1_title": "Rat Imperial Guard Spirit",
+        "alt_text": "Rat Imperial Guard Location.jpg",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text provides instructions on how to find a foe called the \"Rat Imperial Guard\" in the game \"Black Myth: Wukong.\" To do so, the player must first go to Crouching Tiger Temple, defeat a different enemy, and then proceed through a town where the Rat Imperial Guard is located on a roof.\n\nImage Summary:\nThis image is a screenshot from the game, showing a player character with a staff approaching a large, traditional temple gate in a dark, wooded environment. Based on the context, this image likely illustrates the \"Crouching Tiger Temple,\" which is the starting point for the path to the Rat Imperial Guard, serving as a visual landmark for the player.\n\nFollowing Text Summary:\nThere is no text following the image."
+    },
+    {
+      "fused_score": 0.4096271157264709,
+      "bm25_score": 0.0,
+      "dense_score": 0.5851815938949585,
+      "metadata": {
+        "alt_text": "The Track Mindfulness Cliff Meditation Spot.jpg",
+        "h1_title": "Meditation Spots",
+        "h2_title": "The New West Meditation Spots (Chapter 3)",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2f/The_Track_Mindfulness_Cliff_Meditation_Spot.jpg",
+        "h3_title": "The Track, Mindfulness Cliff Meditation Spot",
+        "source_file": "479.Meditation_Spots.md"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" detailing the locations of \"Meditation Spots\" which grant the player a free Skill Point. This specific section focuses on finding the \"Mindfulness Cliff Meditation Spot\" located in \"The New West\" region.\n\nImage Summary:\nThis image is a gameplay screenshot showing the location of the \"Mindfulness Cliff Meditation Spot.\" A character is depicted in a snowy, circular arena at the base of a large rock cliff. According to the context, this arena is where a specific spirit must be defeated before the Meditation Spot can be accessed. A glowing, golden object lies on the ground near the character.\n\nFollowing Text Summary:\nThe text provides instructions for reaching this location, which involves passing through small cave entrances to find a large arena. To unlock the Meditation Spot, the player must first defeat a spirit named \"Non-White\" in this arena. The spot itself is described as facing a golden mural on the wall."
+    },
+    {
+      "fused_score": 0.4091720819473266,
+      "bm25_score": 0.0,
+      "dense_score": 0.5845315456390381,
+      "metadata": {
+        "h2_title": "Where to Find Red Loong",
+        "source_file": "68.Red_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/55/Wukong_Sandgate_63.jpg",
+        "h3_title": "",
+        "alt_text": "Wukong Sandgate 63.jpg",
+        "h1_title": "Red Loong"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Red Loong, a secret optional boss in the game \"Black Myth Wukong.\" Although located in a Chapter 1 area called Black Wind Mountain, the player cannot access this challenging fight until they have progressed to at least Chapter 2. Defeating Red Loong yields several rewards, including crafting materials and experience.\n\nImage Summary:\nThis image from a video game guide shows a player character running through a dry, rocky landscape with sparse vegetation. In the distance, there is a small shrine emitting a wisp of energy. Based on the context, this image serves as a visual guide, illustrating the path the player must take towards the \"Outside the Forest Shrine,\" a key landmark on the way to finding the secret boss, Red Loong.\n\nFollowing Text Summary:\nThe text provides a detailed walkthrough for accessing the Red Loong's lair. The player must first obtain a key item called the \"Loong Scales\" by luring an enemy to break a specific wall in the Valley of Despair. After acquiring the scales, the player must return to the Forest of Wolves, find a large waterfall near four statues, and use the item's power to evaporate the water, revealing the hidden path to the Red Loong."
+    },
+    {
+      "fused_score": 0.40597215890884397,
+      "bm25_score": 0.0,
+      "dense_score": 0.5799602270126343,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e2/Wukong_Longevity_19.jpg",
+        "alt_text": "Wukong Longevity 19.jpg",
+        "h2_title": "Where to Find Captain Kalpa-Wave",
+        "h1_title": "Captain Kalpa-Wave",
+        "h3_title": "",
+        "source_file": "104.Captain_Kalpa-Wave.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a required miniboss named Captain Kalpa-Wave, who is found in Chapter 3 of \"Black Myth Wukong.\" Defeating him is necessary to access the New Thunderclap Temple and progress the story. This section of the document explains where to find him.\n\nImage Summary:\nThis image is a screenshot from the game, showing the player's character walking up a snowy, rocky path toward a large temple in the distance. Based on the surrounding text, this visual guide shows the \"Path of Longevity\" leading to the New Thunderclap Temple, the location where the player will encounter Captain Kalpa-Wave.\n\nFollowing Text Summary:\nThe text provides directions to the location shown in the image, instructing the player to head toward the large pagoda tower of the New Thunderclap Temple. It explains that upon approach, a \"bloody miasma\" will block the path and congeal to form the boss, Captain Kalpa-Wave."
+    },
+    {
+      "fused_score": 0.4059643983840942,
+      "bm25_score": 0.0,
+      "dense_score": 0.579949140548706,
+      "metadata": {
+        "h2_title": "Guangmou Location",
+        "alt_text": "Small Cave Entrance.jpg",
+        "h1_title": "Guangmou Spirit",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/ce/Small_Cave_Entrance.jpg",
+        "h3_title": "",
+        "source_file": "426.Guangmou_Spirit.md"
+      },
+      "document": "Preceding Text Summary:\nThe text provides instructions on how to find a foe named Guangmou in the game \"Black Myth: Wukong\". It directs the player to follow a path to a large, open area and then pass through a small gap in a rock wall, where Guangmou will be waiting.\n\nImage Summary:\nThis image visually illustrates the location described in the text. It shows a player character running through a misty, forested path towards a narrow gap between rock formations. A large, menacing figure, presumably the foe Guangmou, is visible guarding the entrance to the right, confirming this is the location of the upcoming encounter.\n\nFollowing Text Summary:\nThere is no following text to provide additional context."
+    }
+  ]
+}

@@ -1,0 +1,528 @@
+{
+  "question": "Where is the Monk from the Sea located in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "105.Monk_from_the_Sea-2.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8431126475334167,
+      "bm25_score": 1.0,
+      "dense_score": 0.7758752107620239,
+      "metadata": {
+        "source_file": "105.Monk_from_the_Sea.md",
+        "h1_title": "Monk from the Sea",
+        "chunk_index": 1
+      },
+      "document": "The Monk from the Sea is an optional miniboss fight that you can encounter in Chapter 3 of Black Myth Wukong. A much tougher variant of the other Sea Monks you can encounter in The New West, this boss hides within the New Thunderclap Temple."
+    },
+    {
+      "fused_score": 0.7150291210070072,
+      "bm25_score": 0.8851203539817928,
+      "dense_score": 0.6421328783035278,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "h1_title": "New Thunderclap Temple Walkthrough",
+        "h2_title": "Yaoguai Chief Miniboss Fight - Monk from the Sea",
+        "chunk_index": 36
+      },
+      "document": "Monk from the Sea"
+    },
+    {
+      "fused_score": 0.6711486117367889,
+      "bm25_score": 0.7364876721716408,
+      "dense_score": 0.6431461572647095,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 3 Secrets",
+        "h2_title": "Transformation Spell: Hoarfrost",
+        "chunk_index": 56
+      },
+      "document": "In the New Thunderclap Temple, there's an optional boss called the Monk from the Sea. Explore the right side of the temple and you'll come to an open area, where the Monk from the Sea will jump out at you from an altar. After defeating the optional mini-boss, you'll be rewarded with Hoarfrost."
+    },
+    {
+      "fused_score": 0.6325523069812882,
+      "bm25_score": 0.6528977722969412,
+      "dense_score": 0.6238328218460083,
+      "metadata": {
+        "source_file": "448.Blade_Monk_Spirit.md",
+        "h1_title": "Blade Monk Spirit",
+        "chunk_index": 1
+      },
+      "document": "**Blade Monk** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Blade Monk offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about Blade Monk, including where to find him, how to defeat him, and what power his Spirit gives you."
+    },
+    {
+      "fused_score": 0.5030919551849365,
+      "bm25_score": 0.0,
+      "dense_score": 0.7187027931213379,
+      "metadata": {
+        "h1_title": "Monk from the Sea",
+        "chunk_index": 3,
+        "source_file": "105.Monk_from_the_Sea.md",
+        "h2_title": "Where to Find The Monk from the Sea"
+      },
+      "document": "The Monk from the Sea is an optional boss, and hides within the New Thunderclap Temple at the far end of the Valley of Ecstasy in The New West. To find him, you'll need to explore an optional path once inside the temple grounds."
+    },
+    {
+      "fused_score": 0.48065953254699706,
+      "bm25_score": 0.0,
+      "dense_score": 0.6866564750671387,
+      "metadata": {
+        "chunk_index": 4,
+        "h1_title": "Gall Gem",
+        "h2_title": "Black Myth: Wukong Gall Gem Location",
+        "source_file": "350.Gall_Gem.md"
+      },
+      "document": "The Gall Gem Soak in Black Myth: Wukong can be found in Bamboo Grove \\- Marsh of White Mist Shrine in Black Wind Mountain after talking to the Shen Monkey Vendor upon freeing him from the enemy attacking him."
+    },
+    {
+      "fused_score": 0.47847323417663573,
+      "bm25_score": 0.0,
+      "dense_score": 0.6835331916809082,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Celestial Lotus Seeds Location",
+        "h1_title": "Celestial Lotus Seeds",
+        "source_file": "351.Celestial_Lotus_Seeds.md",
+        "chunk_index": 4
+      },
+      "document": "The Celestial Lotus Seeds Soak in Black Myth: Wukong can be found in Bamboo Grove \\- Marsh of White Mist Shrine in Black Wind Mountain after talking to the Shen Monkey Vendor upon freeing him from the enemy attacking him."
+    },
+    {
+      "fused_score": 0.45929539203643793,
+      "bm25_score": 0.0,
+      "dense_score": 0.6561362743377686,
+      "metadata": {
+        "chunk_index": 5,
+        "h2_title": "Where to Find The Monk from the Sea",
+        "source_file": "105.Monk_from_the_Sea.md",
+        "h1_title": "Monk from the Sea",
+        "h3_title": "Monk from the Sea Miniboss Fight and Guide"
+      },
+      "document": "The Monk from the Sea is essentially a supercharged version of the already tough Sea Monks you've been encountering since escaping the Pagoda Realm's prison. While you may recognize a good number of his moves, you'll soon find that he's also been infused with a lot of frost power, and can quickly chill and render you immobile before dealing a killing blow. As such, having chill-resistant items and curios will be of great help here."
+    },
+    {
+      "fused_score": 0.4552121043205261,
+      "bm25_score": 0.0,
+      "dense_score": 0.6503030061721802,
+      "metadata": {
+        "h1_title": "Snowhill Path Walkthrough",
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "chunk_index": 3
+      },
+      "document": "In Black Myth Wukong's third chapter, the Destined One will travel far from the arid deserts to the snowy mountaintops of The New West, where you'll spy an odd character masquerading as a statue."
+    },
+    {
+      "fused_score": 0.45512632131576536,
+      "bm25_score": 0.0,
+      "dense_score": 0.650180459022522,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Shen Monkey Questline",
+        "source_file": "48.Shen_Monkey_Questline.md"
+      },
+      "document": "The Shen Monkey is a friendly character and merchant you can meet in Chapter 1 of Black Myth Wukong. After being rescued, he will offer a variety of services to improve your healing Gourd, as well as selling new items as you progress through the game."
+    },
+    {
+      "fused_score": 0.45365015268325803,
+      "bm25_score": 0.0,
+      "dense_score": 0.6480716466903687,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "h2_title": "How to Save the Shen Monkey",
+        "h1_title": "Shen Monkey Questline",
+        "chunk_index": 2
+      },
+      "document": "You’ll first meet the Shen Monkey halfway into Chapter 1 in the Bamboo Grove of the Black Wind Mountain. After defeating the Yaoguai Chief, Guangmou, you’ll reach the **Marsh of the White Mist** Shrine."
+    },
+    {
+      "fused_score": 0.4505533695220947,
+      "bm25_score": 0.0,
+      "dense_score": 0.6436476707458496,
+      "metadata": {
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md",
+        "chunk_index": 2,
+        "h2_title": "Chapter 3 Walkthrough Sections",
+        "h1_title": "Chapter 3 - White Snow, Ice Cold"
+      },
+      "document": "Chapter 3 of Black Myth: Wukong takes place in the frigid mountains of The New West, where the devious Yellowbrow has taken control of one of the Great Sage's six senses for his own ends."
+    },
+    {
+      "fused_score": 0.4494663119316101,
+      "bm25_score": 0.0,
+      "dense_score": 0.6420947313308716,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "h1_title": "Crouching Tiger Temple Walkthrough",
+        "chunk_index": 3
+      },
+      "document": "The Crouching Tiger Temple is one of the two sub-regions you’ll need to explore in Chapter 2 of Black Myth Wukong in order to unlock the large sealed doors that lead to the end of the chapter. You can first reach this area by heading through the Sandgate Village and defeating the King of Flowing Sands and Second Rat Prince, taking the left path through the Valley of Despair and through a crack in the wall leading to a small canyon."
+    },
+    {
+      "fused_score": 0.448711621761322,
+      "bm25_score": 0.0,
+      "dense_score": 0.6410166025161743,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Foothills Walkthrough",
+        "source_file": "42.Foothills_Walkthrough.md"
+      },
+      "document": "Chapter 6 of Black Myth: Wukong begins in the Foothills of Mount Huago with Zhu Bajie and the Destined One starting their ascent up the mountain after acquiring five of the Great Sage's relics. Below, you'll find a Walkthrough of the first major area of Mount Huaguo as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.4486987709999084,
+      "bm25_score": 0.0,
+      "dense_score": 0.6409982442855835,
+      "metadata": {
+        "source_file": "35.Chapter_5_-_Golden_Child,_Crimson_Blood.md",
+        "chunk_index": 2,
+        "h1_title": "Chapter 5 - Golden Child, Crimson Blood",
+        "h2_title": "Chapter 5 Walkthrough Sections"
+      },
+      "document": "Chapter 5 of Black Myth: Wukong takes place in The Flaming Mountains, where lava flows and the paths are covered in ash. With the help of familiar faces, the Destined One treads the treacherous path to come face to face with the Bull King."
+    },
+    {
+      "fused_score": 0.44761772155761714,
+      "bm25_score": 0.0,
+      "dense_score": 0.6394538879394531,
+      "metadata": {
+        "h1_title": "Fiery Gourd",
+        "source_file": "330.Fiery_Gourd.md",
+        "chunk_index": 3,
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location"
+      },
+      "document": "The Fiery Gourd in Black Myth: Wukong can be found in Mindfulness Cliff in the Valley of Ecstasy in The New West. From the Shrine, drop down into the area below and continue through the caves and cliffs."
+    },
+    {
+      "fused_score": 0.4415673911571502,
+      "bm25_score": 0.0,
+      "dense_score": 0.630810558795929,
+      "metadata": {
+        "h3_title": "How to Upgrade Health, Mana, and Stamina with Xu Dog",
+        "h1_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "source_file": "198.How_to_Upgrade_Your_Health,_Magic,_and_Stamina.md",
+        "h2_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "chunk_index": 12
+      },
+      "document": "In Chapter 2 of Black Myth: Wukong, you can explore the Crouching Tiger Temple. You can even enter the Crouching Tiger Temple Cellar if you use the Sterness of Stone and Keeness of Tiger Key Items to unlock it."
+    },
+    {
+      "fused_score": 0.44148840904235837,
+      "bm25_score": 0.0,
+      "dense_score": 0.6306977272033691,
+      "metadata": {
+        "h1_title": "Walkthrough",
+        "chunk_index": 6,
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "5.Walkthrough.md"
+      },
+      "document": "Chapter 1 of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.43612254858016963,
+      "bm25_score": 0.0,
+      "dense_score": 0.6230322122573853,
+      "metadata": {
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Forest of Wolves Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.4359479367733001,
+      "bm25_score": 0.0,
+      "dense_score": 0.6227827668190002,
+      "metadata": {
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md",
+        "chunk_index": 2,
+        "h1_title": "Chapter 2 Walkthrough Sections"
+      },
+      "document": "Chapter 2 of Black Myth: Wukong takes place in the arid badlands of the Yellow Wind Ridge, where a mysterious Rat Sage has taken control of the region with his Yaoguai army."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7120101809501648,
+      "bm25_score": 1.0,
+      "dense_score": 0.5885859727859497,
+      "metadata": {
+        "source_file": "105.Monk_from_the_Sea.md",
+        "h1_title": "Monk from the Sea",
+        "h2_title": "Where to Find The Monk from the Sea",
+        "h3_title": "Monk from the Sea Miniboss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f5/Wukong_Thunderclap_21.jpg",
+        "alt_text": "Wukong Thunderclap 21.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional miniboss from the game \"Black Myth Wukong\" called the \"Monk from the Sea,\" located in the New Thunderclap Temple. It describes the boss as a powerful, frost-infused version of a common enemy, noting its tentacle attacks and advising the player on how to counter them and prepare with chill-resistant items.\n\nImage Summary:\nThis image serves as a visual guide for the \"Monk from the Sea\" miniboss fight. It shows the boss, a humanoid creature with long appendages on its back, in a snowy temple courtyard. The boss is standing over the player character, who is lying on the ground, illustrating a moment from the challenging combat encounter described in the guide.\n\nFollowing Text Summary:\nThe text continues the guide by detailing the boss's other attacks, including throwing rocks and creating a dangerous frost-covered area on the ground. It also describes a leaping slam attack. The guide concludes by revealing that defeating this boss rewards the player with the \"Hoarfrost\" Transformation Spell, which allows them to turn into a Monk from the Sea."
+    },
+    {
+      "fused_score": 0.7032789376914459,
+      "bm25_score": 0.9421344888011475,
+      "dense_score": 0.6009122729301453,
+      "metadata": {
+        "source_file": "105.Monk_from_the_Sea.md",
+        "h1_title": "Monk from the Sea",
+        "h2_title": "Where to Find The Monk from the Sea",
+        "h3_title": "Monk from the Sea Miniboss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/ce/Wukong_Thunderclap_18.jpg",
+        "alt_text": "Wukong Thunderclap 18.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional miniboss from the game \"Black Myth Wukong\" called the \"Monk from the Sea.\" It details how to find this boss in the New Thunderclap Temple and begins a guide for the fight, explaining that it is a more powerful, frost-infused version of common enemies and that players should equip chill-resistant items.\n\nImage Summary:\nThis image is a screenshot depicting the miniboss fight against the \"Monk from the Sea.\" The scene is set in a snowy, rocky area with a shrine in the background. The player character is in the foreground facing the boss, a humanoid figure with long, tentacle-like appendages, who is captured mid-attack. The image visually illustrates the encounter described in the guide.\n\nFollowing Text Summary:\nThis text continues the guide, detailing the \"Monk from the Sea's\" specific attacks, which include tentacle strikes, throwing snowy boulders, and creating a frost-covered area that can immobilize the player. It also describes a leaping slam attack. Defeating the boss rewards the player with \"Hoarfrost,\" a Transformation Spell that allows them to become a Monk from the Sea."
+    },
+    {
+      "fused_score": 0.6981355021977846,
+      "bm25_score": 0.9927325482449348,
+      "dense_score": 0.5718796253204346,
+      "metadata": {
+        "source_file": "105.Monk_from_the_Sea.md",
+        "h1_title": "Monk from the Sea",
+        "h2_title": "Where to Find The Monk from the Sea",
+        "h3_title": "Monk from the Sea Miniboss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/54/Wukong_Thunderclap_19.jpg",
+        "alt_text": "Wukong Thunderclap 19.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional miniboss from the game \"Black Myth Wukong\" called the \"Monk from the Sea,\" located in the New Thunderclap Temple. It serves as a guide, explaining that this boss is a more powerful, frost-infused version of common enemies. The guide details some of its attacks, such as using tentacles to strike and throwing rocks, and advises players to use chill-resistant items.\n\nImage Summary:\nThis image is a screenshot from the game, depicting the miniboss fight described in the text. In a snowy temple courtyard, the player character faces the \"Monk from the Sea,\" a creature with a humanoid upper body and long, tentacle-like appendages. The boss is shown leaping through the air in an aggressive posture, illustrating the combat encounter detailed in the guide.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, focusing on the Monk's unique frost abilities. It describes how the boss can coat the area in frost, making it dangerous for the player. It also details a specific leaping attack that ends with a damaging blast. Defeating this boss rewards the player with the \"Hoarfrost\" Transformation Spell, allowing them to turn into a Monk from the Sea."
+    },
+    {
+      "fused_score": 0.6968536075568734,
+      "bm25_score": 0.9200519312145111,
+      "dense_score": 0.6011971831321716,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "h1_title": "New Thunderclap Temple Walkthrough",
+        "h2_title": "Yaoguai Chief Miniboss Fight - Monk from the Sea",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/ce/Wukong_Thunderclap_18.jpg",
+        "alt_text": "Wukong Thunderclap 18.jpg"
+      },
+      "document": "**Preceding Text Summary:**\nThe preceding text is from a walkthrough for the \"New Thunderclap Temple\" in the game \"Black Myth: Wukong.\" It introduces the first miniboss of the area, the \"Yaoguai Chief - Monk from the Sea.\" The text explains that this enemy is an enhanced version of a common foe, now with powerful frost attacks that can immobilize the player, and advises using chill-resistant gear for the fight.\n\n**Image Summary:**\nThis image is a screenshot from the video game, illustrating the \"Monk from the Sea\" miniboss fight described in the walkthrough. It shows the player character facing the enemy, a humanoid creature with tentacle-like appendages, in a snowy, rocky environment. The \"Monk from the Sea\" is captured mid-air, seemingly in the middle of an attack, visually representing the combat encounter the guide is explaining.\n\n**Following Text Summary:**\nThe following text provides a detailed strategy for defeating the \"Monk from the Sea,\" describing its specific attacks like tentacle strikes, boulder throws, and a frost-generating area-of-effect move. After detailing the fight and its reward, the text guides the player through the area that becomes accessible post-fight, pointing out new enemies, pathways, and collectible items."
+    },
+    {
+      "fused_score": 0.6882189102722311,
+      "bm25_score": 0.9353870775146963,
+      "dense_score": 0.5822896957397461,
+      "metadata": {
+        "source_file": "312.Hoarfrost.md",
+        "h1_title": "Hoarfrost",
+        "h2_title": "Black Myth: Wukong Hoarfrost Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a7/Black-myth-wukong-hoarfrost.jpg",
+        "alt_text": "Black-myth-wukong-hoarfrost.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a Transformation Spell called \"Hoarfrost\" from the game \"Black Myth: Wukong,\" which allows the player to turn into a \"Monk from the Sea\" and use frost-based attacks. It then provides specific directions on how to find this spell, starting from the \"New Thunderclap Temple - Temple Entrance Shrine\" and heading through an opening in a red wall to find the \"Monk from the Sea\" boss.\n\nImage Summary:\nThis image serves as a visual guide, illustrating the path described in the preceding text. It shows the player character in a snowy temple courtyard, with a large red arrow pointing towards an opening in a distant wall. This is the route the player must take to find the \"Monk from the Sea\" boss and obtain the Hoarfrost transformation.\n\nFollowing Text Summary:\nThe following text provides tips for the boss fight against the \"Monk From The Sea,\" which is found after following the path shown in the image. It advises players to deflect attacks, use gear with high chill resistance, and focus on repositioning to succeed."
+    },
+    {
+      "fused_score": 0.6834778415208302,
+      "bm25_score": 0.9068750298835316,
+      "dense_score": 0.587736189365387,
+      "metadata": {
+        "source_file": "105.Monk_from_the_Sea.md",
+        "h1_title": "Monk from the Sea",
+        "h2_title": "Where to Find The Monk from the Sea",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/71/Wukong_Thunderclap_14.jpg",
+        "alt_text": "Wukong Thunderclap 14.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional boss called the \"Monk from the Sea,\" located in the New Thunderclap Temple. It states that to find this boss, the player must follow an optional path within the temple grounds, and lists the rewards for defeating it.\n\nImage Summary:\nThis image serves as a visual guide, showing the player character in a snowy temple courtyard. The character, holding a glowing spear, is approaching a large, ornate altar surrounded by kneeling figures. According to the context, this is the specific location where the \"Monk from the Sea\" boss is found.\n\nFollowing Text Summary:\nThe text provides step-by-step directions to the location depicted in the image. It instructs the player on which path to take and reveals that upon entering this open area, the \"Monk from the Sea\" boss will jump out of an altar, initiating the fight."
+    },
+    {
+      "fused_score": 0.6793584597215625,
+      "bm25_score": 0.8661547939332236,
+      "dense_score": 0.5993028879165649,
+      "metadata": {
+        "source_file": "105.Monk_from_the_Sea.md",
+        "h1_title": "Monk from the Sea",
+        "h2_title": "Where to Find The Monk from the Sea",
+        "h3_title": "Monk from the Sea Miniboss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9a/Wukong_Thunderclap_24.jpg",
+        "alt_text": "Wukong Thunderclap 24.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide for an optional miniboss fight in the game \"Black Myth Wukong\" against a character named \"Monk from the Sea.\" It details the boss's location within a snowy area of the New Thunderclap Temple and describes its abilities, which include tentacle strikes and powerful frost attacks that can immobilize the player. The guide advises on strategies for the fight, such as using chill-resistant items and repositioning.\n\nImage Summary:\nThis in-game screenshot shows the aftermath of the described miniboss fight. The player's character stands in a snowy temple courtyard over the defeated \"Monk from the Sea.\" A glowing green item lies on the ground next to the fallen enemy, with a \"Pick Up\" prompt, indicating a reward for winning the battle.\n\nFollowing Text Summary:\nThe text explains that defeating this boss yields a significant reward called \"Hoarfrost.\" This item grants the player a new \"Transformation Spell,\" allowing them to turn into a Monk from the Sea and use its frost damage abilities against other enemies."
+    },
+    {
+      "fused_score": 0.6455111801012705,
+      "bm25_score": 0.8182442583588597,
+      "dense_score": 0.5714827179908752,
+      "metadata": {
+        "source_file": "105.Monk_from_the_Sea.md",
+        "h1_title": "Monk from the Sea",
+        "h2_title": "Where to Find The Monk from the Sea",
+        "h3_title": "Monk from the Sea Miniboss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/dc/Wukong_Thunderclap_20.jpg",
+        "alt_text": "Wukong Thunderclap 20.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional miniboss, the \"Monk from the Sea,\" found in the New Thunderclap Temple. It describes this boss as a more powerful, frost-infused version of standard Sea Monks. The guide details its attacks, which include tentacle strikes, throwing snowy boulders, and a key ability to rise into the air to create a frost-covered area that is difficult to see in the snowy environment.\n\nImage Summary:\nThis image is a gameplay screenshot from the \"Monk from the Sea\" miniboss fight. It depicts a player character in a snowy, mountainous landscape facing the boss, which is labeled with a health bar. The \"Monk from the Sea,\" a humanoid creature with long tentacles, is shown airborne in a large, snow-covered tree, visually representing the fight's setting and one of the boss's described abilities.\n\nFollowing Text Summary:\nThe text continues the fight guide, advising players to reposition frequently to avoid a leaping blast attack. Upon defeating the \"Monk from the Sea,\" the player is rewarded with \"Hoarfrost,\" a Transformation Spell that allows them to turn into the creature and use its frost abilities against other enemies."
+    },
+    {
+      "fused_score": 0.5476265127949407,
+      "bm25_score": 0.5031120166157652,
+      "dense_score": 0.5667041540145874,
+      "metadata": {
+        "source_file": "448.Blade_Monk_Spirit.md",
+        "h1_title": "Blade Monk Spirit",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d9/Blade_Monk_Location.png",
+        "alt_text": "Blade Monk Location.png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an enemy called the \"Blade Monk\" from the game \"Black Myth: Wukong.\" It explains that after defeating this foe, the player can absorb its \"Spirit\" to use its powers. The text serves as an introduction to a guide that will cover the Blade Monk's location, how to fight it, and the abilities its spirit provides.\n\nImage Summary:\nThis image appears to be a gameplay screenshot illustrating the \"Blade Monk Location\" mentioned in the preceding text. It shows a player character from a third-person perspective, standing on a rocky, snow-dusted ledge and looking towards a group of hostile figures in a darker, cavernous area ahead. These figures are likely the Blade Monks, setting the scene for the \"Blade Monk Fight\" described in the guide.\n\nFollowing Text Summary:\nThere is no following text."
+    },
+    {
+      "fused_score": 0.4203878343105316,
+      "bm25_score": 0.0,
+      "dense_score": 0.6005540490150452,
+      "metadata": {
+        "h3_title": "",
+        "h1_title": "The Stone Monkey",
+        "h2_title": "Peak of Innocence",
+        "alt_text": "Water Curtain Cave Walkthrough \\(4\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/ca/Water_Curtain_Cave_Walkthrough_%284%29.png",
+        "source_file": "160.The_Stone_Monkey.md"
+      },
+      "document": "Preceding Text Summary:\nThe provided text is from a guide for the game \"Black Myth: Wukong.\" It introduces \"The Stone Monkey\" as a major boss in Chapter 6 and sets the scene for the \"Peak of Innocence\" section of the game.\n\nImage Summary:\nThis image illustrates the beginning of the \"Peak of Innocence\" section. It shows a character, presumably the player, walking up a rocky, sunlit path on a peak. Further up the path, another character stands next to a large, mysterious-looking round stone, which is the objective the player is heading towards.\n\nFollowing Text Summary:\nThe text instructs the player to ascend the peak to find a character named Zhu Bajie standing near a mysterious stone. Interacting with this stone will transport the player to a different realm, where they will meet an \"Old Monkey\" for the next stage of the narrative."
+    },
+    {
+      "fused_score": 0.419555914402008,
+      "bm25_score": 0.0,
+      "dense_score": 0.5993655920028687,
+      "metadata": {
+        "h3_title": "",
+        "h1_title": "The Stone Monkey",
+        "h2_title": "Peak of Innocence",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4d/Water_Curtain_Cave_Walkthrough_%285%29.png",
+        "source_file": "160.The_Stone_Monkey.md",
+        "alt_text": "Water Curtain Cave Walkthrough \\(5\\).png"
+      },
+      "document": "Preceding Text Summary:\nIn a section titled \"Peak of Innocence,\" the player ascends a peak, finds a character named Zhu Bajie near a mysterious stone, and interacts with the stone to be transported to another realm. This action precedes a boss fight with \"The Stone Monkey.\"\n\nImage Summary:\nThis image depicts the scene within the new realm the player has been transported to. On a rocky shore next to a body of water, three figures stand near a small wooden dock with a boat in the foreground. The characters, illuminated by a lantern, appear to be waiting for the player to begin a journey across the water, setting the stage for the events described in the following text.\n\nFollowing Text Summary:\nUpon arriving in this new location, the player encounters a character called the \"Old Monkey.\" He instructs the player to get into a boat, which he will then guide across the water while narrating the memories of a character named Wukong."
+    },
+    {
+      "fused_score": 0.4167044639587402,
+      "bm25_score": 0.0,
+      "dense_score": 0.5952920913696289,
+      "metadata": {
+        "source_file": "420.Celestial_Nonary_Pill_Locations.md",
+        "h2_title": "Black Wind Mountain Celestial Nonary Pill",
+        "h1_title": "Celestial Nonary Pill Locations",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/02/Black_Mountain_Nonary.jpg",
+        "alt_text": "Black Mountain Nonary.jpg"
+      },
+      "document": "**Preceding Text Summary:**\nThe text introduces \"Celestial Nonary Pills\" as items in the game \"Black Myth: Wukong\" that permanently increase a player's maximum stamina. It provides a list of locations where these pills can be found, with the current section focusing specifically on the one in the Black Wind Mountain area.\n\n**Image Summary:**\nThis image is a screenshot from the game, showing the player character, a monkey-like figure holding a staff, in the Black Wind Mountain location. The character is standing on a weathered wooden platform before an ornate table or altar that holds golden bowls. The setting is a dimly lit, rocky environment, visually representing the area where the Celestial Nonary Pill can be found.\n\n**Following Text Summary:**\nThe text provides step-by-step instructions for finding the pill. After defeating a boss named the Black Wind King, the player must continue up a hill, fight through an ambush, and climb to a place called Bodhi Peak. The Celestial Nonary Pill is located there, inside a golden chest on the left."
+    },
+    {
+      "fused_score": 0.4056223094463348,
+      "bm25_score": 0.0,
+      "dense_score": 0.5794604420661926,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c7/Monkey_Shop.jpg",
+        "alt_text": "Monkey Shop.jpg",
+        "h1_title": "Awaken Wine Worm Locations",
+        "h3_title": "",
+        "h2_title": "Marsh of the White Mist Awaken Wine Worms",
+        "source_file": "416.Awaken_Wine_Worm_Locations.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"Awaken Wine Worms,\" a collectible item in the game \"Black Myth: Wukong\" that improves the player's healing ability. It states that these items can be used at the Monkey's cave, which is located in the \"Marsh of the White Mist,\" the area this section of the guide focuses on.\n\nImage Summary:\nThis image displays a scene from the game, showing the player character inside the \"Monkey's cave in the Marsh of the White Mist.\" The player is positioned to interact with a seated, monkey-like character, as indicated by the \"Talk\" prompt. This character is likely the \"Monkey\" mentioned in the text, with whom the player can use or acquire Awaken Wine Worms.\n\nFollowing Text Summary:\nThe text explains that players can later return to this location and purchase more \"Awaken Wine Worms\" from the monkey character shown in the image."
+    },
+    {
+      "fused_score": 0.4039464116096496,
+      "bm25_score": 0.0,
+      "dense_score": 0.5770663022994995,
+      "metadata": {
+        "h2_title": "Peak of Innocence",
+        "h1_title": "Water Curtain Cave and Birthstone Walkthrough",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4d/Water_Curtain_Cave_Walkthrough_%285%29.png",
+        "source_file": "43.Water_Curtain_Cave_and_Birthstone_Walkthrough.md",
+        "alt_text": "Water Curtain Cave Walkthrough \\(5\\).png"
+      },
+      "document": "Preceding Text Summary:\nAccording to the walkthrough for \"Peak of Innocence,\" the player character reaches the top of a peak, finds a character named Zhu Bajie, and interacts with a mysterious stone. This action transports the player to another realm, setting the stage for the scene depicted in the image.\n\nImage Summary:\nThis image shows the \"other realm\" the player has been transported to. From the perspective of someone on a boat, we see three figures on a rocky shore next to the water. Based on the text, one of these figures is the \"Old Monkey\" who is about to take the player on a boat trip. The other figures include one in ornate armor and another with animal-like features. The scene is dimly lit by a lantern, creating a mysterious atmosphere.\n\nFollowing Text Summary:\nThe text explains that after arriving in this new realm, the player meets the \"Old Monkey.\" He instructs the player to get on a boat and then ferries them across the water, during which he will recite the memories of a character named Wukong."
+    },
+    {
+      "fused_score": 0.40362109541893004,
+      "bm25_score": 0.0,
+      "dense_score": 0.5766015648841858,
+      "metadata": {
+        "h3_title": "The Track, Mindfulness Cliff Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2f/The_Track_Mindfulness_Cliff_Meditation_Spot.jpg",
+        "h1_title": "Meditation Spots",
+        "alt_text": "The Track Mindfulness Cliff Meditation Spot.jpg",
+        "h2_title": "The New West Meditation Spots (Chapter 3)",
+        "source_file": "479.Meditation_Spots.md"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" detailing the locations of \"Meditation Spots\" which grant the player a free Skill Point. This specific section focuses on finding the \"Mindfulness Cliff Meditation Spot\" located in \"The New West\" region.\n\nImage Summary:\nThis image is a gameplay screenshot showing the location of the \"Mindfulness Cliff Meditation Spot.\" A character is depicted in a snowy, circular arena at the base of a large rock cliff. According to the context, this arena is where a specific spirit must be defeated before the Meditation Spot can be accessed. A glowing, golden object lies on the ground near the character.\n\nFollowing Text Summary:\nThe text provides instructions for reaching this location, which involves passing through small cave entrances to find a large arena. To unlock the Meditation Spot, the player must first defeat a spirit named \"Non-White\" in this arena. The spot itself is described as facing a golden mural on the wall."
+    },
+    {
+      "fused_score": 0.40244078636169434,
+      "bm25_score": 0.0,
+      "dense_score": 0.5749154090881348,
+      "metadata": {
+        "h2_title": "How to Find the Stone Monkey",
+        "alt_text": "Foothills Walkthrough \\(144\\).png",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/15/Foothills_Walkthrough_%28144%29.png",
+        "source_file": "160.The_Stone_Monkey.md",
+        "h1_title": "The Stone Monkey"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"The Stone Monkey\" as a major boss in a game. The section \"How to Find the Stone Monkey\" begins a set of instructions for locating this character.\n\nImage Summary:\nThis image serves as a visual aid for the first step in the guide. It depicts a character on a cloud overlooking a rocky, forested landscape. A red arrow points to the left, indicating the path to take near a large rock formation with golden trees, as described in the following text.\n\nFollowing Text Summary:\nThe text provides detailed directions starting from the location in the image. It instructs the reader to go left, head towards a waterfall and into an archway leading to the \"Water Curtain Cave.\" The guide continues through the cave, detailing how to acquire a giant staff before finally reaching the \"Return Path Keeper's Shrine\" to find the boss."
+    },
+    {
+      "fused_score": 0.40196655988693236,
+      "bm25_score": 0.0,
+      "dense_score": 0.5742379426956177,
+      "metadata": {
+        "h2_title": "Birthstone - Heart of Birthstone",
+        "h3_title": "",
+        "source_file": "160.The_Stone_Monkey.md",
+        "alt_text": "Water Curtain Cave Walkthrough \\(14\\).png",
+        "h1_title": "The Stone Monkey",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9b/Water_Curtain_Cave_Walkthrough_%2814%29.png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"The Stone Monkey\" as a major, multi-phase boss fight found in Chapter 6 of the game. This encounter is part of a section titled \"Birthstone - Heart of Birthstone\" and is described as a challenging battle near the game's conclusion.\n\nImage Summary:\nThis image depicts the journey leading to the boss fight. Two silhouetted figures are shown in a small boat on the water at sunset, traveling towards a misty, rocky shore with unusual, large formations in the background. This scene illustrates the \"boat ride\" that takes the player to the \"Birthstone\" area where the Stone Monkey awaits.\n\nFollowing Text Summary:\nThe text confirms that this boat ride concludes at the \"Birthstone\" area. Upon arrival, the player will see the Stone Monkey in the distance and will be immediately thrown into a fight with it after a cutscene. A nearby shrine will serve as a respawn point if the player is defeated."
+    },
+    {
+      "fused_score": 0.40058777332305906,
+      "bm25_score": 0.0,
+      "dense_score": 0.5722682476043701,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/05/Wukong_Bitter_2.jpg",
+        "alt_text": "Wukong Bitter 2.jpg",
+        "h3_title": "",
+        "h1_title": "Bitter Lake Walkthrough",
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "h2_title": "North Shore of the Bitter Lake"
+      },
+      "document": "**Preceding Text Summary:**\nThe text introduces the \"North Shore of the Bitter Lake\" area in a walkthrough for the game \"Black Myth: Wukong.\" After arriving on the shore with a companion named Zhu Bajie, the guide advises the player to begin by exploring the optional areas to the left, facing away from the water.\n\n**Image Summary:**\nThis image visually depicts the initial gameplay on the North Shore. It shows the player character alongside their companion, Zhu Bajie, engaged in combat with several gaunt, humanoid enemies in a snowy, coastal environment. Zhu Bajie is shown emitting a green, misty aura, illustrating one of his support abilities mentioned in the text.\n\n**Following Text Summary:**\nThe text confirms that Zhu Bajie is now an active companion who can fight and use a \"healing mist\" to help the player. It instructs the player to proceed along the shore, defeating enemies referred to as \"Frozen Corpses,\" before moving toward a small building where the next boss fight will occur."
+    },
+    {
+      "fused_score": 0.3985363245010376,
+      "bm25_score": 0.0,
+      "dense_score": 0.5693376064300537,
+      "metadata": {
+        "h2_title": "Birthstone - Heart of Birthstone",
+        "alt_text": "Water Curtain Cave Walkthrough \\(17\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ac/Water_Curtain_Cave_Walkthrough_%2817%29.png",
+        "h3_title": "",
+        "source_file": "43.Water_Curtain_Cave_and_Birthstone_Walkthrough.md",
+        "h1_title": "Water Curtain Cave and Birthstone Walkthrough"
+      },
+      "document": "Preceding Text Summary:\nThe provided text is from a walkthrough for the final section of a game, titled \"Birthstone - Heart of Birthstone.\" After a boat ride, the player arrives at this location and sees a character described as a \"monkey sitting cross-legged in the water\" in the distance.\n\nImage Summary:\nThis image visually depicts the scene described in the text. From an over-the-shoulder perspective of a large, monkey-like player character, we see another figure in the distance. This distant figure, identified as the \"Stone Monkey,\" is standing or sitting in a body of water amidst a misty, rocky landscape, setting the stage for an encounter.\n\nFollowing Text Summary:\nThe text explains that as the player moves toward the \"Stone Monkey\" shown in the image, a cutscene will play, leading directly into a fight against it. It also notes that a checkpoint shrine will only become active if the player dies during this fight."
+    },
+    {
+      "fused_score": 0.3952930927276611,
+      "bm25_score": 0.0,
+      "dense_score": 0.564704418182373,
+      "metadata": {
+        "alt_text": "Wukong Bitter 56.jpg",
+        "h1_title": "Bitter Lake Walkthrough",
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "h2_title": "Precept Corridor",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fc/Wukong_Bitter_56.jpg",
+        "h3_title": "The Zodiac Village of the Painted Realm"
+      },
+      "document": "Preceding Text Summary:\nFollowing a battle against a Red-Haired Yaksha, the player's companion, Zhu Bajie, suggests they go to a nearby pavilion in a large open area to rest. This takes place in the \"Precept Corridor\" section of the Bitter Lake region.\n\nImage Summary:\nThis image captures the meeting at the pavilion between the player's party and an enigmatic, chubby monk. The monk is in the foreground, gesturing as he speaks. In the background, the pig-headed companion, Zhu Bajie, and another character stand in a snowy, mountainous courtyard. The subtitle, \"Buddha? Where is it?\", indicates the start of a conversation about a missing or invisible Buddha statue, which initiates a new objective for the player.\n\nFollowing Text Summary:\nThe monk reveals that a large Buddha statue on the cliffs is invisible and instructs the player to find and pray at four other crowned Buddha statues to make it appear. The text then provides a step-by-step guide to locating these four statues. After the player prays at all four, the main Buddha statue materializes, and an opening appears in its belly button, creating a new path forward. Zhu Bajie then leaves the player to proceed alone."
+    }
+  ]
+}

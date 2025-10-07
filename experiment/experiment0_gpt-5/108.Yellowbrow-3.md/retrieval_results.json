@@ -1,0 +1,749 @@
+{
+  "question": "Can you give a introduction to Yellowbrow in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "gpt-5-2025-08-07"
+  },
+  "filename": "108.Yellowbrow-3.md",
+  "difficulty": "3",
+  "doc_difficulty": "2",
+  "text_results": [
+    {
+      "fused_score": 0.7433262965724294,
+      "bm25_score": 0.8737691513847728,
+      "dense_score": 0.6874222159385681,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "h1_title": "Yellowbrow",
+        "chunk_index": 1
+      },
+      "document": "Yellowbrow is a required Yaoguai King fight that you can encounter at the end of Chapter 3 in Black Myth Wukong. Located at the end of the New Thunderclap Temple, you'll have to defeat him twice in a drawn out battle to claim the Sage's Relic he guards."
+    },
+    {
+      "fused_score": 0.7146494401548374,
+      "bm25_score": 0.9438735091203018,
+      "dense_score": 0.6164105534553528,
+      "metadata": {
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md",
+        "h1_title": "Chapter 3 - White Snow, Ice Cold",
+        "h2_title": "Chapter 3 Walkthrough Sections",
+        "chunk_index": 2
+      },
+      "document": "Chapter 3 of Black Myth: Wukong takes place in the frigid mountains of The New West, where the devious Yellowbrow has taken control of one of the Great Sage's six senses for his own ends."
+    },
+    {
+      "fused_score": 0.6883063286722099,
+      "bm25_score": 0.9310321709117608,
+      "dense_score": 0.5842809677124023,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "h1_title": "New Thunderclap Temple Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "The New Thunderclap Temple is the final main region of Chapter 3 in The New West in Black Myth: Wukong. Below you'll find a guide for the New Thunderclap Temple Region, including how to navigate the temple, complete the Snow Fox Questline and defeat all of Yellowbrow's disciples, and finally face Yellowbrow himself."
+    },
+    {
+      "fused_score": 0.6864692333474842,
+      "bm25_score": 0.8424822897166303,
+      "dense_score": 0.6196064949035645,
+      "metadata": {
+        "source_file": "98.Non-White.md",
+        "h1_title": "Non-White",
+        "chunk_index": 1
+      },
+      "document": "Non-White is a required miniboss fight, and one of Yellowbrow's four disciples that you can encounter in Chapter 3 of Black Myth Wukong. This Yaoguai Chief is sent to block your progress into the Valley of Ecstasy, but you'll need to fight him twice to defeat this foe."
+    },
+    {
+      "fused_score": 0.6663598320529287,
+      "bm25_score": 0.8737691513847728,
+      "dense_score": 0.5774701237678528,
+      "metadata": {
+        "source_file": "100.Non-Able.md",
+        "h1_title": "Non-Able",
+        "chunk_index": 1
+      },
+      "document": "Non-Able is an optional miniboss fight, and one of Yellowbrow's four disciples that you can encounter in Chapter 3 of Black Myth Wukong. This Yaoguai Chief hides in the Valley of Ecstasy, serving a penance alone above a nearby brook."
+    },
+    {
+      "fused_score": 0.6598697427049366,
+      "bm25_score": 0.8424822897166303,
+      "dense_score": 0.5816072225570679,
+      "metadata": {
+        "source_file": "107.Non-Pure.md",
+        "h1_title": "Non-Pure",
+        "chunk_index": 1
+      },
+      "document": "Non-Pure is an optional miniboss fight, and one of Yellowbrow's four disciples that you can encounter in Chapter 3 of Black Myth Wukong. This Yaoguai Chief is located just below the entrance to the final boss of the New Thunderclap Temple, and can prove to be a formidable foe."
+    },
+    {
+      "fused_score": 0.6314108327980588,
+      "bm25_score": 0.7917254619981681,
+      "dense_score": 0.5627045631408691,
+      "metadata": {
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.4408837974071502,
+      "bm25_score": 0.0,
+      "dense_score": 0.629833996295929,
+      "metadata": {
+        "source_file": "83.Yellow-Robed_Squire.md",
+        "h1_title": "Yellow-Robed Squire",
+        "chunk_index": 1
+      },
+      "document": "The Yellow-Robed Squire is a optional Character questline culminating in a boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located at the far end of the Fright Cliff, you'll first have to fetch several items for this Drunken Boar before you can fight him to unlock a Secret Area."
+    },
+    {
+      "fused_score": 0.43410464525222775,
+      "bm25_score": 0.0,
+      "dense_score": 0.6201494932174683,
+      "metadata": {
+        "h1_title": "Yellow Loong",
+        "chunk_index": 1,
+        "source_file": "116.Yellow_Loong.md"
+      },
+      "document": "Yellow Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 4 of Black Myth Wukong. Hiding across several rope bridges outside the middle of the Webbed Hollow, this boss can't be activated until you obtain a Key Item in the previous chapter. Yellow Loong is the final of four Loong Dragons that can be defeated to earn powerful weapon crafting materials."
+    },
+    {
+      "fused_score": 0.4170311987400055,
+      "bm25_score": 0.0,
+      "dense_score": 0.595758855342865,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "86.Yellow_Wind_Sage.md",
+        "h1_title": "Yellow Wind Sage"
+      },
+      "document": "The Yellow Wind Sage is a required Yaoguai King and the final boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located at the center of the large black tornado in the Yellow Wind Formation in the center of the region, you'll need two Key Items to open a path to him."
+    },
+    {
+      "fused_score": 0.41582093238830564,
+      "bm25_score": 0.0,
+      "dense_score": 0.5940299034118652,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Yellow Sand Formation Walkthrough"
+      },
+      "document": "The Yellow Sand Formation is final main region of Chapter 2 in the Yellow Wind Ridge of Black Myth: Wukong. Below you'll find a guide both for exploring the optional area of the Windrest Hamlet and the Tiger's Acolyte, as well as the final main boss fight against the Yellow Wind Sage."
+    },
+    {
+      "fused_score": 0.415018093585968,
+      "bm25_score": 0.0,
+      "dense_score": 0.5928829908370972,
+      "metadata": {
+        "chunk_index": 3,
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "h1_title": "Sandgate Village Walkthrough"
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.40888961553573605,
+      "bm25_score": 0.0,
+      "dense_score": 0.5841280221939087,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "h1_title": "Forest of Wolves Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.40843074321746825,
+      "bm25_score": 0.0,
+      "dense_score": 0.583472490310669,
+      "metadata": {
+        "h1_title": "Chapter 2 Walkthrough Sections",
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md",
+        "chunk_index": 2
+      },
+      "document": "Chapter 2 of Black Myth: Wukong takes place in the arid badlands of the Yellow Wind Ridge, where a mysterious Rat Sage has taken control of the region with his Yaoguai army."
+    },
+    {
+      "fused_score": 0.4083887696266174,
+      "bm25_score": 0.0,
+      "dense_score": 0.5834125280380249,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Drunken Boar Questline",
+        "source_file": "51.Drunken_Boar_Questline.md"
+      },
+      "document": "The Drunken Boar (aka Drunken Pig or his official name, the Yellow-Robed Squire) is a character you can meet and also fight in Chapter 2 of Black Myth Wukong. This character will ask you to complete a side quest for him that will unlock Chapter 2’s Secret Area: The Kingdom of Sahali."
+    },
+    {
+      "fused_score": 0.4031651020050049,
+      "bm25_score": 0.0,
+      "dense_score": 0.5759501457214355,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Chapter 3 - White Snow, Ice Cold",
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md"
+      },
+      "document": "White Snow, Ice Cold is the third Chapter of Black Myth Wukong, taking place in The New West where the Destined One must outwit the dangerous lord of the land, Yellowbrow, and escape his pagoda realm prison. This Walkthrough is divided up by the major regions in this chapter within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way."
+    },
+    {
+      "fused_score": 0.40174980759620665,
+      "bm25_score": 0.0,
+      "dense_score": 0.5739282965660095,
+      "metadata": {
+        "h1_title": "Yellowbrow",
+        "h2_title": "Where to Find Yellowbrow",
+        "chunk_index": 3,
+        "source_file": "108.Yellowbrow.md"
+      },
+      "document": "As a required boss fight, you'll encounter Yellowbrow at the top of the New Thunderclap Temple located beyond the Valley of Ecstasy. You need only follow the main path from the Temple Entrance Shrine and courtyard through the central plaza, and up a stairway where two Dark-faced Overlords guard the final stairs to the Mahavira Hall."
+    },
+    {
+      "fused_score": 0.4008547186851501,
+      "bm25_score": 0.0,
+      "dense_score": 0.5726495981216431,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "146.Bishui_Golden-Eyed_Beast.md",
+        "h1_title": "Bishui Golden-Eyed Beast"
+      },
+      "document": "Bishui Golden-Eyed Beast is a secret Yaoguai King boss hidden in Chapter 5 of Chapter 5 in Black Myth: Wukong. You can find this ferocious beast at the end of the hidden area, with its two types of elemental attacks making it a difficult fight."
+    },
+    {
+      "fused_score": 0.39831427335739134,
+      "bm25_score": 0.0,
+      "dense_score": 0.5690203905105591,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Sandgate Village Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 2 begins at the outskirts of a Village in the Yellow Wind Ridge, which spreads out to reach multiple areas. Below you'll find a guide for the first major area of Yellow Wind Ridge: Sandgate Village, as well as how to defeat its many bosses that include Lang-Li-Guhh-Baw, the Earth Wolf, the King of Flowing Sands and his First and Second Rat Princes."
+    },
+    {
+      "fused_score": 0.39692639112472533,
+      "bm25_score": 0.0,
+      "dense_score": 0.5670377016067505,
+      "metadata": {
+        "h2_title": "Walkthrough",
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "chunk_index": 8
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.3,
+      "bm25_score": 1.0,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "h1_title": "Things Black Myth Wukong Doesn't Tell You",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong comes with an in-game journal with some hints and tips but even if you read the know-how and wisdom sections, there’s plenty that the game lets you figure out on your own. To give you a helping hand, here are some things that Black Myth: Wukong doesn’t tell you."
+    },
+    {
+      "fused_score": 0.2769369549674095,
+      "bm25_score": 0.9231231832246983,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "321.Wind_Tamer.md",
+        "h1_title": "Wind Tamer",
+        "chunk_index": 1
+      },
+      "document": "The Wind Tamer is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.2769369549674095,
+      "bm25_score": 0.9231231832246983,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "322.Weaver's_Needle.md",
+        "h1_title": "Weaver's Needle",
+        "chunk_index": 1
+      },
+      "document": "Weaver's Needle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.2769369549674095,
+      "bm25_score": 0.9231231832246983,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "323.Plantain_Fan.md",
+        "h1_title": "Plantain Fan",
+        "chunk_index": 1
+      },
+      "document": "Plantain Fan is one of the Vessels you can find in Black Myth: Wukong. Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.25515462463274835,
+      "bm25_score": 0.8505154154424945,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "320.Fireproof_Mantle.md",
+        "h1_title": "Fireproof Mantle",
+        "chunk_index": 1
+      },
+      "document": "The Fireproof Mantle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you powerful, active abilities that completely change combat for a brief moment, enhancing your power, defense, and more."
+    },
+    {
+      "fused_score": 0.24829928766218112,
+      "bm25_score": 0.8276642922072704,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "106.Non-Void.md",
+        "h1_title": "Non-Void",
+        "chunk_index": 1
+      },
+      "document": "Non-Void is an optional miniboss fight, and one of Yellowbrow's four disciples that you can encounter in Chapter 3 of Black Myth Wukong. The target of a Snow Fox's revenge and questline you can undertake, Non-Void hides within the New Thunderclap Temple."
+    },
+    {
+      "fused_score": 0.2475556498114921,
+      "bm25_score": 0.8251854993716404,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "chunk_index": 4
+      },
+      "document": "| Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Black Wind Mountain | Yellow Wind Ridge | The New West |\n| The Webbed Hollow | Flaming Mountains |                                                              |"
+    },
+    {
+      "fused_score": 0.2375176385994504,
+      "bm25_score": 0.7917254619981681,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "414.Collectibles.md",
+        "h1_title": "Collectibles",
+        "chunk_index": 3
+      },
+      "document": "Black Myth Wukong Collectibles"
+    },
+    {
+      "fused_score": 0.23357300702556127,
+      "bm25_score": 0.7785766900852042,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "List of Achievements and Trophies in Black Myth: Wukong",
+        "chunk_index": 7
+      },
+      "document": "| All PS5 Exclusive Trophies and Achievements in Black Myth: Wukong | All PS5 Exclusive Trophies and Achievements in Black Myth: Wukong | All PS5 Exclusive Trophies and Achievements in Black Myth: Wukong |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| A Spark of Thought (Bronze) | The Sire and Sons (Bronze) | Fickle Forms (Silver) |"
+    },
+    {
+      "fused_score": 0.2323139594747373,
+      "bm25_score": 0.774379864915791,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "h1_title": "Medicine Ingredients",
+        "chunk_index": 1
+      },
+      "document": "Medicine Ingredients are one of the most plentiful resources in Black Myth: Wukong. The game is filled with them across the different areas and chapters They are vital for crafting new Consumable Items or stockpiling them to give you an edge in boss battles and tough fights."
+    },
+    {
+      "fused_score": 0.2313331708298883,
+      "bm25_score": 0.7711105694329611,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "418.Celestial_Pill_Locations.md",
+        "h1_title": "Celestial Pill Locations",
+        "chunk_index": 4
+      },
+      "document": "| **Black Myth Wukong Celestial Pill Locations**               | **Black Myth Wukong Celestial Pill Locations**               | **Black Myth Wukong Celestial Pill Locations**               |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Celestial Jade Lotus Pill Locations | Celestial Nonary Pill Locations | Celestial Taiyi Pill Locations |"
+    },
+    {
+      "fused_score": 0.22426897677291976,
+      "bm25_score": 0.7475632559097326,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "177.Buddha's_Eyeball_Locations.md",
+        "h1_title": "Buddha's Eyeball Locations",
+        "h2_title": "Where to Use the Buddha's Eyeball in Black Myth: Wukong",
+        "chunk_index": 17
+      },
+      "document": "**For more Black Myth: Wukong game help, check out:**"
+    },
+    {
+      "fused_score": 0.22085166296941403,
+      "bm25_score": 0.7361722098980468,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "h1_title": "New Thunderclap Temple Walkthrough",
+        "h2_title": "Temple Main Plaza",
+        "chunk_index": 68
+      },
+      "document": "While there's nothing you can do to resolve his dilemma (other than beat up Yellowbrow yourself), you can keep talking to him and he'll give you the **Trailblazer's Scarlet Gourd** , a new gourd bottle you can try that grants a full heal on the first swig!"
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6573741674423217,
+      "bm25_score": 1.0,
+      "dense_score": 0.5105345249176025,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.47989570959022454,
+      "bm25_score": 0.31783439264068386,
+      "dense_score": 0.5493505597114563,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/aa/Wukong_Thunderclap_74.jpg",
+        "alt_text": "Wukong Thunderclap 74.jpg"
+      },
+      "document": "This video game screenshot captures a dramatic confrontation inside an ornate, temple-like structure. A large, bald character named Yellowbrow is unleashing a powerful lightning attack on a fallen opponent. According to the on-screen dialogue, Yellowbrow is telling the defeated figure, \"The front gate is sealed. Why not yield and join my disciples?\""
+    },
+    {
+      "fused_score": 0.42819542437799724,
+      "bm25_score": 0.2161811043821425,
+      "dense_score": 0.5190587043762207,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a3/Wukong_Thunderclap_73.jpg",
+        "alt_text": "Wukong Thunderclap 73.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle. In a dark, cavernous chamber with ornate East Asian-style architecture, a player character viewed from behind confronts a large, monstrous enemy named \"Yellowbrow.\" The enemy is unleashing a powerful attack, filling the center of the screen with numerous bolts of bright blue and white lightning."
+    },
+    {
+      "fused_score": 0.4161467507482365,
+      "bm25_score": 0.2161811043821425,
+      "dense_score": 0.5018463134765625,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b0/Wukong_Thunderclap_78.jpg",
+        "alt_text": "Wukong Thunderclap 78.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a boss battle in a dark, temple-like environment. A player character, wielding a glowing, fiery staff, confronts a very large, seated, bearded boss named \"Yellowbrow,\" who is holding a spiked mace. The game's user interface, including health bars and ability icons, is displayed on the screen."
+    },
+    {
+      "fused_score": 0.4156417111511214,
+      "bm25_score": 0.21095728210448678,
+      "dense_score": 0.5033636093139648,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Wukong_Thunderclap_75.jpg",
+        "alt_text": "Wukong Thunderclap 75.jpg"
+      },
+      "document": "This is a screenshot from a fantasy action video game, depicting a boss battle in a dimly lit, ornate hall. A player character, seen from behind in a shaggy cloak, confronts a large, muscular enemy named \"Yellowbrow\" who is in the midst of unleashing a powerful, arcing lightning attack. The background features intricate carvings of East Asian-style architecture and statues."
+    },
+    {
+      "fused_score": 0.4129754942949403,
+      "bm25_score": 0.21353725006043547,
+      "dense_score": 0.49844902753829956,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6d/Wukong_Thunderclap_80.jpg",
+        "alt_text": "Wukong Thunderclap 80.jpg"
+      },
+      "document": "This is a screenshot from a video game, capturing a boss fight within a dark, ornate temple. A colossal figure in yellow robes, identified by a health bar as \"Yellowbrow,\" is unleashing a powerful blast of light and energy. In the foreground, a smaller character lies defeated on the stone floor, while the background is filled with numerous Buddhist-style statues and intricate carvings."
+    },
+    {
+      "fused_score": 0.37853070411213546,
+      "bm25_score": 0.20357835005151925,
+      "dense_score": 0.4535102844238281,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d6/Wukong_Thunderclap_101.jpg",
+        "alt_text": "Wukong Thunderclap 101.jpg"
+      },
+      "document": "This is a video game screenshot depicting a combat scene in a dimly lit, temple-like environment. A character in the foreground is attacking a larger, bearded enemy named \"Yellowbrow\" with a long, curved sword that glows with red energy, creating sparks upon impact. The scene is characterized by dramatic lighting, with bright beams of light casting long shadows across the dusty floor."
+    },
+    {
+      "fused_score": 0.3394704699516296,
+      "bm25_score": 0.0,
+      "dense_score": 0.48495781421661377,
+      "metadata": {
+        "alt_text": "Wukong Thunderclap 105.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/44/Wukong_Thunderclap_105.jpg",
+        "source_file": "108.Yellowbrow.md"
+      },
+      "document": "This is a screenshot from a third-person video game, showing a confrontation in a dark, cavernous arena. The player character, a warrior with a shaggy appearance and a glowing spear, is facing a large, imposing boss named \"Yellowbrow.\" The boss is a heavyset, bald man with a white beard, wearing robes and standing behind a red railing in the misty background. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3372788310050964,
+      "bm25_score": 0.0,
+      "dense_score": 0.48182690143585205,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f6/Wukong_YellowLoong_13.jpg",
+        "alt_text": "Wukong YellowLoong 13.jpg",
+        "source_file": "116.Yellow_Loong.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat scene in a dark, misty forest. The player character is facing a large, horned enemy named \"Yellow Loong,\" who is wielding a polearm and is surrounded by blue lightning. The game's user interface is visible, displaying the player's available items and special abilities."
+    },
+    {
+      "fused_score": 0.3327737212181091,
+      "bm25_score": 0.0,
+      "dense_score": 0.4753910303115845,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Wukong_YellowLoong_17.jpg",
+        "alt_text": "Wukong YellowLoong 17.jpg",
+        "source_file": "116.Yellow_Loong.md"
+      },
+      "document": "This is a screenshot from a video game depicting a combat encounter in a dark, lush forest. In the foreground, a player character is facing a humanoid enemy named \"Yellow Loong,\" who is levitating in mid-air with a glowing chest and holding a curved weapon. The game's user interface, including health bars and ability icons, is visible around the edges of the screen."
+    },
+    {
+      "fused_score": 0.33260499238967894,
+      "bm25_score": 0.0,
+      "dense_score": 0.4751499891281128,
+      "metadata": {
+        "alt_text": "Wukong Thunderclap 81.jpg",
+        "source_file": "108.Yellowbrow.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/ba/Wukong_Thunderclap_81.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a dramatic boss battle. In a dark, ornate hall, a large, bald, and bearded enemy named \"Yellowbrow\" is unleashing a powerful electrical attack, filling the screen with crackling blue and white lightning. The player's character is visible in the foreground, facing the onslaught. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.3282197117805481,
+      "bm25_score": 0.0,
+      "dense_score": 0.46888530254364014,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/17/Wukong_Thunderclap_112.jpg",
+        "alt_text": "Wukong Thunderclap 112.jpg",
+        "source_file": "108.Yellowbrow.md"
+      },
+      "document": "This is a screenshot from a third-person perspective video game, showing a dramatic confrontation in a dark, temple-like arena. The player character, seen from behind, faces a large, monstrous boss named \"Yellowbrow\" in the distance. The scene is filled with intense visual effects, as blue and purple lightning strikes the ground all around the characters. A subtitle at the bottom of the screen reads, \"You seek the land of bliss?\"."
+    },
+    {
+      "fused_score": 0.322666722536087,
+      "bm25_score": 0.0,
+      "dense_score": 0.4609524607658386,
+      "metadata": {
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4c/Zodiac_Village_%289%29.png",
+        "alt_text": "Zodiac Village \\(9\\).png"
+      },
+      "document": "A character with monkey-like features, dressed in ornate armor and a red and blue robe, stands on a snowy beach next to a turbulent sea. They are holding and looking at a large, unrolled scroll. The scene is viewed from over the shoulder of another character. Subtitles at the bottom read: \"The Painted Realm. A peaceful haven I built with my fellow deities.\""
+    },
+    {
+      "fused_score": 0.32231366038322445,
+      "bm25_score": 0.0,
+      "dense_score": 0.46044808626174927,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/62/Wukong_YellowLoong_14.jpg",
+        "alt_text": "Wukong YellowLoong 14.jpg",
+        "source_file": "116.Yellow_Loong.md"
+      },
+      "document": "This is a screenshot from a third-person perspective video game, showing a player character in a boss battle. The scene is dominated by a massive, chaotic burst of yellow, lightning-like energy. The player's character is in the foreground amidst tall grass, facing the attack. A boss health bar at the bottom of the screen identifies the enemy as \"Yellow Loong.\""
+    },
+    {
+      "fused_score": 0.31997119188308715,
+      "bm25_score": 0.0,
+      "dense_score": 0.4571017026901245,
+      "metadata": {
+        "alt_text": "Wukong Thunderclap 113.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fa/Wukong_Thunderclap_113.jpg",
+        "source_file": "108.Yellowbrow.md"
+      },
+      "document": "This is a screenshot from a video game, depicting a boss battle in a dark, circular arena. In the foreground, a player character wielding a staff is surrounded by a large, circular field of crackling blue lightning. In the background, a large, imposing enemy named \"Yellowbrow\" sits on a throne as multiple beams of light strike the ground around the player. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.31892239451408383,
+      "bm25_score": 0.0,
+      "dense_score": 0.4556034207344055,
+      "metadata": {
+        "alt_text": "Wukong Yellow 50.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/69/Wukong_Yellow_50.jpg",
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game, set in a rocky, cavernous area with large, weathered statues carved into the cliffside. An elderly man with white hair and a yellow robe, carrying gourds on his back, is speaking to a warrior in ornate armor who is seen from behind. Subtitles at the bottom of the screen indicate they are discussing a hidden treasure: \"a scale shed by the Old Loong King of Jing River upon his beheading.\""
+    },
+    {
+      "fused_score": 0.31847983598709106,
+      "bm25_score": 0.0,
+      "dense_score": 0.45497119426727295,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/30/Wukong_Pagoda_116.jpg",
+        "source_file": "22.Pagoda_Realm_Walkthrough.md",
+        "alt_text": "Wukong Pagoda 116.jpg"
+      },
+      "document": "From a high-angle perspective, a character in a yellow outfit with a tail stands on a snowy, rocky ledge, carrying an ornate staff on their back. To the left is a traditional East Asian-style building with a red wall and a snow-dusted tiled roof. The surrounding landscape is rugged and covered in snow."
+    },
+    {
+      "fused_score": 0.31687073707580565,
+      "bm25_score": 0.0,
+      "dense_score": 0.45267248153686523,
+      "metadata": {
+        "source_file": "63.Guangmou.md",
+        "alt_text": "Wukong Bamboo 25.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/29/Wukong_Bamboo_25.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a lush bamboo forest. The player character, a monkey-like figure with a tail and a staff on their back, is in a combat stance facing an enemy named \"Guangmou\" and a shadowy creature. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.31597994565963744,
+      "bm25_score": 0.0,
+      "dense_score": 0.45139992237091064,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1a/Wukong_YellowLoong_8.jpg",
+        "alt_text": "Wukong YellowLoong 8.jpg",
+        "source_file": "116.Yellow_Loong.md"
+      },
+      "document": "This is a screenshot from a fantasy video game, showing a boss battle from a third-person perspective. The player's character is standing in a bright, yellow glow on a vast, misty green landscape. A large health bar at the bottom of the screen identifies the opponent as \"Yellow Loong.\" The game's user interface, including the player's health, items, and abilities, is visible on the screen's periphery."
+    },
+    {
+      "fused_score": 0.31499565243721006,
+      "bm25_score": 0.0,
+      "dense_score": 0.4499937891960144,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c0/Wukong_Sahali_12.jpg",
+        "alt_text": "Wukong Sahali 12.jpg",
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game set in a desolate, rocky landscape with ruined East Asian-style architecture. A character, seen from behind, confronts a large, anthropomorphic guard wielding a sword under a dilapidated stone gateway. According to the subtitles, the guard is speaking, saying, \"I am the vanguard of the Yellow Wind King. I patrol this land by royal decree.\" In the distant background, a pagoda and a large Buddha statue are visible."
+    },
+    {
+      "fused_score": 0.08674405711197342,
+      "bm25_score": 0.2891468570399114,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/62/Wukong_Bamboo_35.jpg",
+        "alt_text": "Wukong Bamboo 35.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a dark, forested environment. The player's character, armed with a staff, is on a rickety wooden bridge and is confronting a hostile, beast-like creature further ahead. The game's user interface, including health bars and ability icons, is visible, along with subtitles at the bottom that read, \"Come, come! Help a big brother and give them a drubbing!\""
+    },
+    {
+      "fused_score": 0.07942136568258167,
+      "bm25_score": 0.26473788560860556,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Yellow_35.jpg",
+        "alt_text": "Wukong Yellow 35.jpg"
+      },
+      "document": "This is a screenshot from a video game, set within the weathered stone courtyard of a temple or ruin. In the center, a warrior with monkey-like features, clad in ornate armor and holding a staff, stands ready. To the right, a large, anthropomorphic pig-like creature sits on the ground. The background is dominated by a massive, carved statue and walls filled with smaller figures in niches. Subtitles at the bottom read, \"It's the right time now. I'm taking it to the right place to give it a try.\""
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.06702394420116595,
+      "bm25_score": 0.22341314733721981,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Black-myth-wukong-celestial-nonary-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-nonary-pill.jpg"
+      },
+      "document": "A decorative object is shown against a solid black background. It features a textured, golden sphere that appears to be floating above a bowl shaped like a lotus flower. The lotus bowl has layered petals with a rustic, multi-toned finish in shades of dark blue, black, and bronze."
+    },
+    {
+      "fused_score": 0.06650106151112642,
+      "bm25_score": 0.22167020503708806,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/97/Wukong_Thunderclap_108.jpg",
+        "alt_text": "Wukong Thunderclap 108.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a character in combat with a larger enemy named \"Yellowbrow\" in a dimly lit, ornate chamber. The attack creates a fiery and electrical explosion. A user interface on the left of the screen displays a move list with descriptions for a light attack, a heavy attack, and a spell."
+    },
+    {
+      "fused_score": 0.06411708281500741,
+      "bm25_score": 0.21372360938335805,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "377.Crafting_Materials.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/31/Black-myth-wukong-celestial-ribbon.jpg",
+        "alt_text": "Black-myth-wukong-celestial-ribbon.jpg"
+      },
+      "document": "This is a digital illustration of a mat with a blue and purple gradient, partially rolled up against a solid black background."
+    },
+    {
+      "fused_score": 0.06253167375687835,
+      "bm25_score": 0.20843891252292782,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b3/Wukong_Thunderclap_104.jpg",
+        "alt_text": "Wukong Thunderclap 104.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game, showing a combat scene in a dimly lit, cavernous area. The player character, wearing a dark, shaggy outfit, is in the foreground facing a large, fiery explosion of golden particles. A health bar at the bottom of the screen indicates the opponent is named \"Yellowbrow.\" The background features a red fence and large, indistinct structures."
+    },
+    {
+      "fused_score": 0.0621877679581444,
+      "bm25_score": 0.20729255986048134,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d5/Wukong_BlackWind_10.jpg",
+        "alt_text": "Wukong BlackWind 10.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game, set in a dark, leaf-strewn clearing at night. The player's character is confronting a swirling vortex of dark energy and white light particles. An on-screen health bar identifies this entity as the \"Black Wind King,\" with a line of dialogue below it that reads, \"I am the Black Wind!\"."
+    },
+    {
+      "fused_score": 0.061073505015455776,
+      "bm25_score": 0.20357835005151925,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/54/Wukong_Thunderclap_114.jpg",
+        "alt_text": "Wukong Thunderclap 114.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a character in the midst of a battle. The player's character, seen from behind, is in a dark, atmospheric arena with East Asian-style architecture in the background. The ground is covered in glowing orange cracks and swirling magical energy. In the distance, the character faces a large, indistinct enemy identified by a health bar at the bottom of the screen as \"Yellowbrow.\""
+    },
+    {
+      "fused_score": 0.061073505015455776,
+      "bm25_score": 0.20357835005151925,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f9/Zodiac_Village_%283%29.png",
+        "alt_text": "Zodiac Village \\(3\\).png"
+      },
+      "document": "This is a screenshot from a third-person video game set in a bleak, snowy, and mountainous landscape. The player character is seen from behind, standing on a snow-covered shore and looking across a body of water. A red targeting reticle is focused on a distant, glowing blue object. Subtitles at the bottom of the screen display the dialogue: \"One more familiar face! Are all my old friends in Yellowbrow's clutches now?\"."
+    },
+    {
+      "fused_score": 0.06072867265414485,
+      "bm25_score": 0.2024289088471495,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b8/Black-myth-wukong-fire-date-seed.jpg",
+        "alt_text": "Black-myth-wukong-fire-date-seed.jpg"
+      },
+      "document": "Against a solid black background, a dark, footed tray with a metallic sheen holds five small, light-colored, round objects."
+    },
+    {
+      "fused_score": 0.06072867265414485,
+      "bm25_score": 0.2024289088471495,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1d/Black-myth-wukong-millenium-ginseng-seed.jpg",
+        "alt_text": "Black-myth-wukong-millenium-ginseng-seed.jpg"
+      },
+      "document": "A shallow, dark, square tray holds several small, round, shriveled reddish-brown objects against a solid black background."
+    },
+    {
+      "fused_score": 0.06002228549783699,
+      "bm25_score": 0.20007428499278998,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/43/Black-myth-wukong-Cuo-Jin-Yin-Belt-Hook.jpg",
+        "alt_text": "Black-myth-wukong-Cuo-Jin-Yin-Belt-Hook.jpg"
+      },
+      "document": "A close-up photograph displays an ornate, double-headed, serpent-like object against a plain black background. The creature's curved body is decorated with intricate, scale-like patterns in shades of turquoise and blue, accented with metallic gold or bronze designs. One head features large, protruding black eyes and swirling patterns, while a second, more stylized head is depicted on the side of its body."
+    }
+  ]
+}

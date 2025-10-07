@@ -1,0 +1,790 @@
+{
+  "question": "How do you defeat the boss Mother of Stones in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "deepseek-v3"
+  },
+  "filename": "75.Mother_of_Stones-1.md",
+  "difficulty": "2",
+  "doc_difficulty": "2",
+  "text_results": [
+    {
+      "fused_score": 0.7828822135925293,
+      "bm25_score": 1.0,
+      "dense_score": 0.6898317337036133,
+      "metadata": {
+        "source_file": "75.Mother_of_Stones.md",
+        "h1_title": "Mother of Stones",
+        "chunk_index": 1
+      },
+      "document": "The Mother of Stones is an optional Yaoguai Chief miniboss that you can encounter in Chapter 2 of Black Myth Wukong. As an optional foe, you can seek out this boss as part of the Man-in-Stone's Quest, and gain the ability to turn into a Rock Guai yourself by defeating her."
+    },
+    {
+      "fused_score": 0.7144317436860541,
+      "bm25_score": 0.8626585565164817,
+      "dense_score": 0.650905966758728,
+      "metadata": {
+        "source_file": "465.Father_of_Stones_Spirit.md",
+        "h1_title": "Father of Stones Spirit",
+        "chunk_index": 1
+      },
+      "document": "The **Father of Stones** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Father of Stones offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about the Father of Stones, including where to find him, how to defeat him, and what power his Spirit gives you."
+    },
+    {
+      "fused_score": 0.6910196288306986,
+      "bm25_score": 0.7213762945199923,
+      "dense_score": 0.6780096292495728,
+      "metadata": {
+        "source_file": "203.How_to_Defeat_the_Stone_Vanguard_With_Another_Boss.md",
+        "h1_title": "How to Defeat the Stone Vanguard With Another Boss",
+        "chunk_index": 1
+      },
+      "document": "Black Myth Wukong features a staggering amount of tough bosses to defeat, but often hides some secret weakpoints and strategies to defeat them. The Stone Vanguard boss in Chapter 2 in particular has one big weakness - the ability to summon a second boss to defeat him for you! This page contains information on how to summon the Shigandang Yaoguai King boss to defeat the Stone Vanguard for you."
+    },
+    {
+      "fused_score": 0.6650276955910195,
+      "bm25_score": 0.7844754248684211,
+      "dense_score": 0.6138358116149902,
+      "metadata": {
+        "source_file": "131.Father_of_Stones.md",
+        "h1_title": "Father of Stones",
+        "chunk_index": 1
+      },
+      "document": "Father of Stones is a Yaoguai Chief you'll fight soon after you reach the Heights of Ember in Chapter 5 of Black Myth: Wukong."
+    },
+    {
+      "fused_score": 0.6317047995607837,
+      "bm25_score": 0.7026739459172833,
+      "dense_score": 0.6012894511222839,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "h1_title": "Fright Cliff Walkthrough",
+        "h2_title": "Squall Hideout",
+        "h3_title": "Yaoguai Chief Mini-Boss Fight - Mother of Stones",
+        "chunk_index": 32
+      },
+      "document": "This boss battle is an interesting one, simply because the giant crystal-embedded statue known as the Mother of Stones doesn’t actually fight you. It doesn’t really move at all, but it has a lot of health to slowly chip through."
+    },
+    {
+      "fused_score": 0.47062767744064327,
+      "bm25_score": 0.0,
+      "dense_score": 0.6723252534866333,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "160.The_Stone_Monkey.md",
+        "h1_title": "The Stone Monkey"
+      },
+      "document": "The Stone Monkey is one of the main and final bosses you'll fight Chapter 6 of Black Myth: Wukong. This multi-phase battle is a challenging fight that brings you toward the conclusion of the game."
+    },
+    {
+      "fused_score": 0.46347334980964655,
+      "bm25_score": 0.0,
+      "dense_score": 0.6621047854423523,
+      "metadata": {
+        "h1_title": "Poisestone Spirit",
+        "h2_title": "Poisestone Fight",
+        "chunk_index": 4,
+        "source_file": "433.Poisestone_Spirit.md"
+      },
+      "document": "Poisestone fights like all of the other enemies of her type in Black Myth: Wukong. Her main methods of attack are kick-based, and they hit extremely hard. Thankfully, most of her attacks can be avoided with well-timed Perfect Dodges. Be careful when you knock Poisestone down that she is actually dead. Some rock enemies have a habit of passing out for a bit before getting back up to continue fighting."
+    },
+    {
+      "fused_score": 0.44426696896553036,
+      "bm25_score": 0.0,
+      "dense_score": 0.6346670985221863,
+      "metadata": {
+        "h1_title": "Son of Stones",
+        "source_file": "158.Son_of_Stones.md",
+        "chunk_index": 1
+      },
+      "document": "Son of Stone is one of the optional Yaoguai Chiefs you can fight in Chapter 6 of Black Myth: Wukong. You can take on this boss as one of the last in the Foothills of Chapter 6 before you head off to the Water Curtain Cave."
+    },
+    {
+      "fused_score": 0.4392213344573974,
+      "bm25_score": 0.0,
+      "dense_score": 0.6274590492248535,
+      "metadata": {
+        "source_file": "161.The_Great_Sage's_Broken_Shell.md",
+        "chunk_index": 1,
+        "h1_title": "The Great Sage's Broken Shell"
+      },
+      "document": "The Great Sage's Broken Shell is one of the main and final bosses you'll fight in Chapter 6 of Black Myth: Wukong. You'll jump into this fight as soon as you finish against The Stone Monkey, and it's the final one needed to see the ending of the game."
+    },
+    {
+      "fused_score": 0.43605366349220276,
+      "bm25_score": 0.0,
+      "dense_score": 0.6229338049888611,
+      "metadata": {
+        "h1_title": "Mad Tiger Spirit",
+        "source_file": "476.Mad_Tiger_Spirit.md",
+        "h2_title": "Mad Tiger Fight",
+        "chunk_index": 11
+      },
+      "document": "Some bosses in Black Myth: Wukong can be handled with pure aggression, but this is not one of them. Choosing your moments wisely is imperative in this fight, and try not to get greedy. If you've got one hit left in your combo, but the boss is recovering, leave it. Retreat and attack again once the Mad Tiger is done with its next combo."
+    },
+    {
+      "fused_score": 0.4332751870155334,
+      "bm25_score": 0.0,
+      "dense_score": 0.6189645528793335,
+      "metadata": {
+        "source_file": "76.Man-in-Stone.md",
+        "chunk_index": 1,
+        "h1_title": "Man-in-Stone"
+      },
+      "document": "The Man-in-Stone is a optional Character questline culminating in a boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located in a crevice of the Fright Cliff, you'll have to help the man trapped in stone recover an item, and then beat him up to earn your reward."
+    },
+    {
+      "fused_score": 0.4332467317581177,
+      "bm25_score": 0.0,
+      "dense_score": 0.6189239025115967,
+      "metadata": {
+        "chunk_index": 20,
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "source_file": "160.The_Stone_Monkey.md",
+        "h1_title": "The Stone Monkey"
+      },
+      "document": "The first thing to note is that the Stone Monkey, like other Stone enemies, is resistant to elemental attacks, so the best thing you can do here is have a build that focuses on high attack strength and increasing the chances of critical attacks. His resistance to these attacks should also influence the Transformation you take into the fight with you – we'd recommend Ebon Flow or Azure Dust, which can both deliver heavy blows."
+    },
+    {
+      "fused_score": 0.4305951356887817,
+      "bm25_score": 0.0,
+      "dense_score": 0.615135908126831,
+      "metadata": {
+        "h1_title": "Man-in-Stone Questline",
+        "h3_title": "Yaoguai Chief Miniboss - Mother of Stone",
+        "chunk_index": 13,
+        "h2_title": "Where to Find the Man-in-Stone",
+        "source_file": "50.Man-in-Stone_Questline.md"
+      },
+      "document": "Once all six Palestones are down, there’s nothing left that the Mother of Stone can do, so keep smacking it until the boss breaks apart. You’ll be awarded the Stone Essence Key Item, as well as some Stone Spirits and Yaoguai Cores."
+    },
+    {
+      "fused_score": 0.42878534793853756,
+      "bm25_score": 0.0,
+      "dense_score": 0.6125504970550537,
+      "metadata": {
+        "h1_title": "Boss List and Guides",
+        "h2_title": "List of Bosses and Boss Locations",
+        "source_file": "55.Boss_List_and_Guides.md",
+        "chunk_index": 6
+      },
+      "document": "Below you will find a list of all known Bosses in Black Myth Wukong, in the order they are listed, which is divided up by chapter. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them."
+    },
+    {
+      "fused_score": 0.42639226913452144,
+      "bm25_score": 0.0,
+      "dense_score": 0.6091318130493164,
+      "metadata": {
+        "source_file": "77.Stone_Vanguard.md",
+        "chunk_index": 1,
+        "h1_title": "Stone Vanguard"
+      },
+      "document": "The Stone Vanguard is a required Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located near the end of the Fright Cliff area, imposing Rock Guai sports a formidable defense and exploding attacks."
+    },
+    {
+      "fused_score": 0.42505111694335934,
+      "bm25_score": 0.0,
+      "dense_score": 0.6072158813476562,
+      "metadata": {
+        "source_file": "433.Poisestone_Spirit.md",
+        "chunk_index": 1,
+        "h1_title": "Poisestone Spirit"
+      },
+      "document": "**Poisestone** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Poisestone offers up her Spirit for you to absorb, allowing you to use some of her powers for a short time. On this page, we will go over everything you need to know about Poisestone, including where to find her, how to defeat her, and what power her Spirit gives you."
+    },
+    {
+      "fused_score": 0.4239435732364654,
+      "bm25_score": 0.0,
+      "dense_score": 0.6056336760520935,
+      "metadata": {
+        "h1_title": "The Stone Monkey",
+        "h3_title": "The Stone Monkey Phase One",
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "source_file": "160.The_Stone_Monkey.md",
+        "chunk_index": 21
+      },
+      "document": "During the first phase of the fight, the Stone Monkey will generally try to attack with a combo of punches. These can be avoided but it's best to use dodges to build up your focus quickly. Speed is key for this first phase, to keep as many of your medicines and Gourd uses available for the second phase."
+    },
+    {
+      "fused_score": 0.4226789832115173,
+      "bm25_score": 0.0,
+      "dense_score": 0.6038271188735962,
+      "metadata": {
+        "chunk_index": 5,
+        "h2_title": "List of Chapter 1 Bosses",
+        "h1_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "7.Chapter_1_-_Black_Cloud,_Red_Fire.md"
+      },
+      "document": "Below you will find a list of all known Bosses in Chapter 1 of Black Myth Wukong, in the order they are listed in the journal. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them."
+    },
+    {
+      "fused_score": 0.42225753664970395,
+      "bm25_score": 0.0,
+      "dense_score": 0.60322505235672,
+      "metadata": {
+        "h1_title": "Fright Cliff Walkthrough",
+        "chunk_index": 34,
+        "h3_title": "Yaoguai Chief Mini-Boss Fight - Mother of Stones",
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "h2_title": "Squall Hideout"
+      },
+      "document": "After taking enough damage, the Mother of Stones will let out a roar, signaling a Palestone will quickly appear to defend her. That’s your cue to immediately break off your attack, regain your stamina, and be ready to dodge the incoming stone monster. Survival will hinge on how well you can deal with each wave while taking minimal damage, and understanding their melee and ranged attacks."
+    },
+    {
+      "fused_score": 0.42018743753433224,
+      "bm25_score": 0.0,
+      "dense_score": 0.600267767906189,
+      "metadata": {
+        "h1_title": "Man-in-Stone Questline",
+        "h3_title": "Yaoguai Chief Miniboss - Mother of Stone",
+        "source_file": "50.Man-in-Stone_Questline.md",
+        "chunk_index": 7,
+        "h2_title": "Where to Find the Man-in-Stone"
+      },
+      "document": "This boss battle is an interesting one, simply because the giant crystal-embedded statue known as the Mother of Stone doesn’t actually fight you. It doesn’t really move at all, but it has a lot of health to slowly chip through."
+    },
+    {
+      "fused_score": 0.2651683807727901,
+      "bm25_score": 0.883894602575967,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "472.Mother_of_Flamlings_Spirit.md",
+        "h1_title": "Mother of Flamlings Spirit",
+        "chunk_index": 1
+      },
+      "document": "The **Mother of Flamlings** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Mother of Flamlings offers up her Spirit for you to absorb, allowing you to use some of her powers for a short time. On this page, we will go over everything you need to know about the Mother of Flamlings, including where to find her, how to defeat her, and what power her Spirit gives you."
+    },
+    {
+      "fused_score": 0.25864971412072013,
+      "bm25_score": 0.8621657137357338,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "h2_title": "How to Get the Sobering Stone for the Yellow-Robed Squire - Method 2",
+        "chunk_index": 12
+      },
+      "document": "To help him, you'll need to beat the Mother of Stones boss you can find up the stairs to the left just before Rockrest Flat Keeper's Shrine. Defeating the Mother of Stones will grant you the Stone Essence key item you'll need to hand over to the Man-in-Stone."
+    },
+    {
+      "fused_score": 0.2470728535535611,
+      "bm25_score": 0.8235761785118704,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "140.Mother_of_Flamlings.md",
+        "h1_title": "Mother of Flamlings",
+        "chunk_index": 1
+      },
+      "document": "Mother of Flamlings one of the optional Yaoguai Chief boss fights Chapter 5 in Black Myth: Wukong. You'll need to summon her with Fire Ore to make her appear, then you're in for a fight against her and her Flamlings."
+    },
+    {
+      "fused_score": 0.24692948801586306,
+      "bm25_score": 0.8230982933862102,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "h1_title": "Fright Cliff Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "Fright Cliff is one of two possible second main regions of Chapter 2 in the Yellow Wind Ridge of Black Myth: Wukong. Below you'll find a guide for the Fright Cliff Region and its side quests for the Man-in-Stone and Yellow-Robed Squire, as well as how to defeat its many bosses that include the Mother of Stones and Stone Vanguard to get the Sterness of Stone."
+    },
+    {
+      "fused_score": 0.24523465541078293,
+      "bm25_score": 0.8174488513692765,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "h2_title": "How to Get the Sobering Stone for the Yellow-Robed Squire - Method 2",
+        "chunk_index": 13
+      },
+      "document": "For a detailed walkthrough of the area and how to find both the Man-in-Stone and the Mother of Stones boss, see our Fright Cliff walkthrough."
+    },
+    {
+      "fused_score": 0.20665705009051716,
+      "bm25_score": 0.6888568336350572,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "h1_title": "Fright Cliff Walkthrough",
+        "h2_title": "Squall Hideout",
+        "h3_title": "Yaoguai Chief Mini-Boss Fight - Mother of Stones",
+        "chunk_index": 38
+      },
+      "document": "Once all six Palestones are down, there’s nothing left that the Mother of Stones can do, so keep smacking it until the boss breaks apart. You’ll be awarded the **Stone Essence** Key Item, as well as some Stone Spirits and Yaoguai Cores."
+    },
+    {
+      "fused_score": 0.20400320232350325,
+      "bm25_score": 0.6800106744116775,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "176.Stone_Essence.md",
+        "h1_title": "Stone Essence",
+        "h2_title": "Where To Use The Stone Essence in Black Myth: Wukong",
+        "chunk_index": 5
+      },
+      "document": "Giving it to him will cause him to stand up and he will tell you to go away. However, you can now target him and kill him, which is what you should do to get the Azure Dust Transformation Spells. For a full guide on the boss, be sure to check our Mother of Stones boss guide and our walkthrough of Fright Cliff."
+    },
+    {
+      "fused_score": 0.20267178937813676,
+      "bm25_score": 0.6755726312604559,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "177.Buddha's_Eyeball_Locations.md",
+        "h1_title": "Buddha's Eyeball Locations",
+        "h2_title": "All 6 Black Myth: Wukong Buddha's Eyeball Locations",
+        "h3_title": "Black Myth: Wukong Buddha's Eyeball 5 Location",
+        "chunk_index": 11
+      },
+      "document": "Continue up the hill and you will find the Mother of Stones boss. Either fight her, or leave her for later. Take a right where the light is shining through the cave at the top, and you will find the Buddha statue with the eyeball on the cliff edge."
+    },
+    {
+      "fused_score": 0.20267178937813676,
+      "bm25_score": 0.6755726312604559,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "75.Mother_of_Stones.md",
+        "h1_title": "Mother of Stones",
+        "h2_title": "Where to Find the Mother of Stones",
+        "chunk_index": 3
+      },
+      "document": "You can encounter the Mother of Stones boss while exploring the Fright Cliff area, which becomes available after defeating the King of Flowing Sands and his Second Rat Prince, and then heading right to cross a rope bridge."
+    },
+    {
+      "fused_score": 0.2024128224135468,
+      "bm25_score": 0.674709408045156,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "119.Violet_Spider.md",
+        "h1_title": "Violet Spider",
+        "chunk_index": 1
+      },
+      "document": "The Violet Spider is a main Yaoguai \"Queen\" boss fight that you can encounter in Chapter 4 of Black Myth Wukong. The leader of the Spider Guai and master of The Webbed Hollow, the Violet Spider and her six daughters control this region, and their mother has particular plans for the pig known as Zhu Bajie."
+    },
+    {
+      "fused_score": 0.19966579156565978,
+      "bm25_score": 0.6655526385521993,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "177.Buddha's_Eyeball_Locations.md",
+        "h1_title": "Buddha's Eyeball Locations",
+        "h2_title": "Where to Use the Buddha's Eyeball in Black Myth: Wukong",
+        "chunk_index": 18
+      },
+      "document": "* Things Black Myth Wukong Doesn't Tell You\n  * Boss List and Guides\n  * Side Questlines"
+    },
+    {
+      "fused_score": 0.1990991125849398,
+      "bm25_score": 0.6636637086164661,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "h1_title": "Chapter 1 Secret - Ancient Guanyin Temple Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "The Ancient Guanyin Temple is a Secret Area found in Chapter 1's Black Wind Mountain of Black Myth Wukong. Below you'll find a guide to accessing the temple with all three bell locations, and how to defeat the secret Yaoguai King boss, Elder Jinchi."
+    },
+    {
+      "fused_score": 0.19439681002771242,
+      "bm25_score": 0.6479893667590414,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "74.First_Prince_of_Flowing_Sands.md",
+        "h1_title": "First Prince of Flowing Sands",
+        "chunk_index": 1
+      },
+      "document": "The First Prince of Flowing Sands is an optional Yaoguai Chief miniboss that you can encounter in Chapter 2 of Black Myth Wukong. As an optional foe, you can seek out this boss just past the Sandgate Village in a large valley cave, and will need to defeat him to unlock more than one secret boss."
+    },
+    {
+      "fused_score": 0.19197062050636907,
+      "bm25_score": 0.6399020683545635,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "309.Azure_Dust.md",
+        "h1_title": "Azure Dust",
+        "h2_title": "Black Myth: Wukong Azure Dust Location",
+        "chunk_index": 6
+      },
+      "document": "The Azure Dust Transformation can be found in Fright Cliff - Squall Hideout in Yellow Wind Ridge. After defeating both the Mother of Stones boss and the Man-In-Stone boss with the Stone Essence in your inventory, you will unlock the Transformation. Our walkthrough and boss guides of the Fright Cliff area will help you complete this side quest."
+    },
+    {
+      "fused_score": 0.19012503568913028,
+      "bm25_score": 0.6337501189637677,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "177.Buddha's_Eyeball_Locations.md",
+        "h1_title": "Buddha's Eyeball Locations",
+        "chunk_index": 2
+      },
+      "document": "This guide covers all Buddha's Eyeball locations in Black Myth: Wukong, where to use them to unlock a secret boss, and more."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.5905248066521407,
+      "bm25_score": 0.694135772101323,
+      "dense_score": 0.5461201071739197,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/28/Chapter_2_Secret_Area_%2812%29.png",
+        "alt_text": "Chapter 2 Secret Area \\(12\\).png"
+      },
+      "document": "This is a screenshot from a third-person video game, showing a player character in a dark, rocky environment. The character is facing a large, formidable boss identified by a health bar as \"Mother of Stones.\" The boss appears as a massive, dark, rock-like creature with clusters of glowing, light-blue crystals protruding from its body."
+    },
+    {
+      "fused_score": 0.5782927980214124,
+      "bm25_score": 0.6327885356842695,
+      "dense_score": 0.554937481880188,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d1/Wukong_Fright_30.jpg",
+        "alt_text": "Wukong Fright 30.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a chaotic boss fight in a dark environment. A large, monstrous creature, identified by a health bar as \"Mother of Stones,\" is in the center of the frame amidst motion blur and flying debris. The game's user interface shows that the boss has nearly full health, while another health bar at the top of the screen is critically low."
+    },
+    {
+      "fused_score": 0.5524182190168649,
+      "bm25_score": 0.591346816774458,
+      "dense_score": 0.5357345342636108,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/ff/Wukong_Fright_29.jpg",
+        "alt_text": "Wukong Fright 29.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a boss battle in a dark, cavernous environment. The player is facing a large, monstrous creature identified by a health bar as \"Mother of Stones.\" The creature has a dark, spiky body and a large cluster of glowing blue crystals on its back. Various user interface elements, such as health bars and ability icons, are visible on the screen."
+    },
+    {
+      "fused_score": 0.45661099674879035,
+      "bm25_score": 0.300708079423458,
+      "dense_score": 0.5234265327453613,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/89/Secrets_Wukong_%282%29.png",
+        "alt_text": "Secrets Wukong \\(2\\).png"
+      },
+      "document": "This is a screenshot from a video game, showing a warrior character confronting a large, monstrous boss named \"Black Loong.\" The battle takes place in a desolate, rocky landscape with a stone lantern in the background. The boss is a crouched, reptilian creature holding a large, spiked mace, while the player character is seen from behind, ready for combat."
+    },
+    {
+      "fused_score": 0.4526135809380534,
+      "bm25_score": 0.28280492860698786,
+      "dense_score": 0.5253887176513672,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_LowerHollow_63.jpg",
+        "alt_text": "Wukong LowerHollow 63.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a curved sword, is facing a large, black, boar-like creature with glowing eyes named \"Zhu Bajie\" in a dark, rocky, and wet environment. The user interface displays a tutorial for light and heavy attacks, along with the boss's health bar at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.4417071926670345,
+      "bm25_score": 0.2713131865120835,
+      "dense_score": 0.5147331953048706,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/33/Wukong_LowerHollow_61.jpg",
+        "alt_text": "Wukong LowerHollow 61.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character engaged in a boss fight. The character, wielding a large, ornate staff, is standing in a dark, rocky area filled with a viscous black liquid. They are facing a large, amorphous, black sludge-like creature identified by a health bar at the bottom of the screen as \"Zhu Bajie.\" The game's user interface, including health bars, ability icons, and button prompts, is visible around the edges of the screen."
+    },
+    {
+      "fused_score": 0.4280690927311258,
+      "bm25_score": 0.2694700621911144,
+      "dense_score": 0.49604010581970215,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5f/Wukong_BlackLoong_10.jpg",
+        "alt_text": "Wukong BlackLoong 10.jpg"
+      },
+      "document": "This is a video game screenshot depicting a boss battle in a dusty, orange-hued environment. In the foreground, a player character is seen from behind, facing a large, monstrous enemy named \"Black Loong,\" whose health bar is displayed at the bottom of the screen. The boss is partially obscured by dust and is surrounded by crackling white energy. The screen also features various user interface elements, including health bars and ability icons."
+    },
+    {
+      "fused_score": 0.3740398526191711,
+      "bm25_score": 0.0,
+      "dense_score": 0.5343426465988159,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bc/Wukong_Wolves_54.jpg",
+        "alt_text": "Wukong Wolves 54.jpg",
+        "source_file": "61.Lingxuzi.md"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle. A human character is in a low stance, facing a massive, horned monster covered in shaggy, greyish-white fur. The fight takes place on a stone-paved ground in a dark, forested area with traditional East Asian architecture in the background. The monster, identified by a health bar as \"Lingxuzi,\" has a glowing red weak point on its shoulder, and a streak of light suggests a fast-paced attack is in progress."
+    },
+    {
+      "fused_score": 0.35831135511398315,
+      "bm25_score": 0.0,
+      "dense_score": 0.5118733644485474,
+      "metadata": {
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fb/Wukong_Guanyin_11.jpg",
+        "alt_text": "Wukong Guanyin 11.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a player character in a boss battle. The character, wielding a staff, is facing a large, golden, monk-like creature identified by a health bar as \"Elder Jinchi.\" The fight is taking place in a dark, gloomy courtyard with traditional East Asian-style buildings in the background, and rocks are levitating in the air."
+    },
+    {
+      "fused_score": 0.3565635681152344,
+      "bm25_score": 0.0,
+      "dense_score": 0.5093765258789062,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/77/Wukong_Guanyin_12.jpg",
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "alt_text": "Wukong Guanyin 12.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a combat scene against a boss named \"Elder Jinchi.\" The enemy is a monstrous, humanoid creature with a large, cracked head, engulfed in flames and captured mid-air. The game's user interface is visible, displaying the boss's health bar and a list of the player's available attacks, such as \"Moon Dance\" and \"Moon Chase.\""
+    },
+    {
+      "fused_score": 0.3553135812282562,
+      "bm25_score": 0.0,
+      "dense_score": 0.5075908303260803,
+      "metadata": {
+        "alt_text": "Wukong BlackLoong 9.jpg",
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/85/Wukong_BlackLoong_9.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting an intense boss battle in a rocky, dimly lit environment. A player character, wielding a long weapon with a flaming tip, is engaged in combat with a large, monstrous creature identified by a health bar as \"Black Loong.\" The monster is shown mid-attack, with its fist glowing and emitting electrical energy that crackles across the ground."
+    },
+    {
+      "fused_score": 0.35419335365295407,
+      "bm25_score": 0.0,
+      "dense_score": 0.5059905052185059,
+      "metadata": {
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "alt_text": "Wukong Guanyin 5.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/23/Wukong_Guanyin_5.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game depicting a boss battle. In a dark, stone-paved courtyard, a player-controlled character is fighting a large, monstrous creature with an oversized head, identified by a health bar as \"Elder Jinchi.\" The boss appears to be in mid-air, launching an attack indicated by sparks, and is surrounded by several smaller, glowing humanoid enemies."
+    },
+    {
+      "fused_score": 0.354150253534317,
+      "bm25_score": 0.0,
+      "dense_score": 0.5059289336204529,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f1/Wukong_LowerHollow_50.jpg",
+        "alt_text": "Wukong LowerHollow 50.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game depicting a dramatic boss battle. A heavily armored character is in combat with a large, monstrous, pig-like creature identified by a health bar as \"Zhu Bajie.\" Their weapons are clashing, creating a bright explosion of fire and sparks in a dark, murky environment."
+    },
+    {
+      "fused_score": 0.3518216788768768,
+      "bm25_score": 0.0,
+      "dense_score": 0.5026023983955383,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "alt_text": "Wukong Yellow 56.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Wukong_Yellow_56.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a boss battle in a rocky, sandy cavern. The player's character, armed with a staff, is facing a large, monstrous enemy identified by a health bar as \"Yellow Wind Sage.\" The boss is in mid-attack, swinging a large, golden, three-pronged weapon that is creating a bright, explosive flash of light."
+    },
+    {
+      "fused_score": 0.3513689398765564,
+      "bm25_score": 0.0,
+      "dense_score": 0.5019556283950806,
+      "metadata": {
+        "alt_text": "Wukong YellowFlower 78.png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/61/Wukong_YellowFlower_78.png",
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle in a forest clearing filled with yellow flowers. A player character in armor is facing a large, monstrous enemy identified by a health bar as the \"Hundred-Eyed Daoist Master.\" The boss, which has a humanoid torso and a multi-legged, spider-like lower body, is in the midst of a powerful attack, creating a golden explosion surrounded by glowing, ethereal swords. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3500448107719421,
+      "bm25_score": 0.0,
+      "dense_score": 0.5000640153884888,
+      "metadata": {
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md",
+        "alt_text": "Wukong YellowFlower 85.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bb/Wukong_YellowFlower_85.jpg"
+      },
+      "document": "This is a dynamic action screenshot from a video game, capturing a boss fight in a forested area. A large, monstrous creature, identified by a health bar as the \"Hundred-Eyed Daoist Master,\" is being struck by a powerful burst of yellow energy and light. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3496054649353027,
+      "bm25_score": 0.0,
+      "dense_score": 0.4994363784790039,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9b/Wukong_LowerHollow_57.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 57.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, capturing a chaotic boss battle. An armored character wielding a glowing orange weapon is fighting a large creature named \"Zhu Bajie\" in a dark, rocky environment. Debris is scattered in the air, suggesting a recent impact or attack, and the game's user interface, including health bars and ability icons, is visible on screen."
+    },
+    {
+      "fused_score": 0.3493620097637176,
+      "bm25_score": 0.0,
+      "dense_score": 0.4990885853767395,
+      "metadata": {
+        "alt_text": "Wukong YellowFlower 84.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c2/Wukong_YellowFlower_84.jpg",
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md"
+      },
+      "document": "This video game screenshot captures a fantasy battle against a colossal boss identified as the \"Hundred-Eyed Daoist Master.\" The creature is a hybrid, featuring the muscular torso of a man atop the multi-legged body of a giant, pale crab. In a dark, chaotic environment filled with floating rocks and glowing particles, a player character in the foreground confronts this towering enemy."
+    },
+    {
+      "fused_score": 0.3452874422073364,
+      "bm25_score": 0.0,
+      "dense_score": 0.4932677745819092,
+      "metadata": {
+        "alt_text": "Wukong YellowFlower 79.jpg",
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9d/Wukong_YellowFlower_79.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle. A character in the foreground faces an enemy named \"Hundred-Eyed Daoist Master,\" who is unleashing a powerful attack that fills the screen with blinding golden light. The boss's health bar and the dialogue \"None escapes the Dao's watch!\" are visible at the bottom, along with the player's user interface elements."
+    },
+    {
+      "fused_score": 0.3451194643974304,
+      "bm25_score": 0.0,
+      "dense_score": 0.49302780628204346,
+      "metadata": {
+        "alt_text": "Wukong YellowFlower 83.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/ee/Wukong_YellowFlower_83.jpg",
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md"
+      },
+      "document": "This is a screenshot of a video game, depicting a boss battle in a sunlit, grassy field with yellow flowers. A large, monstrous enemy named \"Hundred-Eyed Daoist Master,\" which is a hybrid of a muscular man and a multi-legged insectoid creature, is in an aggressive pose. The view is from the perspective of the player's character, who appears to be on the ground looking up at the boss. The game's user interface, including health bars, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3,
+      "bm25_score": 1.0,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.13952837661365503,
+      "bm25_score": 0.4650945887121834,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/15/Black-myth-wukong-thunderstone.jpg",
+        "alt_text": "Black-myth-wukong-thunderstone.jpg"
+      },
+      "document": "A close-up photograph shows a metallic ring with a dark finish against a black background. The ring is adorned with three dark, carved stones resembling closed flower buds, which are set on a lighter-colored, wider section of the band."
+    },
+    {
+      "fused_score": 0.13902774899811812,
+      "bm25_score": 0.46342582999372706,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/63/Wukong_Fright_28.jpg",
+        "alt_text": "Wukong Fright 28.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a fast-paced combat scene in a dark, cavernous environment. A character, glowing with bright blue and white energy, is in the middle of an attack, creating motion blur and particle effects. The target is a large, rocky enemy identified by a health bar at the bottom of the screen as \"Mother of Stones.\" Various user interface elements, such as health bars and ability icons, are visible."
+    },
+    {
+      "fused_score": 0.13593023825731265,
+      "bm25_score": 0.4531007941910422,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "176.Stone_Essence.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Stone_Essence_2.jpg",
+        "alt_text": "Stone Essence 2.jpg"
+      },
+      "document": "This is a screenshot of an inventory screen from a video game, showing the \"Key Items\" section. The selected item is a \"Rare\" key item called \"Stone Essence,\" which appears as a glowing blue crystal cluster. The description states it is a \"consolidated cluster of azure gravel obtained from the shattered remains of the Mother of Stones,\" and the player currently holds one out of a possible nine."
+    },
+    {
+      "fused_score": 0.10608013801785901,
+      "bm25_score": 0.35360046005953005,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "472.Mother_of_Flamlings_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/56/Mother_of_Flamlings.jpg",
+        "alt_text": "Mother of Flamlings.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a boss battle in a dark, volcanic landscape. A player character in armor is facing a colossal, tree-like monster with multiple mask-like faces and glowing, gnarled limbs. A health bar at the bottom of the screen identifies the creature as \"Mother of Flamlings.\" The game's user interface, including health bars and ability icons, is visible."
+    },
+    {
+      "fused_score": 0.09501028076624769,
+      "bm25_score": 0.3167009358874923,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "153.Lang-Baw-Baw.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3a/Foothills_Walkthrough_%2831%29.png",
+        "alt_text": "Foothills Walkthrough \\(31\\).png"
+      },
+      "document": "In a dimly lit, rocky clearing, an armored warrior confronts a large, quadrupedal creature. The creature is positioned in the center of a circle formed by tall, jagged standing stones."
+    },
+    {
+      "fused_score": 0.09216138445520225,
+      "bm25_score": 0.3072046148506742,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2f/Wukong_BlackWind_36.jpg",
+        "alt_text": "Wukong BlackWind 36.jpg"
+      },
+      "document": "This is a screenshot from a video game, capturing a boss battle against an enemy named \"Black Bear Guai.\" The fight takes place in a dark, fiery environment, with the boss in the center unleashing a massive explosion of flames. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.08746852915681651,
+      "bm25_score": 0.29156176385605503,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c6/Wukong_BlackWind_33.jpg",
+        "alt_text": "Wukong BlackWind 33.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a boss battle in a dark, wooded area with scattered fires. A massive, black, bear-like creature with glowing red eyes, identified by a health bar as \"Black Bear Guai,\" is in mid-air, seemingly performing a powerful downward attack on the player character below. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.0874425057899039,
+      "bm25_score": 0.29147501929967967,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1a/Wukong_BlackLoong_5.jpg",
+        "alt_text": "Wukong BlackLoong 5.jpg"
+      },
+      "document": "This video game screenshot captures a dramatic boss battle in a barren, rocky landscape. From a third-person perspective, a player character confronts a colossal creature named \"Black Loong,\" which is unleashing a massive, explosive burst of blue and white lightning. The game's user interface, including the boss's health bar, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.08431975961650282,
+      "bm25_score": 0.2810658653883427,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/88/Wukong_BlackWind_38.jpg",
+        "alt_text": "Wukong BlackWind 38.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle in a dark, fiery setting. A player character in the foreground faces a colossal, monstrous black bear named \"Black Bear Guai,\" which is wreathed in flames. The battle takes place on rocky ground with a burning, temple-like building and gnarled trees in the background, all under a dark sky. The game's user interface, showing health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.07955462816480614,
+      "bm25_score": 0.26518209388268715,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "465.Father_of_Stones_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Father_of_Stones.jpg",
+        "alt_text": "Father of Stones.jpg"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, showing a player character in ornate armor facing a large, muscular monster in a gloomy, rocky clearing. The creature, identified by a health bar as \"Father of Stones,\" is dark-skinned with a bulbous head and is holding a skeletal torso."
+    },
+    {
+      "fused_score": 0.07851593956279268,
+      "bm25_score": 0.26171979854264227,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/76/Wukong_LowerHollow_59.jpg",
+        "alt_text": "Wukong LowerHollow 59.jpg"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, capturing a boss battle in a gloomy, cavernous setting. A large, black, amorphous monster named \"Zhu Bajie\" hovers menacingly over the player character. The game's user interface, showing health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.07584605932136977,
+      "bm25_score": 0.25282019773789927,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c2/Wukong_LowerHollow_43.jpg",
+        "alt_text": "Wukong LowerHollow 43.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a nighttime combat scene in a traditional East Asian-style courtyard. A character, enveloped in golden, fiery energy, is fighting a large, demonic-looking boss identified as \"Zhu Bajie.\" The boss is unleashing a burst of red and black energy from its shadowy form, which has glowing red eyes. The scene is lit by lanterns on the surrounding buildings, and pink petals are floating in the air. The game's user interface, including health bars and ability icons, is visible on screen."
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "question": "Can you give me an introduction to the Twin Serpents Staff in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "218.Twin_Serpents_Staff-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8329848597243257,
+      "bm25_score": 0.9538037014652718,
+      "dense_score": 0.7812053561210632,
+      "metadata": {
+        "source_file": "218.Twin_Serpents_Staff.md",
+        "h1_title": "Twin Serpents Staff",
+        "chunk_index": 1
+      },
+      "document": "The Twin Serpents Staff is an Uncommon weapon in Black Myth: Wukong. It comes with slightly improved stats compared to the Willow Wood Staff you are given at the beginning of the game. This will likely be your weapon of choice for most of the early game before you switch out to one of the other Weapons in Chapter 2 and beyond."
+    },
+    {
+      "fused_score": 0.7401523086961719,
+      "bm25_score": 0.9027293435522628,
+      "dense_score": 0.6704764366149902,
+      "metadata": {
+        "source_file": "218.Twin_Serpents_Staff.md",
+        "h1_title": "Twin Serpents Staff",
+        "h2_title": "Black Myth: Wukong Twin Serpents Staff Location",
+        "chunk_index": 3
+      },
+      "document": "The Twin Serpents Staff can be found in Chapter 1 - Black Wind Mountain upon defeating Whiteclad Noble in Bamboo Grove. This is a mandatory boss, so you can't miss him."
+    },
+    {
+      "fused_score": 0.6985687851905822,
+      "bm25_score": 1.0,
+      "dense_score": 0.569383978843689,
+      "metadata": {
+        "source_file": "389.Jade_Fang.md",
+        "h1_title": "Jade Fang",
+        "chunk_index": 2
+      },
+      "document": "The Jade Fang can be used to craft the Twin Serpents Staff from the Shrine."
+    },
+    {
+      "fused_score": 0.6126155993446838,
+      "bm25_score": 0.716206537718618,
+      "dense_score": 0.5682194828987122,
+      "metadata": {
+        "source_file": "218.Twin_Serpents_Staff.md",
+        "h1_title": "Twin Serpents Staff",
+        "h2_title": "Black Myth: Wukong Twin Serpents Staff Location",
+        "chunk_index": 4
+      },
+      "document": "Weapons can be crafted throughout the game from the Shrines throughout the game's six chapters. Crafting weapons will require Will and various Crafting Materials from the game's locales and enemies. To craft the Twin Serpents Staff you will need:"
+    },
+    {
+      "fused_score": 0.5759377437161514,
+      "bm25_score": 0.5662276206172533,
+      "dense_score": 0.5800992250442505,
+      "metadata": {
+        "source_file": "218.Twin_Serpents_Staff.md",
+        "h1_title": "Twin Serpents Staff",
+        "chunk_index": 2
+      },
+      "document": "The weapon has a 40 damage stat, with no bonus critical hit chance. One perk of it over other weapons, however, is its unique effect. With the Twin Serpents Staff equipped, your light attack damage combo finishers have increased damage (by a moderate amount). When you are fighting in water, this effect is enhanced even more, making it a great weapon for the first chapter."
+    },
+    {
+      "fused_score": 0.5655921054897333,
+      "bm25_score": 0.49075601929347534,
+      "dense_score": 0.5976647138595581,
+      "metadata": {
+        "source_file": "226.Spikeshaft_Staff.md",
+        "h1_title": "Spikeshaft Staff",
+        "chunk_index": 1
+      },
+      "document": "The Spikeshaft Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.563092987868161,
+      "bm25_score": 0.4802821647225853,
+      "dense_score": 0.5985833406448364,
+      "metadata": {
+        "source_file": "228.Spider_Celestial_Staff.md",
+        "h1_title": "Spider Celestial Staff",
+        "chunk_index": 1
+      },
+      "document": "The Spider Celestial Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.561734687420697,
+      "bm25_score": 0.4802821647225853,
+      "dense_score": 0.5966429114341736,
+      "metadata": {
+        "source_file": "234Stormflash_Loong_Staff.md",
+        "h1_title": "Stormflash Loong Staff",
+        "chunk_index": 1
+      },
+      "document": "The Stormflash Loong Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.5588463118999909,
+      "bm25_score": 0.4802821647225853,
+      "dense_score": 0.5925166606903076,
+      "metadata": {
+        "source_file": "235.Dark_Iron_Staff.md",
+        "h1_title": "Dark Iron Staff",
+        "chunk_index": 1
+      },
+      "document": "The Dark Iron Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.5566942466316247,
+      "bm25_score": 0.49075601929347534,
+      "dense_score": 0.5849534869194031,
+      "metadata": {
+        "source_file": "227.Chitin_Staff.md",
+        "h1_title": "Chitin Staff",
+        "chunk_index": 1
+      },
+      "document": "The Chitin Staff is a weapon in Black Myth: Wukong. It comes with high stats, damage, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.5540382876986341,
+      "bm25_score": 0.46062076588275586,
+      "dense_score": 0.5940743684768677,
+      "metadata": {
+        "source_file": "230.Staff_of_Blazing_Karma.md",
+        "h1_title": "Staff of Blazing Karma",
+        "chunk_index": 1
+      },
+      "document": "The Staff of Blazing Karma is a weapon in Black Myth: Wukong. It comes with solid stats, excellent defense and resistance, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.5516286447638349,
+      "bm25_score": 0.46062076588275586,
+      "dense_score": 0.5906320214271545,
+      "metadata": {
+        "source_file": "236.Adept_Spine-Shooting_Fuban_Staff.md",
+        "h1_title": "Adept Spine-Shooting Fuban Staff",
+        "chunk_index": 1
+      },
+      "document": "The Adept Spine-Shooting Fuban Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.5514799049824188,
+      "bm25_score": 0.4802821647225853,
+      "dense_score": 0.5819932222366333,
+      "metadata": {
+        "source_file": "231.Bishui_Beast_Staff.md",
+        "h1_title": "Bishui Beast Staff",
+        "chunk_index": 1
+      },
+      "document": "The Bishui Beast Staff is a weapon in Black Myth: Wukong. It comes with solid stats and high critical hit chance, like the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.43583303093910214,
+      "bm25_score": 0.0,
+      "dense_score": 0.6226186156272888,
+      "metadata": {
+        "source_file": "220.Loongwreathe_Staff.md",
+        "h1_title": "Loongwreathe Staff",
+        "chunk_index": 1
+      },
+      "document": "The Loongwreathe Staff is a Epic weapon in Black Myth: Wukong. It comes with great stats, damage, and a solid unique effect if you use the Pillar Stance. It is one of the best Weapons in the early-to-mid game."
+    },
+    {
+      "fused_score": 0.4332332968711853,
+      "bm25_score": 0.0,
+      "dense_score": 0.618904709815979,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "217.Bronze_Cloud_Staff.md",
+        "h1_title": "Bronze Cloud Staff"
+      },
+      "document": "The Bronze Cloud Staff is another basic weapon you get at the beginning of Black Myth: Wukong. However, it is exclusive to the Deluxe Edition of the game. It comes with slightly improved stats compared to the Willow Wood Staff. Despite that, before long you will want to switch to one of the other Weapons when you get them due to its low damage."
+    },
+    {
+      "fused_score": 0.4329492449760437,
+      "bm25_score": 0.0,
+      "dense_score": 0.6184989213943481,
+      "metadata": {
+        "h1_title": "Cloud-Patterned Stone Staff",
+        "chunk_index": 1,
+        "source_file": "222.Cloud-Patterned_Stone_Staff.md"
+      },
+      "document": "The Cloud-Patterned Stone Staff is a Rare weapon in Black Myth: Wukong. It comes with solid stats, damage, and a decent, albeit easily outbeaten unique effect compared to the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.4290785789489746,
+      "bm25_score": 0.0,
+      "dense_score": 0.6129693984985352,
+      "metadata": {
+        "source_file": "224.Golden_Loong_Staff.md",
+        "chunk_index": 1,
+        "h1_title": "Golden Loong Staff"
+      },
+      "document": "The Golden Loong Staff is an Mythical weapon in Black Myth: Wukong. It comes with solid stats, damage, and a decent, albeit easily outbeaten unique effect compared to the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.4195928812026977,
+      "bm25_score": 0.0,
+      "dense_score": 0.5994184017181396,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "216.Willow_Wood_Staff.md",
+        "h1_title": "Willow Wood Staff"
+      },
+      "document": "The Willow Wood Staff is the basic weapon you get at the beginning of Black Myth: Wukong. It comes with standard stats, little damage, and overall isn't much use beyond the initial opening moments of the game. Before long you will want to switch to one of the other Weapons."
+    },
+    {
+      "fused_score": 0.4184111952781677,
+      "bm25_score": 0.0,
+      "dense_score": 0.597730278968811,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "229.Visionary_Centipede_Staff.md",
+        "h1_title": "Visionary Centipede Staff"
+      },
+      "document": "The Visionary Centipede Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, a high critical hit chance, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.4170549392700195,
+      "bm25_score": 0.0,
+      "dense_score": 0.5957927703857422,
+      "metadata": {
+        "source_file": "219.Wind_Bear_Staff.md",
+        "chunk_index": 1,
+        "h1_title": "Wind Bear Staff"
+      },
+      "document": "The Wind Bear Staff is a Rare weapon in Black Myth: Wukong. It comes with solid stats, especially for the point in the game where you earn it. It is one of the best Weapons in the early game."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.774791032075882,
+      "bm25_score": 1.0,
+      "dense_score": 0.6782729029655457,
+      "metadata": {
+        "source_file": "218.Twin_Serpents_Staff.md",
+        "h1_title": "Twin Serpents Staff",
+        "h2_title": "Black Myth: Wukong Twin Serpents Staff Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_Bamboo_42.jpg",
+        "alt_text": "Wukong Bamboo 42.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Twin Serpents Staff,\" an Uncommon weapon in the game \"Black Myth: Wukong.\" It is an early-game weapon with a special effect that increases the damage of light attack combo finishers, an effect that is enhanced when fighting in water. The text explicitly states that this staff is obtained by defeating a mandatory boss named \"Whiteclad Noble\" in Chapter 1.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle mentioned in the preceding text. The scene shows a character identified by a health bar as \"Whiteclad Noble\" partially submerged in turbulent water. This visual illustrates the location and the specific enemy that must be defeated to acquire the Twin Serpents Staff.\n\nFollowing Text Summary:\nThe text provides an alternative method for acquiring the Twin Serpents Staff: crafting. It lists the necessary materials (1 Jade Fang, 8 Stone Spirit) and the required amount of a resource called \"Will\" (2,700). The text concludes by directing readers to other guides for finding more items within the game."
+    },
+    {
+      "fused_score": 0.5696860716318838,
+      "bm25_score": 0.6147423537491933,
+      "dense_score": 0.5503762364387512,
+      "metadata": {
+        "source_file": "389.Jade_Fang.md",
+        "h1_title": "Jade Fang",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/02/Jade_Fang.jpg",
+        "alt_text": "Jade Fang.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces \"Jade Fang\" as a unique crafting material in the game \"Black Myth: Wukong.\" It is used to craft special weapons and armor, such as the Twin Serpents Staff, which are unlocked after defeating a boss.\n\nImage Summary:\nThis image displays the \"Jade Fang\" item within the game's inventory screen. The item is described as an \"Uncommon\" and \"Special Crafting Material.\" The description confirms it is a fang obtained from the \"Whiteclad Noble\" and is used for crafting weapons. The player is shown to possess one of these items, which is visually represented as a large, curved fang on a display stand.\n\nFollowing Text Summary:\nThe following text explains how to obtain the Jade Fang: by defeating a boss named \"Whiteclad Noble\" in the Bamboo Grove. It also serves as a directory, pointing the reader to other guides for finding various items, weapons, and gear within the game."
+    },
+    {
+      "fused_score": 0.5044957146281094,
+      "bm25_score": 0.2865435432176096,
+      "dense_score": 0.5979037880897522,
+      "metadata": {
+        "source_file": "221.Rat_Sage_Staff.md",
+        "h1_title": "Rat Sage Staff",
+        "h2_title": "Black Myth: Wukong Rat Sage Staff Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Wukong_Yellow_56.jpg",
+        "alt_text": "Wukong Yellow 56.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Rat Sage Staff,\" an Epic weapon in the game \"Black Myth: Wukong.\" It details the weapon's stats and unique sand-whirlwind effect. To acquire this staff, the player must defeat a mandatory boss named Yellow Wind Sage at the end of Chapter 2, located in Yellow Wind Ridge.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle against the \"Yellow Wind Sage,\" whose name is visible on the health bar. The player character is shown facing this large, imposing enemy in a sandy, cavernous environment. This visual illustrates the mandatory encounter that, according to the text, rewards the player with the Rat Sage Staff.\n\nFollowing Text Summary:\nThe text explains an alternative method for acquiring the Rat Sage Staff: crafting. It lists the specific materials and currency required for crafting the weapon at in-game Shrines. The section concludes by directing readers to other guides for finding different items within the game."
+    },
+    {
+      "fused_score": 0.5000973829901084,
+      "bm25_score": 0.3665456802566398,
+      "dense_score": 0.5573338270187378,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/81/Twin_Serpent%27s_Staff_.jpg",
+        "alt_text": "Twin Serpent's Staff .jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a guide on weapons in the video game \"Black Myth: Wukong\". It explains that players can unlock and craft new weapons by defeating bosses and collecting materials. The text sets up a detailed list of all available weapons, their stats, and unlock requirements, beginning with a table for the game's first chapter.\n\nImage Summary:\nThis image serves as a visual header for the \"Black Myth: Wukong Weapons Locations\" guide. It features a character in a stylized white mask and red armor, holding a unique, gnarled staff with a coiled creature at its tip. The image visually represents the theme of the section by showcasing the type of character and weapon players might encounter or acquire in the game.\n\nFollowing Text Summary:\nThere is no text following the image."
+    },
+    {
+      "fused_score": 0.49624807926772674,
+      "bm25_score": 0.3665456802566398,
+      "dense_score": 0.5518348217010498,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/94/Black-myth-wukong-bishui-beast-staff.jpg",
+        "alt_text": "Black-myth-wukong-bishui-beast-staff.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is an introduction to a weapons guide for the game \"Black Myth: Wukong.\" It explains that players can unlock and craft new weapons by defeating bosses and collecting materials. The text sets up a detailed table that will list each weapon's stats, effects, and how to obtain it, beginning with the first chapter of the game.\n\nImage Summary:\nBased on the context of a weapons guide, this image serves as a visual header for the \"Black Myth: Wukong Weapons Locations\" section. It showcases a character in ornate armor holding a detailed weapon, likely a staff with a golden, beast-like head, representing the type of equipment players can acquire in the game.\n\nFollowing Text Summary:\nThere is no text following the image, indicating that it is immediately followed by the weapon information table described in the preceding text."
+    },
+    {
+      "fused_score": 0.49520806943384243,
+      "bm25_score": 0.3499266993670806,
+      "dense_score": 0.557471513748169,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e3/Black-myth-wukong-chitin-staff.jpg",
+        "alt_text": "Black-myth-wukong-chitin-staff.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a guide on weapons in the game \"Black Myth: Wukong.\" It explains that players can unlock and craft new weapons by defeating bosses and gathering materials. The text sets up a detailed list, presented as a table, that will detail each weapon's stats, unique effects, and unlock requirements, starting with the game's first chapter.\n\nImage Summary:\nBased on the context of a weapons guide, this image serves as a visual example of a weapon from the game \"Black Myth: Wukong.\" It shows a close-up of a character in ornate armor holding a highly detailed staff or mace. The weapon features an intricate, pointed head, illustrating the type of unique gear players can acquire as described in the text.\n\nFollowing Text Summary:\nThere is no text following the image, which suggests it is positioned at the end of the introductory section, immediately before the detailed table of weapons begins."
+    },
+    {
+      "fused_score": 0.49227425729242397,
+      "bm25_score": 0.3499266993670806,
+      "dense_score": 0.5532803535461426,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1b/Rat_Sage_Staff_.jpg",
+        "alt_text": "Rat Sage Staff .jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a guide about weapons in the game \"Black Myth: Wukong.\" It explains that players can unlock and craft new weapons by defeating bosses, and these weapons have various stats and unique effects. The text sets up a detailed list or table that will provide information on each weapon's location, stats, and crafting requirements, starting with the first chapter of the game.\n\nImage Summary:\nBased on the context, this image serves as a visual header for the \"Black Myth: Wukong Weapons Locations\" section of the guide. It features a close-up of an ornate, dark-colored staff or mace with intricate, bone-like details, held by a shadowy figure in the background. The image showcases an example of the detailed in-game weapons that the subsequent list will describe.\n\nFollowing Text Summary:\nThere is no text following the image, which suggests it is placed immediately before the beginning of the detailed weapon table mentioned in the preceding text."
+    },
+    {
+      "fused_score": 0.4789395014551424,
+      "bm25_score": 0.2739670012087104,
+      "dense_score": 0.5667848587036133,
+      "metadata": {
+        "source_file": "228.Spider_Celestial_Staff.md",
+        "h1_title": "Spider Celestial Staff",
+        "h2_title": "Black Myth: Wukong Spider Celestial Staff Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0d/Wukong_LowerHollow_79.jpg",
+        "alt_text": "Wukong LowerHollow 79.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a weapon called the \"Spider Celestial Staff\" from the game \"Black Myth: Wukong.\" It details the weapon's stats and special abilities, and specifies that it can be found in a location called \"The Webbed Hollow\" after defeating an enemy known as the \"Violet Spider.\"\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting a player character in a dark, web-covered cave. The character is in combat with a large, monstrous spider, which is identified by an on-screen health bar as the \"Violet Spider.\" The image visually represents the specific enemy and location mentioned in the text for obtaining the Spider Celestial Staff.\n\nFollowing Text Summary:\nThe text explains that the Spider Celestial Staff can also be crafted using specific materials, including a \"Spider Leg,\" \"Refined Iron Sand,\" and \"Will.\" It also directs readers to other guides for finding additional items and gear within the game."
+    },
+    {
+      "fused_score": 0.42074769735336304,
+      "bm25_score": 0.0,
+      "dense_score": 0.6010681390762329,
+      "metadata": {
+        "h3_title": "",
+        "source_file": "220.Loongwreathe_Staff.md",
+        "alt_text": "Loongwreathe Staff.jpg",
+        "h1_title": "Loongwreathe Staff",
+        "h2_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/50/Loongwreathe_Staff.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Loongwreathe Staff,\" an Epic weapon from the game *Black Myth: Wukong*. It is described as a powerful weapon for the early-to-mid game, featuring 70 damage and a unique effect that boosts the damage of attacks made while using the \"Pillar Stance.\"\n\nImage Summary:\nThis image displays the in-game crafting menu for the \"Loongwreathe Staff.\" It visually confirms the staff's \"Epic\" rarity and 70 attack power. The menu details the staff's unique effect, which \"moderately increases the Damage dealt by all Pillar Stance moves.\" It also shows the materials needed for crafting, indicating the player has \"Insufficient Materials.\" A character model wearing a mask is shown holding the ornate staff.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.4205203473567962,
+      "bm25_score": 0.0,
+      "dense_score": 0.6007433533668518,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d9/Loongwreathe_Staff_.jpg",
+        "source_file": "215.Weapons.md",
+        "alt_text": "Loongwreathe Staff .jpg",
+        "h3_title": "",
+        "h1_title": "Weapons",
+        "h2_title": "Black Myth: Wukong Weapons Locations"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a guide on weapons in the game *Black Myth: Wukong*. It explains that players can unlock and craft new weapons by defeating bosses and gathering materials. The text then sets up a table that will list all the weapons from \"Chapter 1: Black Cloud, Red Fire Map,\" detailing their stats, effects, and unlock requirements.\n\nImage Summary:\nThis image is a screenshot from the game, displaying an ornate staff-like weapon with a dragon-like creature coiled around its top. In the background, a shadowy, monkey-like character is visible. To the right, a column of icons and numbers represents the weapon's in-game statistics. Given the context, this image serves as a visual example of a weapon and its stats, likely corresponding to the first entry in the weapon list introduced by the preceding text.\n\nFollowing Text Summary:\nThere is no following text, which indicates that this image is placed at the very beginning of the detailed weapon list, immediately after the table headers."
+    },
+    {
+      "fused_score": 0.4190481841564178,
+      "bm25_score": 0.0,
+      "dense_score": 0.5986402630805969,
+      "metadata": {
+        "h2_title": "",
+        "h1_title": "Willow Wood Staff",
+        "alt_text": "Willow Wood Staff.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Willow_Wood_Staff.jpg",
+        "source_file": "216.Willow_Wood_Staff.md",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe Willow Wood Staff is the basic starting weapon in the game \"Black Myth: Wukong.\" It is described as having low damage (30), no critical hit bonus, and no unique effects, making it useful only for the very beginning of the game before being replaced.\n\nImage Summary:\nThis image displays the \"Willow Wood Staff\" within the game's \"Equipment\" menu. A monkey-like character is shown holding the staff, while an information panel confirms its name, \"Common\" rarity, and 30 attack power. An in-game description further reinforces that the weapon is not very powerful, aligning with the context that it is a basic starting item.\n\nFollowing Text Summary:\nThe staff is given to the player at the start of the game and cannot be crafted. However, it can be used as a material to craft a variety of other weapons at Shrines throughout the game, which requires \"Will\" and other crafting materials. The text also directs players to other guides for different in-game items."
+    },
+    {
+      "fused_score": 0.41294394731521605,
+      "bm25_score": 0.0,
+      "dense_score": 0.589919924736023,
+      "metadata": {
+        "source_file": "231.Bishui_Beast_Staff.md",
+        "h1_title": "Bishui Beast Staff",
+        "h3_title": "",
+        "alt_text": "Bishui Cave Walkthrough \\(44\\).png",
+        "h2_title": "Black Myth: Wukong Bishui Beast Staff Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Bishui_Cave_Walkthrough_%2844%29.png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces the Bishui Beast Staff, a weapon in the game \"Black Myth: Wukong\" with high damage and critical hit chance. It states that to acquire this staff, the player must go to the Bishui Cave in Chapter 5 and defeat the Bishui Golden-Eyed Beast.\n\nImage Summary:\nThis image visually depicts the boss battle described in the text. In a dark, icy cavern identified as the Bishui Cave, a large, monstrous creature, the Bishui Golden-Eyed Beast, lunges aggressively towards a smaller, player-controlled character. This encounter is the primary method for obtaining the Bishui Beast Staff.\n\nFollowing Text Summary:\nThe following text describes an alternative method for acquiring the Bishui Beast Staff: crafting. It lists the required materials, which include a \"Bishui Beast Bit\"—a component presumably obtained from defeating the beast shown in the image—along with other resources like Refined Iron Sand, Yaoguai Cores, and Will."
+    },
+    {
+      "fused_score": 0.4069588720798492,
+      "bm25_score": 0.0,
+      "dense_score": 0.5813698172569275,
+      "metadata": {
+        "source_file": "219.Wind_Bear_Staff.md",
+        "alt_text": "Wukong BlackWind 32.jpg",
+        "h2_title": "Black Myth: Wukong Wind Bear Staff Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f8/Wukong_BlackWind_32.jpg",
+        "h1_title": "Wind Bear Staff",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe preceding text describes the \"Wind Bear Staff,\" a powerful early-game weapon in the game \"Black Myth: Wukong.\" It explains that this weapon becomes available to craft after the player defeats a mandatory boss named \"Black Bear Guai\" in Chapter 1 at Black Wind Mountain.\n\nImage Summary:\nThis image is a screenshot from the game, visually depicting the boss battle mentioned in the text. It shows a player character facing a large, monstrous bear-like creature identified by an on-screen health bar as \"Black Bear Guai.\" The fight takes place in a fiery, rocky area, illustrating the encounter required to unlock the Wind Bear Staff.\n\nFollowing Text Summary:\nThe following text provides the specific crafting recipe for the Wind Bear Staff. It lists the required materials (1 Flame Ebongold, 4 Yaoguai Core, 8 Stone Spirit) and the cost in \"Will\" (8,100) needed to create the weapon at an in-game Shrine."
+    },
+    {
+      "fused_score": 0.4025724232196808,
+      "bm25_score": 0.0,
+      "dense_score": 0.5751034617424011,
+      "metadata": {
+        "alt_text": "Kang-Jin Staff .jpg",
+        "source_file": "215.Weapons.md",
+        "h3_title": "",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "h1_title": "Weapons",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/69/Kang-Jin_Staff_.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for the video game \"Black Myth: Wukong,\" explaining that players can unlock and craft various weapons by defeating bosses. It sets up a table that will list each weapon, its stats (damage, critical hit chance), unique effects, and the requirements to obtain it, beginning with the weapons found in Chapter 1.\n\nImage Summary:\nBased on the preceding text, this image serves as the visual entry for the first weapon in the guide's table. It displays a close-up of an ornate weapon, likely a staff, featuring a silver dragon design. An in-game interface overlay shows its statistics, including a value of 70 and 6%, alongside a partial description of its effect.\n\nFollowing Text Summary:\nThere is no text following the image, indicating that this is the beginning of the weapon list described in the preceding text."
+    },
+    {
+      "fused_score": 0.40080957412719725,
+      "bm25_score": 0.0,
+      "dense_score": 0.5725851058959961,
+      "metadata": {
+        "h3_title": "",
+        "h1_title": "Water Curtain Cave and Birthstone Walkthrough",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/df/Water_Curtain_Cave_Walkthrough_.png",
+        "source_file": "43.Water_Curtain_Cave_and_Birthstone_Walkthrough.md",
+        "alt_text": "Water Curtain Cave Walkthrough .png",
+        "h2_title": "Water Curtain Cave"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a walkthrough for the \"Water Curtain Cave\" area in a game. It instructs the player to navigate through the cave, behind a waterfall, and into a room containing a giant staff. The player is told to approach the staff, which will trigger a cutscene.\n\nImage Summary:\nThis image likely depicts a moment from the cutscene mentioned in the text. It shows a monkey-like character in ornate golden armor and a headdress, holding a staff inside a dark, cave-like environment. According to the context, this is the player character, \"The Destined One,\" who has just acquired Wukong's armor and is about to obtain his staff.\n\nFollowing Text Summary:\nAfter the cutscene, the giant staff shrinks, allowing the player to acquire it. This weapon is identified as the \"Jingubang.\" Having obtained the staff and now looking \"exactly like Wukong,\" the player is instructed to continue through the cave to the next area."
+    },
+    {
+      "fused_score": 0.39889606237411496,
+      "bm25_score": 0.0,
+      "dense_score": 0.5698515176773071,
+      "metadata": {
+        "source_file": "397.Mountain-Shaking_Claw.md",
+        "h2_title": "",
+        "h1_title": "Mountain-Shaking Claw",
+        "alt_text": "Wukong Turtle 35.jpg",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9d/Wukong_Turtle_35.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a unique crafting material in the game \"Black Myth: Wukong\" called the \"Mountain-Shaking Claw.\" To obtain this item, which is used to craft the Golden Loong Staff, the player must defeat a boss named Cyan Loong.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle described in the text. The player character is in the foreground, facing a large, dark, monstrous creature identified by its health bar as \"Cyan Loong.\" The fight takes place in a stormy, desolate landscape, and this encounter is necessary to acquire the \"Mountain-Shaking Claw\" material.\n\nFollowing Text Summary:\nThe text serves as a navigational guide, directing the reader to other resources and guides for \"Black Myth: Wukong,\" covering topics like weapons, armor, and various other in-game items."
+    },
+    {
+      "fused_score": 0.39728404283523555,
+      "bm25_score": 0.0,
+      "dense_score": 0.5675486326217651,
+      "metadata": {
+        "source_file": "222.Cloud-Patterned_Stone_Staff.md",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/65/Cloud-Patterned_Stone_Staff_2.jpg",
+        "h1_title": "Cloud-Patterned Stone Staff",
+        "h2_title": "",
+        "alt_text": "Cloud-Patterned Stone Staff 2.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a \"Rare\" weapon from the game \"Black Myth: Wukong\" called the \"Cloud-Patterned Stone Staff.\" It details the weapon's statistics, including 60 damage and 30 defense, and its unique effect, which moderately increases the damage of charged heavy attacks.\n\nImage Summary:\nThis image is a screenshot from a video game's equipment menu, visually presenting the \"Cloud-Patterned Stone Staff\" mentioned in the document title and preceding text. The screen confirms the weapon's stats (60 Attack, 30 Defense) and its unique effect. A character model on the right is shown holding the staff, and a list of other weapons is visible on the left.\n\nFollowing Text Summary:\nThere is no following text to provide additional context."
+    },
+    {
+      "fused_score": 0.39710041880607605,
+      "bm25_score": 0.0,
+      "dense_score": 0.5672863125801086,
+      "metadata": {
+        "source_file": "222.Cloud-Patterned_Stone_Staff.md",
+        "h3_title": "",
+        "alt_text": "Wukong Shigandang 2.jpg",
+        "h2_title": "Black Myth: Wukong Cloud-Patterned Stone Staff Location",
+        "h1_title": "Cloud-Patterned Stone Staff",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/60/Wukong_Shigandang_2.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text describes a weapon called the \"Cloud-Patterned Stone Staff\" from the game \"Black Myth: Wukong.\" It details the weapon's statistics and unique effects. To acquire this staff, the text explains that a player must defeat a character named Shigandang at a location called Fright Cliff - Rock Clash Platform.\n\nImage Summary:\nThis image displays a large, aggressive-looking monster made of rock, set in a dry, mountainous landscape. The creature is identified by the name \"Shigandang\" in text at the bottom of the frame. Based on the context, this image shows the specific enemy that must be defeated to obtain the Cloud-Patterned Stone Staff, as described in the accompanying text.\n\nFollowing Text Summary:\nThe following text provides an alternative method for obtaining the Cloud-Patterned Stone Staff: crafting. It lists the specific materials and in-game currency required for this process. The text concludes by directing the reader to other guides for finding different items within the game."
+    },
+    {
+      "fused_score": 0.3899751722812652,
+      "bm25_score": 0.0,
+      "dense_score": 0.5571073889732361,
+      "metadata": {
+        "alt_text": "Wukong Bamboo 51.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f4/Wukong_Bamboo_51.jpg",
+        "h3_title": "",
+        "h2_title": "Whiteclad Noble Boss Fight and Guide",
+        "source_file": "64.Whiteclad_Noble.md",
+        "h1_title": "Whiteclad Noble"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Whiteclad Noble,\" a mandatory two-phase boss in \"Black Myth Wukong.\" It details the first phase of the fight, describing the Noble's attacks which involve a spear and the manipulation of water to create damaging waves and projectiles. The guide explains his various combos, including spear swings, throws, and a circular spin attack with a watery shockwave. It concludes by stating that depleting his health bar will trigger his transformation into a larger serpent form for the second phase.\n\nImage Summary:\nThis image captures a moment from the first phase of the \"Whiteclad Noble\" boss fight. It shows the player's character, wielding a staff, engaged in combat with the serpentine Noble in a watery environment. The significant motion blur and water splashes indicate a fast-paced attack is occurring. A health bar at the bottom, labeled \"Whiteclad Noble,\" is partially depleted, confirming the fight is underway as described in the guide.\n\nFollowing Text Summary:\nThis text describes the second phase of the boss fight, where the Whiteclad Noble has transformed into a larger serpent. His attacks are similar to the first phase but are modified, such as a harder-to-see spin attack and new diagonal water waves. After defeating him, the player receives a \"Jade Fang\" and learns that the Noble was only feigning loyalty to the mountain's king. He departs after providing a clue about an Elder's soul and three bells."
+    },
+    {
+      "fused_score": 0.3863391995429992,
+      "bm25_score": 0.0,
+      "dense_score": 0.5519131422042847,
+      "metadata": {
+        "h2_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b7/Bronze_Cloud_Staff.jpg",
+        "alt_text": "Bronze Cloud Staff.jpg",
+        "h3_title": "",
+        "h1_title": "Bronze Cloud Staff",
+        "source_file": "217.Bronze_Cloud_Staff.md"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Bronze Cloud Staff,\" a basic weapon available at the start of the game \"Black Myth: Wukong\" for players with the Deluxe Edition. It is a slight upgrade over the standard starting weapon, with a damage stat of 36 and a 2% Critical Hit Chance, offering a small advantage in the early game.\n\nImage Summary:\nThis image is a screenshot of the in-game \"Equipment\" menu, visually confirming the information from the preceding text. It displays the \"Bronze Cloud Staff\" with its \"Uncommon\" rarity and its statistics: 36 Attack and 2% Critical Hit Chance. A character is shown on the right holding the staff, and the menu provides the option to equip it.\n\nFollowing Text Summary:\nThere is no following text provided."
+    }
+  ]
+}

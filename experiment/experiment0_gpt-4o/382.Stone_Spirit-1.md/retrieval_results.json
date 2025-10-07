@@ -1,0 +1,789 @@
+{
+  "question": "Can you give me an introduction to the Stone Spirit in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "gpt-4o"
+  },
+  "filename": "382.Stone_Spirit-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8283747434616089,
+      "bm25_score": 1.0,
+      "dense_score": 0.7548210620880127,
+      "metadata": {
+        "source_file": "384.Yaoguai_Core.md",
+        "h1_title": "Yaoguai Core",
+        "chunk_index": 1
+      },
+      "document": "The Stone Spirit is one of the basic materials in Black Myth: Wukong."
+    },
+    {
+      "fused_score": 0.7525067749458092,
+      "bm25_score": 0.8631865590272804,
+      "dense_score": 0.7050725817680359,
+      "metadata": {
+        "source_file": "382.Stone_Spirit.md",
+        "h1_title": "Stone Spirit",
+        "chunk_index": 1
+      },
+      "document": "The Stone Spirit is one of the basic materials in Black Myth: Wukong. It is used for upgrades like many of the other materials in the game."
+    },
+    {
+      "fused_score": 0.6383776951632105,
+      "bm25_score": 0.6134973528654056,
+      "dense_score": 0.649040699005127,
+      "metadata": {
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.6279343147429458,
+      "bm25_score": 0.6588130856065725,
+      "dense_score": 0.6147005558013916,
+      "metadata": {
+        "source_file": "176.Stone_Essence.md",
+        "h1_title": "Stone Essence",
+        "chunk_index": 1
+      },
+      "document": "The Stone Essence is one of the more hidden Key Items in Black Myth: Wukong. It is dropped by a secret boss found in Fright Cliff and you will need it to help the Man-In-Stone within the same area."
+    },
+    {
+      "fused_score": 0.6231715775103427,
+      "bm25_score": 0.6061124922736012,
+      "dense_score": 0.6304826140403748,
+      "metadata": {
+        "source_file": "76.Man-in-Stone.md",
+        "h1_title": "Man-in-Stone",
+        "chunk_index": 1
+      },
+      "document": "The Man-in-Stone is a optional Character questline culminating in a boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located in a crevice of the Fright Cliff, you'll have to help the man trapped in stone recover an item, and then beat him up to earn your reward."
+    },
+    {
+      "fused_score": 0.6047995142511299,
+      "bm25_score": 0.5988443667265345,
+      "dense_score": 0.6073517203330994,
+      "metadata": {
+        "source_file": "160.The_Stone_Monkey.md",
+        "h1_title": "The Stone Monkey",
+        "chunk_index": 1
+      },
+      "document": "The Stone Monkey is one of the main and final bosses you'll fight Chapter 6 of Black Myth: Wukong. This multi-phase battle is a challenging fight that brings you toward the conclusion of the game."
+    },
+    {
+      "fused_score": 0.4574522256851196,
+      "bm25_score": 0.0,
+      "dense_score": 0.6535031795501709,
+      "metadata": {
+        "h1_title": "Father of Stones Spirit",
+        "source_file": "465.Father_of_Stones_Spirit.md",
+        "chunk_index": 1
+      },
+      "document": "The **Father of Stones** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Father of Stones offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about the Father of Stones, including where to find him, how to defeat him, and what power his Spirit gives you."
+    },
+    {
+      "fused_score": 0.44862045645713805,
+      "bm25_score": 0.0,
+      "dense_score": 0.6408863663673401,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Man-in-Stone Questline",
+        "source_file": "50.Man-in-Stone_Questline.md"
+      },
+      "document": "The Man-in-Stone is a character, boss, and later merchant you can meet in Chapter 2 of Black Myth Wukong. This character will ask you to retrieve an item from a nearby cave, and if defeated in a fight, will grant you a Transformation Spell, and then begin to sell you items later on."
+    },
+    {
+      "fused_score": 0.4311323642730713,
+      "bm25_score": 0.0,
+      "dense_score": 0.615903377532959,
+      "metadata": {
+        "h1_title": "Spirit Locations",
+        "source_file": "423.Spirit_Locations.md",
+        "chunk_index": 4
+      },
+      "document": "| Black Myth: Wukong Spirits                                   |                                                              |                                                              |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Wandering Wight Spirit | Baw-Li-Guhh-Lang Spirit | Guangmou Spirit |\n| Wolf Assassin Spirit | Rat Archer Spirit | Earth Wolf Spirit |\n| Rat Imperial Guard Spirit | Tiger's Acolyte Spirit | Spearbone Spirit |\n| Poisestone Spirit | Rat Governor Spirit | Civet Sergeant Spirit |\n| Gore-Eye Daoist Spirit | Swift Bat Spirit | Fungiman Spirit |\n| Falcon Hermit Spirit | Red-Haired Yaksha Spirit | Mountain Patroller Spirit |\n| Crow Diviner Spirit | Enslaved Yaksha Spirit | Non-White Spirit |\n| Non-Pure Spirit | Non-Able Spirit | Non-Void Spirit |\n| Blade Monk Spirit | Old Ginseng Guai Spirit | Clay Vajra Spirit |\n| Apramana Bat Spirit | Scorpion Prince Spirit | Centipede Guai Spirit |\n| Dragonfly Guai Spirit | Commander Beetle Spirit | Snake Sheriff Spirit |\n| Snake Herbalist Spirit | Fungiwoman Spirit | Verdant Glow Spirit |\n| Beetle Captain Spirit | Lantern Holder Spirit | Elder Armourworm Spirit |\n| Puppet Spider Spirit | Puppet Tick Spirit | Father of Stones Spirit |\n| Charface Spirit | Turtle Treasure Spirit | Flint Chief Spirit |\n| Misty Cloud, Cloudy Mist Spirit | Nine-Capped Linzhi Guai Spirit | Flint Vanguard Spirit |\n| Mother of Flamlings Spirit | Top Takes Bottom, Bottom Takes Top Spirit | Bull Governor Spirit |\n| Earth Rakshasa Spirit | Mad Tiger Spirit | Baw-Baw-Lang-Lang Spirit |"
+    },
+    {
+      "fused_score": 0.42741715908050537,
+      "bm25_score": 0.0,
+      "dense_score": 0.6105959415435791,
+      "metadata": {
+        "h1_title": "Son of Stones",
+        "chunk_index": 1,
+        "source_file": "158.Son_of_Stones.md"
+      },
+      "document": "Son of Stone is one of the optional Yaoguai Chiefs you can fight in Chapter 6 of Black Myth: Wukong. You can take on this boss as one of the last in the Foothills of Chapter 6 before you head off to the Water Curtain Cave."
+    },
+    {
+      "fused_score": 0.4267306864261627,
+      "bm25_score": 0.0,
+      "dense_score": 0.6096152663230896,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Father of Stones",
+        "source_file": "131.Father_of_Stones.md"
+      },
+      "document": "Father of Stones is a Yaoguai Chief you'll fight soon after you reach the Heights of Ember in Chapter 5 of Black Myth: Wukong."
+    },
+    {
+      "fused_score": 0.4259241342544555,
+      "bm25_score": 0.0,
+      "dense_score": 0.6084630489349365,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Poisestone Spirit",
+        "source_file": "433.Poisestone_Spirit.md"
+      },
+      "document": "**Poisestone** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Poisestone offers up her Spirit for you to absorb, allowing you to use some of her powers for a short time. On this page, we will go over everything you need to know about Poisestone, including where to find her, how to defeat her, and what power her Spirit gives you."
+    },
+    {
+      "fused_score": 0.4217335760593414,
+      "bm25_score": 0.0,
+      "dense_score": 0.6024765372276306,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Mother of Stones",
+        "source_file": "75.Mother_of_Stones.md"
+      },
+      "document": "The Mother of Stones is an optional Yaoguai Chief miniboss that you can encounter in Chapter 2 of Black Myth Wukong. As an optional foe, you can seek out this boss as part of the Man-in-Stone's Quest, and gain the ability to turn into a Rock Guai yourself by defeating her."
+    },
+    {
+      "fused_score": 0.41396633386611936,
+      "bm25_score": 0.0,
+      "dense_score": 0.5913804769515991,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Stone Vanguard",
+        "source_file": "77.Stone_Vanguard.md"
+      },
+      "document": "The Stone Vanguard is a required Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located near the end of the Fright Cliff area, imposing Rock Guai sports a formidable defense and exploding attacks."
+    },
+    {
+      "fused_score": 0.4135190188884735,
+      "bm25_score": 0.0,
+      "dense_score": 0.5907414555549622,
+      "metadata": {
+        "source_file": "423.Spirit_Locations.md",
+        "chunk_index": 1,
+        "h1_title": "Spirit Locations"
+      },
+      "document": "Black Myth: Wukong allows you to absorb the **Spirits** of some enemies. This power can then be channeled for a small amount of time to perform a move to assist in battle. Each chapter is filled with Spirits to collect, and many of them can be tricky to find. Here, you will find the locations of each and every spirit in the game, including notes on how to defeat them and what powers they share with you."
+    },
+    {
+      "fused_score": 0.41286842823028563,
+      "bm25_score": 0.0,
+      "dense_score": 0.5898120403289795,
+      "metadata": {
+        "h1_title": "Wandering Wight Spirit",
+        "chunk_index": 1,
+        "source_file": "424.Wandering_Wight_Spirit.md"
+      },
+      "document": "**Wandering Wight** is the first Spirit you will encounter in Black Myth: Wukong and the hardest battle you will face at that point in your adventure. Wandering Wight is a large baby-like boss with a big head and hard-hitting attacks. Here, we will review Wandering Wight's location, attacks, and Spirit Power."
+    },
+    {
+      "fused_score": 0.41023702621459956,
+      "bm25_score": 0.0,
+      "dense_score": 0.5860528945922852,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "478.Best_Spirits_to_Use.md",
+        "h1_title": "Best Spirits to Use"
+      },
+      "document": "Picking the right Spirit to use in your loadout for Black Myth: Wukong can be as important as Weapons and Armor. After unlocking the Gourd in Chapter 1, you can start to capture the spirits of enemies and use them in battle. But if you're searching for tips on what the best spirits to use are, here's what we'd recommend."
+    },
+    {
+      "fused_score": 0.4081326723098755,
+      "bm25_score": 0.0,
+      "dense_score": 0.5830466747283936,
+      "metadata": {
+        "h1_title": "Forest of Wolves Walkthrough",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.40807121396064755,
+      "bm25_score": 0.0,
+      "dense_score": 0.5829588770866394,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Guide",
+        "chunk_index": 3,
+        "source_file": "1.black-myth-wukong.md"
+      },
+      "document": "Welcome to IGN's Guide to Black Myth: Wukong, an Action RPG by developer Game Science set in the ancient realm of the classic Chinese tale, Journey to the West. As a Monkey Warrior destined to follow in the footsteps of the legendary Sun Wukong, you'll journey across ancient China and face off against countless fearsome Yaoguai creatures."
+    },
+    {
+      "fused_score": 0.4005424618721008,
+      "bm25_score": 0.0,
+      "dense_score": 0.572203516960144,
+      "metadata": {
+        "h2_title": "Walkthrough",
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "source_file": "1.black-myth-wukong.md",
+        "chunk_index": 8
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.23246594267047527,
+      "bm25_score": 0.774886475568251,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "h1_title": "Things Black Myth Wukong Doesn't Tell You",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong comes with an in-game journal with some hints and tips but even if you read the know-how and wisdom sections, there’s plenty that the game lets you figure out on your own. To give you a helping hand, here are some things that Black Myth: Wukong doesn’t tell you."
+    },
+    {
+      "fused_score": 0.21922903700022436,
+      "bm25_score": 0.7307634566674146,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "366.Bee_Mountain_Stone.md",
+        "h1_title": "Bee Mountain Stone",
+        "chunk_index": 1
+      },
+      "document": "The Bee Mountain Stone Soak is one of the Rare Soaks for your Gourds in Black Myth: Wukong."
+    },
+    {
+      "fused_score": 0.21459470098929936,
+      "bm25_score": 0.7153156699643313,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "321.Wind_Tamer.md",
+        "h1_title": "Wind Tamer",
+        "chunk_index": 1
+      },
+      "document": "The Wind Tamer is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.21459470098929936,
+      "bm25_score": 0.7153156699643313,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "322.Weaver's_Needle.md",
+        "h1_title": "Weaver's Needle",
+        "chunk_index": 1
+      },
+      "document": "Weaver's Needle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.21459470098929936,
+      "bm25_score": 0.7153156699643313,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "323.Plantain_Fan.md",
+        "h1_title": "Plantain Fan",
+        "chunk_index": 1
+      },
+      "document": "Plantain Fan is one of the Vessels you can find in Black Myth: Wukong. Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.20540151785496497,
+      "bm25_score": 0.6846717261832166,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "414.Collectibles.md",
+        "h1_title": "Collectibles",
+        "chunk_index": 4
+      },
+      "document": "| Black Myth Wukong Collectibles                               | Black Myth Wukong Collectibles                               | Black Myth Wukong Collectibles                               |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Spirit Locations | Meditation Spots | Luojia Fragrant Vine Locations |\n| Awaken Wine Worm Locations | Celestial Jade Lotus Pill Locations | Celestial Nonary Pill Locations |\n| Celestial Taiyi Pill Locations |                                                              |                                                              |"
+    },
+    {
+      "fused_score": 0.19771586780661038,
+      "bm25_score": 0.6590528926887013,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "320.Fireproof_Mantle.md",
+        "h1_title": "Fireproof Mantle",
+        "chunk_index": 1
+      },
+      "document": "The Fireproof Mantle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you powerful, active abilities that completely change combat for a brief moment, enhancing your power, defense, and more."
+    },
+    {
+      "fused_score": 0.19555786046366275,
+      "bm25_score": 0.6518595348788758,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "183The_Spirit_of_Captain_Void-Illusion.md",
+        "h1_title": "The Spirit of Captain Void-Illusion",
+        "chunk_index": 1
+      },
+      "document": "The Spirit of Captain Void-Illusion is one of the Key Items in Black Myth: Wukong's The New West region. This is the only Spirit in The New West that isn't obtained by killing a boss."
+    },
+    {
+      "fused_score": 0.19182752498943526,
+      "bm25_score": 0.6394250832981175,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "chunk_index": 4
+      },
+      "document": "| Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Black Wind Mountain | Yellow Wind Ridge | The New West |\n| The Webbed Hollow | Flaming Mountains |                                                              |"
+    },
+    {
+      "fused_score": 0.18404920585962167,
+      "bm25_score": 0.6134973528654056,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "414.Collectibles.md",
+        "h1_title": "Collectibles",
+        "chunk_index": 3
+      },
+      "document": "Black Myth Wukong Collectibles"
+    },
+    {
+      "fused_score": 0.1833305602269067,
+      "bm25_score": 0.6111018674230223,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "394.Heart_of_Stone.md",
+        "h1_title": "Heart of Stone",
+        "chunk_index": 1
+      },
+      "document": "Heart of Stone is one of the unique materials in Black Myth: Wukong. It is used for weapon and armor crafting to craft unique gear unlocked upon defeating a boss."
+    },
+    {
+      "fused_score": 0.18099256420191548,
+      "bm25_score": 0.6033085473397183,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "List of Achievements and Trophies in Black Myth: Wukong",
+        "chunk_index": 7
+      },
+      "document": "| All PS5 Exclusive Trophies and Achievements in Black Myth: Wukong | All PS5 Exclusive Trophies and Achievements in Black Myth: Wukong | All PS5 Exclusive Trophies and Achievements in Black Myth: Wukong |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| A Spark of Thought (Bronze) | The Sire and Sons (Bronze) | Fickle Forms (Silver) |"
+    },
+    {
+      "fused_score": 0.1802256811934278,
+      "bm25_score": 0.6007522706447593,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "425.Baw-Li-Guhh-Lang_Spirit.md",
+        "h1_title": "Baw-Li-Guhh-Lang Spirit",
+        "chunk_index": 1
+      },
+      "document": "**Baw-Li-Guhh-Lang** is a large frog Spirit you will encounter on Black Wind Mountain in Black Myth: Wukong. On this page, we will go over everything you need to know about Baw-Li-Guhh-Lang, including where to find it, how to defeat it, and what Spirit Powers it grants you."
+    },
+    {
+      "fused_score": 0.18001694528268466,
+      "bm25_score": 0.6000564842756155,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "h1_title": "Medicine Ingredients",
+        "chunk_index": 1
+      },
+      "document": "Medicine Ingredients are one of the most plentiful resources in Black Myth: Wukong. The game is filled with them across the different areas and chapters They are vital for crafting new Consumable Items or stockpiling them to give you an edge in boss battles and tough fights."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6803486168384552,
+      "bm25_score": 1.0,
+      "dense_score": 0.5433551669120789,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.43727591377047137,
+      "bm25_score": 0.32257778583458524,
+      "dense_score": 0.4864322543144226,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Yellow_35.jpg",
+        "alt_text": "Wukong Yellow 35.jpg"
+      },
+      "document": "This is a screenshot from a video game, set within the weathered stone courtyard of a temple or ruin. In the center, a warrior with monkey-like features, clad in ornate armor and holding a staff, stands ready. To the right, a large, anthropomorphic pig-like creature sits on the ground. The background is dominated by a massive, carved statue and walls filled with smaller figures in niches. Subtitles at the bottom read, \"It's the right time now. I'm taking it to the right place to give it a try.\""
+    },
+    {
+      "fused_score": 0.42719713984521857,
+      "bm25_score": 0.25722310737082144,
+      "dense_score": 0.5000431537628174,
+      "metadata": {
+        "source_file": "382.Stone_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5f/Stone_Spirit.jpg",
+        "alt_text": "Stone Spirit.jpg"
+      },
+      "document": "This is a screenshot of a video game's inventory screen. The player is viewing the details of an item called \"Stone Spirit,\" which is an uncommon \"General Weapon Material.\" According to the description, this material is used for crafting weapons, and the player currently holds one."
+    },
+    {
+      "fused_score": 0.4179134714219415,
+      "bm25_score": 0.2818253794025858,
+      "dense_score": 0.4762369394302368,
+      "metadata": {
+        "source_file": "471.Flint_Vanguard_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0b/Flint_Vanguard_Spirit.jpg",
+        "alt_text": "Flint Vanguard Spirit.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game. The player is in the \"Spirits\" section, viewing the details of an \"Epic\" item called \"Flint Vanguard.\" The description explains that this spirit allows the player to transform and attack with stone fists, inflicting Scorch and Burn damage. It also passively increases Scorch Damage and Burn Resistance. A video demo of the spirit in action is displayed next to its description."
+    },
+    {
+      "fused_score": 0.3534057021141052,
+      "bm25_score": 0.0,
+      "dense_score": 0.504865288734436,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "alt_text": "Wukong Yellow 50.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/69/Wukong_Yellow_50.jpg"
+      },
+      "document": "This is a screenshot from a video game, set in a rocky, cavernous area with large, weathered statues carved into the cliffside. An elderly man with white hair and a yellow robe, carrying gourds on his back, is speaking to a warrior in ornate armor who is seen from behind. Subtitles at the bottom of the screen indicate they are discussing a hidden treasure: \"a scale shed by the Old Loong King of Jing River upon his beheading.\""
+    },
+    {
+      "fused_score": 0.3457671761512756,
+      "bm25_score": 0.0,
+      "dense_score": 0.4939531087875366,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1c/FLing_Chief_Spirit.png",
+        "source_file": "468.Flint_Chief_Spirit.md",
+        "alt_text": "FLing Chief Spirit.png"
+      },
+      "document": "A screenshot from a video game shows the \"Equipment\" menu, specifically the \"Spirits\" section. The player is viewing the details of an \"Epic\" spirit named \"Flint Chief.\" This spirit grants an ability called \"Solid Stance,\" which allows the player to turn into a rock to deflect enemy attacks at a high Qi cost. Equipping it also provides a passive effect that slightly increases \"Four Banes Resistance.\""
+    },
+    {
+      "fused_score": 0.33788540363311764,
+      "bm25_score": 0.0,
+      "dense_score": 0.4826934337615967,
+      "metadata": {
+        "source_file": "63.Guangmou.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/29/Wukong_Bamboo_25.jpg",
+        "alt_text": "Wukong Bamboo 25.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a lush bamboo forest. The player character, a monkey-like figure with a tail and a staff on their back, is in a combat stance facing an enemy named \"Guangmou\" and a shadowy creature. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.33744985461235044,
+      "bm25_score": 0.0,
+      "dense_score": 0.4820712208747864,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b4/Wukong_Bitter_67.jpg",
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "alt_text": "Wukong Bitter 67.jpg"
+      },
+      "document": "A warrior with monkey-like features, wearing ornate armor and holding a staff, stands in a snowy, mountainous landscape. The scene is dominated by massive stone sculptures carved into the rock, including a giant, laughing face and numerous seated figures. A traditional, snow-covered building is also visible, nestled into the mountainside."
+    },
+    {
+      "fused_score": 0.3373645722866058,
+      "bm25_score": 0.0,
+      "dense_score": 0.4819493889808655,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 46.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.33431205749511717,
+      "bm25_score": 0.0,
+      "dense_score": 0.4775886535644531,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 40.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e0/Wukong_LowerHollow_40.jpg"
+      },
+      "document": "This is a screenshot from a video game showing an intense combat scene in a courtyard with cherry blossom trees. A monkey-like warrior, presumably the player character, is in a low stance facing a large, pig-like enemy named Zhu Bajie. The enemy is surrounded by a cloud of blue energy and flying debris, suggesting a powerful attack or impact. Subtitles at the bottom of the screen show Zhu Bajie saying, \"Darn it! Did you see all of that? You think I'm a bad joke, don't you?\". The image includes various user interface elements, such as health bars and ability icons."
+    },
+    {
+      "fused_score": 0.33189302682876587,
+      "bm25_score": 0.0,
+      "dense_score": 0.4741328954696655,
+      "metadata": {
+        "alt_text": "Father of Stones Spirit.png",
+        "source_file": "465.Father_of_Stones_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6f/Father_of_Stones_Spirit.png"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game. The player is in the \"Spirits\" section, viewing the details of an \"Epic\" spirit named \"Father of Stones.\" The description indicates that its ability, \"Brute Force,\" allows the player to transform and damage surrounding foes, while its passive effect slightly increases critical hit chance and damage. A video demonstration of the ability and a panel showing the resulting character stat changes are also displayed."
+    },
+    {
+      "fused_score": 0.3299717545509338,
+      "bm25_score": 0.0,
+      "dense_score": 0.47138822078704834,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9e/Wukong_LowerHollow_54.jpg",
+        "alt_text": "Wukong LowerHollow 54.jpg"
+      },
+      "document": "This is a screenshot from a third-person perspective video game set in a dark, rocky cavern. The player's character, wearing ornate armor, stands on ground covered in a thick, black, viscous liquid. In the distance, a large, shiny, monstrous creature named \"Zhu Bajie\" emerges from the liquid, appearing to be a boss enemy. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.32940915822982786,
+      "bm25_score": 0.0,
+      "dense_score": 0.470584511756897,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_LowerHollow_63.jpg",
+        "alt_text": "Wukong LowerHollow 63.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a curved sword, is facing a large, black, boar-like creature with glowing eyes named \"Zhu Bajie\" in a dark, rocky, and wet environment. The user interface displays a tutorial for light and heavy attacks, along with the boss's health bar at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.32765590548515316,
+      "bm25_score": 0.0,
+      "dense_score": 0.4680798649787903,
+      "metadata": {
+        "alt_text": "Misty Cloud Spirit.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bd/Misty_Cloud_Spirit.jpg",
+        "source_file": "469.Misty_Cloud,_Cloudy_Mist_Spirit.md"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, showing the \"Spirits\" section. The player has highlighted an \"Epic\" spirit named \"Misty Cloud, Cloudy Mist.\" The item's description details its high Qi cost, its \"Torch Aloft\" ability, and its passive effect of reducing the mana cost of \"Cloud Step.\" A video demo of the ability is displayed, and the player's character stats are visible on the right."
+    },
+    {
+      "fused_score": 0.326697689294815,
+      "bm25_score": 0.0,
+      "dense_score": 0.46671098470687866,
+      "metadata": {
+        "alt_text": "Centipede Guai Spirit.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0e/Centipede_Guai_Spirit.jpg",
+        "source_file": "453.Centipede_Guai_Spirit.md"
+      },
+      "document": "This is a screenshot of a video game's equipment menu, focused on the \"Spirits\" section. The player has selected an \"Epic\" spirit named \"Centipede Guai.\" Its description indicates it has a high Qi cost and grants the \"Rolling Ball\" ability, which lets the player transform to attack foes. It also provides a passive effect that slightly increases movement speed. A video demonstrating the ability is playing in a small window."
+    },
+    {
+      "fused_score": 0.32661244869232176,
+      "bm25_score": 0.0,
+      "dense_score": 0.46658921241760254,
+      "metadata": {
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/70/Wukong_Turtle_18.jpg",
+        "alt_text": "Wukong Turtle 18.jpg"
+      },
+      "document": "A low-angle shot captures a monkey-like warrior in snow-dusted armor, crouching on a wintry mountainside while gripping a staff. Looming over the character is a massive, circular stone structure with ornate carvings, set against a dark and cloudy sky."
+    },
+    {
+      "fused_score": 0.32591909170150757,
+      "bm25_score": 0.0,
+      "dense_score": 0.4655987024307251,
+      "metadata": {
+        "alt_text": "Jade Lotus Pill Location.jpg",
+        "source_file": "419.Celestial_Jade_Lotus_Pill_Locations.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ac/Jade_Lotus_Pill_Location.jpg"
+      },
+      "document": "A character with monkey-like features and a tail stands holding a staff inside a dimly lit, stone-walled temple. Before them is an ornate altar illuminated by lit candles and a glowing golden orb. The altar features several smaller statues and intricate carvings, and is positioned in front of a massive, seated statue that looms in the dark background."
+    },
+    {
+      "fused_score": 0.3256494343280792,
+      "bm25_score": 0.0,
+      "dense_score": 0.46521347761154175,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4c/Zodiac_Village_%289%29.png",
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "alt_text": "Zodiac Village \\(9\\).png"
+      },
+      "document": "A character with monkey-like features, dressed in ornate armor and a red and blue robe, stands on a snowy beach next to a turbulent sea. They are holding and looking at a large, unrolled scroll. The scene is viewed from over the shoulder of another character. Subtitles at the bottom read: \"The Painted Realm. A peaceful haven I built with my fellow deities.\""
+    },
+    {
+      "fused_score": 0.32435280084609985,
+      "bm25_score": 0.0,
+      "dense_score": 0.46336114406585693,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/76/Wukong_LowerHollow_59.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 59.jpg"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, capturing a boss battle in a gloomy, cavernous setting. A large, black, amorphous monster named \"Zhu Bajie\" hovers menacingly over the player character. The game's user interface, showing health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.3240589022636413,
+      "bm25_score": 0.0,
+      "dense_score": 0.4629412889480591,
+      "metadata": {
+        "alt_text": "Black-myth-wukong-spikeshaft-staff.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bc/Black-myth-wukong-spikeshaft-staff.jpg",
+        "source_file": "215.Weapons.md"
+      },
+      "document": "A dimly lit, close-up view shows a warrior with monkey-like features wearing ornate dark armor with gold details. The character holds a large, formidable staff that is intricately decorated with spiky, golden motifs and green accents, all set against a dark background."
+    },
+    {
+      "fused_score": 0.08961261013587558,
+      "bm25_score": 0.29870870045291864,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "464.Puppet_Tick_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/05/Puppet_Tick_SPirit.png",
+        "alt_text": "Puppet Tick SPirit.png"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, focusing on the \"Spirits\" section. The player has highlighted a \"Rare\" spirit named \"Puppet Tick.\" Its ability, \"Bursting Spiders,\" summons Stone Spiders that poison nearby foes upon death. The spirit also has a passive equipped effect that reduces the Mana cost for an ability called \"A Pluck of Many.\" The interface shows options to equip the spirit or watch a demo, alongside the player's character statistics."
+    },
+    {
+      "fused_score": 0.08674405711197342,
+      "bm25_score": 0.2891468570399114,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/62/Wukong_Bamboo_35.jpg",
+        "alt_text": "Wukong Bamboo 35.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a dark, forested environment. The player's character, armed with a staff, is on a rickety wooden bridge and is confronting a hostile, beast-like creature further ahead. The game's user interface, including health bars and ability icons, is visible, along with subtitles at the bottom that read, \"Come, come! Help a big brother and give them a drubbing!\""
+    },
+    {
+      "fused_score": 0.07887024405802717,
+      "bm25_score": 0.26290081352675726,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "452.Scorpion_Prince_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e6/Scorpion_Prince_Spirit.jpg",
+        "alt_text": "Scorpion Prince Spirit.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, specifically the \"Spirits\" section. The player is viewing the details of a \"Rare\" spirit named \"Scorpion Prince.\"\n\nThe spirit's ability is called \"Deathsting,\" which deals area-of-effect poison damage. Its passive \"Equipped Effect\" is to moderately increase poison damage. The player has the options to equip the spirit or watch a demo of its ability."
+    },
+    {
+      "fused_score": 0.07785892201077148,
+      "bm25_score": 0.25952974003590495,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "2.Essential_Tips_and_Tricks-1.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f8/Tips_and_Tricks_%283%29.png",
+        "alt_text": "Tips and Tricks \\(3\\).png"
+      },
+      "document": "This is a screenshot of a video game menu for upgrading \"Spirits.\" The player has selected an \"Epic\" spirit named \"Guangmou.\" The menu displays the spirit's details, including its high Qi cost, its equipped effect (moderately increases Poison Damage and Poison Resistance), and a potential upgrade to reduce its Qi cost. The player has 2630 \"Will\" and can spend 1500 to \"Cultivate\" (upgrade) the spirit."
+    },
+    {
+      "fused_score": 0.07591213914262677,
+      "bm25_score": 0.25304046380875594,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f6/Old_Gensing_Guai_Power.png",
+        "alt_text": "Old Gensing Guai Power.png"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, specifically the \"Spirits\" section. The player is viewing the details of an \"Epic\" rarity spirit called \"Old Ginseng Guai.\" According to the description, this spirit allows the player to summon \"Ginsenglings\" to attack foes and provides a passive effect that moderately increases the maximum health of summoned minions. The interface also shows various player stats and options to equip the spirit or watch a demonstration."
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.07497480491057683,
+      "bm25_score": 0.24991601636858946,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "435.Civet_Sergeant_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/18/Civet_Power.png",
+        "alt_text": "Civet Power.png"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, specifically the \"Spirits\" section. The player has highlighted a \"Rare\" spirit named \"Civet Sergeant.\" The description indicates that its ability, \"Heart Ripper,\" allows the player to take its form and hurl blades at a foe. When equipped, this spirit provides a passive effect that \"Slightly increases Attack.\" The menu also shows the player's stats, a video demo of the ability, and the option to equip the spirit."
+    },
+    {
+      "fused_score": 0.07497480491057683,
+      "bm25_score": 0.24991601636858946,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "445.Non-Pure_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c6/Non_pure_power.png",
+        "alt_text": "Non pure power.png"
+      },
+      "document": "This is a screenshot of the \"Equipment\" menu from a video game, showing the \"Spirits\" section. The player has highlighted an \"Epic\" spirit named \"Non-Pure.\" The description explains that this spirit allows the player to take its form and attack with a monk's spade. It also provides a passive \"Equipped Effect\" that increases damage reduction. A grid of other available spirits is visible on the left, and a video demo of the \"Non-Pure\" spirit's ability is playing."
+    },
+    {
+      "fused_score": 0.07272970795624463,
+      "bm25_score": 0.2424323598541488,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "458.Fungiwoman_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/03/Fungiwoman_Power.jpg",
+        "alt_text": "Fungiwoman Power.jpg"
+      },
+      "document": "This is a screenshot of a video game's equipment menu, specifically the \"Spirits\" section. The player has highlighted the \"Fungiwoman\" spirit, which is described as an \"Epic\" item with a high \"Qi Cost.\" Its ability, named \"Aloft,\" allows the player to take the form of the Fungiwoman, drift through the air, and attack foes with spores that can also return to recover the player's health. The spirit also has an equipped effect that significantly increases a maximum stat. Options to watch a demo or equip the spirit are available."
+    },
+    {
+      "fused_score": 0.07094878689489166,
+      "bm25_score": 0.23649595631630554,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6f/Tiger_Tally_.jpg",
+        "alt_text": "Tiger Tally .jpg"
+      },
+      "document": "A dark, stylized sculpture of a crouching, beast-like creature is set against a solid black background. The figure has a fierce expression with its mouth wide open, revealing large, blocky teeth. The sculpture is rendered in an angular style from a textured, possibly metallic or stone material."
+    },
+    {
+      "fused_score": 0.07047898015542063,
+      "bm25_score": 0.23492993385140212,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/50/8_ForestofWolves_7.mp4.00_04_31_28.Still005.jpg",
+        "alt_text": "8 ForestofWolves 7.mp4.00 04 31 28.Still005.jpg"
+      },
+      "document": "This is a screenshot from a third-person fantasy video game. A character, armed with a staff, stands in a dense, misty forest. In front of them is a plume of purple magical energy, and various on-screen interface elements show that the player has just acquired items, including \"Cat's Eye Beads,\" \"Will,\" and a \"Stone Spirit.\""
+    },
+    {
+      "fused_score": 0.06987087597890987,
+      "bm25_score": 0.23290291992969955,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "475.Earth_Rakshasa_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9e/Shield_Spirit.jpg",
+        "alt_text": "Shield Spirit.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game. The player is viewing the details of a \"Rare\" spirit named \"Earth Rakshasa.\" Its ability, \"Bulwark Shield,\" allows the user to smash the ground with a heavy shield to damage foes and then plant it to block attacks. The spirit also has a passive effect that moderately increases damage reduction after being hit."
+    },
+    {
+      "fused_score": 0.06950829061326862,
+      "bm25_score": 0.23169430204422875,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "68.Red_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c1/Wukong_RedLoong_5.jpg",
+        "alt_text": "Wukong RedLoong 5.jpg"
+      },
+      "document": "This is a third-person video game screenshot depicting a character running through a lush, misty forest. The environment features a large waterfall flanked by several stone Buddha statues nestled among mossy rocks. The game's user interface is visible, showing health bars, an inventory with items like \"Will\" and \"Stone Spirit,\" and subtitles at the bottom that read, \"For what deed, must the red one into the woods flee?\"."
+    },
+    {
+      "fused_score": 0.06927302969017386,
+      "bm25_score": 0.23091009896724624,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "425.Baw-Li-Guhh-Lang_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/97/Spirit_Power_Baw_Li_Guhh_Lang.jpg",
+        "alt_text": "Spirit Power Baw Li Guhh Lang.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, showing a selection of \"Spirits.\" The player has highlighted an \"Epic\" spirit named \"Baw-Li-Guhh-Lang,\" a large frog-like creature. The description details its \"Tongue Whip\" attack and a passive effect that reduces stamina cost for jumps. A video window demonstrates the spirit's attack in-game."
+    },
+    {
+      "fused_score": 0.06868532748163271,
+      "bm25_score": 0.2289510916054424,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "443.Enslaved_Yaksha_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/55/Enslaved_yaksha.png",
+        "alt_text": "Enslaved yaksha.png"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, specifically the \"Spirits\" section. The player is viewing the details of a \"Rare\" spirit named \"Enslaved Yaksha.\" Its ability is called \"Mutilate,\" which allows the player to transform and stagger a foe. The spirit also has an \"Equipped Effect\" that grants a moderate amount of Focus when the player is hit."
+    },
+    {
+      "fused_score": 0.06810200675595363,
+      "bm25_score": 0.2270066891865121,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/62/The_Relief_Camp_of_Seasons_Meditation_Spots.jpg",
+        "alt_text": "The Relief Camp of Seasons Meditation Spots.jpg"
+      },
+      "document": "A figure in ornate red and black armor sits cross-legged on a weathered wooden platform built on a cliffside. The platform is surrounded by candelabras with unlit candles. In the dark, misty background, large stone statues are carved into the rock face, with a bare tree and a distant building also visible."
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "question": "Where are the Meditation Spots located in Chapter 1 of Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 0,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "479.Meditation_Spots-1.md",
+  "difficulty": "2",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8388465285301208,
+      "bm25_score": 1.0,
+      "dense_score": 0.7697807550430298,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "chunk_index": 4
+      },
+      "document": "| Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Black Wind Mountain | Yellow Wind Ridge | The New West |\n| The Webbed Hollow | Flaming Mountains |                                                              |"
+    },
+    {
+      "fused_score": 0.768368305813277,
+      "bm25_score": 0.7568670181797751,
+      "dense_score": 0.7732974290847778,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "chunk_index": 1
+      },
+      "document": "You will come across several Meditation Spots scattered about the land as you're exploring in Black Myth: Wukong. These Meditation Spots not only provide a beautiful place to relax and enjoy the scenery but also supply you with one free Skill Point."
+    },
+    {
+      "fused_score": 0.7401266552398187,
+      "bm25_score": 0.7724111005298238,
+      "dense_score": 0.7262904644012451,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Yellow Wind Ridge Meditation Spots (Chapter 2)",
+        "chunk_index": 9
+      },
+      "document": "The number of Meditation Spots ramps up after Chapter 1. There are six Meditation Spots to find in Chapter 2."
+    },
+    {
+      "fused_score": 0.701364983127803,
+      "bm25_score": 0.6821917328777926,
+      "dense_score": 0.7095820903778076,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Flaming Mountains Meditation Spots (Chapter 5)",
+        "chunk_index": 33
+      },
+      "document": "Here are instructions on how to find all Meditation Spots in Chapter 5."
+    },
+    {
+      "fused_score": 0.691579148799255,
+      "bm25_score": 0.6409743747117602,
+      "dense_score": 0.713266909122467,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "The New West Meditation Spots (Chapter 3)",
+        "chunk_index": 17
+      },
+      "document": "There are five Meditation Spots to find in Chapter 3. The New West is a huge, open expanse that can be difficult to navigate, so follow these instructions to find any Meditation Spots you may have missed."
+    },
+    {
+      "fused_score": 0.6803784265351709,
+      "bm25_score": 0.6451717662256351,
+      "dense_score": 0.6954669952392578,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Black Wind Mountain Meditation Spots (Chapter 1)",
+        "chunk_index": 5
+      },
+      "document": "Chapter 1 has the least amount of Meditation Spots. There are three to find here."
+    },
+    {
+      "fused_score": 0.6645805984853255,
+      "bm25_score": 0.6587321460639595,
+      "dense_score": 0.6670870780944824,
+      "metadata": {
+        "source_file": "414.Collectibles.md",
+        "h1_title": "Collectibles",
+        "chunk_index": 4
+      },
+      "document": "| Black Myth Wukong Collectibles                               | Black Myth Wukong Collectibles                               | Black Myth Wukong Collectibles                               |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Spirit Locations | Meditation Spots | Luojia Fragrant Vine Locations |\n| Awaken Wine Worm Locations | Celestial Jade Lotus Pill Locations | Celestial Nonary Pill Locations |\n| Celestial Taiyi Pill Locations |                                                              |                                                              |"
+    },
+    {
+      "fused_score": 0.5190936982631683,
+      "bm25_score": 0.0,
+      "dense_score": 0.7415624260902405,
+      "metadata": {
+        "chunk_index": 6,
+        "source_file": "479.Meditation_Spots.md",
+        "h2_title": "Black Wind Mountain Meditation Spots (Chapter 1)",
+        "h1_title": "Meditation Spots",
+        "h3_title": "The Arbor, Forest of Wolves Meditation Spot"
+      },
+      "document": "The first Meditation Spot can be found after you defeat the Bullguard. Pass through the temple behind the Bullguard arena and take the path to the left. You will find the Meditation Spot outside a cave on a large wooden platform overlooking the forest."
+    },
+    {
+      "fused_score": 0.5150964856147766,
+      "bm25_score": 0.0,
+      "dense_score": 0.7358521223068237,
+      "metadata": {
+        "chunk_index": 31,
+        "h1_title": "Meditation Spots",
+        "source_file": "479.Meditation_Spots.md",
+        "h2_title": "The Webbed Hollow Meditation Spots (Chapter 4)",
+        "h3_title": "The Ledge, Purple Cloud Mountain Meditation Spot"
+      },
+      "document": "This Meditation Spot is in the secret area in Chapter 4. To reach this area, you must first defeat the Venom Daoist in the chamber to the right of the Pool of Shattered Jade Keeper's Shrine. From there, revisit him again in an empty room on a path branching off to the right of the Temple of Yellow Flowers. Defeat him to open the secret area."
+    },
+    {
+      "fused_score": 0.5134874701499939,
+      "bm25_score": 0.0,
+      "dense_score": 0.7335535287857056,
+      "metadata": {
+        "h2_title": "Yellow Wind Ridge Meditation Spots (Chapter 2)",
+        "chunk_index": 10,
+        "h1_title": "Meditation Spots",
+        "h3_title": "The Altar, Sandgate Village Meditation Spot",
+        "source_file": "479.Meditation_Spots.md"
+      },
+      "document": "Head through the lake at the starting area and around to the left. Drop into the pond below, defeat Lang-Li-Guhh-Baw, and head up the wooden steps on the other side of the pool. Turn right instead of heading into the cave to find the first Meditation Spot in Chapter 2."
+    },
+    {
+      "fused_score": 0.5028023540973663,
+      "bm25_score": 0.0,
+      "dense_score": 0.7182890772819519,
+      "metadata": {
+        "chunk_index": 19,
+        "source_file": "479.Meditation_Spots.md",
+        "h2_title": "The New West Meditation Spots (Chapter 3)",
+        "h3_title": "The Bottom, Pagoda Realm Meditation Spot",
+        "h1_title": "Meditation Spots"
+      },
+      "document": "This Meditation Spot is somewhat hidden and only accessible after you've completed the Pagoda Realm. Once you've completed the Pagoda and defeated Captain Wise-Voice, follow the path out of the area until you reach a Celestial Taiyi Pill in a chest. Smash the fence behind it and head into a large, open area containing the Meditation Spot."
+    },
+    {
+      "fused_score": 0.5016571760177612,
+      "bm25_score": 0.0,
+      "dense_score": 0.7166531085968018,
+      "metadata": {
+        "chunk_index": 32,
+        "source_file": "479.Meditation_Spots.md",
+        "h3_title": "The Ledge, Purple Cloud Mountain Meditation Spot",
+        "h2_title": "The Webbed Hollow Meditation Spots (Chapter 4)",
+        "h1_title": "Meditation Spots"
+      },
+      "document": "Once at the Purple Cloud Mountain, follow the path up the hill and defeat the Scorpion Yaoguai. Continue along the path up the mountain until you reach the top. There, you will find the last Meditation Spot in Chapter 4."
+    },
+    {
+      "fused_score": 0.49293772578239436,
+      "bm25_score": 0.0,
+      "dense_score": 0.7041967511177063,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "chunk_index": 16,
+        "h3_title": "The Rock, Sandgate Bound Meditation Spot",
+        "h2_title": "Yellow Wind Ridge Meditation Spots (Chapter 2)"
+      },
+      "document": "The Sandgate Bound Meditation Spot is in the secret area in Chapter 2. After defeating Fuban, explore the buildings around the perimeter of the desert area to find the last Meditation Spot. The Meditation Spot is on top of a rock on the leftmost side of the area."
+    },
+    {
+      "fused_score": 0.48000343441963195,
+      "bm25_score": 0.0,
+      "dense_score": 0.6857191920280457,
+      "metadata": {
+        "h2_title": "Black Wind Mountain Meditation Spots (Chapter 1)",
+        "source_file": "479.Meditation_Spots.md",
+        "chunk_index": 8,
+        "h3_title": "The Cliff, Black Wind Cave Meditation Spot",
+        "h1_title": "Meditation Spots"
+      },
+      "document": "Take the path on the left in the cave after defeating the Whiteclad Noble to find the last Meditation Spot in Chapter 1. The spot is right on the edge of the wooden platform looking out over the forest."
+    },
+    {
+      "fused_score": 0.4796896755695343,
+      "bm25_score": 0.0,
+      "dense_score": 0.6852709650993347,
+      "metadata": {
+        "h2_title": "Flaming Mountains Meditation Spots (Chapter 5)",
+        "chunk_index": 34,
+        "source_file": "479.Meditation_Spots.md",
+        "h3_title": "The Relief, Camp of Seasons Meditation Spot",
+        "h1_title": "Meditation Spots"
+      },
+      "document": "The first Meditation Spot is past the Brown-Iron Cart, through the cave, and up a set of stairs guarded by an archer. The Meditation Spot itself is at the top of a wooden structure."
+    },
+    {
+      "fused_score": 0.4796298444271087,
+      "bm25_score": 0.0,
+      "dense_score": 0.6851854920387268,
+      "metadata": {
+        "h2_title": "Black Wind Mountain Meditation Spots (Chapter 1)",
+        "h1_title": "Meditation Spots",
+        "h3_title": "The Cavern, Bamboo Grove Meditation Spot",
+        "source_file": "479.Meditation_Spots.md",
+        "chunk_index": 7
+      },
+      "document": "You can find the Bamboo Grove Meditation Spot after defeating Lingxuzi at Guanyin Temple. Once you've defeated Lingxuzi, head down the hill and into the cave on the left. The Meditation Spot is in the center of the cave."
+    },
+    {
+      "fused_score": 0.4747754693031311,
+      "bm25_score": 0.0,
+      "dense_score": 0.6782506704330444,
+      "metadata": {
+        "chunk_index": 28,
+        "source_file": "479.Meditation_Spots.md",
+        "h2_title": "The Webbed Hollow Meditation Spots (Chapter 4)",
+        "h1_title": "Meditation Spots",
+        "h3_title": "Cave Depths, Lower Hollow Meditation Spot"
+      },
+      "document": "Turn right and head into a crack in the wall just before you enter the Hut of Immortality grounds. Follow the path until you find a cavern filled with hanging webs. On the left wall is another crack. Head through there to find the next Meditation Spot."
+    },
+    {
+      "fused_score": 0.47060940265655515,
+      "bm25_score": 0.0,
+      "dense_score": 0.6722991466522217,
+      "metadata": {
+        "chunk_index": 37,
+        "h2_title": "Flaming Mountains Meditation Spots (Chapter 5)",
+        "h3_title": "The Screen, Purge Pit Meditation Spot",
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots"
+      },
+      "document": "The last Meditation Spot in Chapter 5 is in the secret area called Bushui Cave. Follow these instructions to unlock Bushui Cave:"
+    },
+    {
+      "fused_score": 0.4665275335311889,
+      "bm25_score": 0.0,
+      "dense_score": 0.6664679050445557,
+      "metadata": {
+        "h3_title": "The Tree, Middle of the Hollow Meditation Spot",
+        "h1_title": "Meditation Spots",
+        "h2_title": "The Webbed Hollow Meditation Spots (Chapter 4)",
+        "source_file": "479.Meditation_Spots.md",
+        "chunk_index": 27
+      },
+      "document": "This Meditation Spot is directly opposite the Middle Hollow Keeper's Shrine. Head straight forward to the torches on the right to find the Meditation Spot amongst the grass on the edge of a cliff."
+    },
+    {
+      "fused_score": 0.46153784990310665,
+      "bm25_score": 0.0,
+      "dense_score": 0.6593397855758667,
+      "metadata": {
+        "source_file": "9.Bamboo_Grove_Walkthrough.md",
+        "chunk_index": 18,
+        "h2_title": "Snake Trail",
+        "h1_title": "Bamboo Grove Walkthrough"
+      },
+      "document": "* Below the very first bridge in the Front Hills\n  * Near the arena where you fought Guangzhi and learned the Red Tides spell\n  * At the Guanyin Temple entrance by the Shrine in front of a wolf statue altar\n  * Back down the path in the Bamboo Grove where the falls are"
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.49257517432092535,
+      "bm25_score": 0.3555051278710004,
+      "dense_score": 0.5513194799423218,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f4/The_Purge_Meditation_Spot.jpg",
+        "alt_text": "The Purge Meditation Spot.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a dark, volcanic landscape with a river of lava in the background. In the foreground, a character resembling a monkey warrior in ornate robes stands before a glowing meditation spot on the ground, with an on-screen prompt to \"Meditate.\" Nearby are a stone lantern and a small, shrine-like structure."
+    },
+    {
+      "fused_score": 0.3619625151157379,
+      "bm25_score": 0.0,
+      "dense_score": 0.517089307308197,
+      "metadata": {
+        "alt_text": "The Height Forest of Ferocity Meditation Spot.jpg",
+        "source_file": "479.Meditation_Spots.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a4/The_Height_Forest_of_Ferocity_Meditation_Spot.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a mountainous, forested landscape. A character in ornate armor, holding a large polearm, stands on a wooden platform overlooking a misty valley. An on-screen prompt invites the player to \"Meditate\" at a cushion, and other game interface elements are visible on the screen."
+    },
+    {
+      "fused_score": 0.359856241941452,
+      "bm25_score": 0.0,
+      "dense_score": 0.5140803456306458,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "alt_text": "The Ravine Rock Clash Platform Meditation Spot.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/25/The_Ravine_Rock_Clash_Platform_Meditation_Spot.jpg"
+      },
+      "document": "This is a video game screenshot showing a character from behind in a desolate, rocky landscape under a hazy, overcast sky. A user interface prompt on the screen offers the option to \"Meditate\" at a glowing spot on the ground. The background features a large, gnarled, leafless tree and a distant building with traditional architecture nestled among the mountains."
+    },
+    {
+      "fused_score": 0.3561140418052673,
+      "bm25_score": 0.0,
+      "dense_score": 0.5087343454360962,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1d/Wukong_Felicity_12.jpg",
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "alt_text": "Wukong Felicity 12.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a snowy forest. A character wielding a staff stands near a small wooden shrine and a lit brazier, with an on-screen prompt that reads \"Offer Incense.\" Text on the screen identifies the location as the \"Forest of Felicity\" in the \"Valley of Ecstasy,\" and a pagoda is visible in the distant, snow-covered landscape."
+    },
+    {
+      "fused_score": 0.35527540445327754,
+      "bm25_score": 0.0,
+      "dense_score": 0.5075362920761108,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/88/Wukong_Sandgate_24.jpg",
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "alt_text": "Wukong Sandgate 24.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a desolate, rocky landscape with bare trees. In the foreground, a character is seen from behind, while a red arrow and a dashed circle highlight another character in a white robe standing on a higher ledge. Next to the highlighted character, an on-screen prompt displays the word \"Meditate.\""
+    },
+    {
+      "fused_score": 0.35424025058746333,
+      "bm25_score": 0.0,
+      "dense_score": 0.5060575008392334,
+      "metadata": {
+        "alt_text": "Wukong Bamboo 54.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/48/Wukong_Bamboo_54.jpg",
+        "source_file": "64.Whiteclad_Noble.md"
+      },
+      "document": "A dimly lit scene depicts a grotto with a waterfall cascading down a mossy rock face. In the foreground, a body of water reflects the surroundings. On the right, a figure stands on the shore, while on the left, another figure kneels in the water near a small fire and stone lanterns. A subtitle at the bottom reads: \"The Guanyin Temple now lies in cinders, yet the Elder's soul endures.\""
+    },
+    {
+      "fused_score": 0.35006604790687557,
+      "bm25_score": 0.0,
+      "dense_score": 0.5000943541526794,
+      "metadata": {
+        "alt_text": "Wukong Fright 53.jpg",
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/93/Wukong_Fright_53.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a desolate, rocky landscape. The player's character is standing near a glowing spot on the ground, with an on-screen prompt, highlighted by a red arrow, that says \"RT Meditate\". The game's user interface, showing health and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.34821541309356685,
+      "bm25_score": 0.0,
+      "dense_score": 0.497450590133667,
+      "metadata": {
+        "alt_text": "Cave Depths Lower Hollow Meditation Spots.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c9/Cave_Depths_Lower_Hollow_Meditation_Spots.jpg",
+        "source_file": "479.Meditation_Spots.md"
+      },
+      "document": "This is a screenshot from a third-person video game set in a dark, cavernous environment. A player character, wearing ornate armor and holding a weapon, is positioned before a glowing cushion on a circular stone platform. An on-screen prompt reads \"Meditate.\" The ground is littered with numerous skulls and lit by scattered candles, with a stone shrine and gnarled, leafless trees in the background. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.3480321645736694,
+      "bm25_score": 0.0,
+      "dense_score": 0.4971888065338135,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/08/Deadwood_Forest_Rockrest_Flat_Meditation_Spot.jpg",
+        "source_file": "479.Meditation_Spots.md",
+        "alt_text": "Deadwood Forest Rockrest Flat Meditation Spot.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game. The player's character, wearing armor and carrying a staff, stands in a dry, rocky landscape under the branches of a large, gnarled, leafless tree. An on-screen prompt next to a small brazier gives the player the option to \"Meditate.\""
+    },
+    {
+      "fused_score": 0.3461202800273895,
+      "bm25_score": 0.0,
+      "dense_score": 0.49445754289627075,
+      "metadata": {
+        "source_file": "206.How_to_Claim_Deluxe_Edition_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/66/How_To_Claim_Deluxe_Edition_Items_%282%29.png",
+        "alt_text": "How To Claim Deluxe Edition Items \\(2\\).png"
+      },
+      "document": "A dimly lit scene in a rocky, moss-covered area showcases an ornate, East Asian-style shrine. The shrine is surrounded by swirling white wisps of energy and mist on the ground. A small flame burns to the left, and subtitles at the bottom ask, \"What are you waiting for?\"."
+    },
+    {
+      "fused_score": 0.34380497336387633,
+      "bm25_score": 0.0,
+      "dense_score": 0.4911499619483948,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f5/The_Rock_Sandgate_Bound_Meditation_Spot.jpg",
+        "alt_text": "The Rock Sandgate Bound Meditation Spot.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game, showing a character in ornate armor and a hat standing on a rocky outcrop. The character, holding a staff, overlooks a vast, arid, and rocky landscape with sparse, leafless trees. In the distance, a colossal seated statue and several pagodas are carved into the mountainside. A \"Meditate\" prompt is visible on the screen, along with other game interface elements."
+    },
+    {
+      "fused_score": 0.34359831809997554,
+      "bm25_score": 0.0,
+      "dense_score": 0.49085474014282227,
+      "metadata": {
+        "alt_text": "How To Ring The Three Bells \\(4\\).png",
+        "source_file": "199.How_to_Ring_the_Three_Bells_in_Chapter_1.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4a/How_To_Ring_The_Three_Bells_%284%29.png"
+      },
+      "document": "In a dark and foggy scene, a character wearing a wide-brimmed hat and robes wades through murky water while holding a staff. In the background, there is a traditional East Asian-style building with lit torches and a large, seated Buddha statue nestled in the forested hillside. A red arrow points to a small waterfall on the left side of the image."
+    },
+    {
+      "fused_score": 0.34330621361732483,
+      "bm25_score": 0.0,
+      "dense_score": 0.49043744802474976,
+      "metadata": {
+        "alt_text": "The Altar Sandgate Village Meditation Spot.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/29/The_Altar_Sandgate_Village_Meditation_Spot.jpg",
+        "source_file": "479.Meditation_Spots.md"
+      },
+      "document": "This is a screenshot from a video game, showing a character from a third-person perspective in a dry, rocky landscape. The character, wearing robes and holding a staff, stands before a glowing bowl on the ground with an on-screen prompt to \"Meditate.\" In the background, a large, dark, seated figure rests under a wooden shelter at the base of a cliff."
+    },
+    {
+      "fused_score": 0.34129148125648495,
+      "bm25_score": 0.0,
+      "dense_score": 0.4875592589378357,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/dd/The_Cavern%2C_Bamboo_Grove.jpg",
+        "alt_text": "The Cavern, Bamboo Grove.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game. A character, viewed from behind and carrying a staff, stands in a patch of light in front of a large, dark, wooden temple. The ground around the character is scattered with lit candles, and a user interface prompt on the screen gives the option to \"Meditate\"."
+    },
+    {
+      "fused_score": 0.3407852530479431,
+      "bm25_score": 0.0,
+      "dense_score": 0.4868360757827759,
+      "metadata": {
+        "source_file": "462.Elder_Armourworm_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/07/Zodiac_Village_2.jpg",
+        "alt_text": "Zodiac Village 2.jpg"
+      },
+      "document": "This is a dimly lit, atmospheric scene set in a misty forest. In the background, a traditional East Asian-style building with a tiled roof is approached by stone stairs, its entrance and a nearby tree illuminated by glowing lanterns. The foreground features a large, ornate, glowing censer, beside which a figure is kneeling. The ground is muddy and uneven, surrounded by dense, gnarled trees."
+    },
+    {
+      "fused_score": 0.3394963383674621,
+      "bm25_score": 0.0,
+      "dense_score": 0.4849947690963745,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/77/Bushui_Cave_Meditation_Spot.jpg",
+        "alt_text": "Bushui Cave Meditation Spot.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game set in a dark, rocky, and cavernous environment. The player's character stands before a small, glowing bowl on the ground, with an on-screen prompt to \"Meditate.\" The game's user interface, showing health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3326755464076996,
+      "bm25_score": 0.0,
+      "dense_score": 0.475250780582428,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/cd/Snow_Fox_Questline_%287%29.png",
+        "alt_text": "Snow Fox Questline \\(7\\).png"
+      },
+      "document": "This is a screenshot from a video game set in a snowy forest. A character, seen from behind, stands before a small, rustic shrine with two lit braziers, where an on-screen prompt reads \"E Offer Incense.\" In the background, a large, traditional Japanese-style gate stands over a path, and a red circular UI element is visible."
+    },
+    {
+      "fused_score": 0.33201544284820556,
+      "bm25_score": 0.0,
+      "dense_score": 0.4743077754974365,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4b/The_Statue_Precept_Corridor_Meditation_Spot.jpg",
+        "alt_text": "The Statue Precept Corridor Meditation Spot.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game, showing a character in ornate armor standing in a snowy, rocky environment. The character faces a large cliff face into which several monumental statues of seated, praying figures are carved. A game prompt on the screen indicates an option to \"Meditate.\""
+    },
+    {
+      "fused_score": 0.3313951849937439,
+      "bm25_score": 0.0,
+      "dense_score": 0.47342169284820557,
+      "metadata": {
+        "source_file": "199.How_to_Ring_the_Three_Bells_in_Chapter_1.md",
+        "alt_text": "How To Ring The Three Bells \\(3\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e8/How_To_Ring_The_Three_Bells_%283%29.png"
+      },
+      "document": "A character viewed from behind, wearing a wide-brimmed hat and carrying a staff, stands in a dark, foggy bamboo forest. In front of them, a stone staircase illuminated by two braziers leads up a hill. A large red arrow points up the staircase, and a small, ornate shrine is visible to the left."
+    },
+    {
+      "fused_score": 0.3297504961490631,
+      "bm25_score": 0.0,
+      "dense_score": 0.47107213735580444,
+      "metadata": {
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3d/Woods_Ember_Walkthrough_%2848%29.png",
+        "alt_text": "Woods Ember Walkthrough \\(48\\).png"
+      },
+      "document": "This is a screenshot from a video game set in a dark, foggy, and rocky valley. A character, seen from behind and holding a glowing weapon, stands at the bottom of the landscape. Ahead, a stone staircase leads up a cliff to a traditional East Asian-style pavilion. The scene is filled with bare, gnarled trees and stone statues. A large red arrow points to a specific spot on a rocky ledge to the left."
+    }
+  ]
+}

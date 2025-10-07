@@ -1,0 +1,910 @@
+{
+  "question": "How do you defeat the boss Cloudtreading Deer in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "qwen2.5-7b-instruct"
+  },
+  "filename": "155.Cloudtreading_Deer-1.md",
+  "difficulty": "2",
+  "doc_difficulty": "2",
+  "text_results": [
+    {
+      "fused_score": 0.8154249727725982,
+      "bm25_score": 1.0,
+      "dense_score": 0.7363213896751404,
+      "metadata": {
+        "source_file": "155.Cloudtreading_Deer.md",
+        "h1_title": "Cloudtreading Deer",
+        "chunk_index": 1
+      },
+      "document": "Cloudtreading Deer is one of the main Yaoguai Chiefs you'll need to find in Chapter 6 of Black Myth: Wukong. This two-phase fight will have you facing frost and poison, in order to get a key piece of Wukong's armor."
+    },
+    {
+      "fused_score": 0.7784482630642701,
+      "bm25_score": 0.9092529722559614,
+      "dense_score": 0.7223891019821167,
+      "metadata": {
+        "source_file": "155.Cloudtreading_Deer.md",
+        "h1_title": "Cloudtreading Deer",
+        "h1_content": "Cloudtreading Deer is one of the main Yaoguai Chiefs you'll need to find in Chapter 6 of Black Myth: Wukong. This two-phase fight will have you facing frost and poison, in order to get a key piece of Wukong's armor.",
+        "h2_title": "Cloudtreading Deer Boss Fight and Guide",
+        "chunk_index": 3
+      },
+      "document": "The Cloudtreading Deer will try to put as much distance as possible between you, so you'll want to use spells like Immobilize to keep it in place or Cloudstep to catch up to it. There are two phases to this fight, and aggression is key in the first one, so you can get to the second phase in as little time as possible with spells left over.\nIt will start by attacking with its horns, sweeping at you to try and hit you. It will also rear up, and hold itself for a few seconds, before slamming down and sending out ripples of frost damage. If you get behind it, just like the Rhino, it will buck to kick you with its hind legs.\nIn this first phase, you'll want to have plenty of Body-Warming Powder, as the Cloudtreading Deer uses frost as its elemental attacks. But the most dangerous aspect of this first stage is the fact that the deer sends out lots of little tornadoes. While the small whirlwinds of ice are easy to dodge, these tornadoes are much harder to avoid and also signal when the deer will ramp up its attacks.\nTo make the first part of this fight easier, we'd recommend equipping the Wind Tamer as your vessel. It will wipe these tornadoes out as soon as you use it, and mean there's one less thing to focus on. The deer will still leap in the air and tread the clouds to attack you, but you won't need to worry about being hit by the annoying tornadoes. While this is useful once, you'll obviously need to wait for it to become available again, and in the meantime, the deer will continue to use this attack.\nIf you're taking it on without the vessel, the best thing you can do is get as far away from the tornadoes as possible and let the deer come to you. You'll be able to get a better look at it like this, while it jumps around in the air and prepares to slam into the ground. When it lands, dodge or jump to avoid the shockwave of frost, and then go all in on attacking the deer.\nWhen it seems like the fight is over, it's just getting started and entering its second phase. Blood will spill from the deer and pool all around it. The blood will poison you, so you'll want Antimiasma Powder to help you deal with any damage that comes from it.\nIn this phase, you'll need to avoid the pools of blood. There are also some projectiles, where little orbs of blood will float up in the air and then hone in on you. Thankfully, you'll have a little bit of help with this one, as Zhu Bajie will appear in the second phase to give you a hand.\nThis part of the fight is more about managing how long you can stand in the blood for, and jumping back out when you're about to be completely poisoned. Try to bait the deer to run out of the patches of blood, and into the ice where you can attack it freely. You can also use the Wind Vessel in this phase to down the deer temporarily."
+    },
+    {
+      "fused_score": 0.7092360071027792,
+      "bm25_score": 0.9387352637729767,
+      "dense_score": 0.6108791828155518,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h1_content": "Chapter 6 of Black Myth: Wukong begins in the Foothills of Mount Huago with Zhu Bajie and the Destined One starting their ascent up the mountain after acquiring five of the Great Sage's relics. Below, you'll find a Walkthrough of the first major area of Mount Huaguo as well as information on the bosses you'll encounter along the way and items of interest.\n* **Jump to a Section:**\n* **Verdant Path**\n- Yaoguai Chief - Supreme Inspector\n- Yaoguai Chief - Jiao-Loong of Waves\n- Yaoguai Chief - Poison Chief 1\n- Yaoguai Chief - Feng-Tail General\n* **Rhino Watch Slope**\n- Yaoguai Chief - Poison Chief 2\n- Yaoguai Chief - Gold Armored Rhino\n- Yaoguai Chief - Lang-Baw-Baw\n- Yaoguai Chief - Poison Chief 3\n* **Deer Sight Forest**\n- Yaoguai Chief - Cloudtreading Deer\n- Yaoguai Chief - Poison Chief 4\n- Yaoguai Chief - Water-Wood Beast\n* ** **Mantis-Catching Swamp\n- Yaoguai Chief - Emerald-Armed Mantis\n- Yaoguai Chief - Son of Stones\n- Yaoguai King - Giant Shigandang\nThe beginning of Chapter 6 is a linear path, so proceed down the slope from where you spawn. As you make your way along this road, you'll be intercepted by the last of the Lesser Yoaguais you need to complete your journal.\nThis will include Hound, Jackal, and Eagle Soldiers, as well as the tougher looker variants with shields called Captain of the Court.\nAs you get closer to the first Keeper's Shrine of the area, you'll see a large group of soldiers appear. Clear these out and then you can activate the shrine.\nBe sure to check the Shrine Shop while you're here, and revisit the Zodiac Village to see what new items everyone has to offer.\nMount Huaguo Shrine Shop\n| Mount Huaguo Shrine Shop            | Mount Huaguo Shrine Shop              | Mount Huaguo Shrine Shop            | Mount Huaguo Shrine Shop       |\n| ----------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------ |\n| Body-Cooling Powder (x6) - 180 Will | Shock-Quelling Powder (x6) - 180 Will | Tonifying Decoction (x3) - 360 Will |                                |\n| Mind Core (x6) - 3000 Will          | Find Gold Thread (x2) - 3000 Will     | Celestial Ribbon (x1) - 9000 Will   | Gold Tree Core (x1) - 4500 Wil |",
+        "h2_title": "Deer Sight Forest",
+        "chunk_index": 4
+      },
+      "document": "Activate the Deer Sight Forest Keeper's Shrine and go toward the lightning and red tree in the middle of the clearing. Underneath the tree sits the Cloudtreading Deer.\n### Yaoguai Chief - Cloudtreading Deer\nThe Cloudtreading Deer will try to put as much distance as possible between you, so you'll want to use spells like Immobilize to keep it in place or Cloudstep to catch up to it. There are two phases to this fight, and aggression is key in the first one, so you can get to the second phase in as little time as possible with spells left over.\nIt will start by attacking with its horns, sweeping at you to try and hit you. It will also rear up, and hold itself for a few seconds, before slamming down and sending out ripples of frost damage. If you get behind it, just like the Rhino, it will buck to kick you with its hind legs.\nIn this first phase, you'll want to have plenty of Body-Warming Powder, as the Cloudtreading Deer uses frost as its elemental attacks. But the most dangerous aspect of this first stage is the fact that the deer sends out lots of little tornadoes. While the small whirlwinds of ice are easy to dodge, these tornadoes are much harder to avoid and also signal when the deer will ramp up its attacks.\nTo make the first part of this fight easier, we'd recommend equipping the Wind Tamer as your vessel. It will wipe these tornadoes out as soon as you use it, and mean there's one less thing to focus on. The deer will still leap in the air and tread the clouds to attack you, but you won't need to worry about being hit by the annoying tornadoes. While this is useful once, you'll obviously need to wait for it to become available again, and in the meantime, the deer will continue to use this attack.\nIf you're taking it on without the vessel, the best thing you can do is get as far away from the tornadoes as possible and let the deer come to you. You'll be able to get a better look at it like this, while it jumps around in the air and prepares to slam into the ground. When it lands, dodge or jump to avoid the shockwave of frost, and then go all in on attacking the deer.\nWhen it seems like the fight is over, it's just getting started and entering its second phase. Blood will spill from the deer and pool all around it. The blood will poison you, so you'll want Antimiasma Powder to help you deal with any damage that comes from it.\nIn this phase, you'll need to avoid the pools of blood. There are also some projectiles, where little orbs of blood will float up in the air and then hone in on you. Thankfully, you'll have a little bit of help with this one, as Zhu Bajie will appear in the second phase to give you a hand.\nThis part of the fight is more about managing how long you can stand in the blood for, and jumping back out when you're about to be completely poisoned. Try to bait the deer to run out of the patches of blood, and into the ice where you can attack it freely. You can also use the Wind Vessel in this phase to down the deer temporarily.\nOnce the Cloudtreading Deer is down, you'll receive the Lotus Silk Cloudtreaders, and it's time to continue the sweep of the mountain.\nHead back to the Keeper's Shrine once you've defeated the deer. Fly up high again, and look straight ahead for another rocky part of the cliff. It'll be hard to see from here, but fly straight forward and you should see a distinctive tall white tree. Next to it is a clearing, where you can find the final Poison Chief.\n### Yaoguai Chief - Poison Chief 4\nYou know the drill with the Poison Chiefs at this stage, where heavy attacks, Immobilize, and the Plantain Fan can all help to make short work of it. Once you're done with the final one, hop back onto the Somersault Cloud.\nFly up and face toward the water. You'll be heading right along the river, to reach the next main boss. But before you go there, there's another optional boss to take care of.\nYou can actually find multiple of the Water-Wood Beasts along the way, but there's only one where the health bar appears where you fight it, and it's much bigger than the others, which is why we've just included the one here.\n### Yaoguai Chief - Water-Wood Beast\nTo find the Water-Wood Beast, continue along the river, back toward where you first saw the Feng-Tail General. You're going to want to find where the river ends, which is where it widens and becomes a circle. It's to the left of the area where the Feng-Tail General was.\nAs you approach it, you should see a small lot of bubbles coming up from the center of it. When you get closer to it, the Water-Wood Beast will appear.\nIn general, you want to stick behind the beast as much as you can. It will try to lunge and bite at you if you face it head-on, so this removes some of the problem of dodging those attacks. Immobilize will also help you out here, as similar to the rhino, it will move around and you'll want to be able to take advantage of those frozen moments as much as possible. Though you will want to watch out for it bucking and kicking back.\nThis fight is where your transformations can really shine, particularly Red Tides. Because it's a wood beast, it's easy to set it on fire with Red Tides attacks. It's also useful to be able to use the heavy attack and dash forward to catch up with it. Once you've built enough focus, perform a heavy attack in Red Ties to knock it over and set it on fire.\nYou can then detransform and follow up with your own strong attacks and it will continue to burn for a while until it douses itself off with the water.\nAs its health starts to get low, it will dive into the water and behave similarly to Jiao-Loong of Waves, where it will try to dive up and catch you by surprise. You'll see it emerge and peek up before it disappears again and the ground begins to rumble. You'll be able to see ripples in the water, that show you the exact path the beast is taking to reach you.\nWhen it's defeated, head back along the river and look for the golden tree."
+    },
+    {
+      "fused_score": 0.5380043312370201,
+      "bm25_score": 0.34184801063915754,
+      "dense_score": 0.6220713257789612,
+      "metadata": {
+        "source_file": "203.How_to_Defeat_the_Stone_Vanguard_With_Another_Boss.md",
+        "h1_title": "How to Defeat the Stone Vanguard With Another Boss",
+        "chunk_index": 1
+      },
+      "document": "Black Myth Wukong features a staggering amount of tough bosses to defeat, but often hides some secret weakpoints and strategies to defeat them. The Stone Vanguard boss in Chapter 2 in particular has one big weakness - the ability to summon a second boss to defeat him for you! This page contains information on how to summon the Shigandang Yaoguai King boss to defeat the Stone Vanguard for you."
+    },
+    {
+      "fused_score": 0.46316351294517516,
+      "bm25_score": 0.0,
+      "dense_score": 0.6616621613502502,
+      "metadata": {
+        "h2_title": "Mad Tiger Fight",
+        "h1_title": "Mad Tiger Spirit",
+        "h1_content": "The **Mad Tiger** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Mad Tiger offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about the Mad Tiger, including where to find him, how to defeat him, and what power his Spirit gives you.\n* Mad Tiger Location\n* Mad Tiger Fight\n* Mad Tiger Spirit",
+        "chunk_index": 3,
+        "source_file": "476.Mad_Tiger_Spirit.md"
+      },
+      "document": "The Mad Tiger is an extremely aggressive fighter with a plethora of moves ranging from punch combos, swipes, and leaps resulting in earth-shattering landings, rock showers, roars strong enough to knock you off your feet, and even a move where the boss picks up a massive boulder to obliterate you with. The Mad Tiger is a large enemy but extremely agile. **The key to this fight is Perfect Dodging.**\nMost swipe and punch moves are delivered in threes, often followed by a leap where the Mad Tiger soars into the air to crash back down on you. You will get a brief moment of reprieve when he lands to cast Immobilize, giving you time to land your own combo before he leaps back into action and you have to get back on the defensive.\nSome bosses in Black Myth: Wukong can be handled with pure aggression, but this is not one of them. Choosing your moments wisely is imperative in this fight, and try not to get greedy. If you've got one hit left in your combo, but the boss is recovering, leave it. Retreat and attack again once the Mad Tiger is done with its next combo.\nStock up on all medicines before heading into the fight to boost your stats, and don't hold back on your spells because the Mad Tiger certainly isn't going to hold back on you!"
+    },
+    {
+      "fused_score": 0.4496731340885162,
+      "bm25_score": 0.0,
+      "dense_score": 0.6423901915550232,
+      "metadata": {
+        "h1_content": "The Black Bear Guai is a required Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located at the very end of Chapter 1 at the top of Black Wind Mountain, this is the second of two forms you'll fight the self-imposed King. Now in the form of a giant bear, he'll harness the power of fire to try and burn you alive.\n* **Rewards:** Craving Eyes Relic, Flame Ebongold, Yarn x5, Silk x2, Spirit Stone x1, Yaoguai Core x1, Mind Core x1, 1641 Experience, 990 Will",
+        "h2_title": "Black Bear Guai Boss Fight and Guide",
+        "h1_title": "Black Bear Guai",
+        "chunk_index": 3,
+        "source_file": "67.Black_Bear_Guai.md"
+      },
+      "document": "Instead of a spear, the Black Wind King is now going for overwhelming size and power, and similar to the main boss of the Forest of Wolves, you’ll be up against a very large opponent with huge attack swings. To make matters worse, several parts of the arena are on fire and will absolutely start burning you if you roll into them for too long.\nTo make matters worse, Black Bear Guai can and will utilize his black wind magic to teleport around the arena, and pop out of thin air in the middle of a two-hit charge attack you’ll need to evade with little warning.\nEven without the wind form, it can be hard to tell which moves the black bear is using when you’re right underneath him, so be sure not to get too far into your attacks that you can’t tell when he’s preparing a new attack.\nThere’s more than a few attack combos he can launch at close range, including two-hit swipes, which are sometimes followed by a raised foot slam afterward. Later in the fight, he can extend this combo with more slashes before finally slamming his foot down.\nHe can also simply belly flop down, requiring you to dodge to the side rather than backwards.This move can come from the front, as well as from the sides if he collapses on his side, meaning even if you aren’t attacking from the front you won’t automatically be safe.\nOne of the more easy attacks to punish will have him gallop around to your side before leaping into the air for a big diving attack. It will take him a few moments to get up off the ground and back into his neutral stance, which is a great time to use the Wight’s Spirit Attack to headbutt him for massive damage.\nFor most of this fight, your key strategy should involve picking your moments to attack wisely, waiting for his bigger slams that take him a while to get back up and unleash your combo attacks.\nHowever, once he’s at a bit less than half of his health, he’ll retreat away and let loose a roar as he slams the ground, engulfing himself in flames as several eruptions take over the arena. Dodge away from them, and if you find yourself burning, either roll repeatedly or use a cooling powder.\nThis is also a key moment to use the Fireproof Mantle from defeating the secret boss. It will not only negate a lot of fire damage, but slowly build your focus up over time to unleash more heavy attacks in your combos.\nOnce engulfed in flames, the Black Bear Guai will revert to his old tricks of turning into the black wind wisp and charging at you after a small explosion — only this time it will also deal fire damage. Be ready for him to zip back and forth quickly to catch you off guard.\nHe can also pull his familiar trick of turning into mist and then reappearing with a diving bodyslam (now on fire). If you see his black wind fly up, be ready for the attack and either dodge past him or Cloud Step away and retaliate as he struggles to rise.\nWhen he comes at you in his bear form, all of his attacks will now deal fire damage, and all of his slams will cause explosions in front of him when his attacks hit the ground. Dodging is now more important than ever, especially to the side of his attacks to escape their explosion range.\nRemember that you can also quickly evade his explosive slams by using the Cloud Step to teleport a short distance away, then race back into him for a Revealing Strike to deal a good amount of damage. Combo these with well-timed Immobilize to disrupt his combo attacks, and you can often knock him off balance with sustained heavy hits.\nEven with his fire damage buff, he’s not exactly immune to taking fire damage himself. If you’re in danger of being engulfed in flames and don’t have any more cooling powder, you can also use the Red Waves spell to transform, resetting your fire meter and building might to hit him with pogo jumps after dodging his attacks.\nThis fight will last awhile, so be sure to be mindful of your stamina and back off when you need to recover, or reposition yourself if you find yourself too close to any fire pits he’s created. It’s much better to wait and find a better avenue of attack than getting too reckless and being burned as a result.\nWhen he’s finally defeated, the Black Bear Guai will try and flee with the sense of the Great Sage, only for it to reject his escape attempt. As he realizes your true purpose, he’ll plead for mercy, blaming the Celestial Palace. It matters little, as the true object of your quest in the Black Wind Mountain is now yours - The Craving Eyes Relic."
+    },
+    {
+      "fused_score": 0.44781069159507747,
+      "bm25_score": 0.0,
+      "dense_score": 0.6397295594215393,
+      "metadata": {
+        "h1_content": "Gold Armored Rhino is one of the main Yaoguai Chiefs you'll need to find in Chapter 6 of Black Myth: Wukong. You can find it at the Rhino Watch Slope, which the Feng-Tail General will conveniently take you to.",
+        "chunk_index": 2,
+        "source_file": "154.Gold_Armored_Rhino.md",
+        "h2_title": "How to Find Gold Armored Rhino",
+        "h1_title": "Gold Armored Rhino"
+      },
+      "document": "Once you've completed the stamina and health test from the Feng-Tail General, drop down from it and activate the nearby Keeper's Shrine. You'll see a field straight in front of you that's strewn with soldiers and fire.\n### Gold Armored Rhino Boss Fight and Guide\nThe key to making this fight as easy as possible is to break the Rhino's horn. You want to do this as quickly as possible, so we'd recommend going in with the Wandering Wight Spirit equipped. Speed is essential here, as you'll need to hit the Rhino head-on to break the horn.\nOnce its horn is broken, it’ll try to get away from you. Use Immobilize if needed to keep the Rhino in place, then quickly use Wandering Wight to smash the horn. Follow this up with Pluck of Many and the Plantain Fan to knock the Rhino over repeatedly and overwhelm it with your duplicates.\nWhen you can't use the Wandering Wight, you need to build focus quickly. Alternatively, just keep holding charge until you’ve built your focus up. If you’re building your focus up naturally, then it’s worth using Immobilize when it's ready again to get the Rhino to stand still so you'll have more chance of hitting your target. You don't want to waste your attacks in this, otherwise, you could be in for a lengthy fit.\nThough you can do damage by hitting the Rhino in other areas, there’s little point in doing so unless you want the fight to last a long time. If you miss hitting the horn, you can still attack it. Avoid hitting its face and instead focus on hitting it from behind. This will annoy it, and it will buck to try and kick you with its back legs.\nBut if you’re holding charge to build it up, wait until the Rhino is coming toward you or pauses for a moment, and then unleash the attack. One of the best times to hit is when it's moving slowly, with sparks appearing around its horn.\nUnfortunately, it won't be very long until lots of lightning starts to appear around the Rhino. When this happens, it will rear up and more lightning will start to strike the ground all around the field. This means that the horn is about to regrow, and you'll need to prepare to break it again.\nBeyond this, expect attacks where it will charge at you. There are rocks you can use in the arena to hide behind for a little while. However, once these are destroyed, you'll need to dodge out of the way. When it's close to you, it will also try to swipe at you by pulling its head back, then swinging it to the side to catch you with its horn. These are great moves to dodge and build up focus if you've unlocked the ability to do so in the skills tab.\nLastly, you can expect a few projectile attacks from the Rhino as well. When it puts its horn down to the ground and drags along it, it will flick rocks up at you. Usually, these are five rocks at a time and you can move out of the way of them easily if you're not too close to the Rhino.\nThe fight is very much a rinse-and-repeat situation, where you'll just want to try and hit the horn as much as you can to try and break it."
+    },
+    {
+      "fused_score": 0.44771151542663573,
+      "bm25_score": 0.0,
+      "dense_score": 0.6395878791809082,
+      "metadata": {
+        "chunk_index": 3,
+        "h2_title": "Black Wind King Boss Fight and Guide",
+        "h1_title": "Black Wind King",
+        "h1_content": "The Black Wind King is a required Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located in the middle of Black Wind Cave, this is the first of two forms you'll fight the self-imposed King of Black Wind Mountain. Even in his human form, he can be incredibly powerful.\n* **Rewards:** Cloud Step Spell, Yarn x3, 1049 Experience, 688 Will",
+        "source_file": "66.Black_Wind_King.md"
+      },
+      "document": "The self-imposed King of the Black Wind Mountain has been waiting for you, and though he’s only facing you now in his human form, he’s got a lot of powerful attacks to watch out for.\nThe Black Wind King will start the fight with a jumping spear thrust, pausing in mid-air briefly before lunging forward, and powering his spear with the Black Wind to throw it into the ground in front of him as he lands.\nHe’ll often follow this jumping attack with two spins of his spear until it lands behind him, and give you a big opportunity to commence an attack of your own as he recovers from the move.\nAny time he empowers his spear with the black wind effect, you can bet he’ll move close to perform up to three big slash attacks in short succession. Always wait until the third attack lands before trying to counter, and use your Spirit Attack when you know you have room to land the hit.\nBe on your guard whenever you try to attack him head on, as his favorite attack at close range is taking a quick swig of his own gourd before breathing flames in front of him. A quick dodge can put you behind him, allowing you to continue your light attack combo as he finishes spraying the area in front of him.\nIf you see him raise one foot up, quickly Immobilize or dash to the side, as he’ll try to stagger you with a quick kick, and then race forward with his spear to keep charging into you for multiple hits that’s nearly impossible to get out of once he starts.\nHis most frustrating attack will come when he transforms into the Black Wind itself, becoming a wisp-like thing that floats around the arena. You’ll need to look carefully for the small “bursts” emanating from the wisp that denote its charge attack straight at you, and can happen in two quick dashes back and forth.\nOnce you see the wisp fly up, retreat away from the center of the arena where the Black Wind King will reappear in a large explosion. Take this time to heal up or use any consumable medicines you think might give you an edge.\nAfter losing about half his health, the Black Wind King will get even more aggressive with his titular wind, and start disappearing entirely in a gust without forming into a wisp. When this happens, retreat and regain your stamina, and be ready for the moment he appears, as he’ll likely do so in mid-combo attack.\nThese can include a length combo that he’ll usually start with a shove before stabbing his spear into the ground in front of him, then grabbing onto it to launch himself off feet first before quickly slicing downward at you, and then slamming his fist down for a massive explosion you’ll want to steer clear of.\nAfter his next Black Wind assault, be ready to transform using the Red Tides Spell, and charge up a dash attack the moment he lands in the center of the arena, and use it and the transformation spell’s pogo attack to perform a massive hit once you catch him after a teleport.\nCounter each of his teleports when his attacks complete, and you’ll soon defeat the Yaoguai King, forcing him to retreat as he yells for you to face his true form at the top of the mountain. However, in his retreat, he’ll leave behind some of his Black Wind, which the Keeper of the Mountain will harness and pass onto you, giving you a brand new spell: **Cloud Step**."
+    },
+    {
+      "fused_score": 0.44682739973068236,
+      "bm25_score": 0.0,
+      "dense_score": 0.6383248567581177,
+      "metadata": {
+        "h2_title": "Yaoguai King Boss Fight - Black Wind King",
+        "h1_title": "Black Wind Cave Walkthrough",
+        "chunk_index": 4,
+        "h1_content": "The Black Wind Cave is the final region of Chapter 2's Black Wind Mountain in Black Myth: Wukong. Though it is a short area, it will prove to be a challenging one as you go up against the greedy King of the Mountain. Below you'll find a guide to the progressing through the cave to the mountaintop, as well as how to defeat the boss of this area in his two forms, the Black Wind King and the Black Bear Guai.\n* **Jump to A Section:**\n* **Cave Interior**\n- Black Wind King\n* **Outside the Cave**\n* **Bodhi Peak**\n- Black Bear Guai",
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md"
+      },
+      "document": "The self-imposed King of the Black Wind Mountain has been waiting for you, and though he’s only facing you now in his human form, he’s got a lot of powerful attacks to watch out for.\nThe Black Wind King will start the fight with a jumping spear thrust, pausing in mid-air briefly before lunging forward, and powering his spear with the Black Wind to throw it into the ground in front of him as he lands.\nHe’ll often follow this jumping attack with two spins of his spear until it lands behind him, and give you a big opportunity to commence an attack of your own as he recovers from the move.\nAny time he empowers his spear with the black wind effect, you can bet he’ll move close to perform up to three big slash attacks in short succession. Always wait until the third attack lands before trying to counter, and use your Spirit Attack when you know you have room to land the hit.\nBe on your guard whenever you try to attack him head on, as his favorite attack at close range is taking a quick swig of his own gourd before breathing flames in front of him. A quick dodge can put you behind him, allowing you to continue your light attack combo as he finishes spraying the area in front of him.\nIf you see him raise one foot up, quickly Immobilize or dash to the side, as he’ll try to stagger you with a quick kick, and then race forward with his spear to keep charging into you for multiple hits that’s nearly impossible to get out of once he starts.\nHis most frustrating attack will come when he transforms into the Black Wind itself, becoming a wisp-like thing that floats around the arena. You’ll need to look carefully for the small “bursts” emanating from the wisp that denote its charge attack straight at you, and can happen in two quick dashes back and forth.\nOnce you see the wisp fly up, retreat away from the center of the arena where the Black Wind King will reappear in a large explosion. Take this time to heal up or use any consumable medicines you think might give you an edge.\nAfter losing about half his health, the Black Wind King will get even more aggressive with his titular wind, and start disappearing entirely in a gust without forming into a wisp. When this happens, retreat and regain your stamina, and be ready for the moment he appears, as he’ll likely do so in mid-combo attack.\nThese can include a length combo that he’ll usually start with a shove before stabbing his spear into the ground in front of him, then grabbing onto it to launch himself off feet first before quickly slicing downward at you, and then slamming his fist down for a massive explosion you’ll want to steer clear of.\nAfter his next Black Wind assault, be ready to transform using the Red Tides Spell, and charge up a dash attack the moment he lands in the center of the arena, and use it and the transformation spell’s pogo attack to perform a massive hit once you catch him after a teleport.\nCounter each of his teleports when his attacks complete, and you’ll soon defeat the Yaoguai King, forcing him to retreat as he yells for you to face his true form at the top of the mountain. However, in his retreat, he’ll leave behind some of his Black Wind, which the Keeper of the Mountain will harness and pass onto you, giving you a brand new spell: **Cloud Step**.\nThis spell will allow you to vanish while dashing forward, creating a copy of yourself that enemies will target. While in this mist-like form, you’ll be invisible for a short duration, and attacking will execute an Unveiling Strike for increased damage while catching foes off guard!\nBe sure to thoroughly explore this cavern temple after the boss retreats, as there’s plenty of loot to find. Start by checking the far corners to the right when looking back at the entrance you came in through. Look for a group of large pots for one with a golden glow, and break it open to find an **Awaken Wine Worm**. These upgrades can be given to the Shen Monkey back at the Marsh of the White Mist to increase the amount of healing each charge of your Medicine Gourd’s drink will recover!\nYou should also look to the right of where the Black Wind King was standing next to the holder for his spear at the start of the battle, where you can find a small wooden table next to two bells with a box. Open it to find an **Agate Jar** — a Curio you can equip.\nCheck the sides of the cave to find some Jade Lotus and Aged Ginseng, then head to the far end to sidle through an exit. This disguised loading screen will turn the day into dusk as you find yourself closer to the top of the mountain."
+    },
+    {
+      "fused_score": 0.4300005793571472,
+      "bm25_score": 0.0,
+      "dense_score": 0.6142865419387817,
+      "metadata": {
+        "h1_title": "Yaksha King",
+        "h1_content": "Yaksha King is one of the Yaoguai Kings you'll need to fight at the end of Chapter 5 in Black Myth: Wukong. He's the final boss of the Chapter, so expect a challenging fight.",
+        "chunk_index": 3,
+        "source_file": "144.Yaksha_King.md",
+        "h2_title": "Yaksha King Boss Fight and Guide"
+      },
+      "document": "The Yaksha King will draw two blades from his elbows, which will be angled behind him for the fight. These will glow brightly, and he'll use them traditionally as blades, but also be able to throw our circular projectiles from them.\nZhu Bajie will be helping you out at the start of this fight, so you can use him as a distraction while you get some hits in. It's also wise to try and hold off on healing as much as you can and allow Zhu Bajie to do this for you instead.\nWhen the Yaksha King begins to throw out those circular projectiles, you'll find that these often are around 4-5 at a time. It's best to dodge them by rolling forward, toward the Yaksha King, so you can immediately attack as the last one is dashed.\nThe move that feels like his signature for the fight is one where small blades emerge from the floor (almost grass-like). They are incredibly visible, but they'll only stick out slightly from the ground when he starts to perform the attack. When you see them, you'll have a few seconds to get away from the ring of blades, because they'll shoot up as full-blown spikes in no time.\nWhile it's easy to avoid this move at first, he has another variation that will cover a larger amount of the arena. This will begin with one circle of blades appearing, and then a second one forming as an extension. In this case, you can jump or dodge to avoid the attacks, but the timing of this can be difficult, so running from the area is the most straightforward way to not get caught in this.\nYou'll also find that he performs acrobatics around the arena, and will run up the wall occasionally. When he does this, he'll flip off of the rocks and try to land on you. As he lands, he will also send the blades up from the ground, along with rocks.\nAfter knocking down a chunk of his health, there will be times when he starts to switch to using just one blade. You'll know when this is about to happen, as only one blade will glow brightly, while the other will be dimmed. When he does this, this will mean that the blade will be able to reach much further, and he'll create huge extended arcs with it. He often does this in chains of three and will start to say a word like \"Merciless\" or \"Sheathless\" before each attack. You'll want to learn the timings of this attack, so you can dodge and roll right underneath it each time.\nIn the second part of the fight, he'll become much more aggressive. This will also be when Zhu Bajie leaves the fight. He won't only swing the blade around himself like he did in the first portion of the fight, but he'll also swing the sword overhead and land it down in front of him. When he does this, he'll send out a trail of the grass-like blades. You can dodge the long arcs in the same way you did for the first part of the fight, and dodge side to side to avoid the trail of blades.\nThere's one particular attack in this second half of the fight where he'll charge at you. You'll need to dodge this, otherwise, he'll grab you and a short cutscene will begin. The Yaksha King will pummel The Destined One, and when you restart the fight, you'll see a significant chunk of your health gone.\nYou can approach this fight in a similar way to the Red Boy, in that it's best to save your spells until the second portion. Immobilize works on him, so when he's darting around more in the second half, you can trap him and make it easier to attack. Ebon Flow is also a good spell to use in this fight, as you can block his attacks with the defense option and build up focus to unleash heavy attacks to stagger him."
+    },
+    {
+      "fused_score": 0.4291858911514282,
+      "bm25_score": 0.0,
+      "dense_score": 0.6131227016448975,
+      "metadata": {
+        "h1_content": "Upon beginning your journey, you’ll be thrust into the role of the mythical Sun Wukong as he rebels against the Court of Heaven and its Heavenly Kings. Undaunted by their army, Sun Wukong calls them out, prompting the nephew of the Jade Emperor, Erlang Shen, to meet him in combat.",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "chunk_index": 4,
+        "h1_title": "Prologue",
+        "h2_title": "Boss Fight - Erlang, the Sacred Divinity"
+      },
+      "document": "The good news is that as a tutorial boss, you may notice there’s no health bar indicator on the UI, meaning you’re essentially invulnerable! Take this time to play around with the controls, locking onto your target and trying out both light and heavy attacks against your foe.\nErlang fights in a very standard fashion with sweeps and thrusts of his spear, often slowing down and allowing you to test out your dodging skills. There’s no real block button to speak of in Wukong, so dodging — especially at the last second — is key to surviving combat encounters.\nOnce you’ve removed a fourth of his health bar, Erlang will vanish before trying to ambush from above. When the fight resumes, he’ll get a little faster, and start blocking attacks, which is when you should try throwing more heavy attacks into the mix.\nWhen Erlang falls to less than half health, another small scene will play out before the final bout, and Erlang will start invoking more of his divinity to blast you with projectiles. Since you can’t really take lasting damage, you can simply try dodging around, or hold the L2 button to deflect them.\nWhen Erlang returns to the ground, it's also a good time to try out your spells early if you want, by holding R2 and then pressing one of the three button icons:\n* The top button is **Rock Solid** , which acts like a parry that turns you into stone to deflect an incoming attack.\n* The left button is **Immobilize** , which temporarily freezes your opponent in place allowing you to score free hits\n* The bottom button is A **Pluck of Many** , which creates illusory copies of you to assist in combat.\nOnce nearly all his health is gone, a final scene will ensue, and as Sun Wukong transforms to fly off toward the forests, the Buddha’s magical circlet that Sun Wukong had been tricked into putting on flares, causing him to reel from an excruciating headache. Erlang seizes this moment to cast down Sun Wukong into the mountain, sealing him within a large stone egg and ending the tale of Sun Wukong.\nCenturies later, an elder monkey recounts the tale of the Monkey King, and decrees that a Destined One may yet be able to follow in Sun Wukong’s footsteps by seeking out the Six Relics of the Monkey King’s Spirit - the Six Senses of the Great Sage. As luck would have it, you are that Destined One!Forest of Wolves"
+    },
+    {
+      "fused_score": 0.42532210946083066,
+      "bm25_score": 0.0,
+      "dense_score": 0.6076030135154724,
+      "metadata": {
+        "source_file": "60.Wandering_Wight.md",
+        "chunk_index": 3,
+        "h1_content": "The Wandering Wight is an optional and very challenging Yaoguai Chief boss fight that you can encounter early in Chapter 1 of Black Myth Wukong. The Wight is much tougher than any other bosses you can fight this early in the game, and while it is still possible to defeat them early, it is highly recommended that you level up further before taking them on.\n* Rewards: Wandering Wight Spirit, Cat’s Eye Beads, Stone Spirit, 691 Will, 1,049 Experience",
+        "h1_title": "Wandering Wight",
+        "h2_title": "Wandering Wight Boss Fight and Guide"
+      },
+      "document": "As mentioned before, the Wandering Wight is an extremely tough opponent to challenge as early as you encounter him in Chapter 1. It’s highly recommended you run past him on your first encounter and return to fight after gaining better gear and abilities. We recommend coming back to challenge him after getting through most of the Bamboo Forest region of Black Wind Mountain — especially due to the fact that one of the rewards from the Wandering Wight can’t be accessed until you gain an upgrade in the Bamboo Forest.\nIf you do try to fight him early, we at least recommend making a quick detour left of the Wandering Wight to fight a much more manageable optional Yaoguai Chief — Guangzhi — as he drops a Transformation Spell that can be instrumental in surviving this fight.\nDo be warned however, that you should defeat this optional boss before you unlock the Chapter 1 Secret Area by ringing three large bells. Once you challenge the boss of the Ancient Guanyin Temple, the Wandering Wight will disappear, and you will no longer be able to challenge him and gain his rewards!\nThe Wandering Wight patrols a large clearing in the Forest of Wolves, and you can actually use this to your advantage by sneaking up behind him and charging up a heavy smash attack to start the fight, dealing big damage right out of the gate.\nWhat makes the Wandering Wight such a tough opponent isn’t just the massive damage he can deal with a single attack, but the deceptive power and speed some of his attacks can have. Many times the Wight will default to attacking with two lengthy foot stomps, which can be easy to dodge once you get the timing down.\nHowever, he’ll usually follow these stomps with a series of up to three spinning sweep attacks, twirling quickly in a large arc that will damage you unless you dodge at the right time. Since he may or may not follow up one spin with another, you’ll need to be very careful in figuring out when it’s okay to retaliate with an attack.\nEven worse, some of his combos can add with him performing an extremely fast leaping stomp attack, which covers a good amount of distance and is hard to react to when the speed is much faster than his other stomps.\nHowever, the nastiest attack in the Wandering Wight’s disposal is easily his earthquake causing slam attack. If you see him wave his hands before holding one up in the air, be ready to dodge or start running away fast, as he’ll slam his fist into the ground and cause an explosion around him.\nMost times, he’ll keep his hand in the ground and begin to pulse two more explosions that increase in range, followed by one final blast that’s delayed to lure you in, so be sure to take a breather and heal during this part if needed. While it’s sometimes possible to use the Pillar Stance to rise above the quakes if you are able to unlock the tree, it doesn’t always work, and isn’t recommended.\nOnce you learn the tells for his earthquake attack, you can start to anticipate and even negate this attack if you’re clever. When you see him raising his hand up to prepare to slam down, cast Immobilize on him to stop him from completing the attack. Deal enough damage with a combo and heavy strike, and you’ll stagger him out of Immobilize and out of the entire attack!\nIf you see him stagger away from your hits, press the attack whenever possible, as following up with a charged heavy strike while he’s stumbling can even cause him to fall down on his back, giving you an extended period to dish out damage before he can rise up.\nIf you keep your distance and wait for the end of his growing earthquake explosions, don’t get too comfortable. The Wandering Wight will regularly end his series of explosions by rapidly moving his hands and charging up before blasting an energy wave directly at you. This will also deal massive damage, and you’ll need to begin strafing and time your dodge to the side to avoid its blast.\nIf you find yourself low on health and in danger of being defeated, remember that you can use the Red Tides Transformation Spell to turn into the Wolf Guai, which will grant you a new health bar to use for a limited time. Make the most of it by unleashing quick combos and continuing to dodge his strikes and build up Might, and then perform a special spell with a full Might bar by dodging an attack and then using the heavy attack button to perform an explosive pogo jump to take off a huge piece of his health!\nExpect this boss to take some time to defeat, as you can easily fall to any number of his attacks while you learn the timing to his sweeping spin attacks, hand blast, and earthquake tremors. Keep a watch on your stamina to know when to pull back and recharge, and use lulls in combat to replenish health when out of range of his earthquake.\nWhen the Wandering Wight finally falls, you’ll get the Cat’s Eye Beads Curio to equip for a passive bonus, as well as a Stone Spirit material and 691 Will."
+    },
+    {
+      "fused_score": 0.42419595718383785,
+      "bm25_score": 0.0,
+      "dense_score": 0.6059942245483398,
+      "metadata": {
+        "source_file": "162.Erlang,_The_Sacred_Divinity.md",
+        "h2_title": "Erlang, The Sacred Divinity Boss Fight and Guide",
+        "h1_content": "Erlang, The Sacred Divinity is an optional secret boss you can find by entering Chapter 3's Secret Area of Mount Mei in Black Myth: Wukong. You'll need to complete all chapters' secret areas and an elusive side quest before you can find this tough boss.",
+        "chunk_index": 4,
+        "h1_title": "Erlang, The Sacred Divinity"
+      },
+      "document": "As you reach the peak of the mountain, you'll see a black dog. It will run toward the building at the top of the peak and soon join Erlang, The Sacred Divinity, who you fought at the very beginning of the game. This time, however, it's a bigger challenge.\nErlang is undoubtedly one of the toughest bosses in the game. To make it harder, he has a health bar and a shield bar, and you'll need to deplete his shield to do maximum damage. There is a quick way to knock this down, however, and that's to use the Plantain Fan. Each time you're able to throw this out, it will get his shield gone in a few seconds. You can then make the most of his vulnerable state, by following up with heavy attacks.\nYou can opt for a build where you try to use spells against Erlang, but he's pretty good at countering them all. For example, if you use a Transformation, he will transform as well, and sometimes will just remove your Transformation entirely. If you are going for spells, Immobilize is good but only when you've knocked his shield down. Be mindful that he can use it against you as well. Cloudstep also is useful to evade the more dangerous attacks and sneak up on him. If you do go with Spells, you'll want to get your Plantain Fan back as quickly as possible to keep knocking down his shield.\nHowever, we'd actually recommend using Spellbinder (fully upgraded), which you'll have picked up from the Treasure Hunter/Green-Capped Martialist side quest in Chapter 3. Equip medicines like the Loong Aura Amplication Pellets and Enhanced Tiger Subduing Pellets to make the most out of your Attacks and Critical Hit chances. It's also worth using Ginseng Pellets to help you with Focus recovery, and if you're finding it very hard, you might want to take the Soul Remigration Pill, which will resurrect you if you die.\nThere are four stages to this fight. You can knock his health down by 25% quickly, by using the Plantain Fan as soon as you enter the fight. Either use Immobilize immediately here if you're going for Spells or throw out Spellbinder.\nYou'll want to run about halfway across the field before you throw out the Plantain Fan, but if he goes to perform his attack, it's best to dodge this and then use the fan. Once you've knocked the first shield down, use Spellbinder and go in for the attack.\nWhen the second stage begins, he'll fly up in the air and a giant axe will appear. This will swing and eventually crash down but can be dodged quite easily. The attack doesn't end here, however, as Erlang quickly follows up with his own attack to try and catch you off guard. This will send out a ripple that looks like ice, that you'll need to roll over or jump to avoid.\nFrom this phase onward, you will have to deal with lighting from Erlang, so Shock-Quelling Powder and resistance to shock attacks are a huge help here.\nThe second stage is a series of combo attacks, where he'll use his staff and swap between a small version of the axe or a sword. When he has the sword, you can expect projectiles to follow. These can be blocked by spinning your sword or dodging.\nThe problem with this stage is getting the timings right, as his attacks can often seem delayed from when they feel like they should end. If you're using Spells, do not try to use Immobilize until his shield is down again. You'll want to keep hitting him and use Cloudstep to build up your Focus, then whittle his shield down or use the Plantain Fan to do it, if you can get it back quickly. All other Spells aren't worth wasting your Mana on.\nWhen his shield is down again, follow up with heavy attacks, and Immobilize if you're using Spells. He'll quickly reach 50% health and go up in the air again.\nThis time, he'll shoot a laser beam from his forehead toward you, and duplicates will appear one after the other, pointing beams at you. You can dodge these to build up focus and avoid their attacks.\nHowever, when he brings his duplicates back together, he will be surrounded by swirling spears. This is when the attacks start to get far more dangerous. You'll see pulses of red flashing as well as lightning as the spears spin faster and faster. The projectiles can be reflected, but it's the end of this attack that causes the greatest damage.\nThis attack ends in a red, charged attack, which can be hard to dodge. Unfortunately, unless you're running Cloudstep, all you can do is learn the timings to run or dodge to escape these attacks. You can deflect the spears until he charges up to perform the full attack, but as soon as your staff stops spinning, start dodging. He'll hang for a moment once he's fully charged, and then dart toward you, but again, this is a move that seems like it has a delayed reaction.\nOn top of this, you'll start to see him dragging the long sword toward you quickly. Again, this requires fast dodging to avoid it colliding with you. The third time he does this, he will start to shoot lasers, and you'll need to dodge around 4 times to completely miss the attack.\nAs you enter into the last 25% of his health bar, you can approach the fight in the same way. Just focus on knocking his shield down one last time and following up with your heavy attacks, Immobilize, and if you have enough Mana, now is a good time to throw out Pluck of Many.\nWhen his health bar is depleted, Erlang will turn into a bird and fly off. The Destined One will follow, and you'll soon be clashing in the sky."
+    },
+    {
+      "fused_score": 0.4230403482913971,
+      "bm25_score": 0.0,
+      "dense_score": 0.6043433547019958,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "h1_content": "The Black Wind Cave is the final region of Chapter 2's Black Wind Mountain in Black Myth: Wukong. Though it is a short area, it will prove to be a challenging one as you go up against the greedy King of the Mountain. Below you'll find a guide to the progressing through the cave to the mountaintop, as well as how to defeat the boss of this area in his two forms, the Black Wind King and the Black Bear Guai.\n* **Jump to A Section:**\n* **Cave Interior**\n- Black Wind King\n* **Outside the Cave**\n* **Bodhi Peak**\n- Black Bear Guai",
+        "h1_title": "Black Wind Cave Walkthrough",
+        "chunk_index": 7,
+        "h2_title": "Yaoguai King Boss Fight - Black Bear Guai"
+      },
+      "document": "Instead of a spear, the Black Wind King is now going for overwhelming size and power, and similar to the main boss of the Forest of Wolves, you’ll be up against a very large opponent with huge attack swings. To make matters worse, several parts of the arena are on fire and will absolutely start burning you if you roll into them for too long.\nTo make matters worse, Black Bear Guai can and will utilize his black wind magic to teleport around the arena, and pop out of thin air in the middle of a two-hit charge attack you’ll need to evade with little warning.\nEven without the wind form, it can be hard to tell which moves the black bear is using when you’re right underneath him, so be sure not to get too far into your attacks that you can’t tell when he’s preparing a new attack.\nThere’s more than a few attack combos he can launch at close range, including two-hit swipes, which are sometimes followed by a raised foot slam afterward. Later in the fight, he can extend this combo with more slashes before finally slamming his foot down.\nHe can also simply belly flop down, requiring you to dodge to the side rather than backwards.This move can come from the front, as well as from the sides if he collapses on his side, meaning even if you aren’t attacking from the front you won’t automatically be safe.\nOne of the more easy attacks to punish will have him gallop around to your side before leaping into the air for a big diving attack. It will take him a few moments to get up off the ground and back into his neutral stance, which is a great time to use the Wight’s Spirit Attack to headbutt him for massive damage.\nFor most of this fight, your key strategy should involve picking your moments to attack wisely, waiting for his bigger slams that take him a while to get back up and unleash your combo attacks.\nHowever, once he’s at a bit less than half of his health, he’ll retreat away and let loose a roar as he slams the ground, engulfing himself in flames as several eruptions take over the arena. Dodge away from them, and if you find yourself burning, either roll repeatedly or use a cooling powder.\nThis is also a key moment to use the Fireproof Mantle from defeating the secret boss. It will not only negate a lot of fire damage, but slowly build your focus up over time to unleash more heavy attacks in your combos.\nOnce engulfed in flames, the Black Bear Guai will revert to his old tricks of turning into the black wind wisp and charging at you after a small explosion — only this time it will also deal fire damage. Be ready for him to zip back and forth quickly to catch you off guard.\nHe can also pull his familiar trick of turning into mist and then reappearing with a diving bodyslam (now on fire). If you see his black wind fly up, be ready for the attack and either dodge past him or Cloud Step away and retaliate as he struggles to rise.\nWhen he comes at you in his bear form, all of his attacks will now deal fire damage, and all of his slams will cause explosions in front of him when his attacks hit the ground. Dodging is now more important than ever, especially to the side of his attacks to escape their explosion range.\nRemember that you can also quickly evade his explosive slams by using the Cloud Step to teleport a short distance away, then race back into him for a Revealing Strike to deal a good amount of damage. Combo these with well-timed Immobilize to disrupt his combo attacks, and you can often knock him off balance with sustained heavy hits.\nEven with his fire damage buff, he’s not exactly immune to taking fire damage himself. If you’re in danger of being engulfed in flames and don’t have any more cooling powder, you can also use the Red Waves spell to transform, resetting your fire meter and building might to hit him with pogo jumps after dodging his attacks.\nThis fight will last awhile, so be sure to be mindful of your stamina and back off when you need to recover, or reposition yourself if you find yourself too close to any fire pits he’s created. It’s much better to wait and find a better avenue of attack than getting too reckless and being burned as a result.\nWhen he’s finally defeated, the Black Bear Guai will try and flee with the sense of the Great Sage, only for it to reject his escape attempt. As he realizes your true purpose, he’ll plead for mercy, blaming the Celestial Palace. It matters little, as the true object of your quest in the Black Wind Mountain is now yours - The Craving Eyes Relic.\nThis first Relic of the Great Sage will now appear in your inventory menu, and allow you to choose to awaken one of three passive perks:\n* **Opportune Watcher** \\- Considerably increases Focus gained on consecutive successful Light Attack hits.\n* **Eagle Eye** \\- Upon a successful hit with Unveiling Strike, the Cooldown of this spell is massively reduced.\n* **Keen Insight** \\- Considerably increases Critical Hit Damage.\nNote that you do actually have the ability to change your decision later, in the Reignite the Sparks Menu, you’ll just need to move to the Relic Tab.\nWith your business concluded in Black Wind Mountain, you can enjoy the scene and tapestry that unfold after the battle, and then begin your journey into **Chapter 2: Yellow Sand, Desolate Dusk**."
+    },
+    {
+      "fused_score": 0.4216270565986633,
+      "bm25_score": 0.0,
+      "dense_score": 0.602324366569519,
+      "metadata": {
+        "h2_title": "Jiao-Loong of Waves Boss Fight and Guides",
+        "chunk_index": 3,
+        "h1_title": "Jiao-Loong of Waves",
+        "source_file": "150.Jiao-Loong_of_Waves.md",
+        "h1_content": "Jiao-Loong of Waves is one of the optional Yaoguai Chiefs you can fight in Chapter 6 of Black Myth: Wukong. This water-based dragon is a fan of quick moves and tail whips to try and catch you off guard."
+      },
+      "document": "Jiao-Loong of Waves has a limited moveset, so you can quickly pick up on the attack patterns. It will mainly use its tale to try and whip you, either by spinning or flipping around to catch you with it.\nAs well as this, it will lunge and swipe at you, and occasionally sidestep or leap up and pounce on you in an attempt to bite you. With all of these attacks, simply dodging or jumping back should be enough to keep you out of harm's way.\nYou can generally stay close to this boss, but just watch out for its roar that will stun you for a few seconds. To combat Jiao-Loong of Waves, you'll want to use heavy attacks. It's not so steady on its feet, so you can easily knock it over or at least temporarily stun it. This will give you longer periods of time to give it a beatdown without interruption. If you use the Plantain Fan here, it'll be constantly knocked down on the floor, giving you even more time to attack.\nWhen its health has been knocked down past the halfway mark, it will start to dive into the water where you won't be able to reach it. It will move underneath the surface to try and dive up and attack you. Look for where the water is rippling to work out where it'll emerge.\nIt will dive in and out a few times, then its huge tail will appear from the water to try and hit you. This will appear almost tentacle-like, and there can be overlap which means you're dodging more than one at once.\nThankfully, with a limited range of attacks and a fairly straightforward way to avoid them, Jiao-Loong of Waves shouldn't require too much to take it down. Don't feel the need to conserve your spells during this fight; take advantage of them to quickly take down this miniboss."
+    },
+    {
+      "fused_score": 0.4198136806488037,
+      "bm25_score": 0.0,
+      "dense_score": 0.599733829498291,
+      "metadata": {
+        "chunk_index": 3,
+        "h1_title": "Falcon Hermit Spirit",
+        "h2_title": "Falcon Hermit Fight Guide",
+        "source_file": "439.Falcon_Hermit_Spirit.md",
+        "h1_content": "The **Falcon Hermit** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Falcon Hermit offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about the Falcon Hermit, including where to find him, how to defeat him, and what power his Spirit gives you.\n* Falcon Hermit Location\n* Falcon Hermit Fight Guide\n* Falcon Hermit Spirit Power"
+      },
+      "document": "Falcon Hermits are difficult to fight at the best of times. They aren't bosses, but they are one of the more tricky foes to tussle within Black Myth: Wukong. Falcon Hermits have both wings and fans that work together to send out a large variety of wind-based moves. There is a corkscrew charge move that hits hard and fast, a tornado move that travels around the area, razor-sharp wind gusts, and blunt damage moves inflicted by the Falcon Hermit's fan weapon.\nImmobilize can drastically help when fighting a Falcon Hermit, and always keep your eyes peeled for wind-based attacks. These can easily blend in with the snowy surroundings of the mountain."
+    },
+    {
+      "fused_score": 0.41924474239349363,
+      "bm25_score": 0.0,
+      "dense_score": 0.5989210605621338,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "133.Quick_as_Fire,_Fast_as_Wind.md",
+        "h1_title": "Quick as Fire, Fast as Wind"
+      },
+      "document": "Quick as Fire, Fast as Wind at Yoaguai Chiefs you'll go up against in Chapter 5 in Black Myth: Wukong. The pair of heads will attack using fire, and are the last bosses you'll fight as part of the Woods of Ember pathway."
+    },
+    {
+      "fused_score": 0.41890403032302853,
+      "bm25_score": 0.0,
+      "dense_score": 0.598434329032898,
+      "metadata": {
+        "h1_content": "Black Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Hidden beyond a waterfall of sand in the Fright Cliff, you won't be able to encounter this boss until you obtain a Key Item elswhere in this chapter, Black Loong is one of four Loong Dragons that can be defeated to earn powerful weapon crafting materials.\n* **Rewards:** Tridacna Pendant, Thunderbone, Loong Pearl x1, Refined Iron Sand x2, Mind Core x1",
+        "source_file": "87.Black_Loong.md",
+        "chunk_index": 3,
+        "h2_title": "Black Loong Boss Fight and Guide",
+        "h1_title": "Black Loong"
+      },
+      "document": "The Black Loong is a fearsome dragon standing on two legs and wielding a pair of giant maces imbued with his electricity, which he can employ to create different kinds of shockwaves that deal incredible damage. Though you can face him early on in Chapter 2 once you find the Loong Scales, it’s recommended you wait until you’ve completed Chapter 2 or even started Chapter 3 before taking him on.\nIn particular, it’s a good idea to stock up on medicine to increase your shock resistance, and buy the Thunderbolt Horn Soak from the Shen Monkey as well.\nAny time you see the Black Loong’s weapons flare to life and crackle, you can expect them to detonate with massive electrical explosions whenever they slam into the ground. In particular, he can use a large leaping slam to cause a sizable explosion you’ll need to avoid with a well-timed dodge. He’ll often end this slam by dragging his weapons around to his sides, so try to evade backwards or get around to his back before retaliating.\nHe also has a variety of melee swings - sometimes swinging both weapons in slow arcs to slam in the ground one after the other before a third and final electrical slam. Other times he’ll alternate slamming the ground with each weapon while it’s imbued on either side of his body.\nThe Black Loong has a particularly devastating but slow combo where he’ll begin to swing a weapon in the air above his head and then swing it down in a sweeping electrical arc in front of him, before doing the same as his other weapon. Thankfully the movements are very slow and easy to dodge if you aren’t using up all your stamina when attacking. They do however send out currents in front of him, so don’t think that just backpedaling will be enough to stop you from getting hurt.\nSometimes he’ll end the two sweeping electrical swings by finally bringing both weapons together in front of him, and create a shockwave with an expanding electrical ring as they connect that you’ll need to dodge or jump over — or even rise up on your Pillar Stance to retaliate with a heavy attack as it passes under you.\nAnother lengthy combo that can be hard to get away from will be when Black Loong starts to repeatedly pound the ground with alternate weapon slams, expelling electric blasts from each one. This can go on for up to nine slams, with the final attack being the one that causes the biggest explosion. If you try to interrupt him with Immobilize, be sure to follow up with a strong attack that can stagger, or he’ll simply keep the combo going.\nIf you spot the Black Loong raising his weapons high in a slow manner while they crackle to life, it’s a sign he’s going to bang them together slowly three times, causing explosions in the air that gradually increase in range. This is a good time to sprint to safety and use your medicines while you wait for the attack to end.\nHowever, the most dire of his attacks will come when he seems to emit even more electricity coming from his mouth and arcing around his body. Listen carefully to the drumbeat of the music, as he’ll start to pound the very earth in time with the drum beats, causing several rings of electric energy to expel outward.\nGetting hit by even a few of these will quickly deplete your healthbar, and you’ll have to stop everything to focus on evasion. While it is possible to get on top of your staff in the Pillar Stance, each electric ring will take a chunk out of your stamina, and this segment lasts far too long to wait out in this style.\nYou need to also be ready for his final slam, which he’ll do with both weapons, but won’t send out a ring. He’s being sneaky here to lure you into advancing on him, but will detonate his weapons after a pause to send out one final quick electric ring!\nOne method to evade reliably is to listen to the drum beats to anticipate the spacing of the rings, and then dodge parallel to Black Loong, moving from side to side as you evade, instead of toward the next ring or backward into a previous one. It will take a bit of practice, so having electric resistance augmented can help when you slip up.\nAnother cheekier way to evade this attack is to simply find some high ground. There are a few raised rocks in the arena — some that he may destroy over time — but can be used to get off the floor where the electric rings travel. There’s one large rock as you first enter the arena, two more near the back on either side of the stairs, and one more opposite the stairs in the far corner.\nFinally, Black Loong can also employ a sandstorm similar to the Yellow Wind Sage. He’ll start to spin his weapons around as he marches toward you, and a sandstorm vortex will spread out to capture you within. You’ll be essentially pulled into its grip, forcing you extremely close to Black Loong, at which point he’ll stop spinning his weapons and slam them outward from his body, causing a massive detonation that’s hard to dodge with low visibility and movement options.\nLuckily, just like the Yellow Wind Sage, you can negate this attack entirely by using the Wind Tamer Vessel gained from defeating the Fuban boss of the Chapter 2 Secret area. This will not only shatter the sandstorm, but stun him for several seconds as well!\nLearning the electric ring dance is arguably the hardest part of this fight, as is evading his sandstorm if you can’t dissipate it. Immobilize can help you get some breathing room, but it’s harder to stagger him out of attacks, and even Rock Solid deflections aren’t guaranteed to stop his assaults. However, the Azure Dust Transformation can reliably keep him stumbling with many of its attacks, and sometimes even knock him out of his attempts to create rings of electricity altogether! You can also try using the Pluck of Many to disorient him with attacks on all sides, and use that time wisely to charge up your strikes when he’s distracted.\nWhen the Black Loong falls, you’ll earn plenty of rewards, including a Loong Pearl, Mind Core, 2 Refined Iron Sand, 1576 Will, and 2770 Experience. In addition to this, you can find a gold chest nearby that contains a Tridacna Pendant curio, and a Thunderbone weapon material — one of two Loong materials needed to craft the Loongwreathe Staff!"
+    },
+    {
+      "fused_score": 0.41836938858032224,
+      "bm25_score": 0.0,
+      "dense_score": 0.5976705551147461,
+      "metadata": {
+        "h1_content": "Bishui Golden-Eyed Beast is a secret Yaoguai King boss hidden in Chapter 5 of Chapter 5 in Black Myth: Wukong. You can find this ferocious beast at the end of the hidden area, with its two types of elemental attacks making it a difficult fight.",
+        "h2_title": "Bishui Golden-Eyed Beast Boss Fight and Guide",
+        "h1_title": "Bishui Golden-Eyed Beast",
+        "chunk_index": 3,
+        "source_file": "146.Bishui_Golden-Eyed_Beast.md"
+      },
+      "document": "The fight will begin immediately as the beast launches itself at you. It's extremely agile, and a lot of the fight will be the beast hurtling towards you, trying to take swipes at you. Despite this agility, you'll see familiar moves to other bosses you've encountered in this Chapter so far.\nThe Bishui Golden-Eyed Beast likes to use punching attacks similar to the Stone Vanguard and the coffin carts. It will perform combos of smashing its fists down and creating pools of lava that will explode. The best way to deal with these is to dodge them or try to hang back from the beast as far as you can.\nIt will sometimes roll over when it tries to punch you and misses, allowing you to perform a quick follow-up attack. Where it differs from the other bosses, is that it will also leap up in the air and land like a frog, creating an explosion around it each time it lands. This move can be quite erratic, but you can avoid it entirely by keeping your distance.\nOne move to watch out for that has a wider area of attack is when it scraps its fist along the floor and flings an arc of fire toward you. These will stay on the ground for a while, and the beast can create multiple of them at once. This is when you'll want to have the Body-Cooling Powder and Fireproof Mantle on hand, as it becomes harder to dodge these the more they build up.\nBesides this, it will also charge at you leaving a trail of fire behind it. When it's charging, it's best to dodge the attacks and aim to build up Focus. The heavier you can attack, the better, because you'll want to stun the beast as often as possible.\nWhen you enter the arena, on the other side, you'll see another frozen-over archway. You can actually bait the beast to break this down and escape inside of it. While he's still trying to attack you, you can use Thrust Stance to get him.\nHead up the stairs in this section and on the right, you'll be able to harvest a Fire Date. On the left, you can find an Awaken Wine Worm, and straight up ahead before the stairs, you'll see a green Wisp on the left.\nContinue up the stairs, and you'll see the beast leaping around the rooftops. Go along the corridor, where you'll come to a frozen room with a doorway that has fire blocking it.\nThe best will appear again, and this time use freezing variations of the previous attacks. For this, you'll want Body-Warming Powder instead. There is another arena you can reach, and to do so, bait the beast to use a freeze attack on the door blocked by fire, so you can proceed. Go up the stairs and into the next section of the cave, where you'll slide down a frozen path and into the arena.\nHe'll be back to his fire attacks here but they'll be much more amped up, so you'll want to knock as much of his health down in the first two rounds as you can."
+    },
+    {
+      "fused_score": 0.4180529177188873,
+      "bm25_score": 0.0,
+      "dense_score": 0.5972184538841248,
+      "metadata": {
+        "h1_content": "The Keeper of the Flaming Mountains is a Character boss, while the Yin-Yang Fish is a Yaoguai King you'll fight at the start of The Emerald Hall in Chapter 5 in Black Myth: Wukong. The Keeper of the Flaming Mountains is a master of deception and uses his Yin-Yang ability to produce more than just the Yin-Yang Fish in this showdown.",
+        "h2_title": "Keeper of the Flaming Mountains and Yin-Yang Fish Boss Fight and Guide",
+        "chunk_index": 3,
+        "source_file": "136.Keeper_of_the_Flaming_Mountains_and_Yin-Yang_Fish.md",
+        "h1_title": "Keeper of the Flaming Mountains and Yin-Yang Fish"
+      },
+      "document": "The Keeper of the Flaming Mountains will transport you to another place, in a monochrome illusion where he uses the power of yin-yang. Zhu Bajie will be there to help you at first, so focus on attacking the Keeper of the Flaming Mountains as quickly as you can. This is a two-phase fight, and as you might expect, the second phase is where the action really begins.\nIn the first phase, try to hold off on using your spells as much as you can. Instead, try to be aggressive and relentlessly attack the Keeper of the Flaming Mountains while he's on the ground.\nHe will start to attack using white projectiles, which can be dodged or outrun. When you've got his health down to around 60-70%, he will use the white and black orbs to summon undead enemies.\nThe white revenants are large enemies with clubs, while the black revenants are archers. These are the ones you want to target, as their ranged attacks can be annoying and do the most damage. Clear these revenants out as quickly as possible, to get it back to a fight against just the Keeper of the Flaming Mountains.\nWhen you've got his health down to around 30%, Zhu Bajie will leave you to take him on one-on-one. The aim is still to just attack normally to get his health bar down quickly.\nWhen he's almost dead, he will then summon Ma Tianba for you to fight against.\n### Missable Transformation Spell\nAs we mentioned earlier, at the start of Furnace Valley there is a dead cart. You need to pull the string and exhaust the dialogue from the horse guai Ma Tianba before you defeat him in this fight. Otherwise, you will miss out on the Dark Thunder Transformation Spell. Once you've beaten the Keeper of the Flaming Mountains and the Yin-Yang Fish, return to the cart and pull the string to get the Transformation Spell.\nMa Tianba uses a whip and has his own health bar that resembles a normal enemy's health bar. The fight is fairly straightforward in this first phase, but as soon as you've defeated the horse guai, the Keeper of the Flaming Mountains drops the Yin-Yang Fish into the water.\nThe giant creature soon emerges and will begin attacking. It has a variety of moves that you'll see it perform during the fight. But the main thing is now you should make use of all your spells and transformations that you saved from the first round.\nYou'll see the Yin-Yang Fish rear itself up from the water and spray a jet at you, or flip itself up and over, to try and hit you with a tail flick. Staying close to it will stop it from being able to hit you with the jet spray, but will make it more likely to try and tail-whip you.\nIt will also use projectiles and throw out orbs to chase you down. These can be dodged or outrun in a similar manner to that of the Keeper of the Flaming Mountain's attacks.\nWhen you've knocked its health down to almost halfway, it will begin to move quite erratically and cover a large amount of distance across the arena. Use Cloudstep to catch up to it and sneakily attack and Immobilize to temporarily halt it from darting off.\nThis is also when it will begin to float up in the air and throw the projectiles down. You'll need to dodge in quick succession to avoid these."
+    },
+    {
+      "fused_score": 0.2897686462060778,
+      "bm25_score": 0.9658954873535927,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "155.Cloudtreading_Deer.md",
+        "h1_title": "Cloudtreading Deer",
+        "h1_content": "Cloudtreading Deer is one of the main Yaoguai Chiefs you'll need to find in Chapter 6 of Black Myth: Wukong. This two-phase fight will have you facing frost and poison, in order to get a key piece of Wukong's armor.",
+        "h2_title": "How to Find Cloudtreading Deer",
+        "chunk_index": 2
+      },
+      "document": "When you've beaten the third Poison Chief, head over to the start of the red trees. As you enter the clearing with the lightning, you'll find the next Keeper's Shrine on the left.\nActivate the Deer Sight Forest Keeper's Shrine and go toward the lightning and red tree in the middle of the clearing. Underneath the tree sits the Cloudtreading Deer."
+    },
+    {
+      "fused_score": 0.2868178993907075,
+      "bm25_score": 0.9560596646356918,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "158.Son_of_Stones.md",
+        "h1_title": "Son of Stones",
+        "h1_content": "Son of Stone is one of the optional Yaoguai Chiefs you can fight in Chapter 6 of Black Myth: Wukong. You can take on this boss as one of the last in the Foothills of Chapter 6 before you head off to the Water Curtain Cave.",
+        "h2_title": "How to Find Son of Stones",
+        "chunk_index": 2
+      },
+      "document": "From the Mantis-Catching Swamp, fly up and back toward the area where you fought the Gold Armored Rhino and Cloudtreading Deer. We now want to stop on the left, to get the Son of Stones, which is the boss sitting at the edge of the cliff on the left with the neon blue glow."
+    },
+    {
+      "fused_score": 0.2602295641760592,
+      "bm25_score": 0.8674318805868639,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "151.Poison_Chiefs.md",
+        "h1_title": "Poison Chiefs",
+        "h1_content": "The Poison Chiefs are optional Yaoguai Chiefs you can fight in Chapter 6 of Black Myth: Wukong. There are four of them in total, though you only need to kill one Poison Chief to unlock the journal entry for it.",
+        "h2_title": "How to Find Poison Chief 4",
+        "chunk_index": 7
+      },
+      "document": "Head back to the Keeper's Shrine once you've defeated the Cloudtreading Deer. Fly up high again, and look straight ahead for another rocky part of the cliff. It'll be hard to see from here, but fly straight forward and you should see a distinctive tall white tree. Next to it is a clearing, where you can find the final Poison Chief."
+    },
+    {
+      "fused_score": 0.24371183276819153,
+      "bm25_score": 0.8123727758939718,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "157.Emerald-Armed_Mantis.md",
+        "h1_title": "Emerald-Armed Mantis",
+        "h1_content": "Emerald-Armed Mantis is one of the main Yaoguai Chiefs you'll need to find in Chapter 6 of Black Myth: Wukong. There are two phases to this intense battle inside the pit of Zhu Bajie's stomach.",
+        "h2_title": "How to Find Emerald-Armed Mantis",
+        "chunk_index": 2
+      },
+      "document": "You need to have defeated the Feng-Tail General, Gold Armored Rhino, and Cloudtreading Deer before you can take on the Emerald-Armed Mantis. Look for the golden tree near where you saw the Feng-Tail General and Water-Wood Beast.\nThe golden tree will have a slight fog around it when you're able to fight the Emerald-Armed Mantis. Zoom toward the fog and you'll see that it glistens with green speckles. As you land by it a cutscene will begin."
+    },
+    {
+      "fused_score": 0.2235629771674855,
+      "bm25_score": 0.7452099238916183,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "232.Jingubang.md",
+        "h1_title": "Jingubang",
+        "h1_content": "Jingubang is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game. It is by far the strongest weapon in the game.\nThe weapon comes with 135 damage and 6% Critical Hit Chance. It also has a special, unique effect:\n* The gauge of the 4th Focus Point no longer depletes over time.\nWith the Monkey King Set bonus from the Armor and Gear you also get this perk:\n* For a short duration after casting a spell, moderately increases critical hit chance (3 pieces), Upon critical hit, slightly reduces cooldown for all spells (5 pieces)",
+        "h2_title": "Black Myth: Wukong Jingubang Location",
+        "chunk_index": 2
+      },
+      "document": "Jingubang can be found in Chapter 6 in Mount Huaguo upon defeating Gold Armored Rhino, Cloudtreading Deer, Feng-Tail General, and Emerald-Armed Mantis. All of these are mandatory bosses. When defeated you can use the Somersault Cloud to head towards the trees with golden leaves and then the waterfall to progress the chapter as you reach the end.\nWeapons can be crafted throughout the game from the Shrines throughout the game's six chapters. Crafting weapons will require Will and various Crafting Materials from the game's locales and enemies. Jingubang can't be crafted, however.\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.1981060216736142,
+      "bm25_score": 0.660353405578714,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "41.Chapter_6_-_Unfinished.md",
+        "h1_title": "Chapter 6 - Unfinished",
+        "h1_content": "Unfinished is the sixth and final Chapter of Black Myth: Wukong, taking place in Mount Huago. With Zhu Bajie and the Destined One climbing the peak of the mountain, the chapter features an onslaught of bosses. This Walkthrough is divided up by the major regions in this chapter marked by Shrines, and includes guides to help you through each area, and how to defeat the many required and optional bosses you'll find along the way.",
+        "h2_title": "List of Chapter 6 Bosses",
+        "chunk_index": 3
+      },
+      "document": "Below you will find a list of all known Bosses in Chapter 6 of Black Myth Wukong, in the order they are listed in the journal. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them.\nName | Location | Reward | Checkbox\n---|---|---|---\nYaoguai Chief Boss List   |Yaoguai Chief Boss List|Yaoguai Chief Boss List|Yaoguai Chief Boss List\nSon of Stones |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Son of Stones**\nPoison Chief 1 (marked in journal just once) |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Poison Chief 1**\nPoison Chief 2 (marked in journal just once) |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Poison Chief 2**\nPoison Chief 3 (marked in journal just once) |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Poison Chief 3**\nPoison Chief 4 (marked in journal just once) |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Poison Chief 4**\nWater-Wood Beast |Foothills|Mind Core Refined Iron Sand|**Water-Wood Beast**\nJiao-Loong of Waves |Foothills|Mind Core Waterward Orb Fine Gold Thread Cold Iron Leaves|**Jiao-Loong of Waves**\nLang-Baw-Baw |Foothills|Celestial Birthstone Fragment Fine Gold Thread Cold Iron Leaves Tadpole|**Lang-Baw-Baw**\nGold Armored Rhino |Foothills|Gold Suozi Armor Mind Core Fine Gold Thread Cold Iron Leaves|**Gold Armored Rhino**\nCloudtreading Deer |Foothills|Lotus Silk Cloudtreaders Mind Core|**Cloudtreading Deer**\nFeng-Tail General |Foothills|Golden Feng-Tail Crown|**Feng-Tail General**\nEmerald-Armed Mantis |Foothills|Dian-Cui Loong-Soaring Bracers Refined Iron Sand Mind Core|**Emerald-Armed Mantis**\nYaoguai King List |Yaoguai King List|Yaoguai King List|Yaoguai King List\nGiant Shigandang |Foothills|TBA|**Giant Shigandang**\nCharacter Boss List |Character Boss List|Character Boss List|Character Boss List\nSupreme Celestial Inspector |Foothills|Somersault Cloud Spell Celestial Ribbon Ascension Powder Formula Fine Gold Thread x 2 Gold Tree Core x 2 Mind Core|**Supreme Celestial Inspector**\nThe Stone Monkey (not tracked in the journal) |Water Curtain Cave|TBA|**The Stone Monkey**\nThe Great Sage's Broken Shell (doesn't appear in journal until NG+) |Water Curtain Cave|TBA|**The Great Sage's Broken Shell**\nErlang, The Sacred Divinity |Mount Mei|N/A|**Erlang, The Sacred Divinity**\nThe Four Heavenly Kings (not tracked in journal) |Mount Mei|N/A|**The Four Heavenly Kings**\nErlang Shen (not tracked in journal) |Mount Mei|Azure Dome Celestial Ribbon x 2 Kun Steel Tri-Point Double-Edged Spear|**Erlang Shen**"
+    },
+    {
+      "fused_score": 0.1971764730084887,
+      "bm25_score": 0.6572549100282957,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "148.Chapter_6_Boss_List.md",
+        "h1_title": "Chapter 6 Boss List",
+        "chunk_index": 1
+      },
+      "document": "Chapter 6 of Black Myth: Wukong features a total of 19 Bosses in Mount Huaguo. There are 12 Yaoguai Chiefs, 1 Yaoguai King, and 6 Character Bosses that you'll be able to encounter, including 4 Secret Bosses. \n\nBelow you will find a list of all known Bosses in Chapter 6 of Black Myth Wukong, in the order they are listed in the journal. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them. \n\nName | Location | Reward | Checkbox   \n---|---|---|---  \nYaoguai Chief Boss List   |Yaoguai Chief Boss List|Yaoguai Chief Boss List|Yaoguai Chief Boss List\nSon of Stones |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Son of Stones**\nPoison Chief 1 (marked in journal just once) |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Poison Chief 1**\nPoison Chief 2 (marked in journal just once) |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Poison Chief 2**\nPoison Chief 3 (marked in journal just once) |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Poison Chief 3**\nPoison Chief 4 (marked in journal just once) |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Poison Chief 4**\nWater-Wood Beast |Foothills|Mind Core Refined Iron Sand|**Water-Wood Beast**\nJiao-Loong of Waves |Foothills|Mind Core Waterward Orb Fine Gold Thread Cold Iron Leaves|**Jiao-Loong of Waves**\nLang-Baw-Baw |Foothills|Celestial Birthstone Fragment Fine Gold Thread Cold Iron Leaves Tadpole|**Lang-Baw-Baw**\nGold Armored Rhino |Foothills|Gold Suozi Armor Mind Core Fine Gold Thread Cold Iron Leaves|**Gold Armored Rhino**\nCloudtreading Deer |Foothills|Lotus Silk Cloudtreaders Mind Core|**Cloudtreading Deer**\nFeng-Tail General |Foothills|Golden Feng-Tail Crown|**Feng-Tail General**\nEmerald-Armed Mantis |Foothills|Dian-Cui Loong-Soaring Bracers Refined Iron Sand Mind Core|**Emerald-Armed Mantis**\nYaoguai King List |Yaoguai King List|Yaoguai King List|Yaoguai King List\nGiant Shigandang |Foothills|Skandha of Consciousness|**Giant Shigandang**\nCharacter Boss List |Character Boss List|Character Boss List|Character Boss List\nSupreme Celestial Inspector |Foothills|Somersault Cloud Spell Celestial Ribbon Ascension Powder Formula Fine Gold Thread x 2 Gold Tree Core x 2 Mind Core|**Supreme Celestial Inspector**\nThe Stone Monkey (not tracked in the journal) |Water Curtain Cave|TBA|**The Stone Monkey**\nThe Great Sage's Broken Shell (doesn't appear in journal until NG+) |Water Curtain Cave|TBA|**The Great Sage's Broken Shell**\nErlang, The Sacred Divinity |Mount Mei|N/A|**Erlang, The Sacred Divinity**\nThe Four Heavenly Kings (not tracked in journal) |Mount Mei|N/A|**The Four Heavenly Kings**\nErlang Shen (not tracked in journal) |Mount Mei|Azure Dome Celestial Ribbon x 2 Kun Steel Tri-Point Double-Edged Spear|**Erlang Shen**"
+    },
+    {
+      "fused_score": 0.17901654168967648,
+      "bm25_score": 0.596721805632255,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "Chapter 6 of Black Myth: Wukong begins in the Foothills of Mount Huago with Zhu Bajie and the Destined One starting their ascent up the mountain after acquiring five of the Great Sage's relics. Below, you'll find a Walkthrough of the first major area of Mount Huaguo as well as information on the bosses you'll encounter along the way and items of interest. \n\n  * **Jump to a Section:**\n* **Verdant Path**\n  - Yaoguai Chief - Supreme Inspector\n  - Yaoguai Chief - Jiao-Loong of Waves\n  - Yaoguai Chief - Poison Chief 1\n  - Yaoguai Chief - Feng-Tail General\n* **Rhino Watch Slope**\n  - Yaoguai Chief - Poison Chief 2\n  - Yaoguai Chief - Gold Armored Rhino\n  - Yaoguai Chief - Lang-Baw-Baw\n  - Yaoguai Chief - Poison Chief 3\n* **Deer Sight Forest**\n  - Yaoguai Chief - Cloudtreading Deer\n  - Yaoguai Chief - Poison Chief 4\n  - Yaoguai Chief - Water-Wood Beast\n* ** **Mantis-Catching Swamp\n  - Yaoguai Chief - Emerald-Armed Mantis\n  - Yaoguai Chief - Son of Stones\n  - Yaoguai King - Giant Shigandang\n\nThe beginning of Chapter 6 is a linear path, so proceed down the slope from where you spawn. As you make your way along this road, you'll be intercepted by the last of the Lesser Yoaguais you need to complete your journal. \n\n\n\nThis will include Hound, Jackal, and Eagle Soldiers, as well as the tougher looker variants with shields called Captain of the Court. \n\nAs you get closer to the first Keeper's Shrine of the area, you'll see a large group of soldiers appear. Clear these out and then you can activate the shrine. \n\nBe sure to check the Shrine Shop while you're here, and revisit the Zodiac Village to see what new items everyone has to offer. \n\nMount Huaguo Shrine Shop   \n| Mount Huaguo Shrine Shop            | Mount Huaguo Shrine Shop              | Mount Huaguo Shrine Shop            | Mount Huaguo Shrine Shop       |\n| ----------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------ |\n| Body-Cooling Powder (x6) - 180 Will | Shock-Quelling Powder (x6) - 180 Will | Tonifying Decoction (x3) - 360 Will |                                |\n| Mind Core (x6) - 3000 Will          | Find Gold Thread (x2) - 3000 Will     | Celestial Ribbon (x1) - 9000 Will   | Gold Tree Core (x1) - 4500 Wil |"
+    },
+    {
+      "fused_score": 0.17816496540269536,
+      "bm25_score": 0.5938832180089846,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "266.Monkey_King_Set.md",
+        "h1_title": "Monkey King Set",
+        "chunk_index": 1
+      },
+      "document": "The Monkey King Set of Armor and Gear in Black Myth: Wukong consists of four Mythical pieces. It is high-end, end-game gear and one of the most powerful sets in the game. The Monkey King Set of Armor and Gear comes with: \n\n  * Golden Feng-Tail Crown (headgear) - 60 Defense, 60 Maximum Mana\n  * Gold Suozi Armor (body) - 120 Defense, 30 Maximum Health\n  * Dian-Cui Loong-Soaring Bracers (arms) - 48 Defense, 4% Critical Hit Chance\n  * Lotus Silk Cloudtreaders (legs) - 30 Maximum Stamina\n\nThe Set Bonus for the Monkey King Set is: \n\n  * Heaven's Equal - For a short duration after casting a spell, moderately increases critical hit chance (3 pieces)\n  * Upon critical hit, slightly reduces cooldown for all spells (5 pieces, including Jingubang)\n\nThe full Monkey King Set of Armor and Gear is located within Chapter 6 - Mount Huaguo upon defeating the Feng-Tail General, Gold Armored Rhino, Emerald Armed Mantis, and Cloudtreading Deer. \n\nThe Monkey King Set of Armor and Gear can't be crafted and is unstead unlocked towards the end of the chapter. \n\nThe armor can't be upgraded as it is already of a Mythical quality. \n\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Weapons locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.13243049305680316,
+      "bm25_score": 0.4414349768560106,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h1_content": "Chapter 6 of Black Myth: Wukong begins in the Foothills of Mount Huago with Zhu Bajie and the Destined One starting their ascent up the mountain after acquiring five of the Great Sage's relics. Below, you'll find a Walkthrough of the first major area of Mount Huaguo as well as information on the bosses you'll encounter along the way and items of interest.\n* **Jump to a Section:**\n* **Verdant Path**\n- Yaoguai Chief - Supreme Inspector\n- Yaoguai Chief - Jiao-Loong of Waves\n- Yaoguai Chief - Poison Chief 1\n- Yaoguai Chief - Feng-Tail General\n* **Rhino Watch Slope**\n- Yaoguai Chief - Poison Chief 2\n- Yaoguai Chief - Gold Armored Rhino\n- Yaoguai Chief - Lang-Baw-Baw\n- Yaoguai Chief - Poison Chief 3\n* **Deer Sight Forest**\n- Yaoguai Chief - Cloudtreading Deer\n- Yaoguai Chief - Poison Chief 4\n- Yaoguai Chief - Water-Wood Beast\n* ** **Mantis-Catching Swamp\n- Yaoguai Chief - Emerald-Armed Mantis\n- Yaoguai Chief - Son of Stones\n- Yaoguai King - Giant Shigandang\nThe beginning of Chapter 6 is a linear path, so proceed down the slope from where you spawn. As you make your way along this road, you'll be intercepted by the last of the Lesser Yoaguais you need to complete your journal.\nThis will include Hound, Jackal, and Eagle Soldiers, as well as the tougher looker variants with shields called Captain of the Court.\nAs you get closer to the first Keeper's Shrine of the area, you'll see a large group of soldiers appear. Clear these out and then you can activate the shrine.\nBe sure to check the Shrine Shop while you're here, and revisit the Zodiac Village to see what new items everyone has to offer.\nMount Huaguo Shrine Shop\n| Mount Huaguo Shrine Shop            | Mount Huaguo Shrine Shop              | Mount Huaguo Shrine Shop            | Mount Huaguo Shrine Shop       |\n| ----------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------ |\n| Body-Cooling Powder (x6) - 180 Will | Shock-Quelling Powder (x6) - 180 Will | Tonifying Decoction (x3) - 360 Will |                                |\n| Mind Core (x6) - 3000 Will          | Find Gold Thread (x2) - 3000 Will     | Celestial Ribbon (x1) - 9000 Will   | Gold Tree Core (x1) - 4500 Wil |",
+        "h2_title": "Mantis-Catching Swamp",
+        "chunk_index": 5
+      },
+      "document": "Now that you've cleaned up the majority of the optional bosses, it's time to find the last of the main bosses. You need to have defeated the Feng-Tail General, Gold Armored Rhino, and Cloudtreading Deer before you can take on the Emerald-Armed Mantis.\nThe golden tree will have a slight fog around it when you're able to fight the Emerald-Armed Mantis. Zoom toward the fog and you'll see that it glistens with green speckles. As you land by it a cutscene will begin.\n### Yaoguai Chief - Emerald-Armed Mantis\nZhu Bajie will be on the floor and pick up a mantis from the ground. It will hop inside Bajie's mouth, and you'll need to do the same to be able to fight the insect. You'll soon be transformed and literally entering the belly of the beast.\nNote! If you die here, you'll be automatically transported back to near Zhu Bajie. There's a nearby Mantis-Catching Swamp that can also be activated, just behind where Bajie stands against the tree. To get back inside him, approach him and talk to him.\nBecause the fight takes place inside Bajie's stomach, the area is limited. You'll find the mantis hacking and slashing away at the lining of Bajie's stomach, and it will soon turn its attention to you.\nThe first thing to take note of is the two blades it has for arms. It will use this to perform a combo of melee attacks, which mainly start with it raising both blades and stabbing them down into the pool of stomach contents you'll be wading through. As the blades land, this is a moment of vulnerability for the mantis, that will allow you to attack.\nIt will then start to use one blade at a time, and start to slash away. Occasionally, this will see the mantis spin around in a circle with the blades doing the same.\nIt's only when the mantis' health bar drops to around 70% that the fight changes drastically. A cutscene will play and the mantis will sharpen its blades, then dip them in the liquid, pulling them out so that they're now red.\nThe mantis will now become quite erratic with its movements, flipping all around the stomach. Immobilize will help out with this, but so will the Plantain Fan, which will push the Mantis back to a part of the stomach and pin it there for you to attack. It will also stop it from being able to fly too much in the air.\nAlong with these attacks, the mantis will sometimes fly up and start to slash its blades, but send out projectiles instead. Its combos will become more agile, and it will often spin around again and again with its blades creating circles around it.\nTransformations are also useful here, and we found that Red Tides proved handy once again. The mantis is susceptible to burn damage, so it will chip away at its health bar while you follow up with attacks.\nWhen the mantis is dead, you'll receive Dian-Cui Loong-Soaring Bracers. With all the main bosses finished, for now, it's time to follow Zhu Bajie up the mountain. On the way though, there are just two more optional bosses to capture to wrap up this portion of the Chapter.\nFrom the Mantis-Catching Swamp, fly up and back toward the area where you fought the Gold Armored Rhino and Cloudtreading Deer. We now want to stop on the left, to get the Son of Stones, which is the boss sitting at the edge of the cliff on the left with the neon blue glow.\n### Yaoguai Chief - Son of Stones\nLand behind the Sone of Stones on the cliff and then attack to start the fight. He won't immediately jump up, so you can get a couple of free hits in.\nWhen he does join in, you'll want to watch out for the standard stone boss attack of swiping at you with one hand. In the Son of Stones's case, he will fall over, but will continue to roll toward you, which will damage you if you're hit by it. At the end of this attack, he has to get himself back up, so quickly Immobilize him when he's down to take advantage of the situation.\nUnlike other stone bosses, the Son of Stones mostly uses an elemental attack. The blue glow coming from him is in fact a charge, and he will throw out projectiles or summon waves of lightning to crash down around him. Have Shock-Quelling Powder equipped to combat any lightning damage he might inflict.\nWhen the lighting attacks begin, get as far away from them as possible. He will start to lift his arms up and the lightning will get more intense, eventually ending in an explosion. As he does this, he will knock himself out and fall to the ground. The recovery from this attack takes a while, so dash at him and attack as much as you can. Here's a good opportunity to use Pluck of Many to maximize the time he's down for.\nWhen he gets back up, use the Plantain Fan to stagger him and remove the lightning attacks and then folow up.\nWhen the Sone of Stones is down, there's just one more boss to take care of, which is a secret Yoaguai King. To be able to summon it, you'll need to have collected the Skandhas through the previous Chapters. If you haven't already got your hands on these Skandhas, follow our guide to collecting them all here.\nGo to the clearing behind where you fought the Son of Stones, just off to the left. You'll see some water, a large rock to the left of it, and two golden trees on either side of the rock.\nYou want to go to the right of the water to find the secret area that will take you to the hidden boss.\nYou'll need to ascend quite high up, but where the path reaches a dead end, up above there's an opening in the cliff that you can pass through. Follow this until you enter an area that's slightly covered and pass through this tunnel.\nAs you emerge in the wide open space, a Giant Shigandang will appear.\n### Yaoguai King - Giant Shigandang\nUnfortunately, despite its size, you will need to be on foot during the fight. The key to defeating this enormous rocky monster is to head for its fits and attack the blue crystals you can on them.\nIts main attack is to punch down with its giant fists, which unsurprisingly, will one-shot you if you're hit by them. The easiest way to avoid them is to just back up as far away from them as possible. Then, once the Giant Shigandang pauses punching, run up to the fists and keep hitting the blue crystals.\nThe other attack that the Shigandang does is to punch both fists down and send out ripples. Again, you want to hang back as much as you can. The rings will come toward you, and you can jump over them to avoid them. There are times when he'll raise both hands in the air, and seem like he's about to perform this attack, but instead, he's actually going to slam his fists down and just lay there for a bit. This is the perfect time to get in close and attack him.\nAfter defeating the boss, climb the arm that touches the ground and you'll meet the monkey again. Let the cutscene play and you'll get the Skandha of Consciousness."
+    },
+    {
+      "fused_score": 0.10827610265259366,
+      "bm25_score": 0.3609203421753122,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h1_content": "Throughout Black Myth: Wukong, you will unlock a collection of new weapons, almost all of which can be crafted from the game’s Shrines. These weapons boost your damage, critical hit chance, and sometimes they have a unique perk that can change how you approach combat. However, each new weapon will require you to defeat one, or several, of the dozens of Black Myth: Wukong bosses scattered across the game’s chapters.\nMost compulsory bosses will unlock a new piece of gear like a weapon, but you will often need to kill an optional boss in a side area to get the right crafting materials to craft the weapon in question. This guide will take you through all the weapons in the game, their stats, unique effects, and where they can be found.",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "chunk_index": 2
+      },
+      "document": "Below, you can find a list of all the weapons in the game, how you can unlock them. Clicking on each individual link, will take you to a dedicated page on how to obtain that weapon in more detail. You can also head our Walkthrough for the game. You can also check each one off as you unlock them.\nChapter 1: Black Cloud, Red Fire Map\nWeapon | Damage | Critical Hit Chance/Defense | Unique Effect | Unlock Requirement | Crafting Ingredients Needed | Collected\n---|---|---|---|---|---|---\nWillow Wood Staff | 30 | N/A | N/A | • Default weapon at the start of Chapter 1 | Not craftable | **Willow Wood Staff**\nBronze Cloud Staff | 36 | 2% Critical Hit Chance | N/A | • Deluxe Edition exclusive weapon.• Can be picked up from the first Shrine “Front Hills” in the Forest of Wolves in Black Wind Mountain | Not craftable | **Bronze Cloud Staff**\nTwin Serpents Staff | 40 | N/A | Moderately increases the damage of light attack combo finishers. The effect is massively enhanced when fighting in water | • Defeat Whiteclad Noble in Bamboo Grove (mandatory boss) in Black Wind Mountain | • 1 Jade Fang • 8 Stone Spirit • 2,700 Will | **Twin Serpents Staff**\nWind Bear Staff | 50 | 4% Critical Hit Chance | Considerably increases the critical hit chance of the Unveiling Strike of Cloud Step | • Defeat Black Bear Guai in Black Wind Cave (mandatory boss) in Black Wind Mountain | • 1 Flame Ebongold • 4 Yaoguai Core • 8 Stone Spirit • 8,100 Will | **Wind Bear Staff**\nLoongwreathe Staff | 70 | N/A | Moderately increases the damage dealt by all Pillar Stance moves | • Defeat Black Loong behind the sand waterfall in Fright Cliff - Rockrest Flat (secret boss) in Chapter 2 - Yellow Wind Ridge and open the chest (requires Loong Scales)• Or, defeat Red Loong behind the waterfall in Forest of Wolves - Outside the Forest (secret boss) in Black Wind Mountain and open the chest (requires Loong Scales)• Or, defeat Cyan Loong in Turtle Island - Bitter Lake (secret boss) in The New West (requires Loong Scales | • 1 Thunder Tail • 1 Thunderbone • 4 Refined Iron Sand • 21,000 Will | **Loongwreathe Staff**\nRat Sage Staff | 66 | 7% Critical Hit Chance | The fourth move of light attack combo and mobile staff spin can stir up a whirlwind of sands, increases attack range and damage | • Defeat Yellow Wind Sage in Yellow Sand Formation - Windseal Gate (mandatory boss) in Yellow Wind Ridge | • 1 Samadhi Wind Agate • 4 Refined Iron Sand • 8 Yaoguai Core • 21,000 Will | **Rat Sage Staff**\nCloud-Patterned Stone Staff | 60 | 30 Defense | Moderately increases the damage executed by charged smash heavy attacks | • Defeat Shigandang in Fright Cliff- Rock Clash Platform (secret boss) in Yellow Wind Ridge (requires all Buddha Eyeballs) | • 1 Heart of Stone • 4 Yaoguai Core • 8 Stone Spirit • 8,100 Will | **Cloud-Patterned Stone Staff**\nKang-Jin Staff | 70 | 6% Critical Hit Chance | Punishing downpour executes Thunder damage to the enemy instead of area damage | • Defeat Kang-Jin Loong in Snowhill Path - Mirrormere (mandatory boss) in The New West | • 1 Starlit Cloud-Bidden Antler • 4 Refined Iron Sand • 8 Yaoguai Core • 21,000 Will | **Kang-Jin Staff**\nGolden Loong Staff | 108 | N/A | Moderately increases the damage dealt by all Pillar Stance moves. A loong can be summoned to execute Thunder at the enemy at Pillar Stance heavy attacks that cost 3 or 4 Focus | • Defeat Cyan Loong in Bitter Lake - Turtle Island (secret boss) in The New West (requires Loong Scales) | • 1 Mountain-Shaking Claw • 1 Sea-Supporting Tendon • 2 Kun Steel • 45,000 Will | **Golden Loong Staff**\nChu-Bai Spear | 75 | N/A | Integrate spear techniques into light attack combo and increases the damage dealt by Thrust stance moves | • Craftable upon completing the Prisoner's questline in The New West | • 1 Chubai Spearhead • 4 Refined Iron Sand • 8 Yaoguai Core • 21,000 Will | **Chu-Bai Spear**\nSpikeshaft Staff | 80 | N/A | Continuously gains Focus for a brief moment after seeing through the enemy | • Craftable upon completing Chapter 3 | • 1 Cosmo Radiance • 4 Gold Tree Core • 8 Refined Iron Sand • 30,000 Will | **Spikeshaft Staff**\nChitin Staff | 80 | 5% Critical Hit Chance | Upon a successful hit with charged heavy attack, each Focus Point cost slightly recovers health. | • Defeat The Second Sister in Village of Lanxi in The Webbed Hollow | • 1 Venomous Hair • 1 Refined Iron Sand • 2 Yaoguai Core • 1,200 Will | **Chitin Staff**\nSpider Celestial Staff | 85 | 12% Critical Hit Chance | Upon a successful hit with charged heavy attacks, each Focus Point cost slightly recovers HealthIn Poisoned state, hits inflict the enemy with Poison Bane | • Defeat Violet Spider in Gathering Cave in The Webbed Hollow | • 1 Spider Leg • 2 Refined Iron Sand • 1,500 Will | **Spider Celestial Staff**\nVisionary Centipede Staff | 90 | 10% Critical Hit Chance | Upon a successful hit with charged heavy attack, each Focus Point cost slightly recovers healthIf the enemy is in Poisoned State, massively enhances the recovery | • Craftable upon completing Chapter 4 | • 1 Golden Glowing Eye • 2 Refined Iron Sand • 1,500 Will | **Visionary Centipede Staff**\nStaff of Blazing Karma | 100 | 40 Defense, 10 Burn Resistance | Charged heavy attacks in Smash stance that cost over 3 Focus Points inflict a bursting lava effect on the ground | • Craftable in Flaming Mountains after defeating Flint Chief, Flint Vanguard, and Mother of Flamlings | • 3 Samadhi Fire Crystal • 2 Refined Iron Sand • 1,500 Will | **Staff of Blazing Karma**\nBishui Beast Staff | 105 | 10% Critical Hit Chance | N/A | • Defeat Bishui Golden-Eyed Beast in Bishui Cave in Flaming Mountains | • 1 Bishui Beast Bit • 2 Refined Iron Sand • 1,500 Will | **Bishui Beast Staff**\nJingubang | 135 | 6% Critical Hit Chance | The gauge of the 4th Focus Point no longer depletes over timeMonkey King Set bonus: For a short duration after casting a spell, moderately increases critical hit chance (3 pieces), Upon critical hit, slightly reduces cooldown for all spells (5 pieces) | • Defeat Gold Armored Rhino, Cloudtreading Deer, Feng-Tail General, and Emerald-Armed Mantis in Mount Huaguo and use the Somersault Cloud to head towards the trees with golden leaves and then the waterfall | Not craftable | **Jingubang**\nTri-Point Double-Edged Spear | 135 | 6% Critical Hit Chance | Integrate spear techniques into light attack combo and increases the damage dealt by Thrust Stance movesUpon performing Forceful Thrust shoots swords from the staff to attack | • Unlocked upon obtaining the secret ending | Not craftable | **Tri-Point Double-Edged Spear**\nStormflash Loong Staff | 140 | 9% Critical Hit Chance | Draws Thunder while charging, and inflicts Thunder Damage with every staff attack when in Shocked State | • Craftable in New Game Plus | • 9 Loong Pearl • 4 Gold Tree Core • 2 Kun Steel • 45,000 Will | **Stormflash Loong Staff**\nDark Iron Staff | 110 | 5 Chill Resistance, 5 Burn Resistance | Considerably increases attack based on defense | • Craftable in New Game Plus | • 2 The Bull King's Iron Horn • 2 Kun Steal • 4 Gold Tree Core | **Dark Iron Staff**\nAdept Spine-Shooting Fuban Staff | 120 | 25% Critical Hit Chance | Upon a successful hit with charged heavy attack, each Focus Point cost slightly recover health, attacking enemies nearby with spines shooting from the staff | • Craftable in New Game Plus | • 4 Sky-Piercing Horn • 4 Gold Tree Core • 2 Kun Steel • 45,000 Will | **Adept Spine-Shooting Fuban Staff**"
+    },
+    {
+      "fused_score": 0.08646357611094732,
+      "bm25_score": 0.2882119203698244,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "408.Kun_Steel.md",
+        "h1_title": "Kun Steel",
+        "chunk_index": 1
+      },
+      "document": "Kun Steel is one of the advanced materials in Black Myth: Wukong. It is used for upgrades like many of the other materials in the game and can be found several times in one playthrough. \n\nKun Steel can be found throughout the game's six chapters in the following areas: \n\n  * Defeat The Duskveil in Purple Cloud Mountain in The Webbed Hollow\n  * Defeat Yellow Loong in The Webbed Hollow (Requires Loong Scales)\n  * Defeat Red Boy and Yaksha King in the Flaming Mountains\n  * Found in a chest at Furnace Valley, Valley Entrance in Flaming Mountains, on a cliff edge amongst the flowing lava\n  * Defeat the secret final boss of the game upon unlocking the secret ending\n\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Weapons locations and Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.08437361132002598,
+      "bm25_score": 0.2812453710667533,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "406.Loong_Pearl.md",
+        "h1_title": "Loong Pearl",
+        "chunk_index": 1
+      },
+      "document": "The Loong Pearl is one of the advanced materials in Black Myth: Wukong. It is used for upgrades like many of the other materials in the game and can be found several times in one playthrough. \n\nThe Loong Pearl can be found throughout the game's six chapters by defeating the following bosses: \n\n  * Defeat Red Loong behind waterfall in Forest of Wolves - Outside the Forest in Black Wind Mountain ( Loong Scales required)• Defeat Black Loong behind sand waterfall in Fright Cliff - Rockrest Flat in Yellow Wind Ridge ( Loong Scales required)\n  * Defeat Kang-Jin Star on Bitter-Lake - Turtle Island in The New West (mandatory boss)\n  * Defeat Cyan Loong on the right of Bitter-Lake - Turtle Island in The New West ( Loong Scales required)\n  * Defeat Yellow Loong in Relief of the Fallen Loong in The Webbed Hollow ( Loong Scales required)\n\nHold onto these items to then use them to upgrade and craft your new gear. \n\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Weapons locations and Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.08349015015512522,
+      "bm25_score": 0.27830050051708405,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "74.First_Prince_of_Flowing_Sands.md",
+        "h1_title": "First Prince of Flowing Sands",
+        "chunk_index": 1
+      },
+      "document": "The First Prince of Flowing Sands is an optional Yaoguai Chief miniboss that you can encounter in Chapter 2 of Black Myth Wukong. As an optional foe, you can seek out this boss just past the Sandgate Village in a large valley cave, and will need to defeat him to unlock more than one secret boss. \n\n  * Rewards: Arhat Hold Piece, Silk x2, Yarn x2, 1102 Experience, 1020 Will"
+    },
+    {
+      "fused_score": 0.08278088671634372,
+      "bm25_score": 0.2759362890544791,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "65.Elder_Jinchi.md",
+        "h1_title": "Elder Jinchi",
+        "chunk_index": 1
+      },
+      "document": "Elder Jinchi is an optional secret Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located in a secret realm locked away in the past, you'll need to activate three bells in order to locate and defeat him. \n\n  * **Rewards:** Fireproof Mantle, 2,000 Will"
+    },
+    {
+      "fused_score": 0.08130023352890353,
+      "bm25_score": 0.27100077842967846,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "79.Tiger's Acolyte.md",
+        "h1_title": "Tiger's Acolyte",
+        "chunk_index": 1
+      },
+      "document": "The Tiger's Acolyte is an optional Yaoguai Chief miniboss that you can encounter in Chapter 2 of Black Myth Wukong. As an optional foe, you can seek out this boss in the Yellow Wind Formation high above on the Windrest Hamlet's bridge at the back of the region. He is required to defeat to unlock a secret boss using an item he drops. \n\n  * Rewards: Tiger's Acolyte Spirit, Old-Rattle Drum, Silk x2, Yarn x2, 758 Experience, 779 Will"
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7989857196807861,
+      "bm25_score": 1.0,
+      "dense_score": 0.712836742401123,
+      "metadata": {
+        "source_file": "155.Cloudtreading_Deer.md",
+        "h1_title": "Cloudtreading Deer",
+        "h2_title": "Cloudtreading Deer Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8b/Foothills_Walkthrough_%2853%29.png",
+        "alt_text": "Foothills Walkthrough \\(53\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Cloudtreading Deer,\" a boss in the game \"Black Myth: Wukong.\" This is a two-phase fight where the boss uses frost and poison attacks. The guide advises players to be aggressive and use specific spells to close the distance the deer creates.\n\nImage Summary:\nThis image depicts the beginning of the boss fight against the Cloudtreading Deer. In a dark, snowy landscape, the player character stands in the foreground, facing the large, imposing deer creature in the distance. The setting and the space between the characters visually represent the frost-based, ranged nature of the encounter described in the guide.\n\nFollowing Text Summary:\nThe text details the boss's two-phase attack pattern. In the first phase, the deer uses frost attacks and summons tornadoes. In the second phase, it bleeds, creating pools of poison, but an ally named Zhu Bajie appears to assist the player. The guide offers strategies for both phases, such as using specific items and luring the deer to safer ground."
+    },
+    {
+      "fused_score": 0.7847013344769492,
+      "bm25_score": 0.9655980237340975,
+      "dense_score": 0.7071741819381714,
+      "metadata": {
+        "source_file": "155.Cloudtreading_Deer.md",
+        "h1_title": "Cloudtreading Deer",
+        "h2_title": "Cloudtreading Deer Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1f/Foothills_Walkthrough_%2852%29.png",
+        "alt_text": "Foothills Walkthrough \\(52\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Cloudtreading Deer,\" a boss character from Chapter 6 of \"Black Myth: Wukong.\" It states that this is a guide for a two-phase boss fight where the player will face frost and poison attacks to acquire a piece of armor.\n\nImage Summary:\nThis image visually introduces the \"Cloudtreading Deer\" boss. The creature is shown in a dark, forested setting with red-leafed trees in the background. It has large antlers, light-colored fur, dark feather-like features on its back, and a beak-like snout, matching the description of a unique \"Yaoguai Chief.\"\n\nFollowing Text Summary:\nThe text provides a detailed guide for the two-phase boss fight. The first phase involves the deer using frost attacks, horn sweeps, and tornadoes, which can be countered with specific items and strategies. The second phase begins when the deer bleeds, creating pools of poison and launching blood projectiles, at which point an ally joins the fight to assist the player."
+    },
+    {
+      "fused_score": 0.7780774146381247,
+      "bm25_score": 0.9931888481190566,
+      "dense_score": 0.685886800289154,
+      "metadata": {
+        "source_file": "155.Cloudtreading_Deer.md",
+        "h1_title": "Cloudtreading Deer",
+        "h2_title": "Cloudtreading Deer Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/38/Foothills_Walkthrough_%2858%29.png",
+        "alt_text": "Foothills Walkthrough \\(58\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Cloudtreading Deer,\" a boss from the game \"Black Myth: Wukong.\" It describes the first phase of the fight, where the deer uses frost-based attacks, including horn sweeps and ground slams. The most dangerous aspect of this phase is the deer's ability to create numerous large, hard-to-dodge tornadoes.\n\nImage Summary:\nThis image illustrates a key moment from the first phase of the Cloudtreading Deer boss fight. It depicts the large, antlered deer leaping through the air in a snowy, rocky landscape. Surrounding the deer are several large, swirling tornadoes, visually representing the dangerous attack described in the guide.\n\nFollowing Text Summary:\nThe text provides strategies for the boss fight shown in the image. It recommends using a specific item to clear the tornadoes or keeping a distance to avoid them. The guide then details the second phase of the fight, where the deer bleeds, creating poisonous pools on the ground and firing blood projectiles. An ally character appears to assist the player in this latter phase."
+    },
+    {
+      "fused_score": 0.7779771830630153,
+      "bm25_score": 0.9214936580895885,
+      "dense_score": 0.7164701223373413,
+      "metadata": {
+        "source_file": "155.Cloudtreading_Deer.md",
+        "h1_title": "Cloudtreading Deer",
+        "h2_title": "Cloudtreading Deer Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/14/Foothills_Walkthrough_%2854%29.png",
+        "alt_text": "Foothills Walkthrough \\(54\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Cloudtreading Deer,\" a boss from \"Black Myth: Wukong.\" It details the first phase of the fight, where the deer uses frost-based attacks, including horn sweeps, ground slams that create frost ripples, and dangerous ice tornadoes. The guide recommends using specific items and abilities to stay close to the deer and counter its attacks, particularly the tornadoes.\n\nImage Summary:\nIn a dimly lit, snowy, and rocky landscape, a large, white-furred deer-like creature with prominent antlers is shown downed on the ground. A smaller, armored figure stands near the creature's head. According to the \"Cloudtreading Deer Boss Fight and Guide,\" this image likely depicts a moment during the battle where the deer has been temporarily incapacitated, possibly marking the transition between the fight's two phases.\n\nFollowing Text Summary:\nThis text describes the second phase of the fight, which begins when the deer appears defeated. It starts to bleed, creating poisonous pools on the ground and firing blood projectiles. The guide advises using anti-poison items and notes that an ally, Zhu Bajie, will appear to help. The strategy shifts to managing poison exposure and luring the deer out of the blood pools to attack it safely."
+    },
+    {
+      "fused_score": 0.7606115020452205,
+      "bm25_score": 0.9345225616091704,
+      "dense_score": 0.6860781908035278,
+      "metadata": {
+        "source_file": "155.Cloudtreading_Deer.md",
+        "h1_title": "Cloudtreading Deer",
+        "h2_title": "Cloudtreading Deer Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/75/Foothills_Walkthrough_%2857%29.png",
+        "alt_text": "Foothills Walkthrough \\(57\\).png"
+      },
+      "document": "**Preceding Text Summary:**\nThe text introduces the \"Cloudtreading Deer,\" a boss from the game \"Black Myth: Wukong.\" It describes the first phase of a two-part battle, where the deer uses frost-based attacks. The creature attacks with its horns, kicks with its hind legs, and rears up before slamming down to create ripples of frost damage. The guide advises players to be aggressive and use specific spells to close the distance the deer tries to create.\n\n**Image Summary:**\nThis image captures a moment from the described boss fight against the Cloudtreading Deer. A large, powerful deer-like creature stands in a snowy, mountainous landscape, enveloped in a cloud of mist and flying debris, likely from its ground-slam frost attack. To the right, a smaller, humanoid character, presumably the player, is positioned for combat, illustrating the scale and intensity of the encounter.\n\n**Following Text Summary:**\nThe text further details the boss fight's two phases. In the first phase, the deer creates dangerous ice tornadoes, and the guide suggests using specific items to counter them and the frost damage. The second phase begins when the deer appears defeated, introducing poison damage from pools of its blood and homing projectiles. An ally character appears to assist the player in this final stage, where the strategy involves luring the deer out of the poisonous areas."
+    },
+    {
+      "fused_score": 0.7110621195851381,
+      "bm25_score": 0.8572951296364651,
+      "dense_score": 0.6483908295631409,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h2_title": "Deer Sight Forest",
+        "h3_title": "Yaoguai Chief - Cloudtreading Deer",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1f/Foothills_Walkthrough_%2852%29.png",
+        "alt_text": "Foothills Walkthrough \\(52\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text is a walkthrough for a section called \"Deer Sight Forest\" in a game. It guides the player through an area, listing various bosses to be encountered. The player is instructed to activate a shrine and then proceed towards a red tree in a clearing, where a boss named \"Yaoguai Chief - Cloudtreading Deer\" is waiting.\n\nImage Summary:\nThis image visually introduces the \"Cloudtreading Deer\" boss mentioned in the text. It shows a large, fantastical creature with prominent antlers, a beak-like snout, and a body covered in light-colored fur with dark, feather-like features on its back. The creature stands in a dark, atmospheric forest setting, with a tree bearing bright red leaves visible in the background, matching the description from the preceding text.\n\nFollowing Text Summary:\nThis text provides a detailed strategy guide for defeating the Cloudtreading Deer. It describes a two-phase fight: the first involves frost attacks and tornadoes, while the second phase introduces poison blood pools and projectiles. The guide recommends specific items and abilities to counter the deer's attacks and explains how to manage each phase to win the battle and receive a reward."
+    },
+    {
+      "fused_score": 0.7032283256404561,
+      "bm25_score": 0.8408628337757329,
+      "dense_score": 0.6442421078681946,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h2_title": "Deer Sight Forest",
+        "h3_title": "Yaoguai Chief - Cloudtreading Deer",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8b/Foothills_Walkthrough_%2853%29.png",
+        "alt_text": "Foothills Walkthrough \\(53\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text is a walkthrough for a game, guiding the player through the \"Foothills\" area. It has just introduced the \"Deer Sight Forest\" section, instructing the player to find a red tree with lightning in a clearing. Under this tree, the player will encounter the boss named \"Yaoguai Chief - Cloudtreading Deer,\" and the text begins to describe the strategy for this fight.\n\nImage Summary:\nThis image depicts the start of the boss encounter described in the text. In a dark, snowy clearing, a player character in the foreground confronts a large, imposing deer-like creature, the \"Cloudtreading Deer.\" The creature stands near a large tree with red leaves, and a flash of lightning is visible in the background, matching the location's description.\n\nFollowing Text Summary:\nThis text provides a detailed strategy guide for defeating the \"Cloudtreading Deer\" shown in the image. It describes a two-phase fight: the first phase involves frost attacks and tornadoes, while the second phase introduces poison damage from the deer's blood. The guide recommends specific items to counter these effects and notes that another character will appear to help in the second phase. Upon victory, the player receives an item and instructions on where to proceed next."
+    },
+    {
+      "fused_score": 0.44768552184104915,
+      "bm25_score": 0.0,
+      "dense_score": 0.6395507454872131,
+      "metadata": {
+        "alt_text": "Foothills Walkthrough \\(26\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0b/Foothills_Walkthrough_%2826%29.png",
+        "h2_title": "How to Find Gold Armored Rhino",
+        "source_file": "154.Gold_Armored_Rhino.md",
+        "h1_title": "Gold Armored Rhino",
+        "h3_title": "Gold Armored Rhino Boss Fight and Guide"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a character named Gold Armored Rhino, a \"Yaoguai Chief\" found at Rhino Watch Slope in a game called \"Black Myth: Wukong.\" It explains that after a preliminary test, the player will find a field strewn with soldiers and fire, which is the location of the boss fight.\n\nImage Summary:\nThis image depicts the \"Gold Armored Rhino Boss Fight\" mentioned in the text. A warrior-like figure stands opposite a massive rhino with gold-colored plating on its back. The confrontation takes place in a dark, grassy field dotted with fires, under a stormy sky with a prominent lightning strike, setting a dramatic scene for the battle.\n\nFollowing Text Summary:\nThe text provides a guide for defeating the Gold Armored Rhino. The key strategy is to repeatedly break the rhino's horn. The guide details the rhino's attacks, which include charging, swiping with its horn, throwing rocks, and summoning lightning when its horn is about to regrow. It also recommends specific abilities to use to immobilize the rhino and destroy the horn efficiently."
+    },
+    {
+      "fused_score": 0.44571918845176695,
+      "bm25_score": 0.0,
+      "dense_score": 0.6367416977882385,
+      "metadata": {
+        "source_file": "61.Lingxuzi.md",
+        "h1_title": "Lingxuzi",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/81/Wukong_Wolves_46.jpg",
+        "h3_title": "",
+        "h2_title": "Lingxuzi Boss Fight and Guide",
+        "alt_text": "Wukong Wolves 46.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Lingxuzi, a mandatory boss fight in the game \"Black Myth Wukong\". Described as a \"towering Wolf Guai\" and a \"Yaoguai King,\" he is the player's first significant challenge against a large, powerful enemy. Despite his strength, the text notes that his attacks are clearly telegraphed, and it lists the rewards for defeating him.\n\nImage Summary:\nThis image depicts a dynamic moment from the described boss fight. A player character is in the foreground, facing off against the massive, white-furred, wolf-like creature, Lingxuzi, who looms over them with glowing red eyes. The on-screen interface, including a health bar labeled \"Lingxuzi,\" confirms the identity of the boss. The motion blur and dramatic scale difference visually reinforce the text's description of a challenging battle against a \"large hulking beast.\"\n\nFollowing Text Summary:\nThis text provides a detailed strategy guide for defeating Lingxuzi. It breaks down his specific attack patterns, such as leaping strikes, a damaging howl, and a powerful bellyflop from a rooftop. The guide advises players on when to attack, how to dodge specific moves, and suggests using spells like \"Red Waves\" and \"Immobilize\" to gain an advantage. The core strategy emphasized is patience, waiting for openings to punish the boss's slow but powerful attacks."
+    },
+    {
+      "fused_score": 0.4444211363792419,
+      "bm25_score": 0.0,
+      "dense_score": 0.6348873376846313,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3d/Wukong_Wight_1.jpg",
+        "source_file": "60.Wandering_Wight.md",
+        "h2_title": "Wandering Wight Boss Fight and Guide",
+        "h1_title": "Wandering Wight",
+        "alt_text": "Wukong Wight 1.jpg",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Wandering Wight,\" a very challenging optional boss found early in the game \"Black Myth Wukong.\" It is recommended that players level up and acquire better abilities before attempting this fight. The text warns that the boss will disappear permanently if the player progresses too far in the main story without defeating it.\n\nImage Summary:\nThis in-game screenshot shows the \"Wandering Wight\" boss, a hunched, blue-skinned creature with a large, spiky head, standing in a forest clearing. The on-screen health bar at the bottom explicitly identifies the creature. The presence of player interface elements, such as health and ability icons, indicates that this is a depiction of the boss fight encounter described in the text.\n\nFollowing Text Summary:\nThis text provides a detailed strategy guide for defeating the Wandering Wight. It describes the boss's various attacks, such as foot stomps, spinning sweeps, a leaping stomp, and a powerful multi-stage earthquake attack. The guide offers tactical advice on how to dodge these moves, when to attack, and how to use specific abilities like \"Immobilize\" and the \"Red Tides Transformation\" to gain an advantage during the difficult fight."
+    },
+    {
+      "fused_score": 0.43767023086547846,
+      "bm25_score": 0.0,
+      "dense_score": 0.6252431869506836,
+      "metadata": {
+        "h3_title": "The Stone Monkey Phase One",
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/92/Water_Curtain_Cave_Walkthrough_%2825%29.png",
+        "alt_text": "Water Curtain Cave Walkthrough \\(25\\).png",
+        "source_file": "160.The_Stone_Monkey.md",
+        "h1_title": "The Stone Monkey"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide for the first phase of the \"Stone Monkey\" boss fight in the game \"Black Myth: Wukong.\" It advises players to use builds focused on high physical attack strength, as the boss is resistant to elemental damage. The guide describes the boss's initial attacks, which include punch combos, a ground pound that creates a rock shockwave, and a move where he disappears and reappears. To counter this, players are told to watch for ripples in the water to predict his location.\n\nImage Summary:\nThis image depicts a scene from the described boss fight, set on a shoreline at sunset. The player character, holding a staff, stands in the foreground, facing the \"Stone Monkey\" boss who is partially submerged in the water further ahead. The ripples emanating from the boss visually represent the attack described in the text, where he reappears from the water, and the player must watch these disturbances to anticipate his move.\n\nFollowing Text Summary:\nThis text describes the evolution of the boss's attacks as the fight progresses. The Stone Monkey begins to glow, signaling new moves like sending shockwaves across the ground and pulling rocks up from the water. It also details two more dangerous, infrequent attacks: a grab move initiated after flashing gold, and a berserk phase with rapid ground slams. The player's objective is to dodge these attacks to build up \"Focus Points\" for powerful heavy attacks."
+    },
+    {
+      "fused_score": 0.4371481895446777,
+      "bm25_score": 0.0,
+      "dense_score": 0.6244974136352539,
+      "metadata": {
+        "h3_title": "Yaoguai Chief - Supreme Inspector",
+        "h2_title": "Verdant Path",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/32/Foothills_Walkthrough_%2818%29.png",
+        "source_file": "42.Foothills_Walkthrough.md",
+        "alt_text": "Foothills Walkthrough \\(18\\).png",
+        "h1_title": "Foothills Walkthrough"
+      },
+      "document": "Preceding Text Summary:\nThis section of the \"Foothills Walkthrough\" for \"Black Myth: Wukong\" guides the player through the \"Verdant Path\" area. After clearing some lesser enemies, the player reaches a clearing adorned with chains and confronts the boss, \"Yaoguai Chief - Supreme Inspector.\" The text details the boss's attack patterns for the first two-thirds of the fight, which involve a combination of thunder and fire elemental attacks, sword combos, and the use of a fiery unicycle.\n\nImage Summary:\nThis image depicts the boss battle against the Supreme Inspector, as described in the walkthrough. A player character in armor stands on the left, facing a large, winged creature, the Supreme Inspector, which is airborne on the right. The arena is a rocky clearing filled with red, fiery energy, smoke, and glowing particles, illustrating the intense, element-based attacks used by the boss during the fight.\n\nFollowing Text Summary:\nThe text describes the final phase of the fight against the Supreme Inspector. The boss covers the arena in a red haze, reduces the fighting area, and attacks with two swords. The guide recommends using a specific item to clear the haze and stun the boss. After the boss is defeated, the player character learns a new ability, the Somersault Cloud, and the text provides the controls to activate it for further exploration."
+    },
+    {
+      "fused_score": 0.4370343267917633,
+      "bm25_score": 0.0,
+      "dense_score": 0.6243347525596619,
+      "metadata": {
+        "h2_title": "Black Bear Guai Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e6/Wukong_BlackWind_41.jpg",
+        "alt_text": "Wukong BlackWind 41.jpg",
+        "h1_title": "Black Bear Guai",
+        "source_file": "67.Black_Bear_Guai.md",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Black Bear Guai, a mandatory boss in the game \"Black Myth Wukong.\" It is the second form of the Black Wind King, appearing as a giant bear that uses fire. The guide details the boss's initial attack patterns, which include large swings, teleportation, and various close-range combos. It advises players to attack during the boss's recovery periods after large slams and notes that at half health, the boss will roar and engulf itself in flames, starting a new phase of the fight.\n\nImage Summary:\nThis image is a screenshot from the \"Black Bear Guai\" boss fight. It depicts the moment the large, bear-like boss becomes engulfed in flames, as described in the text. The arena is fiery and chaotic, and the boss's health bar is visible at the bottom of the screen. This visual illustrates the transition into the second, more dangerous phase of the battle where the boss's attacks are enhanced with fire.\n\nFollowing Text Summary:\nThis text provides a guide for the second phase of the fight, after the Black Bear Guai is engulfed in flames. It recommends using a \"Fireproof Mantle\" for protection. The boss's attacks are now imbued with fire and create explosions, making dodging crucial. The guide suggests using specific abilities like \"Cloud Step\" and \"Red Waves\" to evade damage and counter-attack. The text concludes by describing the boss's defeat and the reward obtained."
+    },
+    {
+      "fused_score": 0.435889858007431,
+      "bm25_score": 0.0,
+      "dense_score": 0.6226997971534729,
+      "metadata": {
+        "h3_title": "",
+        "source_file": "122.Venom_Daoist.md",
+        "h2_title": "Venom Daoist Boss Fight and Guide - Second Encounter",
+        "alt_text": "Wukong YellowFlower 47.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/71/Wukong_YellowFlower_47.jpg",
+        "h1_title": "Venom Daoist"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide for the second boss encounter with the Venom Daoist in a game titled \"Black Myth Wukong.\" It details the first phase of the fight, where the boss has two extra arms and uses a mix of old and new attacks. The guide advises the player to target these extra arms, as destroying them is the key to advancing the fight.\n\nImage Summary:\nThis image captures a moment from the described boss fight against the Venom Daoist. From a perspective behind the player character, we see them on the ground in a dark, cavernous environment, facing the multi-limbed boss in the background. The scene is filled with sparks and motion blur, illustrating the fast-paced action of the battle, likely depicting the aftermath of one of the boss's powerful attacks mentioned in the guide.\n\nFollowing Text Summary:\nThe text explains the strategy for the fight's second phase, which begins after destroying the boss's extra arms. In this phase, the Venom Daoist becomes more aggressive, using a variety of rapid, hard-hitting sword combos. After the player defeats the boss, he imparts a cryptic message and a mural appears, granting access to a secret area called Purple Cloud Mountain."
+    },
+    {
+      "fused_score": 0.4357239246368408,
+      "bm25_score": 0.0,
+      "dense_score": 0.6224627494812012,
+      "metadata": {
+        "h2_title": "How to Find Gold Armored Rhino",
+        "alt_text": "Foothills Walkthrough \\(27\\).png",
+        "h3_title": "Gold Armored Rhino Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b2/Foothills_Walkthrough_%2827%29.png",
+        "h1_title": "Gold Armored Rhino",
+        "source_file": "154.Gold_Armored_Rhino.md"
+      },
+      "document": "**Preceding Text Summary:**\nThe text introduces a boss character named Gold Armored Rhino from the game \"Black Myth: Wukong.\" It explains that the player can find this boss at Rhino Watch Slope in a field scattered with soldiers and fire. The guide begins by stating that the key strategy for the fight is to break the rhino's horn as quickly as possible.\n\n**Image Summary:**\nThis image depicts the boss fight described in the text. From a player's perspective, we see a character facing the large Gold Armored Rhino in a clearing dotted with small fires. The rhino's horn is visibly glowing, aligning with the guide's focus on it as a primary target. A smaller, secondary character, likely a spirit or companion mentioned in the guide, is also present near the rhino, illustrating the setup for the encounter.\n\n**Following Text Summary:**\nThe text provides a detailed guide for the boss fight against the Gold Armored Rhino. The strategy revolves around repeatedly breaking the rhino's horn using specific abilities like \"Wandering Wight\" and \"Immobilize.\" The guide also describes the rhino's various attacks—including charges, horn swipes, and projectile rocks—and explains how to dodge them. It notes that the horn will regrow, signaled by lightning, requiring the player to repeat the process to win the fight."
+    },
+    {
+      "fused_score": 0.43568170070648193,
+      "bm25_score": 0.0,
+      "dense_score": 0.6224024295806885,
+      "metadata": {
+        "source_file": "122.Venom_Daoist.md",
+        "alt_text": "Wukong YellowFlower 48.jpg",
+        "h1_title": "Venom Daoist",
+        "h3_title": "",
+        "h2_title": "Venom Daoist Boss Fight and Guide - Second Encounter",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8b/Wukong_YellowFlower_48.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the second boss encounter with the \"Venom Daoist\" in a guide for the game \"Black Myth Wukong.\" It describes the first phase of the fight, where the boss has two extra arms. The guide explains his familiar attacks from the previous encounter and details a new move where he throws a sword and then dashes to retrieve it while slicing with his other blade. The primary strategy is to destroy his extra arms to initiate the second phase of the battle.\n\nImage Summary:\nThis screenshot from the game illustrates a specific attack during the first phase of the \"Venom Daoist\" boss fight. The boss, identified by his name and health bar, is shown lunging across the stone floor towards the player. This action, combined with a sword seen flying through the air on the right, visually represents the new move described in the preceding text where he throws a sword and dashes to retrieve it.\n\nFollowing Text Summary:\nThis text details the second phase of the fight, which begins after the boss's extra arms are gone. He becomes more aggressive, using only two arms but employing several complex and rapid combo attacks with his swords. The guide advises players to be cautious, keep their distance, and attack only after his lengthy combos are finished. Upon defeat, the Venom Daoist provides a clue that unlocks a secret area, \"Purple Cloud Mountain.\""
+    },
+    {
+      "fused_score": 0.43560234308242796,
+      "bm25_score": 0.0,
+      "dense_score": 0.6222890615463257,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_YellowFlower_44.jpg",
+        "h1_title": "Venom Daoist",
+        "source_file": "122.Venom_Daoist.md",
+        "h3_title": "",
+        "h2_title": "Venom Daoist Boss Fight and Guide - Second Encounter",
+        "alt_text": "Wukong YellowFlower 44.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the second boss encounter with an enemy named the \"Venom Daoist\" from the game \"Black Myth Wukong\". It states that in this fight, the boss has two extra arms, and the initial phase of the battle will be familiar to players who have faced him before.\n\nImage Summary:\nThis image is a screenshot from the \"Venom Daoist\" boss fight. It shows a player character in combat with the large, multi-limbed boss in a dark, cavernous environment. A bright flash of light suggests an attack or impact is occurring. The boss's health bar is visible at the bottom of the screen, confirming the identity of the enemy being fought. The scene illustrates the first phase of the encounter described in the text, where the boss still has his extra arms.\n\nFollowing Text Summary:\nThe text provides a detailed guide for the two-phase boss fight. In the first phase, the player is advised to attack the boss's extra arms to deal significant damage and trigger the second phase. In the second phase, the boss becomes more aggressive with new, powerful attacks. After defeating the boss, the player is given a clue that unlocks a secret area, \"Purple Cloud Mountain\"."
+    },
+    {
+      "fused_score": 0.43553900718688965,
+      "bm25_score": 0.0,
+      "dense_score": 0.6221985816955566,
+      "metadata": {
+        "alt_text": "Wukong Wolves 49.jpg",
+        "h1_title": "Lingxuzi",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/19/Wukong_Wolves_49.jpg",
+        "h3_title": "",
+        "source_file": "61.Lingxuzi.md",
+        "h2_title": "Lingxuzi Boss Fight and Guide"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a mandatory boss fight against Lingxuzi, a large wolf-like creature, in a game titled \"Black Myth Wukong.\" It serves as a guide, detailing Lingxuzi's attack patterns, such as a leaping two-slash combo, a damaging howl, and various swipes. The guide advises players on how to recognize and dodge these moves, highlighting specific moments when it is safe to counter-attack.\n\nImage Summary:\nThis gameplay screenshot, taken from the \"Lingxuzi Boss Fight,\" depicts a dramatic moment in the battle. From a player's perspective, the large, muscular wolf boss Lingxuzi is shown leaping through the air with glowing red eyes, poised to strike from above. The image illustrates one of the key attacks described in the accompanying guide, set within a dark, forested environment.\n\nFollowing Text Summary:\nThe text continues the guide by describing Lingxuzi's most dangerous attacks, including a high leap from a rooftop that ends in a damaging \"bellyflop\" with a large shockwave, an action consistent with the image. It also mentions a hard-to-dodge grab attack. The guide suggests using specific spells like \"Red Waves\" and \"Immobilize\" to gain an advantage and concludes by listing the rewards for defeating the boss."
+    },
+    {
+      "fused_score": 0.43530218601226806,
+      "bm25_score": 0.0,
+      "dense_score": 0.6218602657318115,
+      "metadata": {
+        "h1_title": "Black Wind King",
+        "source_file": "66.Black_Wind_King.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/ba/Wukong_BlackWind_15.jpg",
+        "alt_text": "Wukong BlackWind 15.jpg",
+        "h2_title": "Black Wind King Boss Fight and Guide",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Black Wind King, a mandatory boss in \"Black Myth Wukong.\" It provides a detailed guide for the first phase of the fight, where the player faces his powerful human form in the Black Wind Cave. The guide describes his various attacks, such as spear thrusts, flame breath, and wind-based moves, and advises on strategies to counter them, noting that the boss becomes more aggressive after losing half his health.\n\nImage Summary:\nThis image is a screenshot from the \"Black Wind King\" boss fight, illustrating the guide's content. It shows a player character in the foreground dodging an attack from the large, humanoid Black Wind King in a dark, cave-like setting. The boss's health bar is about half-depleted, a point in the fight the text identifies as a shift to more aggressive attacks. Dialogue from the boss, \"Burn, rob, and kill. Such are the deeds of you monkeys,\" is displayed at the bottom, capturing a moment of the intense combat described in the guide.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, detailing the Black Wind King's more complex combos in his aggressive phase. It recommends using specific spells to counter his teleportation attacks. The guide concludes by describing the boss's defeat, where he retreats to his true form, leaving behind the \"Cloud Step\" spell as a reward for the player."
+    },
+    {
+      "fused_score": 0.4348051786422729,
+      "bm25_score": 0.0,
+      "dense_score": 0.6211502552032471,
+      "metadata": {
+        "h2_title": "Black Wind King Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7a/Wukong_BlackWind_11.jpg",
+        "h1_title": "Black Wind King",
+        "h3_title": "",
+        "source_file": "66.Black_Wind_King.md",
+        "alt_text": "Wukong BlackWind 11.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Black Wind King, a mandatory boss in the game \"Black Myth Wukong.\" It serves as a guide for the first phase of the fight, detailing the boss's human-form attacks. These include various spear combos, a close-range flame breath attack, a staggering kick, and a transformation into a \"wisp-like thing\" that dashes around the arena.\n\nImage Summary:\nThis image illustrates a moment from the \"Black Wind King\" boss fight. In the background, the boss has transformed into a smoky, indistinct \"wisp-like thing,\" which the text describes as one of his signature attacks. The player character stands in the foreground of the dark, outdoor arena, facing this ethereal form of the boss.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, describing the second half of the battle. The Black Wind King becomes more aggressive, disappearing in gusts of wind and reappearing mid-combo. The guide provides strategies for this phase, including using a specific spell to counter his teleports. Upon defeat, the boss retreats and the player is rewarded with a new spell called \"Cloud Step.\""
+    },
+    {
+      "fused_score": 0.27529661064359473,
+      "bm25_score": 0.9176553688119824,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h2_title": "Deer Sight Forest",
+        "h3_title": "Yaoguai Chief - Cloudtreading Deer",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/65/Foothills_Walkthrough_%2861%29.png",
+        "alt_text": "Foothills Walkthrough \\(61\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a walkthrough for a game, detailing the first phase of a boss fight against the \"Cloudtreading Deer\" in the \"Deer Sight Forest\" area. It describes the deer's attacks, which involve frost and tornadoes, and recommends specific items and strategies for players to use during this initial stage of the encounter.\n\nImage Summary:\nThis image illustrates the second phase of the boss fight against the Cloudtreading Deer, as described in the surrounding text. It shows the player character facing the deer, which is now lying in a large, dark red pool of its own blood that has covered the snowy ground. This visual represents the dramatic shift in the fight's environment and mechanics that the guide is explaining.\n\nFollowing Text Summary:\nThe following text describes the gameplay mechanics for the second phase of the fight shown in the image. It explains that the pool of blood is poisonous and that the deer will use new blood-based projectile attacks. The guide advises on how to manage the poison, bait the deer out of the blood, and ultimately defeat it to receive a reward and proceed to the next area."
+    },
+    {
+      "fused_score": 0.27182296610039286,
+      "bm25_score": 0.9060765536679762,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h2_title": "Deer Sight Forest",
+        "h3_title": "Yaoguai Chief - Cloudtreading Deer",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/38/Foothills_Walkthrough_%2858%29.png",
+        "alt_text": "Foothills Walkthrough \\(58\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text is a walkthrough for a section called \"Deer Sight Forest\" in a game. It introduces a boss encounter with the \"Yaoguai Chief - Cloudtreading Deer.\" The guide explains the deer's initial attacks, which include using its horns, creating frost damage, and kicking. It highlights that the most dangerous aspect of this first phase is the deer's ability to create numerous hard-to-avoid tornadoes.\n\nImage Summary:\nThis image illustrates the boss fight described in the text. It shows a large deer with antlers, the \"Cloudtreading Deer,\" leaping through the air in a rocky, snowy landscape. The deer is surrounded by several large, vertical columns of white mist, visually representing the dangerous \"tornadoes\" mentioned as one of its key attacks in the walkthrough.\n\nFollowing Text Summary:\nThe text continues the strategy guide for defeating the Cloudtreading Deer. It recommends specific tactics for dealing with the tornadoes shown in the image, such as using a \"Wind Tamer\" vessel or keeping a distance. The guide then details the fight's second phase, where the deer creates poisonous pools of blood and is joined by an ally character. After the deer is defeated, the player receives an item and is directed to the next location."
+    },
+    {
+      "fused_score": 0.26643803071545974,
+      "bm25_score": 0.8881267690515325,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "155.Cloudtreading_Deer.md",
+        "h1_title": "Cloudtreading Deer",
+        "h2_title": "Cloudtreading Deer Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3d/Foothills_Walkthrough_%2863%29.png",
+        "alt_text": "Foothills Walkthrough \\(63\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a guide for the first phase of a boss fight against the \"Cloudtreading Deer.\" It details the deer's frost and tornado-based attacks and recommends strategies for dealing with them. The text concludes by describing the transition to the second phase, where the deer begins to bleed, creating poisonous pools of blood on the ground.\n\nImage Summary:\nThis image illustrates the beginning of the second phase of the \"Cloudtreading Deer\" boss fight, as described in the text. In a dark, snowy environment, the deer stands as a large pool of its blood spreads across the ground, creating a new, poisonous hazard for the player to navigate.\n\nFollowing Text Summary:\nThe following text provides strategies for the second phase of the fight depicted in the image. It advises the player to manage their time in the poisonous blood, bait the deer out of the pools to attack it on safe ground, and use a specific item to temporarily down the boss."
+    },
+    {
+      "fused_score": 0.2639173490046304,
+      "bm25_score": 0.8797244966821013,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h2_title": "Deer Sight Forest",
+        "h3_title": "Yaoguai Chief - Cloudtreading Deer",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/75/Foothills_Walkthrough_%2857%29.png",
+        "alt_text": "Foothills Walkthrough \\(57\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text is a walkthrough for a game area called \"Deer Sight Forest.\" It guides the player to a boss encounter with a \"Yaoguai Chief\" named the Cloudtreading Deer, found beneath a red tree. The guide begins to explain the strategy for the first phase of the fight, noting that the deer uses its horns to sweep at the player and can slam the ground to create ripples of frost damage.\n\nImage Summary:\nThis image depicts the boss battle against the \"Yaoguai Chief - Cloudtreading Deer\" described in the walkthrough. The large, antlered creature is shown in a dynamic, aggressive pose amidst a swirl of mist and debris in a snowy, mountainous environment. This visual corresponds to the text's description of the encounter, capturing the frosty, atmospheric setting of the \"Deer Sight Forest\" and the beginning of the fight. A smaller figure, presumably the player, is visible on the right.\n\nFollowing Text Summary:\nThe text continues the strategy guide for defeating the Cloudtreading Deer. It details the two phases of the fight: the first involves dodging frost attacks and tornadoes, while the second phase begins when the deer starts to bleed, creating pools of poison. An ally character appears to help in the second phase. After defeating the boss, the player receives a reward and is instructed on how to find the next objective."
+    },
+    {
+      "fused_score": 0.25898267788348556,
+      "bm25_score": 0.8632755929449518,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h2_title": "Deer Sight Forest",
+        "h3_title": "Yaoguai Chief - Cloudtreading Deer",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/14/Foothills_Walkthrough_%2854%29.png",
+        "alt_text": "Foothills Walkthrough \\(54\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text is a walkthrough for a game, specifically for the \"Deer Sight Forest\" area. It introduces a boss called the \"Yaoguai Chief - Cloudtreading Deer,\" found under a red tree in a clearing. The guide begins to detail the strategy for the first phase of the fight, explaining that the deer uses frost attacks and creates tornadoes, and recommends specific items and abilities to counter them.\n\nImage Summary:\nThis image from the walkthrough shows the player's character confronting the \"Cloudtreading Deer\" boss. The large, white-furred deer-like creature with prominent antlers is in a downed or kneeling position on rocky, snow-covered ground. The scene takes place in a dark, wintry environment, visually representing the boss and the arena for the fight described in the text.\n\nFollowing Text Summary:\nThe text continues the boss fight strategy, describing the deer's second phase where it attacks with pools and projectiles of poisonous blood. It advises on how to manage this phase with help from another character and suggests baiting the deer out of the blood. After the fight, the player receives a reward and is given directions to the next boss."
+    },
+    {
+      "fused_score": 0.2547598511203508,
+      "bm25_score": 0.8491995037345027,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "155.Cloudtreading_Deer.md",
+        "h1_title": "Cloudtreading Deer",
+        "h2_title": "Cloudtreading Deer Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/65/Foothills_Walkthrough_%2861%29.png",
+        "alt_text": "Foothills Walkthrough \\(61\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide for the first phase of a boss fight against the \"Cloudtreading Deer.\" In this phase, the deer is agile and uses frost and tornado attacks in a snowy environment. The guide recommends players be aggressive, use spells to keep the deer from moving away, and equip a specific item to negate its tornado attacks.\n\nImage Summary:\nThis image depicts the beginning of the second phase of the \"Cloudtreading Deer\" boss fight. As described in the surrounding text, the deer is shown lying in a large, spreading pool of its own blood on the icy battlefield. The player character stands within this pool, illustrating the new poisonous environmental hazard that defines this stage of the encounter.\n\nFollowing Text Summary:\nThe text explains that after appearing defeated, the deer begins its second phase. Its blood spills out, creating poisonous pools and projectiles that harm the player. The guide advises players to use an antidote, avoid the blood, and try to lure the deer onto safe ground. It also notes that an ally will appear to assist the player during this phase."
+    },
+    {
+      "fused_score": 0.25285456470900514,
+      "bm25_score": 0.8428485490300172,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "155.Cloudtreading_Deer.md",
+        "h1_title": "Cloudtreading Deer",
+        "h2_title": "Cloudtreading Deer Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/18/Foothills_Walkthrough_%2851%29.png",
+        "alt_text": "Foothills Walkthrough \\(51\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide for the first phase of a boss fight against the \"Cloudtreading Deer.\" This phase involves the deer using frost attacks and creating tornadoes. The guide explains that when this phase ends, the fight transitions to a second phase, where the deer bleeds, creating poisonous pools of blood on the ground.\n\nImage Summary:\nThis image illustrates the beginning of the second phase of the Cloudtreading Deer boss fight. In a snowy, rocky clearing, the deer-like boss stands in a large pool of its own blood. Several dark, spherical orbs of blood float in the air around it, and the player character is visible in the foreground, preparing to engage.\n\nFollowing Text Summary:\nThe text continues the guide for the second phase of the fight. It advises the player to avoid the poisonous pools of blood and homing blood-orb projectiles, as depicted in the image. It also mentions that an ally, Zhu Bajie, will appear to assist the player during this phase."
+    },
+    {
+      "fused_score": 0.24376531124683987,
+      "bm25_score": 0.8125510374894662,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h2_title": "Deer Sight Forest",
+        "h3_title": "Yaoguai Chief - Cloudtreading Deer",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e2/Foothills_Walkthrough_%28140%29.png",
+        "alt_text": "Foothills Walkthrough \\(140\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a walkthrough for the \"Deer Sight Forest\" area in a game. It provides a detailed strategy for defeating a boss named \"Yaoguai Chief - Cloudtreading Deer.\" The guide explains the boss's two-phase attack patterns, which involve frost, tornadoes, and poison, and recommends specific items and tactics to counter them. The section concludes after the player has defeated the deer.\n\nImage Summary:\nThis image serves as a visual guide for navigation. It shows a character flying on a cloud high above a vast, forested mountain landscape. A large red arrow points to a specific location on a distant cliff face, indicating the player's next destination as described in the walkthrough.\n\nFollowing Text Summary:\nThe following text provides instructions for what to do after defeating the Cloudtreading Deer. It directs the player to return to a specific point, fly up high, and head towards a rocky cliff. The goal is to find a clearing next to a tall white tree, which is the location of the next boss, the \"final Poison Chief.\""
+    },
+    {
+      "fused_score": 0.24272844334889598,
+      "bm25_score": 0.8090948111629866,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "155.Cloudtreading_Deer.md",
+        "h1_title": "Cloudtreading Deer",
+        "h2_title": "How to Find Cloudtreading Deer",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/65/Foothills_Walkthrough_%28139%29.png",
+        "alt_text": "Foothills Walkthrough \\(139\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text provides instructions for finding a character named \"Cloudtreading Deer.\" It directs the reader to an area marked by red trees and lightning, where they will find a \"Keeper's Shrine\" on the left side of a clearing.\n\nImage Summary:\nThis image visually depicts the location described in the text. It shows a misty, rocky clearing with prominent red-leafed trees. On the left, a small, shrine-like structure is visible, corresponding to the \"Keeper's Shrine\" mentioned as a key landmark for finding the Cloudtreading Deer.\n\nFollowing Text Summary:\nThe text confirms that the structure in the image is the \"Deer Sight Forest Keeper's Shrine.\" It instructs the reader to activate it and then proceed toward the red tree in the center of the clearing, where the Cloudtreading Deer is located."
+    },
+    {
+      "fused_score": 0.20921153769224646,
+      "bm25_score": 0.6973717923074882,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h2_title": "Deer Sight Forest",
+        "h3_title": "Yaoguai Chief - Poison Chief 3",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/65/Foothills_Walkthrough_%28139%29.png",
+        "alt_text": "Foothills Walkthrough \\(139\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is from a walkthrough for a game, detailing the \"Deer Sight Forest\" area. It provides a table of contents for various locations and bosses. The specific section leading into the image is titled \"Yaoguai Chief - Poison Chief 3,\" indicating an upcoming boss encounter.\n\nImage Summary:\nThis image displays a desolate and misty, rocky clearing, which serves as a visual guide for the \"Deer Sight Forest\" area described in the walkthrough. The scene is characterized by distinctive trees with bright red leaves. Based on the surrounding text, this location is the setting for an encounter with a boss and contains a \"Keeper's Shrine,\" a small, smoking structure visible on the left.\n\nFollowing Text Summary:\nThe following text provides instructions for the player, directing them to activate the \"Deer Sight Forest Keeper's Shrine\" within this area. Afterward, they are to head toward a red tree in the middle of the clearing, where they will find a character named the \"Cloudtreading Deer.\""
+    },
+    {
+      "fused_score": 0.1198493851916486,
+      "bm25_score": 0.3994979506388287,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "391.Thunder_Tail.md",
+        "h1_title": "Thunder Tail",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/66/Wukong_RedLoong_7.jpg",
+        "alt_text": "Wukong RedLoong 7.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes \"Thunder Tail,\" a unique crafting material from the game \"Black Myth: Wukong.\" This material is used to craft special gear, such as the Loongwreathe Staff. To acquire the Thunder Tail, players must defeat a boss named Red Loong, a fight that can only be initiated after obtaining Loong Scales.\n\nImage Summary:\nBased on the context, this image from \"Black Myth: Wukong\" likely depicts the boss battle with \"Red Loong.\" The scene shows a large, dragon-like creature in a dark, rocky setting, surrounded by glowing particles and a bright flash of light, suggesting an intense combat encounter. The image serves to visually represent the boss that players must defeat to obtain the \"Thunder Tail\" material.\n\nFollowing Text Summary:\nThe text directs readers to other guides for \"Black Myth: Wukong,\" covering a wide range of in-game items. This indicates that the page is part of a larger collection of informational content designed to help players find all items within the game."
+    },
+    {
+      "fused_score": 0.11266691533267095,
+      "bm25_score": 0.37555638444223655,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "397.Mountain-Shaking_Claw.md",
+        "h1_title": "Mountain-Shaking Claw",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9d/Wukong_Turtle_35.jpg",
+        "alt_text": "Wukong Turtle 35.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a unique crafting material in the game \"Black Myth: Wukong\" called the \"Mountain-Shaking Claw.\" To obtain this item, which is used to craft the Golden Loong Staff, the player must defeat a boss named Cyan Loong.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle described in the text. The player character is in the foreground, facing a large, dark, monstrous creature identified by its health bar as \"Cyan Loong.\" The fight takes place in a stormy, desolate landscape, and this encounter is necessary to acquire the \"Mountain-Shaking Claw\" material.\n\nFollowing Text Summary:\nThe text serves as a navigational guide, directing the reader to other resources and guides for \"Black Myth: Wukong,\" covering topics like weapons, armor, and various other in-game items."
+    },
+    {
+      "fused_score": 0.10853517354090302,
+      "bm25_score": 0.36178391180301006,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "392.Samadhi_Wind_Agate.md",
+        "h1_title": "Samadhi Wind Agate",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b3/Wukong_Yellow_52.jpg",
+        "alt_text": "Wukong Yellow 52.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes \"Samadhi Wind Agate,\" a unique crafting material in the game \"Black Myth: Wukong.\" This material is used to craft special gear, such as the Rat Sage Staff. To acquire it, the player must defeat a boss named Yellow Wind Sage at a location called Yellow Wind Ridge.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" illustrating the boss battle described in the text. It shows a player character facing a large enemy identified by a health bar as \"Yellow Wind Sage.\" The confrontation takes place in a barren, sandy environment, with a prominent golden energy effect between the two figures, depicting an attack or a magical barrier. The image's purpose is to visually show the boss that must be defeated to obtain the Samadhi Wind Agate.\n\nFollowing Text Summary:\nThe following text serves as a navigational guide, encouraging readers to explore other related content. It points them towards comprehensive guides for \"Black Myth: Wukong,\" covering locations for all weapons, armor, and various other collectible items and abilities within the game."
+    }
+  ]
+}

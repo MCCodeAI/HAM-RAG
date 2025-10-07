@@ -1,0 +1,782 @@
+{
+  "question": "Where is the Yellow-Robed Squire located in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "gpt-5-2025-08-07"
+  },
+  "filename": "83.Yellow-Robed_Squire-2.md",
+  "difficulty": "2",
+  "doc_difficulty": "3",
+  "text_results": [
+    {
+      "fused_score": 0.8715749144554137,
+      "bm25_score": 1.0,
+      "dense_score": 0.8165355920791626,
+      "metadata": {
+        "source_file": "83.Yellow-Robed_Squire.md",
+        "h1_title": "Yellow-Robed Squire",
+        "chunk_index": 1
+      },
+      "document": "The Yellow-Robed Squire is a optional Character questline culminating in a boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located at the far end of the Fright Cliff, you'll first have to fetch several items for this Drunken Boar before you can fight him to unlock a Secret Area."
+    },
+    {
+      "fused_score": 0.7210122766128633,
+      "bm25_score": 0.8348532921842249,
+      "dense_score": 0.6722232699394226,
+      "metadata": {
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "h1_title": "Drunken Boar Questline",
+        "chunk_index": 1
+      },
+      "document": "The Drunken Boar (aka Drunken Pig or his official name, the Yellow-Robed Squire) is a character you can meet and also fight in Chapter 2 of Black Myth Wukong. This character will ask you to complete a side quest for him that will unlock Chapter 2’s Secret Area: The Kingdom of Sahali."
+    },
+    {
+      "fused_score": 0.6755902366826815,
+      "bm25_score": 0.5943680461876535,
+      "dense_score": 0.7103997468948364,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "h2_title": "How to Find the Boar After the Crouching Tiger Temple",
+        "chunk_index": 17
+      },
+      "document": "Thankfully, it's not too hard to find the Yellow-Robed Squire again but you'll need to have beaten the First Prince of Flowing Sands and grabbed the Arhat Gold Piece before you can continue. When you've met these conditions, he returns to the area where you first found him. This time, however, he won't be sitting on the rock."
+    },
+    {
+      "fused_score": 0.653656354458986,
+      "bm25_score": 0.6000261005820775,
+      "dense_score": 0.6766407489776611,
+      "metadata": {
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "h1_title": "Drunken Boar Questline",
+        "h2_title": "Where to Find the Drunken Boar",
+        "chunk_index": 2
+      },
+      "document": "You can first meet the Yellow-Robed Squire Boar in the Fright Cliff region of the Yellow Wind Ridge. Head through the Fright Cliff area to reach the **Rockrest Flat Shrine** , and continue to the back of this area past a small destructible wooden fence to find a large dry field."
+    },
+    {
+      "fused_score": 0.6368888998718265,
+      "bm25_score": 0.624573119710288,
+      "dense_score": 0.6421670913696289,
+      "metadata": {
+        "source_file": "86.Yellow_Wind_Sage.md",
+        "h1_title": "Yellow Wind Sage",
+        "chunk_index": 1
+      },
+      "document": "The Yellow Wind Sage is a required Yaoguai King and the final boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located at the center of the large black tornado in the Yellow Wind Formation in the center of the region, you'll need two Key Items to open a path to him."
+    },
+    {
+      "fused_score": 0.6290219987311453,
+      "bm25_score": 0.5292117678054474,
+      "dense_score": 0.6717978119850159,
+      "metadata": {
+        "source_file": "83.Yellow-Robed_Squire.md",
+        "h1_title": "Yellow-Robed Squire",
+        "h2_title": "Where to Find the Yellow-Robed Squire",
+        "chunk_index": 6
+      },
+      "document": "Finally, the Yellow-Robed Squire will return to near where you first met him, looking for a missing Gold Piece held by one of the Rat Princes. You can find this by defeating the First Prince of Flowing Sands in the Valley of Despair, and obtaning the Arhat Gold Piece from him. Return to Rockrest Flat, and the boar will fight you for the gold."
+    },
+    {
+      "fused_score": 0.613236395779787,
+      "bm25_score": 0.5376312873878031,
+      "dense_score": 0.6456385850906372,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "h2_title": "How to Find the Boar at Crouching Tiger Temple",
+        "chunk_index": 16
+      },
+      "document": "From the Temple Entrance Keeper's Shrine, head up the stairs and take the turning on the right just before you reach the top. You'll see the Yellow-Robed Squire slouched against the wall. When you speak to him he'll ask you for a treat of a **Jade Lotus**. If you don't have any of these, look for areas where there's water. You just need one; when you have it, bring it back to him and he'll move on from the Crouching Tiger Temple."
+    },
+    {
+      "fused_score": 0.4531098365783691,
+      "bm25_score": 0.0,
+      "dense_score": 0.6472997665405273,
+      "metadata": {
+        "h2_title": "Chapter 3 Walkthrough Sections",
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md",
+        "h1_title": "Chapter 3 - White Snow, Ice Cold",
+        "chunk_index": 2
+      },
+      "document": "Chapter 3 of Black Myth: Wukong takes place in the frigid mountains of The New West, where the devious Yellowbrow has taken control of one of the Great Sage's six senses for his own ends."
+    },
+    {
+      "fused_score": 0.4529564201831817,
+      "bm25_score": 0.0,
+      "dense_score": 0.6470806002616882,
+      "metadata": {
+        "h1_title": "Yellow Sand Formation Walkthrough",
+        "chunk_index": 1,
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md"
+      },
+      "document": "The Yellow Sand Formation is final main region of Chapter 2 in the Yellow Wind Ridge of Black Myth: Wukong. Below you'll find a guide both for exploring the optional area of the Windrest Hamlet and the Tiger's Acolyte, as well as the final main boss fight against the Yellow Wind Sage."
+    },
+    {
+      "fused_score": 0.4524978399276733,
+      "bm25_score": 0.0,
+      "dense_score": 0.6464254856109619,
+      "metadata": {
+        "h1_title": "Silk",
+        "source_file": "383.Silk.md",
+        "chunk_index": 2
+      },
+      "document": "Below, you can find a breakdown of all the locations where Silk can be found throughout Black Myth: Wukong, the majority of which are in Chapter 2 - Yellow Wind Ridge and onwards."
+    },
+    {
+      "fused_score": 0.4510293066501617,
+      "bm25_score": 0.0,
+      "dense_score": 0.6443275809288025,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "h1_title": "Yellowbrow",
+        "chunk_index": 1
+      },
+      "document": "Yellowbrow is a required Yaoguai King fight that you can encounter at the end of Chapter 3 in Black Myth Wukong. Located at the end of the New Thunderclap Temple, you'll have to defeat him twice in a drawn out battle to claim the Sage's Relic he guards."
+    },
+    {
+      "fused_score": 0.4486063957214355,
+      "bm25_score": 0.0,
+      "dense_score": 0.6408662796020508,
+      "metadata": {
+        "chunk_index": 2,
+        "h1_title": "Chapter 2 Walkthrough Sections",
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md"
+      },
+      "document": "Chapter 2 of Black Myth: Wukong takes place in the arid badlands of the Yellow Wind Ridge, where a mysterious Rat Sage has taken control of the region with his Yaoguai army."
+    },
+    {
+      "fused_score": 0.44701294302940364,
+      "bm25_score": 0.0,
+      "dense_score": 0.6385899186134338,
+      "metadata": {
+        "source_file": "330.Fiery_Gourd.md",
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location",
+        "chunk_index": 3,
+        "h1_title": "Fiery Gourd"
+      },
+      "document": "The Fiery Gourd in Black Myth: Wukong can be found in Mindfulness Cliff in the Valley of Ecstasy in The New West. From the Shrine, drop down into the area below and continue through the caves and cliffs."
+    },
+    {
+      "fused_score": 0.4430448532104492,
+      "bm25_score": 0.0,
+      "dense_score": 0.6329212188720703,
+      "metadata": {
+        "h1_title": "Non-Pure",
+        "chunk_index": 4,
+        "h2_title": "Where to Find Non-Pure",
+        "source_file": "107.Non-Pure.md"
+      },
+      "document": "In fact, you'll find him just to the right of the large inner courtyard leading up to the Mahavira Hall Shrine where Yellowbrow awaits. After defeating the two Dark-faced Overlords guarding the courtyard, you'll find him in a small building standing over a Meditation Spot."
+    },
+    {
+      "fused_score": 0.4386317431926727,
+      "bm25_score": 0.0,
+      "dense_score": 0.6266167759895325,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "h1_title": "Temple of Yellow Flowers Walkthrough"
+      },
+      "document": "The Temple of Yellow Flowers is the final main area of Black Myth: Wukong's Chapter 4, located high above the Webbed Hollow on. Below you'll find a guide for the final area of The Webbed Hollow, including how to track down the Violet Spider and defeat the Hundred-Eyed Daoist Master, as well as getting a rematch with the Venom Daoist to unlock a Secret Area, and finding the last Purple Talisman Altar."
+    },
+    {
+      "fused_score": 0.43739335536956786,
+      "bm25_score": 0.0,
+      "dense_score": 0.6248476505279541,
+      "metadata": {
+        "source_file": "154.Gold_Armored_Rhino.md",
+        "chunk_index": 1,
+        "h1_title": "Gold Armored Rhino"
+      },
+      "document": "Gold Armored Rhino is one of the main Yaoguai Chiefs you'll need to find in Chapter 6 of Black Myth: Wukong. You can find it at the Rhino Watch Slope, which the Feng-Tail General will conveniently take you to."
+    },
+    {
+      "fused_score": 0.43608082532882686,
+      "bm25_score": 0.0,
+      "dense_score": 0.6229726076126099,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Gall Gem Location",
+        "h1_title": "Gall Gem",
+        "chunk_index": 4,
+        "source_file": "350.Gall_Gem.md"
+      },
+      "document": "The Gall Gem Soak in Black Myth: Wukong can be found in Bamboo Grove \\- Marsh of White Mist Shrine in Black Wind Mountain after talking to the Shen Monkey Vendor upon freeing him from the enemy attacking him."
+    },
+    {
+      "fused_score": 0.434440016746521,
+      "bm25_score": 0.0,
+      "dense_score": 0.6206285953521729,
+      "metadata": {
+        "h1_title": "Yellow Sand Formation Walkthrough",
+        "chunk_index": 3,
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md"
+      },
+      "document": "The Yellow Wind Formation is the final sub-region you’ll need to explore in Chapter 2 of Black Myth Wukong to reach the Chapter Boss, but also includes a large optional village area of Windrest, and several paths leading to the boss from sealed stone doors. With multiple entrances and exits to this area, we’ll start with the first Shrine on the other side of the Crouching Tiger Temple."
+    },
+    {
+      "fused_score": 0.43217089772224426,
+      "bm25_score": 0.0,
+      "dense_score": 0.6173869967460632,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "116.Yellow_Loong.md",
+        "h1_title": "Yellow Loong"
+      },
+      "document": "Yellow Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 4 of Black Myth Wukong. Hiding across several rope bridges outside the middle of the Webbed Hollow, this boss can't be activated until you obtain a Key Item in the previous chapter. Yellow Loong is the final of four Loong Dragons that can be defeated to earn powerful weapon crafting materials."
+    },
+    {
+      "fused_score": 0.43123170733451843,
+      "bm25_score": 0.0,
+      "dense_score": 0.6160452961921692,
+      "metadata": {
+        "h1_title": "Chapter 2 - Yellow Sand, Desolate Dusk",
+        "chunk_index": 1,
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md"
+      },
+      "document": "Yellow Sand, Desolate Dusk is the second Chapter of Black Myth Wukong, taking place on the Yellow Wind Ridge where the Destined One meets a strange headless musician. This Walkthrough is divided up by the major regions in this chapter within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way."
+    },
+    {
+      "fused_score": 0.2609139229636424,
+      "bm25_score": 0.8697130765454748,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "h1_title": "Drunken Boar Questline",
+        "h2_title": "Return to Rockrest Flat",
+        "chunk_index": 14
+      },
+      "document": "Unfortunately, he’s not too pleased that you’re in possession of the gold, and the Yellow-Robed Squire will challenge you to a duel!"
+    },
+    {
+      "fused_score": 0.24556391283634021,
+      "bm25_score": 0.8185463761211341,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "chunk_index": 3
+      },
+      "document": "* How to Find the Yellow-Robed Squire (Drunken Boar NPC)\n* How to Get the Sobering Stone Method 1\n* How to Get the Sobering Stone Method 2\n* Take the Sobering Stone to the Yellow-Robed Squire\n* How to Find the Boar at Crouching Tiger Temple\n* How to Find the Boar After the Crouching Tiger Temple"
+    },
+    {
+      "fused_score": 0.22976492139152804,
+      "bm25_score": 0.7658830713050935,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "h1_title": "Fright Cliff Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "Fright Cliff is one of two possible second main regions of Chapter 2 in the Yellow Wind Ridge of Black Myth: Wukong. Below you'll find a guide for the Fright Cliff Region and its side quests for the Man-in-Stone and Yellow-Robed Squire, as well as how to defeat its many bosses that include the Mother of Stones and Stone Vanguard to get the Sterness of Stone."
+    },
+    {
+      "fused_score": 0.22108437525695088,
+      "bm25_score": 0.7369479175231696,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 2 Secrets",
+        "h2_title": "The Druken Boar and the Kindgom of Sahali",
+        "h3_title": "Relevant Guide Pages",
+        "chunk_index": 37
+      },
+      "document": "* Drunken Boar Questline\n  * Yellow-Robed Squire Fight\n  * How to Unlock the Chapter 2 Secret Area\n  * Chapter 2 Secret - Kingdom of Sahali Walkthrough"
+    },
+    {
+      "fused_score": 0.22108437525695088,
+      "bm25_score": 0.7369479175231696,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "h2_title": "Take the Sobering Stone to the Yellow-Robed Squire",
+        "chunk_index": 15
+      },
+      "document": "Once you have the Sobering Stone, bring it back to the Yellow-Robed Squire in Rockrest Flat. Once you've given the boar the stone, he'll move on to the Crouching Tiger Temple."
+    },
+    {
+      "fused_score": 0.1882431566339293,
+      "bm25_score": 0.6274771887797643,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "h2_title": "How to Find the Yellow-Robed Squire (Drunken Boar NPC)",
+        "chunk_index": 4
+      },
+      "document": "The first step to getting into the Chapter 2 secret area is to find the **Yellow-Robed Squire.** You won't be able to do this until you pass through Sandgate Village and into Fright Cliff. Pass by the Squall Hideout Keeper’s Shrine and continue on the Rockrest Flat."
+    },
+    {
+      "fused_score": 0.17834036035076584,
+      "bm25_score": 0.5944678678358861,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "83.Yellow-Robed_Squire.md",
+        "h1_title": "Yellow-Robed Squire",
+        "h2_title": "Where to Find the Yellow-Robed Squire",
+        "chunk_index": 4
+      },
+      "document": "Before you fight the Yellow-Robed Squire, you'll first need to sober him up with an appropriately named Sobering Stone. One can be bought from the Man-in-Stone after you've completed his questline earlier in the region and he's opened his shop. If you don't want to buy one, you can also find one in a glowing pot located in the Windrest Hamlet just past the Windrest Bridge in the Yellow Wind Formation area. Search for a large house on the left as you enter the village, and you'll find it in an alcove guarded by a Blazebone enemy."
+    },
+    {
+      "fused_score": 0.1781890887406697,
+      "bm25_score": 0.5939636291355657,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "chunk_index": 4
+      },
+      "document": "| Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Black Wind Mountain | Yellow Wind Ridge | The New West |\n| The Webbed Hollow | Flaming Mountains |                                                              |"
+    },
+    {
+      "fused_score": 0.16937334592489361,
+      "bm25_score": 0.5645778197496454,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "h2_title": "How to Find the Yellow-Robed Squire (Drunken Boar NPC)",
+        "chunk_index": 6
+      },
+      "document": "Smash through the fence and go straight ahead to find the Yellow-Robed Squire on the rock. Unfortunately, you won't get much out of him except for retching and mentions of jars from Windrest until you find a **key itemcalled the Sobering Stone**. There are two ways to get hold of the item, so here's what you need to know."
+    },
+    {
+      "fused_score": 0.16581548759432946,
+      "bm25_score": 0.5527182919810982,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "121.Fungiwoman.md",
+        "h1_title": "Fungiwoman",
+        "chunk_index": 1
+      },
+      "document": "The Fungiwoman is an optional Yaoguai Chief boss fight that you can find during Chapter 4 of Black Myth Wukong, though she is not officially tracked as a yaoguai chief in your journal. Located in the Temple of Yellow Flowers on a high hill, she hides among Monkey-Head Mushrooms."
+    },
+    {
+      "fused_score": 0.1638969118665554,
+      "bm25_score": 0.5463230395551847,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "h1_title": "Chapter 2 Secret - Kingdom of Sahali Walkthrough",
+        "h2_title": "How to Access the Kingdom of Sahali",
+        "chunk_index": 4
+      },
+      "document": "In order to unlock this secret area, you need to find the Drunk Boar (the Yellow-Robed Squire) who can be found in the Rockrest Flat part of the Fright Cliff region in Chapter 2. Head straight to the back of the area from the shrine to find a small breakable wooden fence protected by a Spearbone enemy."
+    },
+    {
+      "fused_score": 0.16046629447738944,
+      "bm25_score": 0.5348876482579649,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "345.Sunset_of_the_Nine_Skies.md",
+        "h1_title": "Sunset of the Nine Skies",
+        "chunk_index": 1
+      },
+      "document": "Sunset of the Nine Skies is one of the Drinks in Black Myth: Wukong. It is one of the trickier ones to find, located towards the end of The Webbed Hollow."
+    },
+    {
+      "fused_score": 0.15953476213957812,
+      "bm25_score": 0.5317825404652604,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "177.Buddha's_Eyeball_Locations.md",
+        "h1_title": "Buddha's Eyeball Locations",
+        "h2_title": "All 6 Black Myth: Wukong Buddha's Eyeball Locations",
+        "chunk_index": 3
+      },
+      "document": "There are six Buddha's Eyeballs in Black Myth: Wukong, which are found in the following locations in Yellow Wind Ridge:"
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6704456031322479,
+      "bm25_score": 1.0,
+      "dense_score": 0.5292080044746399,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.5088426383571372,
+      "bm25_score": 0.5501081652894767,
+      "dense_score": 0.4911574125289917,
+      "metadata": {
+        "source_file": "207.How_to_Open_the_Purple_Seal_Prison_Doors_in_the_Pagoda_Realm.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0a/How_to_Unlock_Purple_Magic_Seals_%2817%29.png",
+        "alt_text": "How to Unlock Purple Magic Seals \\(17\\).png"
+      },
+      "document": "A character in a yellow robe and a wide-brimmed hat stands in a reddish-brown cavern, facing a large, ornate, black metal gate. To the left, a pale, robed figure leans against the gate, next to a glowing purple, wreath-like object."
+    },
+    {
+      "fused_score": 0.4405076114776018,
+      "bm25_score": 0.2475207939552874,
+      "dense_score": 0.5232162475585938,
+      "metadata": {
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/54/Wukong_Sahali_8.jpg",
+        "alt_text": "Wukong Sahali 8.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game. The player's character, seen from behind, is in a combat stance facing an enemy identified by a health bar as \"Yellow-Robed Squire.\" The enemy is a large figure riding a four-legged beast and wielding a spear. The setting is a dry, grassy, and rocky landscape with dilapidated wooden structures in the background. The game's user interface, showing health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.4322943948731176,
+      "bm25_score": 0.2741145170481179,
+      "dense_score": 0.5000857710838318,
+      "metadata": {
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c3/Wukong_Sahali_2.jpg",
+        "alt_text": "Wukong Sahali 2.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game, showing a combat encounter in a desolate, rocky landscape. The player's character, seen from behind, is facing a large, beast-like enemy with glowing eyes that is kicking up a cloud of dust. The game's user interface is visible, displaying health bars, ability icons, and the enemy's name, \"Yellow-Robed Squire.\""
+    },
+    {
+      "fused_score": 0.42486820227536787,
+      "bm25_score": 0.2646369538914241,
+      "dense_score": 0.4935387372970581,
+      "metadata": {
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Wukong_Sahali_7.jpg",
+        "alt_text": "Wukong Sahali 7.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a combat scene in a dusty, arid landscape. A large, bipedal monster with a boar-like head and long, sharp claws, identified by a health bar as \"Yellow-Robed Squire,\" is lunging towards a smaller character on the ground. The image captures a moment of intense action, emphasized by motion blur, with the game's user interface visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3757912278175354,
+      "bm25_score": 0.0,
+      "dense_score": 0.5368446111679077,
+      "metadata": {
+        "alt_text": "Wukong Yellow 50.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/69/Wukong_Yellow_50.jpg",
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game, set in a rocky, cavernous area with large, weathered statues carved into the cliffside. An elderly man with white hair and a yellow robe, carrying gourds on his back, is speaking to a warrior in ornate armor who is seen from behind. Subtitles at the bottom of the screen indicate they are discussing a hidden treasure: \"a scale shed by the Old Loong King of Jing River upon his beheading.\""
+    },
+    {
+      "fused_score": 0.3667652368545532,
+      "bm25_score": 0.0,
+      "dense_score": 0.5239503383636475,
+      "metadata": {
+        "alt_text": "Wukong Sahali 12.jpg",
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c0/Wukong_Sahali_12.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a desolate, rocky landscape with ruined East Asian-style architecture. A character, seen from behind, confronts a large, anthropomorphic guard wielding a sword under a dilapidated stone gateway. According to the subtitles, the guard is speaking, saying, \"I am the vanguard of the Yellow Wind King. I patrol this land by royal decree.\" In the distant background, a pagoda and a large Buddha statue are visible."
+    },
+    {
+      "fused_score": 0.36458644866943357,
+      "bm25_score": 0.0,
+      "dense_score": 0.5208377838134766,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "alt_text": "Wukong Thunderclap 74.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/aa/Wukong_Thunderclap_74.jpg"
+      },
+      "document": "This video game screenshot captures a dramatic confrontation inside an ornate, temple-like structure. A large, bald character named Yellowbrow is unleashing a powerful lightning attack on a fallen opponent. According to the on-screen dialogue, Yellowbrow is telling the defeated figure, \"The front gate is sealed. Why not yield and join my disciples?\""
+    },
+    {
+      "fused_score": 0.3582434296607971,
+      "bm25_score": 0.0,
+      "dense_score": 0.511776328086853,
+      "metadata": {
+        "source_file": "159.Giant_Shigandang.md",
+        "alt_text": "Five Skandhas \\(21\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fc/Five_Skandhas_%2821%29.png"
+      },
+      "document": "This is a screenshot from a video game, showing a character in ornate golden armor, resembling the Monkey King, floating on a cloud and holding a staff. The character is positioned on the left, overlooking a vast, dimly lit valley with steep, forested mountains. A large, red arrow has been added to the image, pointing towards a specific area on a dark cliff face in the distance."
+    },
+    {
+      "fused_score": 0.3568041861057281,
+      "bm25_score": 0.0,
+      "dense_score": 0.5097202658653259,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f6/Wukong_YellowLoong_13.jpg",
+        "source_file": "116.Yellow_Loong.md",
+        "alt_text": "Wukong YellowLoong 13.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat scene in a dark, misty forest. The player character is facing a large, horned enemy named \"Yellow Loong,\" who is wielding a polearm and is surrounded by blue lightning. The game's user interface is visible, displaying the player's available items and special abilities."
+    },
+    {
+      "fused_score": 0.3564903855323791,
+      "bm25_score": 0.0,
+      "dense_score": 0.5092719793319702,
+      "metadata": {
+        "alt_text": "Wukong Snowhill 23.jpg",
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/51/Wukong_Snowhill_23.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game. The scene takes place in a snowy courtyard in front of a large, traditional East Asian-style building.\n\nIn the foreground, the player character, a monkey-like figure in a yellow tunic holding a staff, is viewed from behind. In the middle ground, a combat encounter is underway, featuring a large, muscular, shirtless enemy with a red health bar above his head. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.3536054730415344,
+      "bm25_score": 0.0,
+      "dense_score": 0.5051506757736206,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 46.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3519120931625366,
+      "bm25_score": 0.0,
+      "dense_score": 0.5027315616607666,
+      "metadata": {
+        "source_file": "116.Yellow_Loong.md",
+        "alt_text": "Wukong YellowLoong 17.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Wukong_YellowLoong_17.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a combat encounter in a dark, lush forest. In the foreground, a player character is facing a humanoid enemy named \"Yellow Loong,\" who is levitating in mid-air with a glowing chest and holding a curved weapon. The game's user interface, including health bars and ability icons, is visible around the edges of the screen."
+    },
+    {
+      "fused_score": 0.35109753012657163,
+      "bm25_score": 0.0,
+      "dense_score": 0.5015679001808167,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 40.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e0/Wukong_LowerHollow_40.jpg"
+      },
+      "document": "This is a screenshot from a video game showing an intense combat scene in a courtyard with cherry blossom trees. A monkey-like warrior, presumably the player character, is in a low stance facing a large, pig-like enemy named Zhu Bajie. The enemy is surrounded by a cloud of blue energy and flying debris, suggesting a powerful attack or impact. Subtitles at the bottom of the screen show Zhu Bajie saying, \"Darn it! Did you see all of that? You think I'm a bad joke, don't you?\". The image includes various user interface elements, such as health bars and ability icons."
+    },
+    {
+      "fused_score": 0.3510797560214996,
+      "bm25_score": 0.0,
+      "dense_score": 0.5015425086021423,
+      "metadata": {
+        "source_file": "116.Yellow_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9a/Wukong_YellowLoong_6.jpg",
+        "alt_text": "Wukong YellowLoong 6.jpg"
+      },
+      "document": "This is a video game screenshot depicting a combat scene in a dark, lush forest. A character in ornate armor is on the ground, positioned below a large, partially obscured enemy named \"Yellow Loong.\" The enemy is emitting a shower of glowing red and orange sparks. The game's user interface, showing health bars and ability icons, is visible at the bottom and right of the screen."
+    },
+    {
+      "fused_score": 0.3471786320209503,
+      "bm25_score": 0.0,
+      "dense_score": 0.4959694743156433,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6d/Wukong_Thunderclap_80.jpg",
+        "alt_text": "Wukong Thunderclap 80.jpg"
+      },
+      "document": "This is a screenshot from a video game, capturing a boss fight within a dark, ornate temple. A colossal figure in yellow robes, identified by a health bar as \"Yellowbrow,\" is unleashing a powerful blast of light and energy. In the foreground, a smaller character lies defeated on the stone floor, while the background is filled with numerous Buddhist-style statues and intricate carvings."
+    },
+    {
+      "fused_score": 0.3466621398925781,
+      "bm25_score": 0.0,
+      "dense_score": 0.49523162841796875,
+      "metadata": {
+        "alt_text": "Wukong YellowFlower 67.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b5/Wukong_YellowFlower_67.jpg",
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md"
+      },
+      "document": "This is a screenshot from a video game, showing a battle in a vibrant field of yellow flowers surrounded by trees and rocky cliffs. The central figure is a large, monstrous boss, identified by a health bar as the \"Hundred-Eyed Daoist Master.\" The creature has the muscular, bearded upper body of a man and the multi-legged, insect-like lower body. It is raising a glowing hand towards the sky as streaks of golden light descend nearby. A smaller player character is seen at the monster's base, engaged in combat."
+    },
+    {
+      "fused_score": 0.34531059861183167,
+      "bm25_score": 0.0,
+      "dense_score": 0.4933008551597595,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d1/Wukong_Yellow_70.jpg",
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "alt_text": "Wukong Yellow 70.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a boss fight against a large, fiery creature named \"Yellow Wind Sage\" in a sandy environment. The user interface is visible, displaying the enemy's health bar and on-screen instructions for a \"Light Attack 'Moon Dance'\" and a \"Heavy Attack 'Moon Chase'\"."
+    },
+    {
+      "fused_score": 0.3446683526039123,
+      "bm25_score": 0.0,
+      "dense_score": 0.49238336086273193,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/27/Wukong_YellowLoong_4.jpg",
+        "alt_text": "Wukong YellowLoong 4.jpg",
+        "source_file": "116.Yellow_Loong.md"
+      },
+      "document": "This is a screenshot of a third-person video game, showing a combat encounter in a dark, lush forest. In the center, a large, monstrous creature with a grey body and tree-like roots, identified by a health bar as \"Yellow Loong,\" is being fought. The game's user interface is visible, displaying available items like \"Evil Repelling Medicament\" and \"Longevity Decoction,\" as well as special abilities such as \"Rock Solid\" and \"Immobilize.\""
+    },
+    {
+      "fused_score": 0.34451589584350584,
+      "bm25_score": 0.0,
+      "dense_score": 0.49216556549072266,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b3/Wukong_Yellow_52.jpg",
+        "alt_text": "Wukong Yellow 52.jpg",
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person video game, showing a player character in combat with a large, imposing enemy named \"Yellow Wind Sage\". The battle takes place in a barren, rocky desert landscape. A large, swirling wave of golden energy is visible in the foreground, and the screen displays a user interface with health bars, ability icons, and button prompts."
+    },
+    {
+      "fused_score": 0.11696489490081163,
+      "bm25_score": 0.38988298300270546,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.10431014459286903,
+      "bm25_score": 0.3477004819762301,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "377.Crafting_Materials.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7a/Black-myth-wukong-golden-glowing-eye.jpg",
+        "alt_text": "Black-myth-wukong-golden-glowing-eye.jpg"
+      },
+      "document": "A glossy black orb with golden, crack-like patterns rests on an ornate, dark pedestal. The orb features a large, glowing yellow eye with a vertical slit pupil at its center."
+    },
+    {
+      "fused_score": 0.10264681885513716,
+      "bm25_score": 0.3421560628504572,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/22/Wukong_Thunderclap_16.jpg",
+        "alt_text": "Wukong Thunderclap 16.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a snowy courtyard with East Asian-style architecture. A large, curved red arrow points from the player character, who is holding a spear, towards a small, ornate chest located in a shadowed alcove to the left."
+    },
+    {
+      "fused_score": 0.0966139559778638,
+      "bm25_score": 0.3220465199262127,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "349.Soaks.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c9/Black-myth-wukong-flower-primes.jpg",
+        "alt_text": "Black-myth-wukong-flower-primes.jpg"
+      },
+      "document": "A still life image shows a flower-like object with numerous golden-yellow petals and a vibrant pink and yellow center. The object rests in a shallow, metallic, silver-toned dish with ornate legs, all set against a solid black background."
+    },
+    {
+      "fused_score": 0.09578240913955645,
+      "bm25_score": 0.31927469713185486,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "22.Pagoda_Realm_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/70/Wukong_Pagoda_125.jpg",
+        "alt_text": "Wukong Pagoda 125.jpg"
+      },
+      "document": "This is a screenshot from a third-person perspective video game set in a snowy, mountainous environment with East Asian-style architecture. The player character, armed with a staff, is running through the snow towards a treasure chest, which is highlighted by a red dashed circle. The chest is located on a stone platform next to a large building."
+    },
+    {
+      "fused_score": 0.0923558713728003,
+      "bm25_score": 0.307852904576001,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bf/Zodiac_Village_%282%29.png",
+        "alt_text": "Zodiac Village \\(2\\).png"
+      },
+      "document": "This is a screenshot from a video game set in a snowy, coastal landscape. A character viewed from behind, wearing a yellow coat and a wide-brimmed hat, stands in the snow next to a small, furry, cat-like companion. The surrounding area contains rocky cliffs, a dark body of water, and several robed figures. A large red arrow points down the slope, indicating a path or objective."
+    },
+    {
+      "fused_score": 0.09091834586961574,
+      "bm25_score": 0.30306115289871915,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "33.Chapter_4_Secret_-_Purple_Cloud_Mountain_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8c/Wukong_PurpleCloud_38.jpg",
+        "alt_text": "Wukong PurpleCloud 38.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in an East Asian-style environment. The player character, wearing a green tunic and wielding a large weapon with a red, glowing effect, stands on a cobblestone path. In front of them is a large, open-sided wooden building, and a red dashed circle highlights a wooden chest located in the shadows underneath it."
+    },
+    {
+      "fused_score": 0.08430457059546642,
+      "bm25_score": 0.2810152353182214,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/Wukong_Thunderclap_82.jpg",
+        "alt_text": "Wukong Thunderclap 82.jpg"
+      },
+      "document": "This video game screenshot shows a confrontation in a large, dimly lit, and ornately carved hall. A player character in the foreground faces a larger, levitating boss named \"Yellowbrow,\" who is robed in yellow and surrounded by blue magical energy. The game's user interface is visible, including the boss's health bar and subtitles that read, \"I shall meet you in combat, devoid of any relics, to see who prevails!\""
+    },
+    {
+      "fused_score": 0.08007196836562218,
+      "bm25_score": 0.2669065612187406,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/87/Wukong_Snowhill_40.jpg",
+        "alt_text": "Wukong Snowhill 40.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a dramatic battle in a vast, frozen, mountainous landscape. A massive, white, winged dragon-like creature named \"Kang-Jin Loong\" is unleashing a powerful lightning attack across a frozen body of water. In the foreground, a warrior character with a tail, clad in yellow and black, is running to evade the electrifying blast."
+    },
+    {
+      "fused_score": 0.07939108616742722,
+      "bm25_score": 0.2646369538914241,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/07/Wukong_Sahali_9.jpg",
+        "alt_text": "Wukong Sahali 9.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game, depicting a combat scene in a desolate, rocky landscape under an overcast sky. The player's character, wearing armor, is in the foreground attacking an enemy identified by a health bar as \"Yellow-Robed Squire.\" The moment of impact is shown with a burst of red, fiery particles. Various user interface elements, such as health bars and ability icons, are visible on the screen."
+    },
+    {
+      "fused_score": 0.07545779503009885,
+      "bm25_score": 0.25152598343366284,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "124.Daoist_Mi.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7e/Wukong_PurpleCloud_44.jpg",
+        "alt_text": "Wukong PurpleCloud 44.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game. The player's character, clad in green and black attire, stands in a combat-ready pose over a defeated enemy in yellow clothing. The scene is set outdoors in an autumnal environment with a traditional building in the background. On-screen interface elements show that the player has just acquired a key item called \"Violet Hail\" and other resources, indicating a successful encounter."
+    },
+    {
+      "fused_score": 0.0714023107373348,
+      "bm25_score": 0.23800770245778266,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f7/Wukong_Turtle_5.jpg",
+        "alt_text": "Wukong Turtle 5.jpg"
+      },
+      "document": "This is a screenshot from a fantasy video game, capturing an intense magical duel in a bleak, snowy mountain landscape. In the center, a character in dark armor kneels while holding a polearm with a glowing orange tip. They are facing a larger, robed figure who is casting a blue, crackling energy spell. The air is filled with sparks, debris, and snow, while a health bar at the bottom identifies the robed enemy as \"Kang-Jin Su.\" In the background, snow-covered mountains rise above a dark body of water, with a distant pagoda visible."
+    },
+    {
+      "fused_score": 0.07049911377856385,
+      "bm25_score": 0.23499704592854617,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "68.Red_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/86/Wukong_RedLoong_6.jpg",
+        "alt_text": "Wukong RedLoong 6.jpg"
+      },
+      "document": "A robed figure, seen from behind and holding a long staff, stands in a dark, rocky environment amidst a powerful burst of white, lightning-like energy. To the right, a stone statue is partially visible in the shadows."
+    },
+    {
+      "fused_score": 0.0684184936089792,
+      "bm25_score": 0.22806164536326398,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "353.Copper_Pill.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/25/Copper_Pill_1.jpg",
+        "alt_text": "Copper Pill 1.jpg"
+      },
+      "document": "In a sunlit, rocky canyon, a character in armor holding a long staff stands before a large, shadowy alcove. Carved into the back of the alcove is a massive sculpture of a robed figure, in front of which sits a stone chest with a golden bowl on it."
+    },
+    {
+      "fused_score": 0.06702394420116595,
+      "bm25_score": 0.22341314733721981,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Black-myth-wukong-celestial-nonary-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-nonary-pill.jpg"
+      },
+      "document": "A decorative object is shown against a solid black background. It features a textured, golden sphere that appears to be floating above a bowl shaped like a lotus flower. The lotus bowl has layered petals with a rustic, multi-toned finish in shades of dark blue, black, and bronze."
+    }
+  ]
+}

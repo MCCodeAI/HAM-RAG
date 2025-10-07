@@ -1,0 +1,521 @@
+{
+  "question": "Where is the The Scorpionlord located in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "123.The_Scorpionlord-2.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8533846318568927,
+      "bm25_score": 0.9981967607624471,
+      "dense_score": 0.7913222908973694,
+      "metadata": {
+        "source_file": "123.The_Scorpionlord.md",
+        "h1_title": "The Scorpionlord",
+        "chunk_index": 1
+      },
+      "document": "The Scorpionlord is an optional Yaoguai King boss fight that you can encounter in Chapter 4 of Black Myth Wukong. The leader of a gang of insect guai that have taken over Purple Cloud Mountain, he can only be reached by entering a secret area."
+    },
+    {
+      "fused_score": 0.6919887352457565,
+      "bm25_score": 0.852958357490077,
+      "dense_score": 0.623001754283905,
+      "metadata": {
+        "source_file": "33.Chapter_4_Secret_-_Purple_Cloud_Mountain_Walkthrough.md",
+        "h1_title": "Chapter 4 Secret - Purple Cloud Mountain Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "The Purple Cloud Mountain is a Secret Area found in Chapter 4's Webbed Hollow of Black Myth Wukong. Below you'll find a guide to accessing the mountain by defeating the Venom Daoist, and how to complete Hong Yi the Snake Guai's quest to defeat the Daoist Mi and Duskveil, as well as the formidable Scorpionlord."
+    },
+    {
+      "fused_score": 0.4871848821640014,
+      "bm25_score": 0.0,
+      "dense_score": 0.6959784030914307,
+      "metadata": {
+        "h1_title": "The Scorpionlord",
+        "source_file": "123.The_Scorpionlord.md",
+        "chunk_index": 3,
+        "h2_title": "Where to Find The Scorpionlord"
+      },
+      "document": "The Scorpionlord is an optional Yaoguai King, and potentially one of the toughest bosses you'll face in Chapter 4, even though he is not required to complete the Secret Area of Purple Cloud Mountain. However, if you do not defeat him before defeating the actual final boss of this region, he may not be available afterwards."
+    },
+    {
+      "fused_score": 0.47447581291198726,
+      "bm25_score": 0.0,
+      "dense_score": 0.6778225898742676,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Scorpion Prince Spirit",
+        "source_file": "452.Scorpion_Prince_Spirit.md"
+      },
+      "document": "The **Scorpion Prince** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Scorpion Prince offers up its Spirit for you to absorb, allowing you to use some of its powers for a short time. On this page, we will go over everything you need to know about the Scorpion Prince, including where to find it, how to defeat it, and what power its Spirit gives you."
+    },
+    {
+      "fused_score": 0.4598879873752594,
+      "bm25_score": 0.0,
+      "dense_score": 0.6569828391075134,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 4 Secrets",
+        "h2_title": "The Scorpionlord Boss - Purple Cloud Mountain",
+        "chunk_index": 67
+      },
+      "document": "Just after the Bounds of Deity's Abode Keeper's Shrine, you can find the Scorpionlord. Go near the building that he protects and smash the pots, and he'll jump down for a fight. As you might expect, anything that will help you against poison resistance will help you against him."
+    },
+    {
+      "fused_score": 0.4540027976036071,
+      "bm25_score": 0.0,
+      "dense_score": 0.6485754251480103,
+      "metadata": {
+        "h2_title": "Scorpion Prince Location",
+        "source_file": "452.Scorpion_Prince_Spirit.md",
+        "chunk_index": 3,
+        "h1_title": "Scorpion Prince Spirit"
+      },
+      "document": "The Scorpion Prince can be found in the courtyard of a small settlement in the Webbed Hollow. To get there from the Verdure Bridge Keeper's Shrine, take the path on the left of the Shrine (if you're facing it) and follow it to the right to head through the large rocks. Drop down the two small platforms and climb the stairs opposite to find yourself in the settlement. The Scorpion Prince is waiting by the tree with a Luojia Fragrant Vine growing on it."
+    },
+    {
+      "fused_score": 0.45252341628074644,
+      "bm25_score": 0.0,
+      "dense_score": 0.6464620232582092,
+      "metadata": {
+        "h1_title": "Stained Jade Gourd",
+        "chunk_index": 5,
+        "h2_title": "Black Myth: Wukong Stained Jade Gourd Location",
+        "source_file": "332.Stained_Jade_Gourd.md"
+      },
+      "document": "As The Scorpionlord is optional, you will want to keep to the right from the area's first Shrine. Here you will find the Bounds of Deity's Abode Shrine. Up the stairs, The Scorpionlord can be found drinking on the top of a building. Rile him up by destroying some of the pots to initiate the fight."
+    },
+    {
+      "fused_score": 0.4483221352100372,
+      "bm25_score": 0.0,
+      "dense_score": 0.640460193157196,
+      "metadata": {
+        "h1_title": "The Scorpionlord",
+        "h2_title": "Where to Find The Scorpionlord",
+        "source_file": "123.The_Scorpionlord.md",
+        "chunk_index": 5
+      },
+      "document": "Once you reach the first main shrine at the Valley of Blooms, keep to the right to find a pathway leading to the Bounds of Deity's Abode Shrine, and stairs up to where the Scorpionlord lounges drinking on top of a building."
+    },
+    {
+      "fused_score": 0.4470266699790954,
+      "bm25_score": 0.0,
+      "dense_score": 0.6386095285415649,
+      "metadata": {
+        "h1_title": "Fiery Gourd",
+        "source_file": "330.Fiery_Gourd.md",
+        "chunk_index": 3,
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location"
+      },
+      "document": "The Fiery Gourd in Black Myth: Wukong can be found in Mindfulness Cliff in the Valley of Ecstasy in The New West. From the Shrine, drop down into the area below and continue through the caves and cliffs."
+    },
+    {
+      "fused_score": 0.44001411795616147,
+      "bm25_score": 0.0,
+      "dense_score": 0.6285915970802307,
+      "metadata": {
+        "chunk_index": 20,
+        "h2_title": "The Scorpionlord",
+        "source_file": "167.Secret_Bosses_in_Black_Myth_Wukong.md",
+        "h1_title": "Secret Bosses in Chapter 4"
+      },
+      "document": "Chapter 4's secret area is called the Purple Cloud Mountain and there are 3 bosses to fight here! Scorpionlord can be found near the Bounds of Deity's Abode Keeper's Shrine. Smash his precious pots and he'll start a fight."
+    },
+    {
+      "fused_score": 0.4376345574855804,
+      "bm25_score": 0.0,
+      "dense_score": 0.6251922249794006,
+      "metadata": {
+        "source_file": "35.Chapter_5_-_Golden_Child,_Crimson_Blood.md",
+        "h2_title": "Chapter 5 Walkthrough Sections",
+        "chunk_index": 2,
+        "h1_title": "Chapter 5 - Golden Child, Crimson Blood"
+      },
+      "document": "Chapter 5 of Black Myth: Wukong takes place in The Flaming Mountains, where lava flows and the paths are covered in ash. With the help of familiar faces, the Destined One treads the treacherous path to come face to face with the Bull King."
+    },
+    {
+      "fused_score": 0.43323905467987056,
+      "bm25_score": 0.0,
+      "dense_score": 0.618912935256958,
+      "metadata": {
+        "h1_title": "The Scorpionlord",
+        "source_file": "123.The_Scorpionlord.md",
+        "chunk_index": 7,
+        "h2_title": "The Scorpionlord Boss Fight and Guide"
+      },
+      "document": "Though he's not the final boss of Purple Cloud Mountain, the Scorpionlord is as tough as they come, owing to the massive amount of damage he can perform with either his giant claw or venomous tail. You'll need a a lot of armor to withstand his hits, and plenty of poison defense to boot, which means using the Gall Soak, and poison-resistant curios to help you out."
+    },
+    {
+      "fused_score": 0.429056966304779,
+      "bm25_score": 0.0,
+      "dense_score": 0.6129385232925415,
+      "metadata": {
+        "h2_title": "All Hidden Trophies and Achievements in Black Myth: Wukong",
+        "h1_title": "Achievements and Trophies Guide",
+        "chunk_index": 187,
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h3_title": "A Family Finished"
+      },
+      "document": "**For this trophy, you'll need to find 5 Scorpions and defeat them in Chapter 4. You're looking for 4 Scorpion Princes throughout the Webbed Hollow and the final one is the The Scorpionlord, who you find in the Purple Cloud Mountain secret area. It's easy to miss that these are important, because they have a normal health bar.****Go to these locations for the Scorpion Princes:**"
+    },
+    {
+      "fused_score": 0.42592150568962095,
+      "bm25_score": 0.0,
+      "dense_score": 0.6084592938423157,
+      "metadata": {
+        "chunk_index": 2,
+        "h2_title": "Chapter 4 Walkthrough Sections",
+        "source_file": "27.Chapter_4_-_Rosy_Cheeks,_Gray_Hair.md",
+        "h1_title": "Chapter 4 - Rosy Cheeks, Gray Hair"
+      },
+      "document": "Chapter 4 of Black Myth: Wukong takes place in the darkened caves of The Webbed Hollow, where insect guai run rampant under the control of a mysterious lady that holds one of the Great Sage's Senses that the Destined One seeks."
+    },
+    {
+      "fused_score": 0.42494125962257384,
+      "bm25_score": 0.0,
+      "dense_score": 0.6070589423179626,
+      "metadata": {
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md",
+        "h1_title": "Chapter 3 - White Snow, Ice Cold",
+        "chunk_index": 2,
+        "h2_title": "Chapter 3 Walkthrough Sections"
+      },
+      "document": "Chapter 3 of Black Myth: Wukong takes place in the frigid mountains of The New West, where the devious Yellowbrow has taken control of one of the Great Sage's six senses for his own ends."
+    },
+    {
+      "fused_score": 0.424923026561737,
+      "bm25_score": 0.0,
+      "dense_score": 0.6070328950881958,
+      "metadata": {
+        "source_file": "452.Scorpion_Prince_Spirit.md",
+        "h1_title": "Scorpion Prince Spirit",
+        "chunk_index": 2
+      },
+      "document": "* Scorpion Prince Location\n* Scorpion Prince Fight\n* Scorpion Prince Spirit"
+    },
+    {
+      "fused_score": 0.42381690144538875,
+      "bm25_score": 0.0,
+      "dense_score": 0.6054527163505554,
+      "metadata": {
+        "h1_title": "Crouching Tiger Temple Walkthrough",
+        "chunk_index": 3,
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md"
+      },
+      "document": "The Crouching Tiger Temple is one of the two sub-regions you’ll need to explore in Chapter 2 of Black Myth Wukong in order to unlock the large sealed doors that lead to the end of the chapter. You can first reach this area by heading through the Sandgate Village and defeating the King of Flowing Sands and Second Rat Prince, taking the left path through the Valley of Despair and through a crack in the wall leading to a small canyon."
+    },
+    {
+      "fused_score": 0.42025306820869446,
+      "bm25_score": 0.0,
+      "dense_score": 0.6003615260124207,
+      "metadata": {
+        "h2_title": "Walkthrough",
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "chunk_index": 8,
+        "source_file": "1.black-myth-wukong.md"
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.42020909190177913,
+      "bm25_score": 0.0,
+      "dense_score": 0.6002987027168274,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "How to Unlock the Secret Loong Dragon Bosses",
+        "source_file": "204.How_to_Unlock_the_Secret_Loong_Dragon_Bosses.md"
+      },
+      "document": "Chapter 1 of Black Myth: Wukong has more than one secret boss for you to find, and one of these is a Dragon that's tucked away behind a waterfall. Getting to the boss, however, requires finding a key item that you can't get until Chapter 2. This isn't the only Loong boss you can find in the game, so if you want to access the secret area, and know the whereabouts of the Loong Dragon Bosses, here's everything you need to know."
+    },
+    {
+      "fused_score": 0.4188743233680725,
+      "bm25_score": 0.0,
+      "dense_score": 0.5983918905258179,
+      "metadata": {
+        "h1_title": "Black Loong",
+        "chunk_index": 1,
+        "source_file": "87.Black_Loong.md"
+      },
+      "document": "Black Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Hidden beyond a waterfall of sand in the Fright Cliff, you won't be able to encounter this boss until you obtain a Key Item elswhere in this chapter, Black Loong is one of four Loong Dragons that can be defeated to earn powerful weapon crafting materials."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7343040823936462,
+      "bm25_score": 1.0,
+      "dense_score": 0.6204344034194946,
+      "metadata": {
+        "source_file": "123.The_Scorpionlord.md",
+        "h1_title": "The Scorpionlord",
+        "h2_title": "The Scorpionlord Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bd/Wukong_PurpleCloud_20.jpg",
+        "alt_text": "Wukong PurpleCloud 20.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"The Scorpionlord,\" an optional boss in the game \"Black Myth Wukong.\" It serves as a guide for the boss fight, describing the Scorpionlord as a formidable foe who uses a combination of powerful claw and venomous tail attacks. The guide details several of his initial attack patterns, such as leaping strikes, spinning tail attacks, and claw charges, advising players on how to react and warning that his combos become more complex as the fight progresses.\n\nImage Summary:\nThis image depicts the in-game boss fight against \"The Scorpionlord.\" A player character is shown facing the massive, scorpion-like creature in a wooded area with fallen leaves. The Scorpionlord, identified by a health bar at the bottom of the screen, towers over the player, with his large claw and glowing tail prominently displayed, visually representing the challenging encounter described in the guide.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, detailing the Scorpionlord's most devastating attacks. These include the \"Deathsting,\" a relentless tail combo; an attack that creates poison geysers on the ground; and a move where he burrows underground before erupting to grab the player. The guide emphasizes that the fight's difficulty increases as the boss takes damage and suggests strategies like using specific spells to gain an advantage. Defeating him yields significant rewards."
+    },
+    {
+      "fused_score": 0.7166385111572505,
+      "bm25_score": 0.9366492620316351,
+      "dense_score": 0.6223481893539429,
+      "metadata": {
+        "source_file": "123.The_Scorpionlord.md",
+        "h1_title": "The Scorpionlord",
+        "h2_title": "The Scorpionlord Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/ba/Wukong_PurpleCloud_16.jpg",
+        "alt_text": "Wukong PurpleCloud 16.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"The Scorpionlord,\" a challenging optional boss in \"Black Myth Wukong.\" It describes him as a powerful foe who uses a giant claw and a venomous tail. The guide advises players to use high armor and poison defense, and it details some of the boss's initial attack patterns, including a leaping combo and a rolling spin attack, while also mentioning defensive moves like \"Rock Solid Deflection.\"\n\nImage Summary:\nThis image is a screenshot from the \"The Scorpionlord\" boss fight, visually illustrating the guide's content. It shows a player character in combat with the large, armored Scorpionlord in a wooded area. The user interface is visible, displaying the boss's health bar and the player's available items and abilities, such as \"Rock Solid\" and \"Antimiasma Powder,\" which are mentioned in the guide as key tools for the fight.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, detailing more of the Scorpionlord's attacks, such as a claw charge, an aerial tail slam, and a particularly devastating combo called \"The Deathsting.\" It also describes his ability to burrow and create poison geysers. The guide notes that the boss's attacks become more complex as the fight progresses and suggests using specific abilities to create openings and defeat him."
+    },
+    {
+      "fused_score": 0.7113118708505574,
+      "bm25_score": 0.9925698241837632,
+      "dense_score": 0.5907727479934692,
+      "metadata": {
+        "source_file": "123.The_Scorpionlord.md",
+        "h1_title": "The Scorpionlord",
+        "h2_title": "The Scorpionlord Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7c/Wukong_PurpleCloud_26.jpg",
+        "alt_text": "Wukong PurpleCloud 26.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"The Scorpionlord,\" an optional boss in the game \"Black Myth Wukong.\" It provides a detailed guide for the boss fight, describing the Scorpionlord's powerful and fast attacks using his claw and venomous tail. The guide details specific attack patterns, such as the \"Deathsting\" combo, and warns that the boss's moves become more complex as the fight progresses, making it a very challenging encounter.\n\nImage Summary:\nThis image is a screenshot from the video game, depicting the boss fight against \"The Scorpionlord.\" It shows the large, scorpion-like boss in the middle of an attack, seemingly grabbing or striking the player character amidst a cloud of dust and debris. The image serves as a visual illustration for the accompanying guide, showcasing the intense and chaotic nature of the combat described in the text.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, offering players strategic advice, such as using specific attacks and spells to stagger or slow down the Scorpionlord. It reiterates the difficulty of the fight, emphasizing that practice is required to succeed. Finally, it lists the valuable rewards the player will receive upon defeating the boss."
+    },
+    {
+      "fused_score": 0.7039573693052046,
+      "bm25_score": 0.9793067454547061,
+      "dense_score": 0.585950493812561,
+      "metadata": {
+        "source_file": "123.The_Scorpionlord.md",
+        "h1_title": "The Scorpionlord",
+        "h2_title": "The Scorpionlord Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2d/Wukong_PurpleCloud_25.jpg",
+        "alt_text": "Wukong PurpleCloud 25.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"The Scorpionlord,\" an optional boss from the game \"Black Myth Wukong.\" It serves as a detailed guide for the boss fight, describing the Scorpionlord's powerful claw and venomous tail attacks. The guide outlines specific move sets, such as leaping strikes, a devastating \"Deathsting\" combo, and burrowing maneuvers, while advising the player on necessary defensive preparations like high armor and poison resistance.\n\nImage Summary:\nThis image is a screenshot from the video game, capturing the described boss fight against \"The Scorpionlord.\" Set in a dark, autumnal forest, a player character is seen facing the massive, monstrous boss. The Scorpionlord is depicted with its large, glowing, segmented tail raised high, illustrating one of the powerful tail attacks mentioned in the guide. The on-screen user interface, including the boss's health bar and player status icons, confirms this is a moment of active gameplay during the challenging encounter.\n\nFollowing Text Summary:\nThis text continues the boss fight guide, warning that the Scorpionlord's attacks become more complex and unpredictable as the fight progresses. It suggests advanced strategies for players, such as using specific spells or powerful attacks to stagger the boss and create openings. The text emphasizes that the fight requires practice and concludes by listing the valuable rewards obtained upon defeating the boss, which can be used to craft an armor set."
+    },
+    {
+      "fused_score": 0.7026837076668546,
+      "bm25_score": 0.9660391098673498,
+      "dense_score": 0.5898171067237854,
+      "metadata": {
+        "source_file": "123.The_Scorpionlord.md",
+        "h1_title": "The Scorpionlord",
+        "h2_title": "The Scorpionlord Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bf/Wukong_PurpleCloud_24.jpg",
+        "alt_text": "Wukong PurpleCloud 24.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a guide for an optional boss fight against \"The Scorpionlord\" in the game \"Black Myth Wukong.\" It describes the boss as a difficult opponent who uses a giant claw and a venomous tail. The guide details his various fast and powerful attack combos, such as tail strikes, claw charges, and a devastating \"Deathsting\" move, advising players on how to react and find openings.\n\nImage Summary:\nThis image is a screenshot from the \"Scorpionlord Boss Fight\" described in the text. It shows a player character in combat with the large, scorpion-like boss in a wooded, autumnal setting. The Scorpionlord is depicted with its long, segmented tail raised in an attack posture, which aligns with the guide's description of its dangerous tail-based moves. The on-screen interface displays the boss's name, its health bar, and the player's attack options, illustrating a moment from this challenging encounter.\n\nFollowing Text Summary:\nThe following text continues the boss fight guide, suggesting players use specific spells to slow the Scorpionlord down. It reiterates that the fight requires practice due to the boss's high damage and poison attacks. Finally, it lists the rewards for defeating the boss, which include materials for crafting an armor set."
+    },
+    {
+      "fused_score": 0.6991186081068095,
+      "bm25_score": 0.9544954891656425,
+      "dense_score": 0.5896713733673096,
+      "metadata": {
+        "source_file": "123.The_Scorpionlord.md",
+        "h1_title": "The Scorpionlord",
+        "h2_title": "The Scorpionlord Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/43/Wukong_PurpleCloud_23.jpg",
+        "alt_text": "Wukong PurpleCloud 23.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"The Scorpionlord,\" an optional boss in the game \"Black Myth Wukong.\" It serves as a guide for the boss fight, detailing the Scorpionlord's fast and powerful attacks using his claw and venomous tail. The guide describes specific attack patterns, including a devastating move called \"The Deathsting,\" and advises players on defensive strategies and the importance of poison resistance.\n\nImage Summary:\nThis image is a screenshot from the described \"Scorpionlord\" boss fight. It depicts the player's character facing the large, scorpion-like boss in a dark, wooded area. The ground is covered in green, viscous splatters, visually representing the poison attacks mentioned in the guide. The boss, identified by a health bar at the bottom, is shown in a dynamic pose, illustrating a moment from the intense battle.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, describing more of the Scorpionlord's abilities. These include causing poison geysers to erupt from the ground and burrowing underground to launch surprise attacks. The guide notes that the fight becomes more difficult as the boss takes damage, with his attack combos becoming longer and more unpredictable. It concludes by offering advanced strategies, such as using specific spells and attacks to gain an advantage and finally defeat the boss."
+    },
+    {
+      "fused_score": 0.696473467505953,
+      "bm25_score": 0.9258650943868073,
+      "dense_score": 0.5981627702713013,
+      "metadata": {
+        "source_file": "123.The_Scorpionlord.md",
+        "h1_title": "The Scorpionlord",
+        "h2_title": "The Scorpionlord Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a1/Wukong_PurpleCloud_14.jpg",
+        "alt_text": "Wukong PurpleCloud 14.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"The Scorpionlord,\" an optional boss in a game called \"Black Myth Wukong.\" It serves as a guide for the boss fight, describing the Scorpionlord as a formidable foe with powerful, fast attacks using his claw and venomous tail. The guide details his initial attack patterns, emphasizing that his moves evolve and become more complex as the fight progresses, requiring players to be adaptable and prepared with poison resistance.\n\nImage Summary:\nThis image captures a moment from the boss fight against \"The Scorpionlord,\" whose name and health bar are visible at the bottom. The large, scorpion-like creature is depicted in a low, dynamic pose in an autumnal forest setting, appearing to execute a sweeping tail attack that kicks up dust and leaves. A greenish, crystalline effect on the ground to the left suggests a poison-based attack, which aligns with the guide's description of his venomous abilities.\n\nFollowing Text Summary:\nThe text continues the detailed guide, describing more of the Scorpionlord's attacks. These include a rapid spinning tail attack along the ground, a charging claw attack, aerial tail slams, and a devastating multi-hit combo called the \"Deathsting.\" The guide also warns of attacks where he causes poison geysers to erupt from the ground or burrows underground to ambush the player. It concludes by noting that his attack patterns become more complex as he takes damage and suggests strategies for creating openings to defeat him."
+    },
+    {
+      "fused_score": 0.69526169401098,
+      "bm25_score": 0.9613844984666743,
+      "dense_score": 0.5812090635299683,
+      "metadata": {
+        "source_file": "123.The_Scorpionlord.md",
+        "h1_title": "The Scorpionlord",
+        "h2_title": "The Scorpionlord Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5e/Wukong_PurpleCloud_19.jpg",
+        "alt_text": "Wukong PurpleCloud 19.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"The Scorpionlord,\" an optional boss in the game \"Black Myth Wukong.\" It serves as a guide for the boss fight, detailing his powerful claw and poison tail attacks. The guide describes several specific moves, including a rolling attack where the boss spins rapidly, sending his tail whirling along the ground, and advises players on defensive tactics and necessary preparations like poison resistance.\n\nImage Summary:\nThis in-game screenshot from \"The Scorpionlord\" boss fight visually demonstrates one of the boss's attacks. The Scorpionlord, a large, armored, scorpion-like creature, is shown in mid-motion, creating a large, swirling cloud of dust and leaves in an autumnal forest setting. This action corresponds to the \"rapidly spinning\" tail attack described in the guide, illustrating the move for the player.\n\nFollowing Text Summary:\nThis text continues the boss fight guide, describing more of the Scorpionlord's abilities, such as diving underground to ambush the player and using extended attack combos as the fight progresses. It highlights the increasing difficulty of the encounter and suggests offensive strategies, like using specific spells to slow the boss down. The guide concludes by emphasizing that the fight requires practice and reiterates the rewards for defeating him."
+    },
+    {
+      "fused_score": 0.6883017266726871,
+      "bm25_score": 0.9344702644269929,
+      "dense_score": 0.5828009247779846,
+      "metadata": {
+        "source_file": "123.The_Scorpionlord.md",
+        "h1_title": "The Scorpionlord",
+        "h2_title": "The Scorpionlord Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8d/Wukong_PurpleCloud_17.jpg",
+        "alt_text": "Wukong PurpleCloud 17.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"The Scorpionlord,\" an optional boss in a game called \"Black Myth Wukong.\" It begins a guide for the boss fight, describing the Scorpionlord as a difficult opponent who uses powerful and fast attacks with his claw and venomous tail. The guide advises players on necessary defenses and explains the boss's initial attack patterns, emphasizing the need to adapt as his combos evolve throughout the fight.\n\nImage Summary:\nThis image is a screenshot from the \"Scorpionlord\" boss fight, illustrating one of his attacks as described in the guide. In a forest setting, the large, scorpion-like boss is shown striking the player character with a glowing red attack. The boss's tail is raised and glows white, and on-screen text identifies the move as a \"Stab!\". The boss's health bar is visible at the bottom, confirming the identity of the enemy.\n\nFollowing Text Summary:\nThe text continues the guide by detailing the Scorpionlord's various attacks. It describes spinning tail attacks, claw charges, and aerial slams. A particularly devastating move called the \"Deathsting\" is highlighted, which is telegraphed by his tail glowing white before he unleashes a series of relentless stabs. The guide warns that the boss's combos become longer and more complex as the fight progresses and offers strategies, such as using specific spells or attacks to create openings."
+    },
+    {
+      "fused_score": 0.6419844596059415,
+      "bm25_score": 0.7624133323534639,
+      "dense_score": 0.5903720855712891,
+      "metadata": {
+        "source_file": "167.Secret_Bosses_in_Black_Myth_Wukong.md",
+        "h1_title": "Secret Bosses in Chapter 4",
+        "h2_title": "The Scorpionlord",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Secrets_Black_Myth_Wukong_.png",
+        "alt_text": "Secrets Black Myth Wukong .png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces a section from a document about \"Secret Bosses in Chapter 4.\" It specifies that this particular section will focus on a boss named \"The Scorpionlord.\"\n\nImage Summary:\nThis image visually introduces \"The Scorpionlord,\" a large, monstrous creature with scorpion-like pincers and armor. The creature is shown in an autumnal setting, standing in a courtyard in front of a traditional building. To the left are several large pots, which, according to the context, are key to initiating a fight with this secret boss.\n\nFollowing Text Summary:\nThe following text explains that the Scorpionlord is one of three secret bosses found in an area called the Purple Cloud Mountain. It provides instructions on how to encounter this boss: locate it near a specific shrine and smash its \"precious pots\" to start a fight."
+    },
+    {
+      "fused_score": 0.6385782016052668,
+      "bm25_score": 0.744425559286894,
+      "dense_score": 0.5932150483131409,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 4 Secrets",
+        "h2_title": "The Scorpionlord Boss - Purple Cloud Mountain",
+        "h3_title": "Relevant Guide Pages",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Secrets_Black_Myth_Wukong_.png",
+        "alt_text": "Secrets Black Myth Wukong .png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text consists of headings from a guide document for \"Chapter 4 Secrets.\" It introduces the specific topic of the \"Scorpionlord Boss\" found at a location called Purple Cloud Mountain.\n\nImage Summary:\nThis image visually introduces the \"Scorpionlord Boss,\" a large, hostile, scorpion-like creature with a dark exoskeleton and yellow claws. It is shown standing in an autumnal setting in front of a traditional building that, according to the text, it protects. The image serves as a visual reference for the guide, showing the boss in its location, including the pots mentioned as a trigger for the fight.\n\nFollowing Text Summary:\nThe following text provides instructions on how to initiate a fight with the Scorpionlord. It explains that the player must approach the building it guards and smash nearby pots, which will cause the boss to attack. The text also gives a hint for the battle, suggesting that resistance to poison will be beneficial."
+    },
+    {
+      "fused_score": 0.6343694468606789,
+      "bm25_score": 0.7341329721176887,
+      "dense_score": 0.5916136503219604,
+      "metadata": {
+        "source_file": "33.Chapter_4_Secret_-_Purple_Cloud_Mountain_Walkthrough.md",
+        "h1_title": "Chapter 4 Secret - Purple Cloud Mountain Walkthrough",
+        "h2_title": "Yaoguai King Boss Fight - The Scorpionlord",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/84/Wukong_PurpleCloud_13.jpg",
+        "alt_text": "Wukong PurpleCloud 13.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is from a walkthrough for a secret area in Chapter 4 called Purple Cloud Mountain. It introduces the \"Yaoguai King Boss Fight - The Scorpionlord,\" describing the boss as a formidable opponent who uses powerful and venomous claw and tail attacks. The guide advises that the Scorpionlord's moves are faster and stronger versions of previous enemies' attacks and that players must be ready to adapt to his evolving combos.\n\nImage Summary:\nThis image from the walkthrough depicts the \"Yaoguai King Boss Fight\" against \"The Scorpionlord.\" It captures the moment the player character confronts the large, scorpion-like boss, who is mid-leap in an autumnal clearing. The boss's name, health bar, and the dialogue \"You hold no grudge against me. Why bother returning?\" are visible, indicating the start of the encounter. The user interface displays the player's combat abilities and items, ready for the fight.\n\nFollowing Text Summary:\nThe following text provides a detailed strategy guide for defeating the Scorpionlord. It meticulously describes the boss's various attack patterns, including his opening leap, claw charges, and a devastating special move called \"The Deathsting.\" The guide offers tactical advice on how to counter these moves, when to attack, and what abilities to use. It concludes by listing the rewards for winning the fight and explaining how to proceed in the area afterward."
+    },
+    {
+      "fused_score": 0.6269732780130806,
+      "bm25_score": 0.7413197579887516,
+      "dense_score": 0.577967643737793,
+      "metadata": {
+        "source_file": "33.Chapter_4_Secret_-_Purple_Cloud_Mountain_Walkthrough.md",
+        "h1_title": "Chapter 4 Secret - Purple Cloud Mountain Walkthrough",
+        "h2_title": "Yaoguai King Boss Fight - The Scorpionlord",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8d/Wukong_PurpleCloud_17.jpg",
+        "alt_text": "Wukong PurpleCloud 17.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is a walkthrough for a secret area in Chapter 4 called Purple Cloud Mountain. This specific section introduces a boss fight against the \"Yaoguai King - The Scorpionlord.\" It describes him as a formidable foe who deals significant damage with his claw and venomous tail. The guide advises players on defensive preparations and details the boss's initial attack patterns, which are faster and more powerful versions of moves used by previous enemies.\n\nImage Summary:\nThis image serves as a visual guide for the boss fight, showing a player character engaged in combat with The Scorpionlord in a sun-dappled forest. The Scorpionlord, a large, monstrous creature, is depicted with its tail raised high and glowing, poised to strike. The on-screen text \"Stab!\" and the boss's health bar at the bottom confirm this is a key moment in the fight, illustrating one of the powerful attacks described in the walkthrough.\n\nFollowing Text Summary:\nThe text continues the detailed guide on how to defeat The Scorpionlord. It describes his full arsenal of attacks, including his most powerful move, \"The Deathsting,\" which begins with his tail glowing white as seen in the image. The guide also details other attacks like poison geysers and burrowing strikes, offering strategies to counter them. It concludes by listing the rewards for defeating the boss and providing instructions for what to do in the area afterward."
+    },
+    {
+      "fused_score": 0.47097615003585813,
+      "bm25_score": 0.0,
+      "dense_score": 0.6728230714797974,
+      "metadata": {
+        "alt_text": "Scorpion Prince Location.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/70/Scorpion_Prince_Location.jpg",
+        "h3_title": "",
+        "h1_title": "Scorpion Prince Spirit",
+        "source_file": "452.Scorpion_Prince_Spirit.md",
+        "h2_title": "Scorpion Prince Location"
+      },
+      "document": "Preceding Text Summary:\nThe text provides instructions on how to find a foe named the Scorpion Prince in the game \"Black Myth: Wukong\". It describes a specific path leading to a courtyard in a settlement called the Webbed Hollow, where the Scorpion Prince is said to be waiting by a tree.\n\nImage Summary:\nThis image visually depicts the location described in the preceding text. It shows a character's view upon arriving at a dark, web-covered courtyard. In the center of the courtyard, next to a large tree, stands the Scorpion Prince, a large creature with a glowing, arched tail. The image serves as a visual guide to help the player identify the location and the foe.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.41375283598899837,
+      "bm25_score": 0.0,
+      "dense_score": 0.5910754799842834,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3f/Pungent_Flesh_Chunk_USe.jpg",
+        "h2_title": "Black Myth: Wukong Loong Scales Location",
+        "source_file": "173.Loong_Scales.md",
+        "h1_title": "Loong Scales",
+        "alt_text": "Pungent Flesh Chunk USe.jpg",
+        "h3_title": ""
+      },
+      "document": "**Preceding Text Summary:**\nThe text explains how to find \"Loong Scales,\" a vital key item in the game \"Black Myth: Wukong.\" To obtain them, the player must go to Sandgate Village, summon a boss called the \"First Prince of Flowing Sands,\" and then bait the boss into destroying a mural wall in the arena during the fight.\n\n**Image Summary:**\nThis in-game screenshot shows a player confronting a large, beast-like boss identified by its health bar as the \"First Prince of Flowing Sands.\" The creature is in a sandy, cavernous area, kicking up dust as if in mid-attack. The image serves to visually identify the specific boss and the location described in the text, illustrating the encounter required to break a wall and find the Loong Scales.\n\n**Following Text Summary:**\nThe text states that after the boss has destroyed the wall, the player can proceed through the newly created opening to find a chest that contains the Loong Scales."
+    },
+    {
+      "fused_score": 0.40968936681747437,
+      "bm25_score": 0.0,
+      "dense_score": 0.5852705240249634,
+      "metadata": {
+        "alt_text": "Wukong Sandgate 63.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/55/Wukong_Sandgate_63.jpg",
+        "h1_title": "Red Loong",
+        "h2_title": "Where to Find Red Loong",
+        "h3_title": "",
+        "source_file": "68.Red_Loong.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Red Loong, a secret optional boss in the game \"Black Myth Wukong.\" Although located in a Chapter 1 area called Black Wind Mountain, the player cannot access this challenging fight until they have progressed to at least Chapter 2. Defeating Red Loong yields several rewards, including crafting materials and experience.\n\nImage Summary:\nThis image from a video game guide shows a player character running through a dry, rocky landscape with sparse vegetation. In the distance, there is a small shrine emitting a wisp of energy. Based on the context, this image serves as a visual guide, illustrating the path the player must take towards the \"Outside the Forest Shrine,\" a key landmark on the way to finding the secret boss, Red Loong.\n\nFollowing Text Summary:\nThe text provides a detailed walkthrough for accessing the Red Loong's lair. The player must first obtain a key item called the \"Loong Scales\" by luring an enemy to break a specific wall in the Valley of Despair. After acquiring the scales, the player must return to the Forest of Wolves, find a large waterfall near four statues, and use the item's power to evaporate the water, revealing the hidden path to the Red Loong."
+    },
+    {
+      "fused_score": 0.40938249230384827,
+      "bm25_score": 0.0,
+      "dense_score": 0.5848321318626404,
+      "metadata": {
+        "h3_title": "",
+        "h2_title": "How to Find Lang-Baw-Baw",
+        "source_file": "153.Lang-Baw-Baw.md",
+        "h1_title": "Lang-Baw-Baw",
+        "alt_text": "Foothills Walkthrough \\(134\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Foothills_Walkthrough_%28134%29.png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional boss character named Lang-Baw-Baw, a frog chief, who can be found in Chapter 6 of the game \"Black Myth: Wukong.\" This section of the document explains how to locate this character.\n\nImage Summary:\nThis image serves as a visual guide, showing a view from a high cliff looking down into a dark, forested valley under a stormy sky. A red arrow points to a specific muddy clearing below, indicating the location the player needs to reach to find the boss, Lang-Baw-Baw.\n\nFollowing Text Summary:\nThe text provides instructions for finding the boss. After defeating a different character, the player should go to the edge of a cliff and look down to spot a muddy clearing. This clearing is where the final frog boss, Lang-Baw-Baw, can be found."
+    },
+    {
+      "fused_score": 0.40921063423156734,
+      "bm25_score": 0.0,
+      "dense_score": 0.5845866203308105,
+      "metadata": {
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9b/Scorpion_Prince_2.jpg",
+        "h1_title": "Scorpion Prince Spirit",
+        "h2_title": "",
+        "source_file": "452.Scorpion_Prince_Spirit.md",
+        "alt_text": "Scorpion Prince 2.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an enemy called the \"Scorpion Prince\" from the game \"Black Myth: Wukong.\" It explains that players can fight this foe and, upon defeating it, absorb its \"Spirit\" to temporarily gain its powers. The text serves as a guide, outlining sections on the enemy's location, the fight itself, and the abilities its Spirit provides.\n\nImage Summary:\nThis image is a screenshot from the video game, visually depicting the \"Scorpion Prince Fight\" mentioned in the text. It shows a player character in combat with the large, monstrous Scorpion Prince in a dark, cavernous setting. The presence of user interface elements like health bars and ability icons confirms this is a gameplay scene, likely a boss battle against the titular foe.\n\nFollowing Text Summary:\nThere is no text following the image to provide additional context."
+    },
+    {
+      "fused_score": 0.39947484731674193,
+      "bm25_score": 0.0,
+      "dense_score": 0.5706783533096313,
+      "metadata": {
+        "alt_text": "Elder Armourworm Location.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4e/Elder_Armourworm_Location.jpg",
+        "source_file": "462.Elder_Armourworm_Spirit.md",
+        "h3_title": "",
+        "h2_title": "Elder Armourworm Location",
+        "h1_title": "Elder Armourworm Spirit"
+      },
+      "document": "Preceding Text Summary:\nThe text provides instructions on how to find a foe called the \"Elder Armourworm\" in the game \"Black Myth: Wukong\". It describes a path from a shrine that leads to a small clearing overlooking the \"Webbed Hollow,\" which is where the Elder Armourworm is located.\n\nImage Summary:\nThis image visually illustrates the location described in the preceding text. It shows a video game character standing in the \"small clearing\" where the Elder Armourworm can be found. The scene is a dark, rocky area surrounded by cliffs, with the ground covered in web-like structures and numerous white, round objects, confirming the appearance of the destination for the player.\n\nFollowing Text Summary:\nThere is no text following the image to provide additional context."
+    },
+    {
+      "fused_score": 0.3955413460731506,
+      "bm25_score": 0.0,
+      "dense_score": 0.5650590658187866,
+      "metadata": {
+        "alt_text": "Field Fire Walkthrough .png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2f/Field_Fire_Walkthrough_.png",
+        "source_file": "138.Nine-Capped_Lingzhi_Guai.md",
+        "h1_title": "Nine-Capped Lingzhi Guai",
+        "h3_title": "",
+        "h2_title": "How to Find Nine-Capped Lingzhi Guai"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional boss in the game \"Black Myth: Wukong\" called the Nine-Capped Lingzhi Guai. This boss is found in the Flaming Mountains area and is encountered by pulling it out of the ground.\n\nImage Summary:\nThis image serves as a visual guide, showing a player character in a dark, volcanic landscape with a river of lava. The scene depicts the location of a shrine and, in a clearing to the right, a specific mushroom highlighted by a red circle. According to the context, interacting with this mushroom will summon the Nine-Capped Lingzhi Guai boss.\n\nFollowing Text Summary:\nThe text provides step-by-step instructions for finding the boss. It directs the player to stand at the \"Ashen Pass III Keeper's Shrine,\" turn right, and locate a specific mushroom in a clearing. Pulling this mushroom from the ground will initiate the fight with the optional boss."
+    }
+  ]
+}

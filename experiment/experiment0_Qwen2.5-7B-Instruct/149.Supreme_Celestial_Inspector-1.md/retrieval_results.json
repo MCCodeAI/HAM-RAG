@@ -1,0 +1,814 @@
+{
+  "question": "How do you defeat the boss Supreme Celestial Inspector in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "Qwen2.5-7B-Instruct-Local"
+  },
+  "filename": "149.Supreme_Celestial_Inspector-1.md",
+  "difficulty": "2",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.7766155064105987,
+      "bm25_score": 1.0,
+      "dense_score": 0.6808792948722839,
+      "metadata": {
+        "source_file": "149.Supreme_Celestial_Inspector_.md",
+        "h1_title": "Supreme Celestial Inspector",
+        "chunk_index": 1
+      },
+      "document": "Supreme Inspector is one of the main Character Bosses you'll need to fight in Chapter 6 of Black Myth: Wukong. The winged creature is the first boss you'll encounter in the Chapter, as The Destined One makes the climb to the top of the mountain."
+    },
+    {
+      "fused_score": 0.652994395075194,
+      "bm25_score": 0.7437047785452735,
+      "dense_score": 0.6141185164451599,
+      "metadata": {
+        "source_file": "150.Jiao-Loong_of_Waves.md",
+        "h1_title": "Jiao-Loong of Waves",
+        "h2_title": "How to Find Jiao-Loong of Waves",
+        "chunk_index": 2
+      },
+      "document": "After defeating the Supreme Celestial Inspector, you'll gain the Somersault Cloud ability. You'll start near the edge of the cliff, in the wide-open area of the Foothills. From the edge of the cliff, look straight down to see a pool of water. Go down and to the center of this water to fight our first optional boss, Jiao-Loong of Waves."
+    },
+    {
+      "fused_score": 0.6452278599480451,
+      "bm25_score": 0.6554290802411442,
+      "dense_score": 0.6408559083938599,
+      "metadata": {
+        "source_file": "203.How_to_Defeat_the_Stone_Vanguard_With_Another_Boss.md",
+        "h1_title": "How to Defeat the Stone Vanguard With Another Boss",
+        "chunk_index": 1
+      },
+      "document": "Black Myth Wukong features a staggering amount of tough bosses to defeat, but often hides some secret weakpoints and strategies to defeat them. The Stone Vanguard boss in Chapter 2 in particular has one big weakness - the ability to summon a second boss to defeat him for you! This page contains information on how to summon the Shigandang Yaoguai King boss to defeat the Stone Vanguard for you."
+    },
+    {
+      "fused_score": 0.6173626324524131,
+      "bm25_score": 0.6498856613999096,
+      "dense_score": 0.6034241914749146,
+      "metadata": {
+        "source_file": "149.Supreme_Celestial_Inspector_.md",
+        "h1_title": "Supreme Celestial Inspector",
+        "h2_title": "How to Find the Supreme Celestial Inspector",
+        "h3_title": "Yaoguai Chief - Supreme Inspector",
+        "chunk_index": 10
+      },
+      "document": "In the first portion of the fight, the Supreme Inspector will perform a combo of melee attacks using the sword, often followed by a grab from its feet. Alternatively, he will fly close to the ground and quickly charge toward you. You'll also see The Supreme Inspector rise up from the ground, twirl around, and send out shockwaves in multiple directions. You can move from side to side to avoid these or dodge out of the way."
+    },
+    {
+      "fused_score": 0.4548131465911865,
+      "bm25_score": 0.0,
+      "dense_score": 0.6497330665588379,
+      "metadata": {
+        "h2_title": "Mad Tiger Fight",
+        "chunk_index": 11,
+        "source_file": "476.Mad_Tiger_Spirit.md",
+        "h1_title": "Mad Tiger Spirit"
+      },
+      "document": "Some bosses in Black Myth: Wukong can be handled with pure aggression, but this is not one of them. Choosing your moments wisely is imperative in this fight, and try not to get greedy. If you've got one hit left in your combo, but the boss is recovering, leave it. Retreat and attack again once the Mad Tiger is done with its next combo."
+    },
+    {
+      "fused_score": 0.43737441301345825,
+      "bm25_score": 0.0,
+      "dense_score": 0.6248205900192261,
+      "metadata": {
+        "chunk_index": 8,
+        "h2_title": "Walkthrough",
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "source_file": "1.black-myth-wukong.md"
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.4370680809020996,
+      "bm25_score": 0.0,
+      "dense_score": 0.6243829727172852,
+      "metadata": {
+        "source_file": "161.The_Great_Sage's_Broken_Shell.md",
+        "chunk_index": 1,
+        "h1_title": "The Great Sage's Broken Shell"
+      },
+      "document": "The Great Sage's Broken Shell is one of the main and final bosses you'll fight in Chapter 6 of Black Myth: Wukong. You'll jump into this fight as soon as you finish against The Stone Monkey, and it's the final one needed to see the ending of the game."
+    },
+    {
+      "fused_score": 0.4333982706069946,
+      "bm25_score": 0.0,
+      "dense_score": 0.6191403865814209,
+      "metadata": {
+        "h1_title": "Pagoda Realm Walkthrough",
+        "h2_title": "Yaoguai King Boss Fight - Captain Wise-Voice",
+        "source_file": "22.Pagoda_Realm_Walkthrough.md",
+        "chunk_index": 128
+      },
+      "document": "To defeat him, stay patient by building up focus points with sustained damage on his leg, using your Spirit Attacks too to rack up damage so that it can stagger the boss, then unleash more combos before your biggest charged up strike to maximize damage to his weak point before he rises. Use Cloud Step to get away from some of his more pesky lighting strikes and beams, and use Immobilize to stop Lotus-Vision's wild melee stomps and attacks (it generally doesn't work to help extend his stunned state)."
+    },
+    {
+      "fused_score": 0.4311679124832153,
+      "bm25_score": 0.0,
+      "dense_score": 0.6159541606903076,
+      "metadata": {
+        "h1_title": "Boss List and Guides",
+        "chunk_index": 1,
+        "source_file": "55.Boss_List_and_Guides.md"
+      },
+      "document": "Black Myth: Wukong will have you retracing the journey of Sun Wukong, and along the way you'll face an overwhelming amount of deadly Yaoguai Bosses that are as dangerous as they are formidable. This page lists all known Yaoguai Chief and Yaoguai King Bosses found in Black Myth: Wukong, including where to find secret bosses and strategies to defeat them."
+    },
+    {
+      "fused_score": 0.43023084998130795,
+      "bm25_score": 0.0,
+      "dense_score": 0.6146154999732971,
+      "metadata": {
+        "chunk_index": 6,
+        "h1_title": "Boss List and Guides",
+        "h2_title": "List of Bosses and Boss Locations",
+        "source_file": "55.Boss_List_and_Guides.md"
+      },
+      "document": "Below you will find a list of all known Bosses in Black Myth Wukong, in the order they are listed, which is divided up by chapter. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them."
+    },
+    {
+      "fused_score": 0.42650120854377743,
+      "bm25_score": 0.0,
+      "dense_score": 0.609287440776825,
+      "metadata": {
+        "h1_title": "The Stone Monkey",
+        "source_file": "160.The_Stone_Monkey.md",
+        "chunk_index": 1
+      },
+      "document": "The Stone Monkey is one of the main and final bosses you'll fight Chapter 6 of Black Myth: Wukong. This multi-phase battle is a challenging fight that brings you toward the conclusion of the game."
+    },
+    {
+      "fused_score": 0.4260260224342346,
+      "bm25_score": 0.0,
+      "dense_score": 0.608608603477478,
+      "metadata": {
+        "h2_title": "The Great Sage's Broken Shell Boss Fight and Guide",
+        "chunk_index": 9,
+        "h3_title": "The Great Sage's Broken Shell Phase One",
+        "h1_title": "The Great Sage's Broken Shell",
+        "source_file": "161.The_Great_Sage's_Broken_Shell.md"
+      },
+      "document": "You'll see the Great Sage's Broken Shell's version of a heavy attack, as the staff glows gold and he jumps up with his staff to smash it down on you. These moves can also be evaded, to help build up your own focus for a counterattack. Again, you'll want to take advantage of Wukong's arm and staff in this fight, by using the fourth focus point for heavy attacks, and making use of the increased Critical Hit Chance."
+    },
+    {
+      "fused_score": 0.4252235174179077,
+      "bm25_score": 0.0,
+      "dense_score": 0.6074621677398682,
+      "metadata": {
+        "chunk_index": 8,
+        "h3_title": "Yaoguai Chief - Supreme Inspector",
+        "h2_title": "How to Find the Supreme Celestial Inspector",
+        "source_file": "149.Supreme_Celestial_Inspector_.md",
+        "h1_title": "Supreme Celestial Inspector"
+      },
+      "document": "The Supreme Inspector is also able to turn its wings to solid gold and deflect your attacks. You can still do damage when this happens, but it'll be minimal. Bajie will explain to you that when this happens, it's best to wait until it spreads its wings again. Still, you should try to be as aggressive as you can while you have Bajie helping you in the first part of the fight. As always, try to reserve any Gourd usage while you have Bajie, as he'll often top up your health."
+    },
+    {
+      "fused_score": 0.4233693778514862,
+      "bm25_score": 0.0,
+      "dense_score": 0.6048133969306946,
+      "metadata": {
+        "chunk_index": 28,
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "h3_title": "The Stone Monkey Phase One",
+        "h1_title": "The Stone Monkey",
+        "source_file": "160.The_Stone_Monkey.md"
+      },
+      "document": "Your aim during this portion of the fight should be to dodge attacks while building focus, and max out the four Focus Points as soon as possible. With Wukong's armor and staff, these won't deplete, so you can land impressive heavy attacks with the staff."
+    },
+    {
+      "fused_score": 0.4208761632442474,
+      "bm25_score": 0.0,
+      "dense_score": 0.6012516617774963,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons"
+      },
+      "document": "Throughout Black Myth: Wukong, you will unlock a collection of new weapons, almost all of which can be crafted from the game’s Shrines. These weapons boost your damage, critical hit chance, and sometimes they have a unique perk that can change how you approach combat. However, each new weapon will require you to defeat one, or several, of the dozens of Black Myth: Wukong bosses scattered across the game’s chapters."
+    },
+    {
+      "fused_score": 0.41996325850486754,
+      "bm25_score": 0.0,
+      "dense_score": 0.5999475121498108,
+      "metadata": {
+        "chunk_index": 5,
+        "h2_title": "List of Chapter 1 Bosses",
+        "h1_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "7.Chapter_1_-_Black_Cloud,_Red_Fire.md"
+      },
+      "document": "Below you will find a list of all known Bosses in Chapter 1 of Black Myth Wukong, in the order they are listed in the journal. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them."
+    },
+    {
+      "fused_score": 0.41665714979171753,
+      "bm25_score": 0.0,
+      "dense_score": 0.5952244997024536,
+      "metadata": {
+        "h1_title": "The Four Heavenly Kings and Erlang Shen",
+        "source_file": "163.The_Four_Heavenly_Kings_and_Erlang_Shen.md",
+        "chunk_index": 1
+      },
+      "document": "The Four Heavenly Kings and Erlang Shen are optional secret bosses you can find by entering Chapter 3's Secret Area of Mount Mei in Black Myth: Wukong. You'll need to complete all chapters' secret areas and an elusive side quest to access the area, then take on the incredibly strong Erlang, The Sacred Divinity. Completing this Kaiju fight will allow you to unlock the game's secret ending."
+    },
+    {
+      "fused_score": 0.41602420806884766,
+      "bm25_score": 0.0,
+      "dense_score": 0.5943202972412109,
+      "metadata": {
+        "h1_title": "Cloudtreading Deer",
+        "source_file": "155.Cloudtreading_Deer.md",
+        "chunk_index": 1
+      },
+      "document": "Cloudtreading Deer is one of the main Yaoguai Chiefs you'll need to find in Chapter 6 of Black Myth: Wukong. This two-phase fight will have you facing frost and poison, in order to get a key piece of Wukong's armor."
+    },
+    {
+      "fused_score": 0.4155365467071533,
+      "bm25_score": 0.0,
+      "dense_score": 0.5936236381530762,
+      "metadata": {
+        "h1_title": "Chapter 2 Walkthrough Sections",
+        "chunk_index": 5,
+        "h2_title": "List of Chapter 2 Bosses",
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md"
+      },
+      "document": "Below you will find a list of all known Bosses in Chapter 2 of Black Myth Wukong, in the order they are listed in the journal. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them."
+    },
+    {
+      "fused_score": 0.4154505968093872,
+      "bm25_score": 0.0,
+      "dense_score": 0.5935008525848389,
+      "metadata": {
+        "h2_title": "List of Chapter 4 Bosses",
+        "source_file": "27.Chapter_4_-_Rosy_Cheeks,_Gray_Hair.md",
+        "chunk_index": 5,
+        "h1_title": "Chapter 4 - Rosy Cheeks, Gray Hair"
+      },
+      "document": "Below you will find a list of all known Bosses in Chapter 4 of Black Myth Wukong, in the order they are listed in the journal. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them."
+    },
+    {
+      "fused_score": 0.27397865952287465,
+      "bm25_score": 0.9132621984095821,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "210.How_to_Find_All_Purple_Talisman_Altars_in_Chapter_4.md",
+        "h1_title": "How to Find All Purple Talisman Altars in Chapter 4",
+        "h2_title": "What Happens When You Collect All 4 Talismans?",
+        "chunk_index": 15
+      },
+      "document": "When you collect the final Talisman, the Altar will disappear and a boss called the Supreme Inspector will emerge. Fight for as long as you can and a cutscene will begin. The Supreme Inspector will be taken away by the Crane Immortal who emerges, and the fight will end here."
+    },
+    {
+      "fused_score": 0.27126782904420826,
+      "bm25_score": 0.9042260968140277,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "418.Celestial_Pill_Locations.md",
+        "h1_title": "Celestial Pill Locations",
+        "chunk_index": 4
+      },
+      "document": "| **Black Myth Wukong Celestial Pill Locations**               | **Black Myth Wukong Celestial Pill Locations**               | **Black Myth Wukong Celestial Pill Locations**               |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Celestial Jade Lotus Pill Locations | Celestial Nonary Pill Locations | Celestial Taiyi Pill Locations |"
+    },
+    {
+      "fused_score": 0.24464391092832125,
+      "bm25_score": 0.8154797030944042,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "149.Supreme_Celestial_Inspector_.md",
+        "h1_title": "Supreme Celestial Inspector",
+        "h2_title": "How to Find the Supreme Celestial Inspector",
+        "chunk_index": 3
+      },
+      "document": "Make your way into the center of the clearing, where Bajie will exclaim it's a dead end. However, you'll soon be joined by the Supreme Celestial Inspector. If you found all of the Purple Talismans in Chapter 4, then this will be a familiar face to you."
+    },
+    {
+      "fused_score": 0.2359544592612998,
+      "bm25_score": 0.7865148642043327,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "414.Collectibles.md",
+        "h1_title": "Collectibles",
+        "chunk_index": 4
+      },
+      "document": "| Black Myth Wukong Collectibles                               | Black Myth Wukong Collectibles                               | Black Myth Wukong Collectibles                               |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Spirit Locations | Meditation Spots | Luojia Fragrant Vine Locations |\n| Awaken Wine Worm Locations | Celestial Jade Lotus Pill Locations | Celestial Nonary Pill Locations |\n| Celestial Taiyi Pill Locations |                                                              |                                                              |"
+    },
+    {
+      "fused_score": 0.2253990782124939,
+      "bm25_score": 0.751330260708313,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h2_title": "Verdant Path",
+        "h3_title": "Yaoguai Chief - Supreme Inspector",
+        "chunk_index": 21
+      },
+      "document": "After defeating the Supreme Inspector, he'll pick you up and fly off with you. This will lead to The Destined One learning to use Wukong's Somersault Cloud. To activate it, **press Down on the D-Pad or G if using a keyboard**."
+    },
+    {
+      "fused_score": 0.21568963005030933,
+      "bm25_score": 0.7189654335010311,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 4 Secrets",
+        "h2_title": "Purple Talisman Altars and the Supreme Inspector",
+        "chunk_index": 63
+      },
+      "document": "You can find 4 Purple Talismans in the Webbed Hollow and Temple of the Yellow Flowers. Find them all to interact with a secret mini-boss for the chapter called Supreme Inspector and an additional character for your Journal."
+    },
+    {
+      "fused_score": 0.21452347949676376,
+      "bm25_score": 0.7150782649892126,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h2_title": "Verdant Path",
+        "chunk_index": 8
+      },
+      "document": "Continue straight up from the Keeper's Shrine and into the clearing that's adorned by chains. Make your way into the center of the clearing, where Bajie will exclaim it's a dead end. However, you'll soon be joined by the Supreme Celestial Inspector. If you found all of the Purple Talismans in Chapter 4, then this will be a familiar face to you."
+    },
+    {
+      "fused_score": 0.20273362543881993,
+      "bm25_score": 0.6757787514627331,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "419.Celestial_Jade_Lotus_Pill_Locations.md",
+        "h1_title": "Celestial Jade Lotus Pill Locations",
+        "chunk_index": 1
+      },
+      "document": "**Celestial Jade Lotus Pills** are items that you can collect in Black Myth: Wukong to increase your maximum HP. Every hit counts in Black Myth: Wukong, and having less health to burn through can easily be the difference between life and death. Here, we will cover the locations of all Celestial Jade Lotus Pills so you can have as much HP as possible."
+    },
+    {
+      "fused_score": 0.20273362543881993,
+      "bm25_score": 0.6757787514627331,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "420.Celestial_Nonary_Pill_Locations.md",
+        "h1_title": "Celestial Nonary Pill Locations",
+        "chunk_index": 1
+      },
+      "document": "**Celestial Nonary Pills** are items you can find in Black Myth: Wukong that permanently increase your maximum Stamina. Stamina is a core skill in Black Myth: Wukong that affects how far you can sprint and even how many combos you can produce. If you want as much Stamina as possible, here is where you can find each and every Celestial Nonary Pill."
+    },
+    {
+      "fused_score": 0.20258775417647595,
+      "bm25_score": 0.6752925139215865,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "294.Tablet_of_the_Three_Supreme.md",
+        "h1_title": "Tablet of the Three Supreme",
+        "chunk_index": 1
+      },
+      "document": "The Tablet of the Three Supreme is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    },
+    {
+      "fused_score": 0.19975521440351252,
+      "bm25_score": 0.6658507146783751,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "418.Celestial_Pill_Locations.md",
+        "h1_title": "Celestial Pill Locations",
+        "chunk_index": 1
+      },
+      "document": "**Celestial Pills** are one of the collectibles in Black Myth: Wukong. In this Celestial Pill hub, we will have links that can direct you to a page showing you where to find each and every Celestial Pill the game has to offer. There are three different types of Celestial Pills, each of which serves a different function:"
+    },
+    {
+      "fused_score": 0.1990028431983367,
+      "bm25_score": 0.6633428106611223,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "149.Supreme_Celestial_Inspector_.md",
+        "h1_title": "Supreme Celestial Inspector",
+        "h2_title": "How to Find the Supreme Celestial Inspector",
+        "h3_title": "Yaoguai Chief - Supreme Inspector",
+        "chunk_index": 9
+      },
+      "document": "Besides the projectiles and using its wings to attack, the Supreme Inspector also uses a sword. This is where the thunder attacks come from, and they can vary significantly."
+    },
+    {
+      "fused_score": 0.19466304673711074,
+      "bm25_score": 0.6488768224570358,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "149.Supreme_Celestial_Inspector_.md",
+        "h1_title": "Supreme Celestial Inspector",
+        "h2_title": "How to Find the Supreme Celestial Inspector",
+        "h3_title": "Yaoguai Chief - Supreme Inspector",
+        "chunk_index": 11
+      },
+      "document": "Around the halfway mark the Supreme Inspector will switch up attacks and they'll become more aggressive. The combos will become longer, but you'll see the same moveset from the first section."
+    },
+    {
+      "fused_score": 0.19367981547833904,
+      "bm25_score": 0.6455993849277968,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "421.Celestial_Taiyi_Pill_Locations.md",
+        "h1_title": "Celestial Taiyi Pill Locations",
+        "chunk_index": 1
+      },
+      "document": "**Celestial Taiyi Pills** are an item you can collect in Black Myth: Wukong to upgrade your maximum Mana. Mana is used to cast spells like Immobilize, A Pluck of Many, and Cloud Step. Spells are a massive part of combat in Black Myth: Wukong, and running out of Mana can be a problem. Here, we will review all the Celestial Taiyi locations so you can have as much Mana as possible."
+    },
+    {
+      "fused_score": 0.19093409919629073,
+      "bm25_score": 0.6364469973209691,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "h1_title": "Temple of Yellow Flowers Walkthrough",
+        "chunk_index": 2
+      },
+      "document": "* **Jump to a Section**\n* **Mountain Trail**\n* **Forest of Ferocity**\n  - Yaoguai Chief - Commander Beetle\n* **Temple Entrance**\n  - Yaoguai Chief - Fungiwoman\n  - Boss Fight - Venom Daoist\n* **Court of Illuminatio**\n  - Boss Fight - Supreme Inspector\n  - Yaoguai King - Hundred-Eyed Daoist Master"
+    },
+    {
+      "fused_score": 0.18652756819457433,
+      "bm25_score": 0.6217585606485811,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "167.Secret_Bosses_in_Black_Myth_Wukong.md",
+        "h1_title": "Secret Bosses in Chapter 4",
+        "h2_title": "Supreme Inspector",
+        "chunk_index": 19
+      },
+      "document": "Chapter 3 had the purple seals, but Chapter 4 has the Purple Talismans. Collecting all four and getting the final one at the Court of Illumination lets you have an early visit with the Supreme Inspector."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6261160542170059,
+      "bm25_score": 0.7767128313911793,
+      "dense_score": 0.5615745782852173,
+      "metadata": {
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/22/Wukong_YellowFlower_60.jpg",
+        "alt_text": "Wukong YellowFlower 60.jpg"
+      },
+      "document": "This is a video game screenshot depicting a boss battle in a forested courtyard with East Asian-style architecture in the background. A player character is in close combat with a large, winged, bird-like boss monster, identified by its health bar as the \"Supreme Inspector.\" The character is executing an attack that creates a burst of fire and sparks."
+    },
+    {
+      "fused_score": 0.4732863671738627,
+      "bm25_score": 0.28280492860698786,
+      "dense_score": 0.5549212694168091,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_LowerHollow_63.jpg",
+        "alt_text": "Wukong LowerHollow 63.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a curved sword, is facing a large, black, boar-like creature with glowing eyes named \"Zhu Bajie\" in a dark, rocky, and wet environment. The user interface displays a tutorial for light and heavy attacks, along with the boss's health bar at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.453663332487926,
+      "bm25_score": 0.300708079423458,
+      "dense_score": 0.5192155838012695,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/89/Secrets_Wukong_%282%29.png",
+        "alt_text": "Secrets Wukong \\(2\\).png"
+      },
+      "document": "This is a screenshot from a video game, showing a warrior character confronting a large, monstrous boss named \"Black Loong.\" The battle takes place in a desolate, rocky landscape with a stone lantern in the background. The boss is a crouched, reptilian creature holding a large, spiked mace, while the player character is seen from behind, ready for combat."
+    },
+    {
+      "fused_score": 0.452008872039822,
+      "bm25_score": 0.2713131865120835,
+      "dense_score": 0.5294498801231384,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/33/Wukong_LowerHollow_61.jpg",
+        "alt_text": "Wukong LowerHollow 61.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character engaged in a boss fight. The character, wielding a large, ornate staff, is standing in a dark, rocky area filled with a viscous black liquid. They are facing a large, amorphous, black sludge-like creature identified by a health bar at the bottom of the screen as \"Zhu Bajie.\" The game's user interface, including health bars, ability icons, and button prompts, is visible around the edges of the screen."
+    },
+    {
+      "fused_score": 0.4445142288013773,
+      "bm25_score": 0.2694700621911144,
+      "dense_score": 0.5195331573486328,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5f/Wukong_BlackLoong_10.jpg",
+        "alt_text": "Wukong BlackLoong 10.jpg"
+      },
+      "document": "This is a video game screenshot depicting a boss battle in a dusty, orange-hued environment. In the foreground, a player character is seen from behind, facing a large, monstrous enemy named \"Black Loong,\" whose health bar is displayed at the bottom of the screen. The boss is partially obscured by dust and is surrounded by crackling white energy. The screen also features various user interface elements, including health bars and ability icons."
+    },
+    {
+      "fused_score": 0.43754634380241836,
+      "bm25_score": 0.25282019773789927,
+      "dense_score": 0.5167146921157837,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c2/Wukong_LowerHollow_43.jpg",
+        "alt_text": "Wukong LowerHollow 43.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a nighttime combat scene in a traditional East Asian-style courtyard. A character, enveloped in golden, fiery energy, is fighting a large, demonic-looking boss identified as \"Zhu Bajie.\" The boss is unleashing a burst of red and black energy from its shadowy form, which has glowing red eyes. The scene is lit by lanterns on the surrounding buildings, and pink petals are floating in the air. The game's user interface, including health bars and ability icons, is visible on screen."
+    },
+    {
+      "fused_score": 0.3813966631889343,
+      "bm25_score": 0.0,
+      "dense_score": 0.5448523759841919,
+      "metadata": {
+        "alt_text": "Wukong Guanyin 12.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/77/Wukong_Guanyin_12.jpg",
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game showing a combat scene against a boss named \"Elder Jinchi.\" The enemy is a monstrous, humanoid creature with a large, cracked head, engulfed in flames and captured mid-air. The game's user interface is visible, displaying the boss's health bar and a list of the player's available attacks, such as \"Moon Dance\" and \"Moon Chase.\""
+    },
+    {
+      "fused_score": 0.3766576528549194,
+      "bm25_score": 0.0,
+      "dense_score": 0.5380823612213135,
+      "metadata": {
+        "source_file": "61.Lingxuzi.md",
+        "alt_text": "Wukong Wolves 54.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bc/Wukong_Wolves_54.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle. A human character is in a low stance, facing a massive, horned monster covered in shaggy, greyish-white fur. The fight takes place on a stone-paved ground in a dark, forested area with traditional East Asian architecture in the background. The monster, identified by a health bar as \"Lingxuzi,\" has a glowing red weak point on its shoulder, and a streak of light suggests a fast-paced attack is in progress."
+    },
+    {
+      "fused_score": 0.3754180550575256,
+      "bm25_score": 0.0,
+      "dense_score": 0.5363115072250366,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f1/Wukong_LowerHollow_50.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 50.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a dramatic boss battle. A heavily armored character is in combat with a large, monstrous, pig-like creature identified by a health bar as \"Zhu Bajie.\" Their weapons are clashing, creating a bright explosion of fire and sparks in a dark, murky environment."
+    },
+    {
+      "fused_score": 0.37413506507873534,
+      "bm25_score": 0.0,
+      "dense_score": 0.5344786643981934,
+      "metadata": {
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md",
+        "alt_text": "Wukong YellowFlower 79.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9d/Wukong_YellowFlower_79.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle. A character in the foreground faces an enemy named \"Hundred-Eyed Daoist Master,\" who is unleashing a powerful attack that fills the screen with blinding golden light. The boss's health bar and the dialogue \"None escapes the Dao's watch!\" are visible at the bottom, along with the player's user interface elements."
+    },
+    {
+      "fused_score": 0.3716282486915588,
+      "bm25_score": 0.0,
+      "dense_score": 0.5308974981307983,
+      "metadata": {
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md",
+        "alt_text": "Wukong YellowFlower 85.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bb/Wukong_YellowFlower_85.jpg"
+      },
+      "document": "This is a dynamic action screenshot from a video game, capturing a boss fight in a forested area. A large, monstrous creature, identified by a health bar as the \"Hundred-Eyed Daoist Master,\" is being struck by a powerful burst of yellow energy and light. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3715190589427948,
+      "bm25_score": 0.0,
+      "dense_score": 0.5307415127754211,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9b/Wukong_LowerHollow_57.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 57.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, capturing a chaotic boss battle. An armored character wielding a glowing orange weapon is fighting a large creature named \"Zhu Bajie\" in a dark, rocky environment. Debris is scattered in the air, suggesting a recent impact or attack, and the game's user interface, including health bars and ability icons, is visible on screen."
+    },
+    {
+      "fused_score": 0.36901628971099854,
+      "bm25_score": 0.0,
+      "dense_score": 0.5271661281585693,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fb/Wukong_Guanyin_11.jpg",
+        "alt_text": "Wukong Guanyin 11.jpg",
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game, showing a player character in a boss battle. The character, wielding a staff, is facing a large, golden, monk-like creature identified by a health bar as \"Elder Jinchi.\" The fight is taking place in a dark, gloomy courtyard with traditional East Asian-style buildings in the background, and rocks are levitating in the air."
+    },
+    {
+      "fused_score": 0.36819909811019896,
+      "bm25_score": 0.0,
+      "dense_score": 0.5259987115859985,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 42.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8a/Wukong_LowerHollow_42.jpg"
+      },
+      "document": "This is a screenshot from an action video game, capturing an intense combat scene. A player character is fighting a large, anthropomorphic pig-like boss named \"Zhu Bajie,\" who has glowing red eyes and is swinging a large, rake-like weapon. The battle takes place in a dimly lit, traditional-style setting with pink petals floating in the air, and the game's user interface is visible on the screen."
+    },
+    {
+      "fused_score": 0.3652105867862701,
+      "bm25_score": 0.0,
+      "dense_score": 0.5217294096946716,
+      "metadata": {
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/61/Wukong_YellowFlower_78.png",
+        "alt_text": "Wukong YellowFlower 78.png"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle in a forest clearing filled with yellow flowers. A player character in armor is facing a large, monstrous enemy identified by a health bar as the \"Hundred-Eyed Daoist Master.\" The boss, which has a humanoid torso and a multi-legged, spider-like lower body, is in the midst of a powerful attack, creating a golden explosion surrounded by glowing, ethereal swords. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3644798457622528,
+      "bm25_score": 0.0,
+      "dense_score": 0.5206854939460754,
+      "metadata": {
+        "alt_text": "Wukong YellowFlower 83.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/ee/Wukong_YellowFlower_83.jpg",
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md"
+      },
+      "document": "This is a screenshot of a video game, depicting a boss battle in a sunlit, grassy field with yellow flowers. A large, monstrous enemy named \"Hundred-Eyed Daoist Master,\" which is a hybrid of a muscular man and a multi-legged insectoid creature, is in an aggressive pose. The view is from the perspective of the player's character, who appears to be on the ground looking up at the boss. The game's user interface, including health bars, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.364430695772171,
+      "bm25_score": 0.0,
+      "dense_score": 0.52061527967453,
+      "metadata": {
+        "alt_text": "Wukong BlackLoong 9.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/85/Wukong_BlackLoong_9.jpg",
+        "source_file": "87.Black_Loong.md"
+      },
+      "document": "This is a screenshot from a video game depicting an intense boss battle in a rocky, dimly lit environment. A player character, wielding a long weapon with a flaming tip, is engaged in combat with a large, monstrous creature identified by a health bar as \"Black Loong.\" The monster is shown mid-attack, with its fist glowing and emitting electrical energy that crackles across the ground."
+    },
+    {
+      "fused_score": 0.3625159740447998,
+      "bm25_score": 0.0,
+      "dense_score": 0.5178799629211426,
+      "metadata": {
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f0/Wukong_YellowFlower_86.jpg",
+        "alt_text": "Wukong YellowFlower 86.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a player character in combat with a large, armored, crustacean-like boss named \"Hundred-Eyed Daoist Master.\" The fight is taking place in a grassy field, and the user interface is visible, displaying a tutorial for combat moves such as \"Lightning Dance\" and \"Fatal Shadow.\""
+    },
+    {
+      "fused_score": 0.3605823934078216,
+      "bm25_score": 0.0,
+      "dense_score": 0.5151177048683167,
+      "metadata": {
+        "alt_text": "Wukong Guanyin 5.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/23/Wukong_Guanyin_5.jpg",
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person action video game depicting a boss battle. In a dark, stone-paved courtyard, a player-controlled character is fighting a large, monstrous creature with an oversized head, identified by a health bar as \"Elder Jinchi.\" The boss appears to be in mid-air, launching an attack indicated by sparks, and is surrounded by several smaller, glowing humanoid enemies."
+    },
+    {
+      "fused_score": 0.35931726098060607,
+      "bm25_score": 0.0,
+      "dense_score": 0.5133103728294373,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 46.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3,
+      "bm25_score": 1.0,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.17955710530829708,
+      "bm25_score": 0.5985236843609902,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/cd/Wukong_YellowFlower_62.jpg",
+        "alt_text": "Wukong YellowFlower 62.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game set in a sunlit forest. A player character, surrounded by fiery and dark particle effects, is in combat with a large, winged enemy identified by a health bar as the \"Supreme Inspector\". The game's user interface, showing health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.16507125371504194,
+      "bm25_score": 0.5502375123834732,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/db/Wukong_YellowFlower_61.jpg",
+        "alt_text": "Wukong YellowFlower 61.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a confrontation in a dense forest with stone ruins. A player character, viewed from a third-person perspective, is facing a large, winged creature identified by a health bar as the \"Supreme Inspector.\" The creature is airborne among the trees and has a glowing, fiery core. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.10579664844880185,
+      "bm25_score": 0.3526554948293395,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "198.How_to_Upgrade_Your_Health,_Magic,_and_Stamina.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/68/Health_Mana_Stamina_Upgrades_%281%29.png",
+        "alt_text": "Health Mana Stamina Upgrades \\(1\\).png"
+      },
+      "document": "This is a screenshot from a video game displaying information about an item called the \"Celestial Jade Lotus Pill.\" The item is categorized as \"Celestial Medicines\" and is described as a miraculous pill that \"massively increases Maximum Health.\" An icon shows the pill in an ornate container, and a prompt at the bottom instructs the player to press \"E\" to confirm."
+    },
+    {
+      "fused_score": 0.09216138445520225,
+      "bm25_score": 0.3072046148506742,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2f/Wukong_BlackWind_36.jpg",
+        "alt_text": "Wukong BlackWind 36.jpg"
+      },
+      "document": "This is a screenshot from a video game, capturing a boss battle against an enemy named \"Black Bear Guai.\" The fight takes place in a dark, fiery environment, with the boss in the center unleashing a massive explosion of flames. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.08746852915681651,
+      "bm25_score": 0.29156176385605503,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c6/Wukong_BlackWind_33.jpg",
+        "alt_text": "Wukong BlackWind 33.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a boss battle in a dark, wooded area with scattered fires. A massive, black, bear-like creature with glowing red eyes, identified by a health bar as \"Black Bear Guai,\" is in mid-air, seemingly performing a powerful downward attack on the player character below. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.0874425057899039,
+      "bm25_score": 0.29147501929967967,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1a/Wukong_BlackLoong_5.jpg",
+        "alt_text": "Wukong BlackLoong 5.jpg"
+      },
+      "document": "This video game screenshot captures a dramatic boss battle in a barren, rocky landscape. From a third-person perspective, a player character confronts a colossal creature named \"Black Loong,\" which is unleashing a massive, explosive burst of blue and white lightning. The game's user interface, including the boss's health bar, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.08431975961650282,
+      "bm25_score": 0.2810658653883427,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/88/Wukong_BlackWind_38.jpg",
+        "alt_text": "Wukong BlackWind 38.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle in a dark, fiery setting. A player character in the foreground faces a colossal, monstrous black bear named \"Black Bear Guai,\" which is wreathed in flames. The battle takes place on rocky ground with a burning, temple-like building and gnarled trees in the background, all under a dark sky. The game's user interface, showing health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.07851593956279268,
+      "bm25_score": 0.26171979854264227,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/76/Wukong_LowerHollow_59.jpg",
+        "alt_text": "Wukong LowerHollow 59.jpg"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, capturing a boss battle in a gloomy, cavernous setting. A large, black, amorphous monster named \"Zhu Bajie\" hovers menacingly over the player character. The game's user interface, showing health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.07714462499707177,
+      "bm25_score": 0.25714874999023923,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "198.How_to_Upgrade_Your_Health,_Magic,_and_Stamina.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/01/Health_Mana_Stamina_Upgrades_%283%29.png",
+        "alt_text": "Health Mana Stamina Upgrades \\(3\\).png"
+      },
+      "document": "This is a screenshot of a video game's crafting menu. The player is viewing the recipe for a \"Jade Lotus Pill,\" a celestial medicine that permanently increases Maximum Health. The menu shows that crafting the item requires specific ingredients and will raise the character's Maximum Health by 15 points, from 420 to 435."
+    },
+    {
+      "fused_score": 0.0755995672753735,
+      "bm25_score": 0.25199855758457834,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7a/Wukong_BlackWind_11.jpg",
+        "alt_text": "Wukong BlackWind 11.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a dark, outdoor environment at night. In the center, a monkey-like warrior is drinking from a gourd, surrounded by a faint green glow and smoke. The game's user interface is visible, including a large health bar for an enemy named \"Black Wind King,\" indicating a boss battle is in progress."
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.07431423215430356,
+      "bm25_score": 0.2477141071810119,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "410.Mind_Core.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/71/Mind_Core.jpg",
+        "alt_text": "Mind Core.jpg"
+      },
+      "document": "This is a screenshot of a video game's inventory screen, focused on the \"Materials\" section. The selected item is a \"Mind Core,\" which is described as an Epic-rarity, rare material. According to the item's description, it can be used to craft \"Celestial Medicines.\" The player currently has one \"Mind Core\" in their inventory."
+    },
+    {
+      "fused_score": 0.07377277161326914,
+      "bm25_score": 0.24590923871089715,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b2/Wukong_BlackLoong_6.jpg",
+        "alt_text": "Wukong BlackLoong 6.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle in a rocky, cavernous environment. A large, dark, dragon-like creature named \"Black Loong\" is in the center, unleashing a powerful electrical attack with arcs of lightning. In the foreground, the player's character is visible, along with the game's user interface showing health bars and ability icons."
+    }
+  ]
+}

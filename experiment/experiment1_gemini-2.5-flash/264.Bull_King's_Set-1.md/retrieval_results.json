@@ -1,0 +1,511 @@
+{
+  "question": "Can you give me an introduction to the Bull King's Set in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "264.Bull_King's_Set-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8544020414352416,
+      "bm25_score": 1.0,
+      "dense_score": 0.7920029163360596,
+      "metadata": {
+        "source_file": "264.Bull_King's_Set.md",
+        "h1_title": "Bull King's Set",
+        "chunk_index": 1
+      },
+      "document": "The Bull King's Set of Armor and Gear in Black Myth: Wukong consists of four Mythical pieces. It is high-end, end-game gear. The Bull King's Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6931573046407495,
+      "bm25_score": 0.699878200279804,
+      "dense_score": 0.6902769207954407,
+      "metadata": {
+        "source_file": "266.Monkey_King_Set.md",
+        "h1_title": "Monkey King Set",
+        "chunk_index": 1
+      },
+      "document": "The Monkey King Set of Armor and Gear in Black Myth: Wukong consists of four Mythical pieces. It is high-end, end-game gear and one of the most powerful sets in the game. The Monkey King Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6780496272003566,
+      "bm25_score": 0.8177225300192551,
+      "dense_score": 0.618189811706543,
+      "metadata": {
+        "source_file": "264.Bull_King's_Set.md",
+        "h1_title": "Bull King's Set",
+        "chunk_index": 3
+      },
+      "document": "The Bull King's Set, Set Bonus is:"
+    },
+    {
+      "fused_score": 0.6219054031565606,
+      "bm25_score": 0.542710816924711,
+      "dense_score": 0.6558459401130676,
+      "metadata": {
+        "source_file": "257.Golden_Set.md",
+        "h1_title": "Golden Set",
+        "chunk_index": 1
+      },
+      "document": "The Golden Set of Armor and Gear in Black Myth: Wukong consists of four Legendary pieces. It is high-end, mid-game gear. The Golden Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6069449889853418,
+      "bm25_score": 0.542710816924711,
+      "dense_score": 0.6344739198684692,
+      "metadata": {
+        "source_file": "246.Ebongold_Set.md",
+        "h1_title": "Ebongold Set",
+        "chunk_index": 1
+      },
+      "document": "The Ebongold Set of Armor and Gear in Black Myth: Wukong consists of three Rare pieces. It is advanced, with a special stat, and a Unique Effect too. The Ebongold Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6016853383337342,
+      "bm25_score": 0.5336178710576176,
+      "dense_score": 0.6308571100234985,
+      "metadata": {
+        "source_file": "245.Bronze_Set.md",
+        "h1_title": "Bronze Set",
+        "chunk_index": 1
+      },
+      "document": "The Bronze Set of Armor and Gear in Black Myth: Wukong consists of four Rare pieces. It is advanced, with two special stats, and a Unique Effect too. The Bronze Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6009823314573282,
+      "bm25_score": 0.5521286302890754,
+      "dense_score": 0.6219196319580078,
+      "metadata": {
+        "source_file": "239.Default_Set.md",
+        "h1_title": "Default Set",
+        "chunk_index": 1
+      },
+      "document": "The Default set of Armor and Gear in Black Myth: Wukong consists of three pieces. It is basic, with no special stats or unique effects. The Default Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6005855134283387,
+      "bm25_score": 0.5336178710576176,
+      "dense_score": 0.6292859315872192,
+      "metadata": {
+        "source_file": "243.Serpentscale_Set.md",
+        "h1_title": "Serpentscale Set",
+        "chunk_index": 1
+      },
+      "document": "The Serpentscale Set of Armor and Gear in Black Myth: Wukong consists of three Uncommon pieces. It is slightly advanced with special stats and a Unique Effect. The Serpentscale Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.5957247722342431,
+      "bm25_score": 0.542710816924711,
+      "dense_score": 0.6184450387954712,
+      "metadata": {
+        "source_file": "251.Loongscale_Set.md",
+        "h1_title": "Loongscale Set",
+        "chunk_index": 1
+      },
+      "document": "The Loongscale Set of Armor and Gear in Black Myth: Wukong consists of three Epic pieces. It is high-end, early game gear. The Loongscale Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.5822680640414177,
+      "bm25_score": 0.542710816924711,
+      "dense_score": 0.5992211699485779,
+      "metadata": {
+        "source_file": "247.Galeguard_Set.md",
+        "h1_title": "Galeguard Set",
+        "chunk_index": 1
+      },
+      "document": "The Galeguard Set of Armor and Gear in Black Myth: Wukong consists of four Rare pieces. It is advanced, with special stats, and a Unique Effect too. The Galeguard Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.579548483208307,
+      "bm25_score": 0.5336178710576176,
+      "dense_score": 0.5992330312728882,
+      "metadata": {
+        "source_file": "241.Pilgrim_Set.md",
+        "h1_title": "Pilgrim Set",
+        "chunk_index": 1
+      },
+      "document": "The Pilgrim set of Armor and Gear in Black Myth: Wukong consists of four Uncommon pieces. It is basic, with no special stats. Although, it does have a Unique Effect. The Pilgrim Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.4568158626556396,
+      "bm25_score": 0.0,
+      "dense_score": 0.6525940895080566,
+      "metadata": {
+        "h1_title": "Bull King's Set",
+        "chunk_index": 5,
+        "source_file": "264.Bull_King's_Set.md"
+      },
+      "document": "The full Bull King's Set of Armor and Gear is located within Chapter 5 - Flaming Mountains in the secret Bishui Cave area. It is craftable at any Shrine upon defeating the Bishui Golden-Eyed Beast within this secret area."
+    },
+    {
+      "fused_score": 0.4555134296417236,
+      "bm25_score": 0.0,
+      "dense_score": 0.650733470916748,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "252.Iron_Set.md",
+        "h1_title": "Iron Set"
+      },
+      "document": "The Iron Set of Armor and Gear in Black Myth: Wukong consists of four Legendary pieces. It is high-end, early game gear with high stats and a Unique Effect. The Iron Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.44946464300155636,
+      "bm25_score": 0.0,
+      "dense_score": 0.6420923471450806,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "240.Folk_Set.md",
+        "h1_title": "Folk Set"
+      },
+      "document": "The Folk set of Armor and Gear in Black Myth: Wukong consists of four Uncommon pieces. It is basic, with no special stats or unique effects, and is only available to those who have the Deluxe Edition of the game. The Folk Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.43936653137207027,
+      "bm25_score": 0.0,
+      "dense_score": 0.6276664733886719,
+      "metadata": {
+        "chunk_index": 2,
+        "h1_title": "Bull King's Set",
+        "source_file": "264.Bull_King's_Set.md"
+      },
+      "document": "* Bull King's Mask (headgear) - 80 Defense, Grants moderate Focus upon taking damage. If the Destined One is staggered, grants more Focus\n  * Bull King's Shan Wen Armor (body) - 160 Defense\n  * Bull King's Bracers (arms) - 64 Defense, 4% Chill Resistance, 4% Burn Resistance\n  * Bull King's Greaves (legs) - 96 Defense, 4% Chill Resistance, 4% Burn Resistance"
+    },
+    {
+      "fused_score": 0.43408941626548764,
+      "bm25_score": 0.0,
+      "dense_score": 0.6201277375221252,
+      "metadata": {
+        "h1_title": "Yaksha Outrage Set",
+        "source_file": "265.Yaksha_Outrage_Set.md",
+        "chunk_index": 1
+      },
+      "document": "The Yaksha Outrage Set of Armor and Gear in Black Myth: Wukong consists of four Legendary pieces. It is high-end, end-game gear with powerful stats. The Yaksha Outrage Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.42891927957534787,
+      "bm25_score": 0.0,
+      "dense_score": 0.6127418279647827,
+      "metadata": {
+        "h1_title": "Armor and Gear",
+        "source_file": "238.Armor_and_Gear.md",
+        "chunk_index": 4,
+        "h2_title": "Black Myth: Wukong Armor and Gear Locations"
+      },
+      "document": "Folk Set:• Folk Opera Mask (headgear)• Folk Opera Almsgiving Armor (body)• Folk Opera Leather Bracers (arms)• Folk Opera, Buskins (legs) | Uncommon  | • 7 (headgear) • 14 (body) • 5 (arms) • 8 (legs)     | N/A                                                          | N/A                                                          | Every Bit Counts - Moderately increases the Will gained from defeating the enemy (4 pieces equipped) | Deluxe Edition exclusive Armor Set.Can be picked up from the first Shrine “Front Hills” in the Forest of Wolves in Black Wind Mountain | Not craftable                                                | **Folk Set**                 \n---|---|---|---|---|---|---|---|---  \n Pilgrim Set:• Pilgrim's Headband (headgear)• Pilgrim's Garb (body)• Pilgrim's Wristwraps (arms)• Pilgrim's Legwraps (legs) | Uncommon  | • 8 (headgear) • 16 (body) • 6 (arms) • 10 (legs)    | N/A                                                          | Allows using the Gourd while sprinting (headgear)            | Swift Pilgrim - Moderately increases sprint speed (2 pieces equipped)When Sprinting, each second moderately increases attack. This effect can stack up to 10 times. (4 pieces equipped) | Craftable upon reaching the Forest of Wolves - Guanyin Temple Shrine in Black Wind Mountain | • 5 Yarn, 1,200 Will (body)• 1 Yarn, 500 Will (arms)• 2 Yarn, 640 Will (legs) | **Pilgrim Set**              \n • Gray Wolf Mask | Uncommon  | • 10 (headgear)                                      | N/A                                                          | Inflicts Considerably More Damage Bonus on enemies at critical health | N/A                                                          | Defeat Lingxuzi in the Forest of Wolves - Guanyin Temple in Black Wind Mountain | Not craftable                                                | **Gray Wolf Mask**           \n Serpentscale Set:• Serpentscale Battlerobe (body)• Serpentscale Bracers (arms)• Serpentscale Gaiters (legs) | Uncommon  | • 18 (body) • 7 (arms) • 11 (legs)                   | • 3% Poison Resistance (arms) • 2% Poison Resistance (legs)  | When health is low, slowly recovers a small amount of health; if in water, the effect is enhanced (body) | Wave Rider - Massively reduces stamina cost when in water (3 pieces equipped) | Craftable upon defeating Whiteclad Noble in Bamboo Grove - Marsh of White Mist in Black Wind Mountain | • 5 Yarn, 1,350 Will (body)• 1 Yarn, 720 Will (arms)• 2 Yarn, 720 Will (legs) | **Serpentscale Set**         \n • Guanyin's Prayer Beads | Uncommon  | • 10 (arms)                                          | N/A                                                          | After absorbing the lingering will, moderately increase maximum health and mana for a long duration | N/A                                                          | Found in a chest within the Secret: Ancient Guanyin Temple area in Black Wind Mountain (requires you to ring all three bells in Black Wind Mountain) | Not craftable                                                | **Guanyin's Prayer Beads**   \n Bronze Set:• Bronze Monkey Mask (headgear)• Bronze Brocade Battlerobe (body)• Bronze armguard (arms)• Bronze Buskins (legs) | Rare      | • 16 (headgear) • 29 (body) • 12 (arms) • 17 (legs)  | • 3% Burn Resistance (headgear), • 4% Burn Resistance (arms) | Performing light attack folling Evanescene directly triggers the finisher of light attack combo (arms) | Evil Crasher - Deals addition damage to the enemy upon crashing their immobilization (2 pieces equipped)Upon crashing the immobilization of the enemy, massively reduces the cooldown for Immobilize spell (4 pieces equipped) | Craftable upon defeating Elder Jinchi at the Secret: Ancient Guanyin Temple location in Black Wind Mountain (requires you to ring all three bells in Black Wind Mountain) | • 4 Yarn, 1 Silk, 810 Will (headgear)• 5 Yarn, 2 Silk, 2,000 Will (body)• 1 Yarn, 1 Silk, 810 Will (arms)• 2 Yarn, 1 Silk, 1,080 Will (legs) | **Bronze Set**               \n Ebongold Set:• Ebongold Silk Robe (body)• Ebongold Armguard (arms)• Ebongold Gaiters (legs) | Rare      | • 31 (body) • 13 (arms) • 19 (legs)                  | • 4% Burn Resistance (arms)                                  | After a moment in Cloud Step, considerably increases Unveiling Strike damage (legs) | Dance of the Black Wind: In Cloud Step, shrouding black wind will attack enemies nearby the Destined One and the decoy continuously (4 pieces required, unsure if fourth piece of armor is glitched) | Defeat Black Bear Guai in Black Wind Cave at the end of Chapter 1 in Black Wind Mountain | • 5 Yarn, 2 Silk, 1,800 Will (body)• 1 Yarn, 1 Silk, 810 Will (arms)• 4 Yarn, 2 Silk, 1,080 Will (legs) | **Ebongold Set**             \n Galeguard Set:• Galeguard Beast Mask (headgear)• Galeguard Beastmaw Armor (body)• Galeguard Bracers (arms)• Galeguard Greaves (legs) | Rare      | • 18 (headgear) • 35 (body) • 14 (arms) • 21 (legs)  | • 4% Shock Resistance (body)                                 | Performing 3 conseutive perfect dodges within a brief moment recovers a moderate amount of Mana (legs) | Gale Guardian: Upon perfect dodges, grants considerable additional focus (2 pieces equipped).Perfect dodges slightly reduces cooldown for all spells (4 pieces equipped) | Craftable upon defeating the Stone Vanguard in Fright Cliff - Rockrest Flat in Yellow Wind Ridge | • 4 Yarn, 2 Silk, 1,080 Will (headgear)• 5 Yarn, 2 Silk, 2,000 Will (body)• 1 Yarn, 1 Silk, 1,000 Will (arms)• 2 Yarn, 1 Silk, 1,200 Will (legs) | **Galeguard Set**            \n Ochre Set:• Ochre Battlerobe (body)• Ochre Armguard (arms)• Ochre Greaves (legs) | Epic      | • 48 (body) • 19 (arms) • 29 (legs)                  | • 4% Chill Resistance (arms) • 3% Chill Resistance (legs)    | Upon consuming a Focus Point, moderately increases critical hit chance for a short duration (arms) | Raging Sandstorm: Decoy and Duplicates are cloaked in Yellow Wind, granting them considerable damage reduction (3 pieces equipped) | Craftable upon defeating the Yellow Wind Sage at the end of Chapter 2 in Yellow Sand Formation in Yellow Wind Ridge | • 5 Silk, 2 Cold Iron Leaves, 4,200 Will (body)• 2 Silk, 1 Cold Iron Leaves, 1,800 Will (arms)• 2 Silk, 1 Cold Iron Leaves, 2,400 Will (legs) | **Ochre Set**                \n • Snout Mask | Rare      | • 17 (headgear)                                      | N/A                                                          | For a short duration after using the gourd, moderately increases attackRefraining from using Gourd for a relatively long duration moderately reduces attack on the contrary | N/A                                                          | [https://www.ign.com/videos/black-myth-wukong-how-to-unlock-the-secret-area-in-chapter-2 Defeat the boar man in Fright Cliff - Rockrest Flat in Yellow Wind Ridge, after handing him the Sobering Stone, Arhat Gold Piece, and Jade Lotus | Not craftable                                                | **Snout Mask**               \n Insect Set:• Monastic Insect Hat (headgear)• Insect Spike Bracers (arms)• Insect Spike Gaiters (legs) | Epic      | • 22 (headgear) • 18 (arms) • 26 (legs)              | N/A                                                          | N/A                                                          | Fuban Strength: Upon taking medicines, grants considerable Focus (2 pieces equipped)Moderately increases the duration of all medicinal effects (4 pieces equipped) | Craftable upon defeating Fuban in Secret: Kingdom of Sahali after completing the boar mans questline in Fright Cliff - Rockrest Flat in Yellow Wind Ridge | • 4 Silk, 2 Cold Iron Leaves, 3,600 Will (headgear)• 1 Silk, 1 Cold Iron Leaves, 2,100 Will (arms)• 2 Silk, 1 Cold Iron Leaves, 3,000 Will (legs) | **Insect Set**               \n Loongscale Set:• Loongscale Battlerobe (body)• Loongscale Armguard (arms)• Loongscale Greaves (legs) | Epic      | • 53 (body) • 21 (arms) • 32 (legs)                  | • 5% Shock Resistance (arms) • 3% Shock Resistance (legs)    | Vengeful Mirage will inflict Thunder Bane (body)             | Thunder Veins - Massively reduces the duration of Shocked stateModerately increases Thunder damage (3 pieces equipped) | Craftable upon defeating Kang-Jin Star in Bitter Lake - Turtle Island in The New West | • 5 Silk, 2 Cold Iron Leaves, 4,500 Will (body)• 1 Silk, 1 Cold Iron Leaves, 2,000 Will (arms)• 2 Silk, 1 Cold Iron Leaves, 2,700 Will (legs) | **Loongscale Set**           \n Iron Set:• Iron Horned Helm (headgear)• Iron-Tough Armor (body)• Iron-Tough Gauntlets (arms)• Iron-Tough Greaves (legs) | Legendary | • 32 (headgear) • 65 (body) • 26 (arms) • 39 (legs)  | N/A                                                          | After a successful deflection with Rock SolidRock Solid, significantly increases damage executed by the next attack within a brief moment (arms) | Iron Will - Upon successful Rock Solid deflections, massively increases Focus gained by Nick of Time (2 pieces)Upon successful Rock Solid deflections, considerably reduces its cooldown (4 pieces) | Craftable upon defeating Yin Tiger in Zodiac Village in The New West | • 4 Cold Iron Leaves, 2 Fine Gold Thread, 1 The Duskveil's Horn, 6,400 Will (headgear)• 5 Cold Iron Leaves, 2 Fine Gold Thread, 8,000 Will (body)• 1 Cold Iron Leaves, 1 Fine Gold Thread, 4,800 Will (arms)• 2 Cold Iron Leaves, 1 Fine Gold Thread, 4,500 Will (legs) | **Iron Set**                 \n • Skull of Turtle Treasure | Epic      | • 30 (headgear)                                      | N/A                                                          | Moderately increase the chance of obtaining materials upon killing an enemy | N/A                                                          | Randomly dropped from Turtle Treasure enemies in The New West, around Valley of Ecstasy | Not craftable                                                | **Skull of Turtle Treasure** \n • Ginseng Cape | Epic      | • 48 (body)                                          | • 8% Chill Resistance                                        | For a short duration after using the gourd, moderately increases Maximum Stamina | N/A                                                          | Dropped from Old Ginseng Guai in The New West, at Valley of Ecstasy in Towers of Karma | Not craftable                                                | **Ginseng Cape**             \n • See No Evil | Epic      | • 25 (headgear)                                      | N/A                                                          | More easily triggers Perfect Dodge                           | N/A                                                          | Randomly dropped from Overseeing Monks in The New West, around New Thunderclap Temple | Not craftable                                                | **See No Evil**              \n • Vajra Armguard | Epic      | • 20 (arms)                                          | N/A                                                          | Moderately reduces cooldown of all mysticism spells          | N/A                                                          | Randomly dropped from Clay Vajra in The New West, around New Thunderclap Temple | Not craftable                                                | **Vajra Armguard**           \n Golden Set:• Golden Mask of Fury (headgear)• Golden Embroidered Shirt (body)• Golden Armguard (arms)• Golden Greaves (legs) | Legendary | • 32 (headgear) • 65 (body) • 26 (arms) • 39 (legs)  | • 5% Chill Resistance (arms)                                 | Upon successful hits from Spirit skills, grants massive Focus upon reverting (headgear) | Gilded Radiance - For a short duration after performing a spirit skill or using a Vessel considerably increases attack (2 pieces)Upon critical hits and defeats grants a small amount of Qi (4 pieces) | Craftable upon finishing Chapter 3                           | • 4 Cold Iron Leaves, 2 Fine Gold Thread, 6,600 Will (headgear)• 5 Cold Iron Leaves, 2 Fine Gold Thread, 8,000 Will (body)• 1 Cold Iron Leaves, 1 Fine Gold Thread, 3,600 Will (arms)• 2 Cold Iron Leaves, 1 Fine Gold Thread, 4,800 Will (legs) | **Golden Set**               \n Non-Pure Set:• Non-Pure Broken Mask (headgear)• Non-Pure Armor of Soiling Loong (body)• Non-Pure Gauntlets (arms)• Non-Pure Greaves (legs) | Legendary | • 40 (headgear) • 79 (body) • 32 (arms) • 48 (legs)  | • 4% Poison Resistance (arms) • 4% Poison Resistance (legs)  | For a brief moment after de-transforming and exiting spirit skills, all actions cost no stamina (legs) | From Mud To Lotus - Mud that stains upon de-transformation and exiting spirit skills grants considerable damage reduction for a short duration (2 pieces)When stained with mud, increases Might recovery rateDodges and perfect dodges also recover a small amount of additional Might (4 pieces) | Craftable upon defeating Zhu Bajie in The Webbed Hollow | • 4 Cold Iron Leaves, 2 Fine Gold Thread, 7,200 Will (headgear)• 5 Cold Iron Leaves, 2 Fine Gold Thread, 8,100 Will (body)• 1 Cold Iron Leaves, 1 Fine Gold Thread, 3,600 Will (arms)• 2 Cold Iron Leaves, 1 Fine Gold Thread, 5,400 Will (legs) | **Non-Pure Set**             \n • Venomous Armguard | Epic      | • 30 (arms)                                          | • 3% Critical Hit Chance                                     | Upon landing a critical hit, inflicts the enemy with Poison Bane | N/A                                                          | In the first fight with the Venom Daoist in Pool of Shattered Jade in The Webbed Hollow destroy all four of his back arms (not the top two)Highly missible, item granted after fight | Not craftable                                                | **Venomous Armguard**        \n • Locust Antennae Mask | Epic      | • 24 (headgear)                                      | N/A                                                          | Considerably increases power of all jump attacks             | N/A                                                          | Randomly dropped from Grasshopper Guai in The Webbed Hollow, around The Verdure Bridge | Not craftable                                                | **Locust Antennae Mask**     \n Centipede Set:• Centipede Hat of Transcendence (headgear)• Centipede Qiang-Jin Armor (body)• Centipede Spiked Armguard (arms)• Centipede Gaiters of Transcendence (legs) | Legendary | • 43 (headgear) • 86 (body) • 35 (arms) • 52 (legs)  | • 5% Poison Resistance (arms) • 5% Poison Resistance (legs)  | For a short duration after defeating an enemy, moderately increases attack (body) | Poison Ward - For a short duration after defeating an enemy, moderately increases attack (2 pieces)Significantly increases attack while suffering from Poisoned State (4 pieces) | Craftable upon finishing Chapter 4                           | • 4 Cold Iron Leaves, 2 Fine Gold Thread, 7,500 Will (headgear)• 5 Cold Iron Leaves, 2 Fine Gold Thread, 8,400 Will (body)• 1 Cold Iron Leaves, 1 Fine Gold Thread, 4,000 Will (arms)• 2 Cold Iron Leaves, 1 Fine Gold Thread, 6,000 Will (legs) | **Centipede Set**            \n • Yin-Yang Daoist Robe | Legendary | • 36 (body)                                          | N/A                                                          | When health is above half, the Destined One is in Yang state, which moderately reduces damage taken, but disables critical hits.When health is below half, the Destined One shifts to Yin state, which massively increases critical hit chance but massively increases damage taken | N/A                                                          | Dropped upon defeating Keeper of Flaming Mountains in Flaming Mountains | Not craftable                                                | **Yin-Yang Daoist Robe**     \n • Earth Spirit Cap | Epic      | • 26 (headgear)                                      | • 15% Poison Resistance                                      | Slowly loses health, but massively increases health recovery when using Gourd | N/A                                                          | Dropped upon defeating Nine-Capped Lingzhi Guai in Flaming Mountains | Not craftable                                                | **Earth Spirit Cap**         \n Bull King's Set:• Bull King's Mask (headgear)• Bull King's Shan Wen Armor (body)• Bull King's Bracers (arms)• Bull King's Greaves (legs) | Mythical  | • 80 (headgear) • 160 (body) • 64 (arms) • 96 (legs) | • 4% Chill Resistance and 4% Burn Resistance (arms) • 4% Chill Resistance and 4% Burn Resistance (legs) | Grants moderate Focus upon taking damageIf the Destined One is staggered, grants more Focus (headgear) | Unyielding Resolve - Upon taking damage, temporarily grants moderate defense (2 pieces)Disables perfect dodges but grants Tenacity when health is below half (4 pieces) | Craftable upon defeating Bishui Golden-Eyed Beast in Bishui Cave in Flaming Mountains | • 2 The Bull King's Iron Horn, 2 Celestial Ribbon, 2 Fine Gold Thread, 9,999 Will (headgear)• 2 The Bull King's Iron Horn, 2 Celestial Ribbon, 4 Fine Gold Thread, 12,000 Will (body)• 1 The Bull King's Iron Horn, 1 Celestial Ribbon, 2 Fine Gold Thread, 6,000 Will (arms)• 1 The Bull King's Iron Horn, 1 Celestial Ribbon, 2 Fine Gold Thread, 7,200 Will (legs) | **Bull King's Set**          \n Yaksha Outrage Set:• Yaksha Mask of Outrage (headgear)• Embroidered Shirt of Outrage (body)• Yaksha Bracers of Outrage (arms)• Yaskha Greaves of Outrage (legs) | Legendary | • 47 (headgear) • 94 (body) • 37 (arms) • 56 (legs)  | • 5% Burn Resistance (body) • 5% Burn Resistance (arms)      | Significantly increases attack when health is low (headgear) | Outrage - Pillar Stance varied combos, Sweeping Gale, and Churning Gale deal additional damage (2 pieces)Unleash the rage within, significantly increasing damage both dealt and taken (4 pieces) | Craftable upon finishing Chapter 5                           | • 4 Cold Iron Leaves, 2 Fine Gold Thread, 8,100 Will (headgear) • 5 Cold Iron Leaves, 2 Fine Gold Thread, 9,000 Will (body)• 1 Cold Iron Leaves, 1 Fine Gold Thread, 4,800 Will (arms)• 2 Cold Iron Leaves, 1 Fine Gold Thread, 7,200 Will (legs) | **Yaksha Outrage Set**       \n Monkey King Set:• Golden Feng-Tail Crown (headgear)• Gold Suozi Armor (body)• Dian-Cui Loong-Soaring Bracers (arms)• Lotus Silk Cloudtreaders (legs) | Mythical  | • 60 (headgear) • 120 (body) • 48 (arms) • 72 (legs) | • 60 Maximum Mana (headgear), • 30 Maximum Health (body) • 4% Critical Hit Chance (arms), • 30 Maximum Stamina (legs) | N/A                                                          | Heaven's Equal - For a short duration after casting a spell, moderately increases critical hit chance (3 pieces)Upon critical hit, slightly reduces cooldown for all spells (5 pieces) | Defeat Feng-Tail General, Gold Armored Rhino, Emerald-Armed Mantis, and Cloudtreading Deer in Mount Huaguo | Not craftable                                                | **Monkey King Set**"
+    },
+    {
+      "fused_score": 0.42867048382759093,
+      "bm25_score": 0.0,
+      "dense_score": 0.6123864054679871,
+      "metadata": {
+        "source_file": "258.Non-Pure_Set.md",
+        "h1_title": "Non-Pure Set",
+        "chunk_index": 1
+      },
+      "document": "The Non-Pure Set of Armor and Gear in Black Myth: Wukong consists of four Legendary pieces. It is high-end, mid-game gear with special stats and a Unique Effect. The Non-Pure Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.42030743360519407,
+      "bm25_score": 0.0,
+      "dense_score": 0.600439190864563,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "58.Bullguard.md",
+        "h1_title": "Bullguard"
+      },
+      "document": "The Bullguard is an required Yaoguai Chief, and the first miniboss fight that you can encounter in Chapter 1 of Black Myth Wukong. As a tutorial boss, the Bullguard is designed to test your abilities in dealing with a strong foe, but you'll be helped along the way learning an important spell from the Keeper of Black Mountain."
+    },
+    {
+      "fused_score": 0.4202804803848266,
+      "bm25_score": 0.0,
+      "dense_score": 0.6004006862640381,
+      "metadata": {
+        "source_file": "238.Armor_and_Gear.md",
+        "h1_title": "Armor and Gear",
+        "chunk_index": 1
+      },
+      "document": "Armor and Gear form the core of your defence in Black Myth: Wukong. The defense buffs and extra buffs are vital for suvival as you progress through the game's chapters in our Walkthrough. Armor and Gear sets also come with set bonuses that are unlocked upon equipping several pieces of gear within the same set."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.8075903892517089,
+      "bm25_score": 1.0,
+      "dense_score": 0.7251291275024414,
+      "metadata": {
+        "source_file": "264.Bull_King's_Set.md",
+        "h1_title": "Bull King's Set",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c0/Bishui_Cave_Walkthrough_%2839%29.png",
+        "alt_text": "Bishui Cave Walkthrough \\(39\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Bull King's Set,\" a high-end, four-piece mythical armor set in the game \"Black Myth: Wukong.\" It details the individual stats and resistances of each piece (Mask, Armor, Bracers, Greaves) and the set bonuses granted for wearing multiple pieces. The text states that the set is found in the secret Bishui Cave within Chapter 5 and becomes craftable after defeating the \"Bishui Golden-Eyed Beast.\"\n\nImage Summary:\nBased on the context, this image depicts the player character confronting the \"Bishui Golden-Eyed Beast\" in the Bishui Cave. The scene shows a large, fiery, bull-like monster in a cavernous area characterized by both flowing lava and large ice crystals. This battle is a necessary step for the player to acquire the materials needed to craft the Bull King's Set.\n\nFollowing Text Summary:\nThe text provides the specific crafting recipes for each piece of the Bull King's Set, listing required materials like \"The Bull King's Iron Horn,\" which is presumably obtained from the beast in the image. It confirms the armor is of mythical quality and cannot be upgraded, and also mentions a video guide for finding the secret area where this encounter takes place."
+    },
+    {
+      "fused_score": 0.5834851897107899,
+      "bm25_score": 0.6145513575432497,
+      "dense_score": 0.5701711177825928,
+      "metadata": {
+        "source_file": "474.Bull_Governor_Spirit.md",
+        "h1_title": "Bull Governor Spirit",
+        "h2_title": "Bull Governor Spirit",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/70/Bull_Governor_Spirit.jpg",
+        "alt_text": "Bull Governor Spirit.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces the \"Bull Governor\" as an enemy from the game \"Black Myth: Wukong\". It explains that upon defeating this foe, the player can absorb its \"Spirit\" to temporarily gain access to its powers. This section of the document is dedicated to explaining the Bull Governor Spirit.\n\nImage Summary:\nThis image displays the in-game \"Equipment\" menu, specifically detailing the \"Bull Governor Spirit\". The menu describes the Spirit's ability, \"Bull Strength,\" which allows the player to take the form of the Bull Governor, charge at a foe, and attack with a great halberd to deal \"Scorch Damage\". The Spirit also has a passive \"Equipped Effect\" that moderately increases Scorch Damage. A small video window provides a demonstration of the ability in action.\n\nFollowing Text Summary:\nThe following text elaborates on the abilities granted by the Bull Governor's Spirit. It describes the \"Bull Strength\" power as transforming the player into the bull to charge forward with a lava-infused halberd. It also reiterates the equipped effect, which boosts the damage of any Scorch-based attacks the player uses."
+    },
+    {
+      "fused_score": 0.5723495725269299,
+      "bm25_score": 0.5851138841692544,
+      "dense_score": 0.566879153251648,
+      "metadata": {
+        "source_file": "474.Bull_Governor_Spirit.md",
+        "h1_title": "Bull Governor Spirit",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/87/Bull_Governor.jpg",
+        "alt_text": "Bull Governor.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a foe named the \"Bull Governor\" from the game \"Black Myth: Wukong.\" It explains that players can fight this character and, upon defeating it, absorb its \"Spirit\" to gain its powers. The text serves as an overview for a guide that will detail the Bull Governor's location, the fight itself, and the abilities its spirit provides.\n\nImage Summary:\nThis image is a screenshot from the video game, visually depicting the \"Bull Governor Fight\" mentioned in the text. It shows a large, monstrous, bull-like creature with glowing horns, identified as the Bull Governor, wielding a large, glowing axe-like weapon. This foe is in combat with a much smaller player character in a dark, stone-floored environment. The image illustrates the in-game appearance of the boss and the nature of the battle.\n\nFollowing Text Summary:\nThere is no text following the image to provide additional context."
+    },
+    {
+      "fused_score": 0.5521106717819498,
+      "bm25_score": 0.5624570640704786,
+      "dense_score": 0.5476765036582947,
+      "metadata": {
+        "source_file": "409.Blood_of_the_Iron_Bull.md",
+        "h1_title": "Blood of the Iron Bull",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c3/Blood_of_the_Iron_Bull.jpg",
+        "alt_text": "Blood of the Iron Bull.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"Blood of the Iron Bull\" as a rare and crucial crafting material in the game \"Black Myth: Wukong.\" It is used to upgrade \"Spirits\" to their maximum level and can be obtained by defeating powerful enemies.\n\nImage Summary:\nThis image displays the \"Blood of the Iron Bull\" item within the game's inventory screen. The item is highlighted, showing it is an \"Epic\" and \"Rare Material.\" The description confirms its purpose is to \"cultivate a stronger spirit,\" aligning with the preceding text. The player currently holds one of this item, which is visually represented as a reddish, carved object resembling a bull's head.\n\nFollowing Text Summary:\nThere is no following text to provide additional context."
+    },
+    {
+      "fused_score": 0.524580705693748,
+      "bm25_score": 0.4233764824979387,
+      "dense_score": 0.5679539442062378,
+      "metadata": {
+        "source_file": "246.Ebongold_Set.md",
+        "h1_title": "Ebongold Set",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/61/Ebongold_Silk_Robe.jpg",
+        "alt_text": "Ebongold Silk Robe.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Ebongold Set,\" a three-piece rare armor set in the game \"Black Myth: Wukong.\" It lists the individual pieces (Robe, Armguard, Gaiters), their stats, and a unique set bonus called \"Dance of the Black Wind.\" The text explains that the set becomes available for crafting after defeating a specific boss at the end of Chapter 1.\n\nImage Summary:\nThis image is a screenshot of the in-game \"Craft Armor\" menu, visually demonstrating the information from the text. It shows the \"Ebongold Silk Robe,\" a chest piece from the \"Ebongold Set,\" highlighting its defense stat, its contribution to the \"Dance of the Black Wind\" set bonus, and the materials required for crafting (Yarn, Silk, and Will). A character model wearing the armor is displayed on the right alongside character statistics.\n\nFollowing Text Summary:\nThis text provides the specific crafting recipes for each piece of the Ebongold Set, detailing the exact amounts of Yarn, Silk, and Will needed. It also mentions that the armor can be upgraded later in the game and directs the reader to other guides for finding different items within the game."
+    },
+    {
+      "fused_score": 0.4268137991428375,
+      "bm25_score": 0.0,
+      "dense_score": 0.6097339987754822,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/60/How_To_Claim_Deluxe_Edition_Items_%284%29.png",
+        "h1_title": "How to Claim Deluxe Edition Items",
+        "source_file": "206.How_to_Claim_Deluxe_Edition_Items.md",
+        "alt_text": "How To Claim Deluxe Edition Items \\(4\\).png",
+        "h3_title": "Armor",
+        "h2_title": "What Do You Get in the Black Myth: Wukong Deluxe Edition?"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a guide for the game \"Black Myth: Wukong,\" explaining the contents of the Deluxe Edition. It specifically begins to list the \"Folk Opera\" armor set, which includes a mask, armor, bracers, and buskins, as part of the bonus items.\n\nImage Summary:\nThis image visually showcases the \"Folk Opera\" armor set mentioned in the text. It features a character in a desolate, rocky landscape wearing the complete, ornate armor, which includes a distinctive red mask, a blue and gold chest piece, and matching red bracers and leg coverings. The character is holding a staff-like weapon.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.4192040622234344,
+      "bm25_score": 0.0,
+      "dense_score": 0.5988629460334778,
+      "metadata": {
+        "h2_title": "",
+        "alt_text": "Wukong Fright 45.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a8/Wukong_Fright_45.jpg",
+        "h3_title": "",
+        "source_file": "247.Galeguard_Set.md",
+        "h1_title": "Galeguard Set"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Galeguard Set,\" a four-piece rare armor set in the game \"Black Myth: Wukong.\" It details the stats for each piece (headgear, body, arms, legs) and the set bonuses, which are related to performing \"perfect dodges.\" The text explicitly states that this set is unlocked after defeating a mandatory boss called the \"Stone Vanguard.\"\n\nImage Summary:\nThis image is a gameplay screenshot depicting the boss fight against the \"Stone Vanguard,\" which is a large, rock-like creature. A player character is shown in the foreground, facing the boss in a dry, rocky environment. The name \"Stone Vanguard\" is visible above a health bar, confirming that this is the specific encounter mentioned in the text that must be completed to unlock the Galeguard Set.\n\nFollowing Text Summary:\nThis text provides instructions for crafting the Galeguard Set after it has been unlocked by defeating the boss. It lists the specific materials (Yarn, Silk) and currency (Will) required for each of the four armor pieces. It also mentions that the armor can be upgraded later in the game."
+    },
+    {
+      "fused_score": 0.4134915232658386,
+      "bm25_score": 0.0,
+      "dense_score": 0.5907021760940552,
+      "metadata": {
+        "alt_text": "Pilgrim's Garb 1.jpg",
+        "h2_title": "",
+        "source_file": "241.Pilgrim_Set.md",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/ee/Pilgrim%27s_Garb_1.jpg",
+        "h1_title": "Pilgrim Set"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Pilgrim Set,\" an Uncommon armor set in the game \"Black Myth: Wukong.\" It lists the four pieces of the set, their individual defense stats, and the set bonuses, which include increased sprint speed and a stacking attack boost while sprinting. It also states that the ability to craft this set is unlocked early in the game.\n\nImage Summary:\nThis image displays the in-game \"Craft Armor\" menu, illustrating the information provided in the surrounding text. It shows a monkey-like character and highlights the \"Pilgrim's Garb\" chest piece from the \"Pilgrim Set.\" The menu details the item's stats, its \"Swift Pilgrim\" set bonus, and the required crafting materials (\"Yarn\" and \"Will\"), confirming the player has enough resources to create it.\n\nFollowing Text Summary:\nThis text provides the specific crafting recipes"
+    },
+    {
+      "fused_score": 0.4115283191204071,
+      "bm25_score": 0.0,
+      "dense_score": 0.5878975987434387,
+      "metadata": {
+        "alt_text": "Tiger Hide Loincloth.jpg",
+        "h2_title": "",
+        "h3_title": "",
+        "source_file": "239.Default_Set.md",
+        "h1_title": "Default Set",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d5/Tiger_Hide_Loincloth.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Default Set\" of armor in the game \"Black Myth: Wukong.\" This is a basic, three-piece starting set with no special effects, automatically equipped at the beginning of the game. It includes the Tiger Hide Loincloth (body piece), which provides 5 Defense, and serves as initial protection for the player.\n\nImage Summary:\nThis image is a screenshot of the in-game \"Equipment\" menu, visually representing the \"Default Set\" described in the text. It shows a monkey-like character with the \"Tiger Hide Loincloth\" equipped in the \"Body\" slot. The item's details confirm it is a \"Common\" piece providing 5 Defense, consistent with the information in the preceding text.\n\nFollowing Text Summary:\nThe text reiterates that the Default Set is starting armor and cannot be crafted. It then directs the reader to other guides for finding different types of in-game items, suggesting this content is part of a larger collection of game guides."
+    },
+    {
+      "fused_score": 0.40290729403495784,
+      "bm25_score": 0.0,
+      "dense_score": 0.5755818486213684,
+      "metadata": {
+        "h2_title": "",
+        "h1_title": "Snout Mask",
+        "h3_title": "",
+        "alt_text": "Snout Mask.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c4/Snout_Mask.jpg",
+        "source_file": "249.Snout_Mask.md"
+      },
+      "document": "Preceding Text Summary:\nThe \"Snout Mask\" is a rare piece of armor in the game \"Black Myth: Wukong.\" It provides a small amount of defense and has a unique effect: the user's attack is moderately increased for a short time after using a gourd. Conversely, if the gourd is not used for a long time, the user's attack is moderately reduced.\n\nImage Summary:\nThis image is a screenshot of the equipment menu from the video game, showcasing the \"Snout Mask.\" The screen displays the mask's statistics, confirming it is a \"Rare\" piece of headgear with a unique effect related to using a \"gourd\" to alter attack power. A character model on the right is shown wearing the mask, which resembles a stylized boar's head with large, red-accented tusks.\n\nFollowing Text Summary:\nThis text explains how to acquire the Snout Mask in the game. It is obtained by defeating a \"boar man\" in Chapter 2 after providing him with three specific items. The text also notes that armor can be upgraded later in the game and refers the player to other guides for finding more items."
+    },
+    {
+      "fused_score": 0.39673083424568173,
+      "bm25_score": 0.0,
+      "dense_score": 0.5667583346366882,
+      "metadata": {
+        "alt_text": "Furnace Valley Walkthrough \\(83\\).png",
+        "h3_title": "",
+        "h1_title": "Yin-Yang Daoist Robe",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fe/Furnace_Valley_Walkthrough_%2883%29.png",
+        "h2_title": "",
+        "source_file": "262.Yin-Yang_Daoist_Robe.md"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Yin-Yang Daoist Robe,\" a unique piece of armor in the game \"Black Myth: Wukong.\" It details the robe's defensive stats and its special ability, which shifts between a defensive \"Yang state\" at high health and an offensive \"Yin state\" at low health. The text also explains that the robe is obtained by defeating a specific boss in Chapter 5.\n\nImage Summary:\nThis image likely serves as a visual aid for the accompanying article. It depicts two figures in a desolate, misty landscape with a reflective, water-like surface. The figure in the foreground wears dark, intricate armor, while the figure in the background wears a light-colored robe, possibly representing the \"Yin\" and \"Yang\" theme of the armor discussed in the text. The scene may be illustrating the boss encounter required to obtain the Yin-Yang Daoist Robe.\n\nFollowing Text Summary:\nThis text provides additional gameplay information, noting that armor can be upgraded. It also directs the reader to other guides for \"Black Myth: Wukong\" that cover the locations of different types of items, such as weapons, spells, and consumables."
+    },
+    {
+      "fused_score": 0.3939054191112518,
+      "bm25_score": 0.0,
+      "dense_score": 0.5627220273017883,
+      "metadata": {
+        "alt_text": "WukongHeader.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "h2_title": "",
+        "h3_title": "",
+        "h1_title": "Black Myth: Wukong",
+        "source_file": "1.black-myth-wukong.md"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is the main heading for the document, identifying the subject as \"Black Myth: Wukong\".\n\nImage Summary:\nThis image serves as a title banner for a \"Wiki Guide\" about the game \"Black Myth: Wukong.\" It features a character with monkey-like features wearing ornate, dark armor with gold embellishments. Based on the context, this character is the \"Monkey Warrior\" protagonist of the game.\n\nFollowing Text Summary:\nThe following text introduces the guide for \"Black Myth: Wukong,\" an action RPG releasing on August 20, 2024. It explains that players will control a Monkey Warrior in a world based on the Chinese tale \"Journey to the West,\" fighting creatures called Yaoguai and collecting relics."
+    },
+    {
+      "fused_score": 0.3901934266090393,
+      "bm25_score": 0.0,
+      "dense_score": 0.5574191808700562,
+      "metadata": {
+        "source_file": "66.Black_Wind_King.md",
+        "h2_title": "Black Wind King Boss Fight and Guide",
+        "h3_title": "",
+        "alt_text": "Wukong BlackWind 15.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/ba/Wukong_BlackWind_15.jpg",
+        "h1_title": "Black Wind King"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Black Wind King, a mandatory boss in \"Black Myth Wukong.\" It provides a detailed guide for the first phase of the fight, where the player faces his powerful human form in the Black Wind Cave. The guide describes his various attacks, such as spear thrusts, flame breath, and wind-based moves, and advises on strategies to counter them, noting that the boss becomes more aggressive after losing half his health.\n\nImage Summary:\nThis image is a screenshot from the \"Black Wind King\" boss fight, illustrating the guide's content. It shows a player character in the foreground dodging an attack from the large, humanoid Black Wind King in a dark, cave-like setting. The boss's health bar is about half-depleted, a point in the fight the text identifies as a shift to more aggressive attacks. Dialogue from the boss, \"Burn, rob, and kill. Such are the deeds of you monkeys,\" is displayed at the bottom, capturing a moment of the intense combat described in the guide.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, detailing the Black Wind King's more complex combos in his aggressive phase. It recommends using specific spells to counter his teleportation attacks. The guide concludes by describing the boss's defeat, where he retreats to his true form, leaving behind the \"Cloud Step\" spell as a reward for the player."
+    },
+    {
+      "fused_score": 0.3867552638053894,
+      "bm25_score": 0.0,
+      "dense_score": 0.5525075197219849,
+      "metadata": {
+        "h3_title": "",
+        "h1_title": "Loongscale Set",
+        "h2_title": "",
+        "alt_text": "Loongscale Greaves 2.jpg",
+        "source_file": "251.Loongscale_Set.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a5/Loongscale_Greaves_2.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Loongscale Set,\" a three-piece Epic armor set in \"Black Myth: Wukong.\" It details the individual stats for the body, arm, and leg pieces, including their defense values and shock resistance. It also describes the set bonus, \"Thunder Veins,\" which activates when all three pieces are equipped to reduce the duration of the \"Shocked\" state and increase Thunder damage. The set is craftable after defeating a specific boss.\n\nImage Summary:\nThis image shows the \"Loongscale Greaves,\" the leg armor from the Loongscale Set, within the game's equipment menu. The display confirms the item's stats mentioned in the text: 32 Defense and 3 Shock Resistance. It also lists the \"Thunder Veins\" set bonus. The greaves are highlighted in the inventory and shown as \"Equipped\" on the character model to the right.\n\nFollowing Text Summary:\nThis text provides the crafting requirements for the Loongscale Set, specifying that the greaves shown in the image require 2 Silk, 1 Cold Iron Leaves, and 2,700 Will to create. It also notes that the armor can be upgraded later in the game and points readers to other guides for finding items."
+    },
+    {
+      "fused_score": 0.38533663153648373,
+      "bm25_score": 0.0,
+      "dense_score": 0.5504809021949768,
+      "metadata": {
+        "h3_title": "",
+        "alt_text": "Black-myth-wukong-bishui-beast-staff.jpg",
+        "h1_title": "Weapons",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/94/Black-myth-wukong-bishui-beast-staff.jpg",
+        "source_file": "215.Weapons.md",
+        "h2_title": "Black Myth: Wukong Weapons Locations"
+      },
+      "document": "Preceding Text Summary:\nThe text is an introduction to a weapons guide for the game \"Black Myth: Wukong.\" It explains that players can unlock and craft new weapons by defeating bosses and collecting materials. The text sets up a detailed table that will list each weapon's stats, effects, and how to obtain it, beginning with the first chapter of the game.\n\nImage Summary:\nBased on the context of a weapons guide, this image serves as a visual header for the \"Black Myth: Wukong Weapons Locations\" section. It showcases a character in ornate armor holding a detailed weapon, likely a staff with a golden, beast-like head, representing the type of equipment players can acquire in the game.\n\nFollowing Text Summary:\nThere is no text following the image, indicating that it is immediately followed by the weapon information table described in the preceding text."
+    },
+    {
+      "fused_score": 0.3833652913570404,
+      "bm25_score": 0.0,
+      "dense_score": 0.5476647019386292,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9d/Wukong_Turtle_35.jpg",
+        "alt_text": "Wukong Turtle 35.jpg",
+        "h2_title": "",
+        "h3_title": "",
+        "source_file": "397.Mountain-Shaking_Claw.md",
+        "h1_title": "Mountain-Shaking Claw"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a unique crafting material in the game \"Black Myth: Wukong\" called the \"Mountain-Shaking Claw.\" To obtain this item, which is used to craft the Golden Loong Staff, the player must defeat a boss named Cyan Loong.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle described in the text. The player character is in the foreground, facing a large, dark, monstrous creature identified by its health bar as \"Cyan Loong.\" The fight takes place in a stormy, desolate landscape, and this encounter is necessary to acquire the \"Mountain-Shaking Claw\" material.\n\nFollowing Text Summary:\nThe text serves as a navigational guide, directing the reader to other resources and guides for \"Black Myth: Wukong,\" covering topics like weapons, armor, and various other in-game items."
+    },
+    {
+      "fused_score": 0.3822034657001495,
+      "bm25_score": 0.0,
+      "dense_score": 0.5460049510002136,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2a/Wukong_Karma_11.jpg",
+        "h1_title": "Ginseng Cape",
+        "h2_title": "",
+        "h3_title": "",
+        "source_file": "254.Ginseng_Cape.md",
+        "alt_text": "Wukong Karma 11.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a unique piece of armor called the \"Ginseng Cape\" from the game \"Black Myth: Wukong.\" It details the cape's defensive stats and its special ability to increase stamina. The text explicitly states that this item is obtained by defeating an enemy named \"Old Ginseng Guai\" in a specific area of the game.\n\nImage Summary:\nThis image is a gameplay screenshot that visually depicts the event described in the preceding text. It shows a character in combat, striking a large, root-like creature with a glowing staff in a snowy, rocky environment. A health bar at the bottom of the screen identifies the creature as \"Old Ginseng Guai,\" confirming this is the battle a player must win to acquire the \"Ginseng Cape.\"\n\nFollowing Text Summary:\nThe following text provides additional context, explaining that armor can be upgraded within the game. It also directs the reader to other guides for \"Black Myth: Wukong,\" covering a variety of in-game items and mechanics, which establishes the image and its surrounding text as part of a comprehensive game guide."
+    },
+    {
+      "fused_score": 0.3808772504329681,
+      "bm25_score": 0.0,
+      "dense_score": 0.5441103577613831,
+      "metadata": {
+        "alt_text": "Black-myth-wukong-chu-bai-spear.jpg",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0a/Black-myth-wukong-chu-bai-spear.jpg",
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text is an introduction to a guide on weapons in the video game \"Black Myth: Wukong\". It explains that players can unlock and craft new weapons by defeating bosses and gathering materials. The text sets up a detailed table that will list all the weapons in the game, starting with those found in \"Chapter 1: Black Cloud, Red Fire Map,\" detailing their stats, effects, and how to obtain them.\n\nImage Summary:\nBased on the context, this image serves as a visual header for the \"Black Myth: Wukong Weapons Locations\" guide. It displays a character in ornate black and gold armor holding a large, intricately designed polearm. The image visually represents the subject of the guide—the powerful and unique weapons that players can acquire in the game—and is placed immediately before a table that will list these items.\n\nFollowing Text Summary:\nThere is no text following the image, which indicates that the image is positioned directly before the start of the weapon list or table mentioned in the preceding text."
+    },
+    {
+      "fused_score": 0.3802925407886505,
+      "bm25_score": 0.0,
+      "dense_score": 0.5432750582695007,
+      "metadata": {
+        "h1_title": "Black Wind King",
+        "source_file": "66.Black_Wind_King.md",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/13/Wukong_BlackWind_13.jpg",
+        "alt_text": "Wukong BlackWind 13.jpg",
+        "h2_title": "Black Wind King Boss Fight and Guide"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Black Wind King, a mandatory boss in Chapter 1 of \"Black Myth Wukong.\" It sets up the \"Black Wind King Boss Fight and Guide\" by describing his location in Black Wind Cave and his initial attacks. These moves include a jumping spear thrust powered by the \"Black Wind\" and a two-spin spear attack that leaves him vulnerable.\n\nImage Summary:\nThis image, from a guide for the Black Wind King boss fight, depicts a combat scene against the titular boss. The Black Wind King, a large muscular figure, is shown in the middle of an attack, while a powerful, swirling white visual effect, representing the \"Black Wind\" mentioned in the text, dominates the right side of the frame. This screenshot serves to visually illustrate one of the boss's signature wind-based abilities described in the guide.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, detailing the Black Wind King's advanced attacks. These include a three-slash combo with a wind-empowered spear, a close-range fire breath, a staggering kick, and transforming into a \"wisp-like\" form of the Black Wind to perform dash attacks. The guide provides strategies for countering these moves, especially as the boss becomes more aggressive, and explains that upon defeat, he retreats and grants the player the \"Cloud Step\" spell."
+    },
+    {
+      "fused_score": 0.37947831153869627,
+      "bm25_score": 0.0,
+      "dense_score": 0.542111873626709,
+      "metadata": {
+        "h3_title": "",
+        "h1_title": "Starlit Cloud-Bidden Antler",
+        "alt_text": "Wukong Snowhill 36.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9a/Wukong_Snowhill_36.jpg",
+        "h2_title": "",
+        "source_file": "396.Starlit_Cloud-Bidden_Antler.md"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a unique crafting material in the game \"Black Myth: Wukong\" called \"Starlit Cloud-Bidden Antler.\" It explains that this item is obtained by defeating a boss named Kang-Jin Loong in a snowy location and is used to craft a specific weapon, the Kang-JIn Staff.\n\nImage Summary:\nBased on the context, the image visually represents the boss battle required to obtain the \"Starlit Cloud-Bidden Antler.\" It shows a player character, viewed from behind, confronting a large, white, dragon-like creature, presumably the boss Kang-Jin Loong, in a snowy, mountainous environment. The scene illustrates the in-game encounter described in the text.\n\nFollowing Text Summary:\nThe text serves as a navigational guide, directing the reader to other resources and guides for \"Black Myth: Wukong.\" It suggests checking out related articles on topics like weapons, armor, and other collectible items, indicating this content is part of a larger game guide."
+    }
+  ]
+}

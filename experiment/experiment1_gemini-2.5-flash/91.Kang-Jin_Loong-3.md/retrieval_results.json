@@ -1,0 +1,523 @@
+{
+  "question": "Can you give a introduction to Kang-Jin Loong in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "91.Kang-Jin_Loong-3.md",
+  "difficulty": "3",
+  "doc_difficulty": "2",
+  "text_results": [
+    {
+      "fused_score": 0.74709316765407,
+      "bm25_score": 0.8702210477702906,
+      "dense_score": 0.6943240761756897,
+      "metadata": {
+        "source_file": "91.Kang-Jin_Loong.md",
+        "h1_title": "Kang-Jin Loong",
+        "chunk_index": 1
+      },
+      "document": "Kang-Jin Loong is a required Yaoguai King (or rather Queen) miniboss fight that you can encounter in Chapter 3 of Black Myth Wukong. Located upon the large lake of Mirrormere in Snowhill Path, she will be summoned to defend her master Goldenbrow, who holds the Sage's Relic you seek."
+    },
+    {
+      "fused_score": 0.6347239504223621,
+      "bm25_score": 0.7434338562904321,
+      "dense_score": 0.5881339907646179,
+      "metadata": {
+        "source_file": "91.Kang-Jin_Loong.md",
+        "h1_title": "Kang-Jin Loong",
+        "h2_title": "Where to Find Kang-Jin Loong",
+        "chunk_index": 3
+      },
+      "document": "As a required boss fight, you'll encounter Kang-Jin Loong when attempting to infiltrate the small temple on the frozen lake in Mirrormere at the end of the Snowhill Path."
+    },
+    {
+      "fused_score": 0.633197989614698,
+      "bm25_score": 0.855921217308749,
+      "dense_score": 0.5377451777458191,
+      "metadata": {
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "h1_title": "Snowhill Path Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong's Chapter 3 begins in the freezing mountain trail toward The New West. Below you'll find a guide for the first major area of The New West: Snowhill Path, as well as how to win your first encounter with Macaque Chief, and defeat the mighty Kang-Jin Loong."
+    },
+    {
+      "fused_score": 0.5934115630386267,
+      "bm25_score": 0.65273826718264,
+      "dense_score": 0.5679858326911926,
+      "metadata": {
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "h1_title": "Bitter Lake Walkthrough",
+        "h2_title": "Yaoguai King Boss Fight - Cyan Loong",
+        "chunk_index": 39
+      },
+      "document": "While the Cyan Loong is a bit smaller than Black Loong, he is much more ferocious, and can use his lightning powers to quickly deal double damage and tear you to pieces -- especially if you choose to face him after arriving on Turtle Island. You'll likely want to at least craft all three pieces of the Loongscale Armor unlocked by defeating Kang-Jin Star, as it boasts a reduction from being shocked which can help you survive. You should also have the Loongwreathe or Kang-Jin Staff, and have a good set of spells equipped that compliment your attacks -- we reccomend Immobilize and Rock Solid, but you can also try using the Ring of Fire to buff yourself up in since the arena is small."
+    },
+    {
+      "fused_score": 0.4596924304962158,
+      "bm25_score": 0.0,
+      "dense_score": 0.6567034721374512,
+      "metadata": {
+        "h1_title": "Chen Loong",
+        "chunk_index": 1,
+        "source_file": "96.Chen_Loong.md"
+      },
+      "document": "Chen Loong is a character and possible boss fight first found in Chapter 3 of Black Myth Wukong. Though initially hostile, you can perform a task after defeating him in combat to unlock a Painted Realm where you can quickly access multiple merchants and services."
+    },
+    {
+      "fused_score": 0.43859832286834716,
+      "bm25_score": 0.0,
+      "dense_score": 0.6265690326690674,
+      "metadata": {
+        "h1_title": "Black Loong",
+        "chunk_index": 1,
+        "source_file": "87.Black_Loong.md"
+      },
+      "document": "Black Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Hidden beyond a waterfall of sand in the Fright Cliff, you won't be able to encounter this boss until you obtain a Key Item elswhere in this chapter, Black Loong is one of four Loong Dragons that can be defeated to earn powerful weapon crafting materials."
+    },
+    {
+      "fused_score": 0.42252452373504634,
+      "bm25_score": 0.0,
+      "dense_score": 0.6036064624786377,
+      "metadata": {
+        "h1_title": "Cyan Loong",
+        "chunk_index": 1,
+        "source_file": "95.Cyan_Loong.md"
+      },
+      "document": "Cyan Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 3 of Black Myth Wukong. Hiding on the far side of Turtle Island this frozen boss can't be activated until you obtain a Key Item in the previous chapter. Cyan Loong is one of four Loong Dragons that can be defeated to earn powerful weapon crafting materials."
+    },
+    {
+      "fused_score": 0.4195226192474365,
+      "bm25_score": 0.0,
+      "dense_score": 0.5993180274963379,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "68.Red_Loong.md",
+        "h1_title": "Red Loong"
+      },
+      "document": "Red Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Hidden away in the Forest of Wolves, you won't be able to encounter this boss until you obtain a Key Item later in the game, and this boss is and appropriate challenging fight far stronger than anything else in Black Wind Mountain. Red Loong is one of four Loong Dragons that can be defeated to earn powerful weapon crafting materials."
+    },
+    {
+      "fused_score": 0.414738255739212,
+      "bm25_score": 0.0,
+      "dense_score": 0.5924832224845886,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Yellow Loong",
+        "source_file": "116.Yellow_Loong.md"
+      },
+      "document": "Yellow Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 4 of Black Myth Wukong. Hiding across several rope bridges outside the middle of the Webbed Hollow, this boss can't be activated until you obtain a Key Item in the previous chapter. Yellow Loong is the final of four Loong Dragons that can be defeated to earn powerful weapon crafting materials."
+    },
+    {
+      "fused_score": 0.4129194974899292,
+      "bm25_score": 0.0,
+      "dense_score": 0.5898849964141846,
+      "metadata": {
+        "source_file": "150.Jiao-Loong_of_Waves.md",
+        "h1_title": "Jiao-Loong of Waves",
+        "chunk_index": 1
+      },
+      "document": "Jiao-Loong of Waves is one of the optional Yaoguai Chiefs you can fight in Chapter 6 of Black Myth: Wukong. This water-based dragon is a fan of quick moves and tail whips to try and catch you off guard."
+    },
+    {
+      "fused_score": 0.39691011905670165,
+      "bm25_score": 0.0,
+      "dense_score": 0.5670144557952881,
+      "metadata": {
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "h1_title": "Snowhill Path Walkthrough",
+        "h2_title": "Yaoguai Queen Boss Fight - Kang-Jin Loong",
+        "chunk_index": 63
+      },
+      "document": "Be wary when Kang-Jin Loong begins to roar and emit lightning all around, as they can perform an attack to summon a series of lightning strikes along the ground. They'll track your position, so keep strafing and dodging to outpace them, and don't worry about fighting while in this evasive mode."
+    },
+    {
+      "fused_score": 0.3932699739933014,
+      "bm25_score": 0.0,
+      "dense_score": 0.5618142485618591,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "How to Unlock the Secret Loong Dragon Bosses",
+        "source_file": "204.How_to_Unlock_the_Secret_Loong_Dragon_Bosses.md"
+      },
+      "document": "Chapter 1 of Black Myth: Wukong has more than one secret boss for you to find, and one of these is a Dragon that's tucked away behind a waterfall. Getting to the boss, however, requires finding a key item that you can't get until Chapter 2. This isn't the only Loong boss you can find in the game, so if you want to access the secret area, and know the whereabouts of the Loong Dragon Bosses, here's everything you need to know."
+    },
+    {
+      "fused_score": 0.39316032528877254,
+      "bm25_score": 0.0,
+      "dense_score": 0.5616576075553894,
+      "metadata": {
+        "chunk_index": 53,
+        "h1_title": "Snowhill Path Walkthrough",
+        "h2_title": "Yaoguai Queen Boss Fight - Kang-Jin Loong",
+        "source_file": "21.Snowhill_Path_Walkthrough.md"
+      },
+      "document": "A majestic and terrifying Loong Dragon, Kang-Jin Loong will fly about the arena, making her a tricky foe to pin down. Even when she returns to a \"resting\" state, she'll usually be off the ground, and will regularly pull back her head out of reach. Expect her to deal a lot of shock damage, so stock up on shock-quelling medicine or you'll be taking double damage for a lot of this fight."
+    },
+    {
+      "fused_score": 0.38934903144836425,
+      "bm25_score": 0.0,
+      "dense_score": 0.5562129020690918,
+      "metadata": {
+        "h1_title": "Forest of Wolves Walkthrough",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.3868165552616119,
+      "bm25_score": 0.0,
+      "dense_score": 0.5525950789451599,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "h2_title": "Walkthrough",
+        "chunk_index": 8,
+        "h1_title": "Black Myth: Wukong Wiki Sections"
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.38363311290740965,
+      "bm25_score": 0.0,
+      "dense_score": 0.5480473041534424,
+      "metadata": {
+        "chunk_index": 11,
+        "source_file": "87.Black_Loong.md",
+        "h1_title": "Black Loong",
+        "h2_title": "Black Loong Boss Fight and Guide"
+      },
+      "document": "The Black Loong is a fearsome dragon standing on two legs and wielding a pair of giant maces imbued with his electricity, which he can employ to create different kinds of shockwaves that deal incredible damage. Though you can face him early on in Chapter 2 once you find the Loong Scales, it’s recommended you wait until you’ve completed Chapter 2 or even started Chapter 3 before taking him on."
+    },
+    {
+      "fused_score": 0.3810513198375702,
+      "bm25_score": 0.0,
+      "dense_score": 0.544359028339386,
+      "metadata": {
+        "h2_title": "Where to Find Kang-Jin Star",
+        "chunk_index": 3,
+        "h1_title": "Kang-Jin Star",
+        "source_file": "94.Kang-Jin_Star.md"
+      },
+      "document": "Kang-Jin Star is a formidable and umissable boss you'll need to defeat to free Zhu Bajie from being imprisoned in a giant pair of cymbls. You can reach this boss by making your way through the Pagoda Realm and through the Temple of Warding and out the back to a large slope you can slide down onto Turtle Island."
+    },
+    {
+      "fused_score": 0.3805471777915954,
+      "bm25_score": 0.0,
+      "dense_score": 0.5436388254165649,
+      "metadata": {
+        "chunk_index": 3,
+        "h1_title": "Black Myth: Wukong Guide",
+        "source_file": "1.black-myth-wukong.md"
+      },
+      "document": "Welcome to IGN's Guide to Black Myth: Wukong, an Action RPG by developer Game Science set in the ancient realm of the classic Chinese tale, Journey to the West. As a Monkey Warrior destined to follow in the footsteps of the legendary Sun Wukong, you'll journey across ancient China and face off against countless fearsome Yaoguai creatures."
+    },
+    {
+      "fused_score": 0.38048826456069945,
+      "bm25_score": 0.0,
+      "dense_score": 0.5435546636581421,
+      "metadata": {
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3,
+        "source_file": "423.Spirit_Locations.md"
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.3763736009597778,
+      "bm25_score": 0.0,
+      "dense_score": 0.5376765727996826,
+      "metadata": {
+        "h1_title": "Elder Jinchi",
+        "chunk_index": 1,
+        "source_file": "65.Elder_Jinchi.md"
+      },
+      "document": "Elder Jinchi is an optional secret Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located in a secret realm locked away in the past, you'll need to activate three bells in order to locate and defeat him."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6148129769339782,
+      "bm25_score": 0.7321821676938476,
+      "dense_score": 0.5645118951797485,
+      "metadata": {
+        "source_file": "116.Yellow_Loong.md",
+        "h1_title": "Yellow Loong",
+        "h2_title": "Yellow Loong Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f6/Wukong_YellowLoong_13.jpg",
+        "alt_text": "Wukong YellowLoong 13.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Yellow Loong as a challenging, optional secret boss from Chapter 4 of \"Black Myth Wukong.\" It serves as a guide for the first phase of the fight, detailing Yellow Loong's fast, lightning-imbued glaive attacks. The guide advises players to prepare with specific items like \"Shock-Quelling Powder\" and to counter the boss's moves using abilities such as \"Rock Solid\" and \"Immobilize.\""
+    },
+    {
+      "fused_score": 0.6003423953479664,
+      "bm25_score": 0.7082519413451805,
+      "dense_score": 0.554095447063446,
+      "metadata": {
+        "source_file": "68.Red_Loong.md",
+        "h1_title": "Red Loong",
+        "h2_title": "Where to Find Red Loong",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/55/Wukong_Sandgate_63.jpg",
+        "alt_text": "Wukong Sandgate 63.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Red Loong, a secret optional boss in the game \"Black Myth Wukong.\" Although located in a Chapter 1 area called Black Wind Mountain, the player cannot access this challenging fight until they have progressed to at least Chapter 2. Defeating Red Loong yields several rewards, including crafting materials and experience.\n\nImage Summary:\nThis image from a video game guide shows a player character running through a dry, rocky landscape with sparse vegetation. In the distance, there is a small shrine emitting a wisp of energy. Based on the context, this image serves as a visual guide, illustrating the path the player must take towards the \"Outside the Forest Shrine,\" a key landmark on the way to finding the secret boss, Red Loong.\n\nFollowing Text Summary:\nThe text provides a detailed walkthrough for accessing the Red Loong's lair. The player must first obtain a key item called the \"Loong Scales\" by luring an enemy to break a specific wall in the Valley of Despair. After acquiring the scales, the player must return to the Forest of Wolves, find a large waterfall near four statues, and use the item's power to evaporate the water, revealing the hidden path to the Red Loong."
+    },
+    {
+      "fused_score": 0.599527856910646,
+      "bm25_score": 0.7117644257162019,
+      "dense_score": 0.5514264702796936,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "h1_title": "Black Loong",
+        "h2_title": "Black Loong Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fa/Wukong_BlackLoong_4.jpg",
+        "alt_text": "Wukong BlackLoong 4.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Black Loong, an optional secret boss from the game \"Black Myth Wukong.\" It describes the boss as a two-legged dragon that wields giant, electricity-imbued maces. The guide recommends players be well-prepared with shock-resistant items before attempting this challenging fight, which is found in Chapter 2.\n\nImage Summary:\nThis screenshot from the \"Black Loong\" boss fight shows the creature in the middle of an attack. The Black Loong, a large reptilian monster, is slamming its two glowing maces into the ground. The impact has created a shockwave, visible as cracks of glowing orange and white electrical energy spreading across the rocky floor, visually representing the electrical attacks described in the guide.\n\nFollowing Text Summary:\nThe text provides a detailed strategy guide for defeating the Black Loong. It describes the boss's various attack patterns, which primarily involve using its electric maces to create ground slams, sweeping arcs, and expanding rings of energy. The guide offers specific tactics for evading these attacks, such as timed dodges, using high ground, and employing a particular item to counter a sandstorm ability, ultimately leading to the boss's defeat and the collection of valuable rewards."
+    },
+    {
+      "fused_score": 0.40671504139900205,
+      "bm25_score": 0.0,
+      "dense_score": 0.5810214877128601,
+      "metadata": {
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/04/Wukong_YellowLoong_3.jpg",
+        "source_file": "116.Yellow_Loong.md",
+        "alt_text": "Wukong YellowLoong 3.jpg",
+        "h2_title": "Yellow Loong Boss Fight and Guide",
+        "h1_title": "Yellow Loong"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Yellow Loong, a challenging optional boss in Chapter 4 of \"Black Myth Wukong.\" It advises players to be well-prepared with upgraded gear and consumables before facing him. The guide then begins to detail Yellow Loong's initial moveset, which includes a dashing glaive thrust followed by a spinning strike that deals electric damage.\n\nImage Summary:\nThis image is a gameplay screenshot from the \"Yellow Loong Boss Fight.\" It depicts the player's character in close combat with the boss, Yellow Loong, who is a large, horned figure glowing with golden energy and wielding a polearm. The scene is filled with bright, radiating streaks of light, visually representing one of the powerful, likely electric, attacks described in the accompanying guide.\n\nFollowing Text Summary:\nThe text continues the detailed guide for defeating Yellow Loong. It describes more of his complex melee attacks, including sweeps that create electric waves and a dangerous unblockable grab. The guide outlines a strategy for the fight's two phases, explaining how to counter the boss's increasingly deadly attacks, such as his electrified dive-bombs in the second phase. Finally, it details the rewards for defeating him, which include a transformation spell and ultimate weapon crafting materials."
+    },
+    {
+      "fused_score": 0.3969761252403259,
+      "bm25_score": 0.0,
+      "dense_score": 0.5671087503433228,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6a/Wukong_YellowLoong_2.jpg",
+        "h3_title": "",
+        "h2_title": "Yellow Loong Boss Fight and Guide",
+        "alt_text": "Wukong YellowLoong 2.jpg",
+        "source_file": "116.Yellow_Loong.md",
+        "h1_title": "Yellow Loong"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Yellow Loong as a challenging, optional secret boss from a game titled \"Black Myth Wukong.\" It explains that this is the last of four dragon bosses and provides a list of rewards for defeating him. The guide advises players to be well-prepared with upgraded gear and consumables before attempting the fight, noting that the boss often begins the encounter with a charging glaive thrust.\n\nImage Summary:\nThis image is a screenshot from the game, depicting the \"Yellow Loong Boss Fight.\" It shows a player character, viewed from behind, confronting the boss named Yellow Loong in a grassy, rocky clearing. The boss is a humanoid figure in yellow robes with a long white beard, wielding a large polearm. The on-screen display includes health bars for both the player and the boss, confirming this is a combat encounter as described in the guide.\n\nFollowing Text Summary:\nThe text provides a detailed strategy guide for defeating Yellow Loong. It breaks down his attack patterns, which include various glaive strikes, spinning attacks, and powerful electric moves. The guide describes the fight in two phases, with the second phase becoming significantly more dangerous as the boss uses faster, electrified dive-bombing attacks. It offers specific tactics for dodging, countering, and interrupting his deadliest moves to ultimately win the fight and claim the rewards."
+    },
+    {
+      "fused_score": 0.39437501430511473,
+      "bm25_score": 0.0,
+      "dense_score": 0.5633928775787354,
+      "metadata": {
+        "h1_title": "Yellow Loong",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2e/Wukong_YellowLoong_5.jpg",
+        "source_file": "116.Yellow_Loong.md",
+        "alt_text": "Wukong YellowLoong 5.jpg",
+        "h2_title": "Yellow Loong Boss Fight and Guide",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Yellow Loong, an optional and highly challenging secret boss in the game \"Black Myth Wukong.\" It advises players to be well-prepared with upgraded gear and consumables before facing him. The guide begins to detail Yellow Loong's moveset, describing his initial attacks which include a glaive thrust, a spinning strike that deals electric damage, and various other melee combos.\n\nImage Summary:\nThis image captures a moment from the boss fight against Yellow Loong. It shows a character in green on the left engaged in combat with the boss, whose health bar at the bottom identifies him as \"Yellow Loong.\" The scene is filled with bright blue, crackling energy, visually representing the powerful lightning and electric-based attacks that the accompanying guide describes as a key feature of this challenging encounter.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, detailing Yellow Loong's more dangerous attacks, including large electric waves and an unblockable grab. It describes a second phase where the boss becomes airborne and unleashes a series of extremely fast, electrified dive-bombs and lightning slams. The guide provides specific strategies for countering these deadly moves and concludes by describing the rewards for finally defeating the boss."
+    },
+    {
+      "fused_score": 0.39157571792602536,
+      "bm25_score": 0.0,
+      "dense_score": 0.5593938827514648,
+      "metadata": {
+        "h1_title": "Chen Loong",
+        "h2_title": "Where to Find Chen Loong",
+        "h3_title": "Chen Loong Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f2/Wukong_Bitter_14.jpg",
+        "source_file": "96.Chen_Loong.md",
+        "alt_text": "Wukong Bitter 14.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Chen Loong, an optional boss from \"Black Myth Wukong\" found near a shack by a lake. It begins a guide for the boss fight, advising the player on how to prepare for his lightning-based magic by crafting specific armor and using items that increase shock resistance. It also notes that an ally, Zhu Bajie, can assist in the fight.\n\nImage Summary:\nThis image visually depicts the \"Chen Loong Boss Fight\" described in the guide. It shows a player character engaged in combat with the boss, Chen Loong, in a snowy, watery landscape. The blue, crackling energy effects surrounding the characters illustrate the lightning-based attacks that the text warns about, confirming the setting and subject of the fight.\n\nFollowing Text Summary:\nThis text continues the guide, detailing Chen Loong's specific attack patterns, which include various electric projectiles, tail whips, and a powerful area-of-effect slam. After defeating him, the guide explains the subsequent quest: the player must retrieve a special pellet for Chen Loong, and upon delivering it, will be rewarded with access to a new area called the \"Painted Realm.\""
+    },
+    {
+      "fused_score": 0.38902346491813655,
+      "bm25_score": 0.0,
+      "dense_score": 0.5557478070259094,
+      "metadata": {
+        "alt_text": "Wukong YellowLoong 10.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f5/Wukong_YellowLoong_10.jpg",
+        "source_file": "116.Yellow_Loong.md",
+        "h1_title": "Yellow Loong",
+        "h2_title": "Yellow Loong Boss Fight and Guide",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide for an optional boss fight against a character named \"Yellow Loong\" in the game \"Black Myth Wukong.\" It describes Yellow Loong as an incredibly challenging foe who uses a glaive and lightning-imbued attacks. The guide details his moveset, which includes thrusts, spinning strikes, and electric waves. It explains that the fight enters a more dangerous second phase where Yellow Loong flies and executes a series of fast, electrified dive-bombs and slams, which can be difficult to survive. The text offers strategies for players, such as using specific items or abilities to stagger the boss and interrupt his powerful attacks.\n\nImage Summary:\nThis image is a screenshot from the video game, visually depicting the boss fight against Yellow Loong as described in the guide. It shows the large, humanoid boss, Yellow Loong, in mid-air, executing a dynamic, acrobatic attack surrounded by crackling lightning. Below him, the smaller player character is on the ground in a defensive or recovering posture. The setting is a dark, forested clearing. The on-screen interface includes a health bar at the bottom explicitly labeled \"Yellow Loong,\" confirming the context of the battle. The image serves to illustrate the intense and dangerous nature of the fight, particularly the lightning-infused aerial attacks mentioned in the text.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, detailing more of Yellow Loong's advanced abilities. It describes his evasive \"Cloud Step\" maneuver, which he uses to dodge player attacks and launch a swift counter-attack. The guide advises players to rely on light attack combos to build focus and to use heavy attacks primarily after a successful deflection to ensure the hit lands. It reiterates the difficulty of the fight, especially the lightning dive-bombs, and concludes by describing the rewards for defeating Yellow Loong, which include a transformation spell and ultimate weapon crafting materials."
+    },
+    {
+      "fused_score": 0.3877991795539856,
+      "bm25_score": 0.0,
+      "dense_score": 0.5539988279342651,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f7/Wukong_YellowLoong_7.jpg",
+        "h1_title": "Yellow Loong",
+        "alt_text": "Wukong YellowLoong 7.jpg",
+        "h2_title": "Yellow Loong Boss Fight and Guide",
+        "source_file": "116.Yellow_Loong.md",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Yellow Loong, a challenging, optional secret boss in the game \"Black Myth Wukong.\" It provides a detailed guide for the first phase of the battle, describing Yellow Loong's various melee and lightning-based attacks with his glaive. The guide offers strategies for players, advising them to prepare with specific items and armor, and explaining how to counter the boss's moves by building up focus, deflecting, and using special abilities when he is staggered.\n\nImage Summary:\nThis image captures a moment from the described boss fight against Yellow Loong. From a third-person perspective, the player character is seen facing the boss in a dark, overgrown, rocky environment. Yellow Loong, whose health bar is about half-depleted, is actively using a lightning-based attack, as shown by the blue energy and electrical arcs surrounding him and his weapon. The image serves to visually represent the intense, magic-infused combat detailed in the guide.\n\nFollowing Text Summary:\nThis text describes the second and more dangerous phase of the fight, which begins after Yellow Loong's health is significantly lowered. He gains new, extremely fast, and deadly attacks, primarily a series of electrified dive-bombs and ground slams. The guide provides specific strategies to interrupt this devastating attack sequence. It also notes that the boss becomes more evasive in this phase, requiring the player to adjust their tactics. Successfully defeating Yellow Loong rewards the player with a unique transformation spell and ultimate weapon crafting materials."
+    },
+    {
+      "fused_score": 0.38767634630203246,
+      "bm25_score": 0.0,
+      "dense_score": 0.5538233518600464,
+      "metadata": {
+        "h1_title": "Kang-Jin Loong",
+        "source_file": "91.Kang-Jin_Loong.md",
+        "alt_text": "Wukong Snowhill 39.jpg",
+        "h2_title": "Where to Find Kang-Jin Loong",
+        "h3_title": "Kang-Jin Loong Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c7/Wukong_Snowhill_39.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Kang-Jin Loong, a required dragon miniboss found on a frozen lake in a location called Snowhill Path. It begins a guide for the boss fight, describing her as a majestic flying dragon that uses shock-based attacks. The guide advises players on how to handle her initial moves, such as a headfirst charge and a whirlwind attack, and suggests attacking her face when she pauses.\n\nImage Summary:\nThis image captures a moment from the \"Kang-Jin Loong Boss Fight,\" as described in the guide. It shows a player character in combat with the massive, white, serpentine dragon on a vast frozen lake surrounded by a snowy landscape. The dragon, identified by its health bar as Kang-Jin Loong, is on the ground with its head lowered near the player, illustrating an opportunity for the player to attack as mentioned in the text.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, detailing Kang-Jin Loong's more advanced attacks, which primarily involve lightning strikes, shockwaves, and powerful tail slams. It provides specific strategies for countering these moves, such as using certain abilities to deflect attacks or gain height. The guide emphasizes a patient approach, advising the player to wait for openings after the dragon's major attacks to deal damage and eventually defeat her."
+    },
+    {
+      "fused_score": 0.38670778274536133,
+      "bm25_score": 0.0,
+      "dense_score": 0.5524396896362305,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/62/Wukong_YellowLoong_14.jpg",
+        "h1_title": "Yellow Loong",
+        "h3_title": "",
+        "h2_title": "Yellow Loong Boss Fight and Guide",
+        "alt_text": "Wukong YellowLoong 14.jpg",
+        "source_file": "116.Yellow_Loong.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Yellow Loong, a challenging optional boss in the game \"Black Myth Wukong.\" It provides a guide for the initial phase of the fight, detailing Yellow Loong's various melee and electric-based attacks with his glaive. The guide advises players on how to prepare for the battle and describes the boss's specific attack patterns, such as thrusts, spinning strikes, and attacks that create waves of electricity.\n\nImage Summary:\nThis image is a screenshot from the \"Yellow Loong\" boss fight. It captures a moment of intense combat where the player character, seen in the foreground, is confronted by a massive, chaotic burst of yellow and orange lightning unleashed by the boss. The on-screen interface includes a health bar identifying the enemy as \"Yellow Loong,\" confirming this is a depiction of one of the powerful electric attacks described in the guide.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, describing the second and more dangerous phase of the battle. Yellow Loong enhances his attacks with larger electrical detonations and begins using a series of extremely fast, electrified aerial dive-bombs. The guide offers specific strategies to counter these deadly new moves, such as interrupting his charge-up or perfectly deflecting his initial dive. It emphasizes that victory requires learning his complex attack patterns and evasive maneuvers."
+    },
+    {
+      "fused_score": 0.38506155014038085,
+      "bm25_score": 0.0,
+      "dense_score": 0.5500879287719727,
+      "metadata": {
+        "source_file": "91.Kang-Jin_Loong.md",
+        "alt_text": "Wukong Snowhill 42.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/44/Wukong_Snowhill_42.jpg",
+        "h2_title": "Where to Find Kang-Jin Loong",
+        "h1_title": "Kang-Jin Loong",
+        "h3_title": "Kang-Jin Loong Boss Fight and Guide"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Kang-Jin Loong, a required dragon boss encountered on a frozen lake in a location called Mirrormere. It serves as a guide, detailing her various attacks which primarily involve flying, shock damage, and lightning. The guide describes specific moves like headfirst charges, lunges that create lightning bolts on the ground, and tail slams, offering initial strategies on how to counter them.\n\nImage Summary:\nThis image captures a moment from the boss fight against Kang-Jin Loong on a vast, frozen lake. The player's character is shown airborne, seemingly dodging a powerful bolt of lightning striking the ice. In the distance, the large dragon boss, Kang-Jin Loong, is visible amidst electrical discharges, illustrating one of the lightning-based attacks described in the guide. The on-screen interface, including the boss's health bar, confirms this is a gameplay scene.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, describing more of Kang-Jin Loong's attacks, such as summoning tracking lightning strikes or a large circle of lightning. It advises a patient strategy, waiting for specific openings like claw swipes or tail slams to counter. The guide recommends using particular stances and abilities to stagger the boss and capitalizing on moments when she is knocked to the ground."
+    },
+    {
+      "fused_score": 0.38321525454521177,
+      "bm25_score": 0.0,
+      "dense_score": 0.5474503636360168,
+      "metadata": {
+        "h3_title": "",
+        "alt_text": "Wukong YellowLoong 16.jpg",
+        "h1_title": "Yellow Loong",
+        "h2_title": "Yellow Loong Boss Fight and Guide",
+        "source_file": "116.Yellow_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f2/Wukong_YellowLoong_16.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Yellow Loong, a challenging optional boss from the game \"Black Myth Wukong.\" It provides a guide for the first phase of the fight, detailing his various glaive attacks. Many of these attacks are imbued with lightning, including a sweeping strike that creates a large electric wave, which the player is advised to dodge by moving towards the boss.\n\nImage Summary:\nThis image is a screenshot from the \"Yellow Loong Boss Fight,\" showing the player character confronting the boss. The scene is dominated by a massive, horizontal wave of electrical energy, illustrating one of Yellow Loong's powerful area-of-effect attacks described in the guide. The player character is positioned on the ground as this dangerous attack unfolds.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, describing more of Yellow Loong's moves, including an unblockable grab and attacks that create an even larger secondary electrical blast. It then details the boss's more dangerous second phase, where he flies and executes a series of rapid, electrified dive-bombs and slams. The guide provides specific strategies for countering these deadly attacks to defeat the boss and claim the rewards."
+    },
+    {
+      "fused_score": 0.3820457935333252,
+      "bm25_score": 0.0,
+      "dense_score": 0.5457797050476074,
+      "metadata": {
+        "source_file": "96.Chen_Loong.md",
+        "h3_title": "Chen Loong Boss Fight and Guide",
+        "h2_title": "Where to Find Chen Loong",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7a/Wukong_Bitter_9.jpg",
+        "alt_text": "Wukong Bitter 9.jpg",
+        "h1_title": "Chen Loong"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Chen Loong, an optional dragon-like boss found near a shack by a lake in a game titled \"Black Myth Wukong.\" It serves as a guide for the fight, detailing Chen Loong's combat style, which is heavily focused on lightning magic and agile attacks. The guide advises on preparation and describes several of his specific moves, such as firing electric orbs, summoning lightning bolts, and using his tail for spinning attacks.\n\nImage Summary:\nThis image, from a \"Chen Loong Boss Fight and Guide,\" visually demonstrates one of the boss's specific attacks. In a snowy, lakeside setting, the player character confronts the boss, Chen Loong, in the water. The image captures the moment Chen Loong, as indicated by the subtitle \"To the deepest trench I dive!\", summons several giant, electrified tails that erupt from the water, an attack the player must evade.\n\nFollowing Text Summary:\nThe text explicitly describes the attack shown in the image, where Chen Loong proclaims \"To the deepest trench I dive!\" before summoning multiple giant, electrified tails from the ground for a wide-area spin attack. The guide continues by detailing other attacks and strategies for the fight. After the battle, the player undertakes a quest to help Chen Loong, who in return grants access to a new area called the Painted Realm."
+    },
+    {
+      "fused_score": 0.38162555694580075,
+      "bm25_score": 0.0,
+      "dense_score": 0.5451793670654297,
+      "metadata": {
+        "h3_title": "",
+        "alt_text": "WukongHeader.jpg",
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "h2_title": "",
+        "h1_title": "Black Myth: Wukong"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is the main heading for the document, identifying the subject as \"Black Myth: Wukong\".\n\nImage Summary:\nThis image serves as a title banner for a \"Wiki Guide\" about the game \"Black Myth: Wukong.\" It features a character with monkey-like features wearing ornate, dark armor with gold embellishments. Based on the context, this character is the \"Monkey Warrior\" protagonist of the game.\n\nFollowing Text Summary:\nThe following text introduces the guide for \"Black Myth: Wukong,\" an action RPG releasing on August 20, 2024. It explains that players will control a Monkey Warrior in a world based on the Chinese tale \"Journey to the West,\" fighting creatures called Yaoguai and collecting relics."
+    },
+    {
+      "fused_score": 0.3809102118015289,
+      "bm25_score": 0.0,
+      "dense_score": 0.5441574454307556,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9a/Wukong_YellowLoong_6.jpg",
+        "alt_text": "Wukong YellowLoong 6.jpg",
+        "h1_title": "Yellow Loong",
+        "source_file": "116.Yellow_Loong.md",
+        "h2_title": "Yellow Loong Boss Fight and Guide",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Yellow Loong, a challenging, optional boss from the game \"Black Myth Wukong.\" It serves as a guide, detailing the boss's initial attack patterns, which involve fast, lightning-imbued strikes with a glaive. The guide advises players to prepare thoroughly with specific armor and items and warns of a particularly dangerous unblockable grab attack that can inflict massive damage and the \"Shocked\" status.\n\nImage Summary:\nThis screenshot captures a moment from the \"Yellow Loong\" boss fight. The player's character is on the ground in a lush, dark forest setting, while the boss, Yellow Loong, unleashes an attack that creates a shower of red and orange sparks. The user interface, including the boss's health bar at the bottom of the screen, confirms the ongoing battle. The image visually represents the intense and dangerous nature of the fight as described in the guide.\n\nFollowing Text Summary:\nThis text continues the boss fight guide, explaining the strategy for the second half of the battle. It describes how Yellow Loong becomes more dangerous, initiating a second phase with a powerful electrical blast followed by a series of rapid, hard-to-dodge dive-bombing attacks. The guide offers specific tactics to interrupt this deadly sequence and notes that the boss will also use evasive \"Cloud Step\" maneuvers. It concludes by emphasizing the fight's difficulty and detailing the powerful transformation spell awarded upon victory."
+    },
+    {
+      "fused_score": 0.3801888585090637,
+      "bm25_score": 0.0,
+      "dense_score": 0.5431269407272339,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/19/Wukong_Bitter_4.jpg",
+        "h2_title": "Where to Find Chen Loong",
+        "h1_title": "Chen Loong",
+        "alt_text": "Wukong Bitter 4.jpg",
+        "h3_title": "Chen Loong Boss Fight and Guide",
+        "source_file": "96.Chen_Loong.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Chen Loong, an optional boss found near a shack by a lakeshore. It begins a guide for the fight, explaining that Chen Loong is a caster-type opponent who uses lightning magic. The guide recommends specific gear and items to resist shock damage and notes that an ally, Zhu Bajie, can assist in the battle. It also describes some of Chen Loong's attacks, such as leaping away to cast spells and firing deflectable electric orbs.\n\nImage Summary:\nThis image is a screenshot from a video game, visually depicting the boss fight against Chen Loong as described in the text. A player-controlled character with a staff is facing a large, dragon-like creature in a snowy, watery environment. A powerful bolt of lightning strikes the ground between them, illustrating the lightning-based attacks mentioned in the guide. A health bar at the bottom of the screen explicitly identifies the boss as \"Chen Loong.\"\n\nFollowing Text Summary:\nThe text continues the detailed guide, describing Chen Loong's various lightning and physical attacks, including lightning beams, tail spins, and summoning electrified tails. After defeating him, the player undertakes a quest to help Chen Loong by retrieving a special pellet for him. As a reward for completing this task, Chen Loong gives the player a scroll and unlocks a new area called the Painted Realm."
+    },
+    {
+      "fused_score": 0.380050253868103,
+      "bm25_score": 0.0,
+      "dense_score": 0.54292893409729,
+      "metadata": {
+        "h2_title": "Black Loong",
+        "source_file": "167.Secret_Bosses_in_Black_Myth_Wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/89/Secrets_Wukong_%282%29.png",
+        "h1_title": "Secret Bosses in Chapter 2",
+        "alt_text": "Secrets Wukong \\(2\\).png",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for finding secret bosses in Chapter 2 of a game. It notes that some bosses require specific key items to be summoned, such as the Loong Scales, before specifically introducing a boss named \"Black Loong.\"\n\nImage Summary:\nThis image is a screenshot from a video game, showing a player character confronting a large, monstrous enemy in a rocky, barren landscape. A health bar at the bottom of the screen identifies the enemy as \"Black Loong,\" confirming this is the secret boss battle being discussed in the guide.\n\nFollowing Text Summary:\nThe text provides instructions on how to find the Black Loong boss. The player must possess the \"Loong Scales\" item and go to a sandfall located near the Rockrest Flat Keeper's Shrine. The scales allow the player to pass through the sandfall into a hidden cave where the boss is located."
+    },
+    {
+      "fused_score": 0.3800054013729095,
+      "bm25_score": 0.0,
+      "dense_score": 0.5428648591041565,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c7/Wukong_Snowhill_39.jpg",
+        "h1_title": "Snowhill Path Walkthrough",
+        "alt_text": "Wukong Snowhill 39.jpg",
+        "h2_title": "Yaoguai Queen Boss Fight - Kang-Jin Loong",
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "h3_title": "Yaoguai Chief Miniboss Fight - Macaque Chief (First Encounter)"
+      },
+      "document": "Preceding Text Summary:\nThe text is a walkthrough for the \"Snowhill Path\" area in a game. It introduces the main boss of the section, a flying dragon named Kang-Jin Loong, described as a \"Yaoguai Queen.\" The guide provides initial strategies for the fight, advising players to be ready for her flying movements and shock-based attacks, and to strike her face when she is stationary.\n\nImage Summary:\nThis image is a screenshot from the described boss fight. It shows a player character in combat with the massive, white, serpentine dragon, Kang-Jin Loong, in a vast, snowy, and icy arena. The dragon dominates the frame, appearing to be in the middle of an action, while the much smaller player character stands nearby. A health bar at the bottom of the screen explicitly identifies the boss as \"Kang-Jin Loong.\"\n\nFollowing Text Summary:\nThe text continues the detailed strategy guide for defeating Kang-Jin Loong. It describes her various attacks, which include lightning strikes, claw drags, and powerful tail slams. The guide offers specific counters for these moves, emphasizing patience and waiting for key moments to retaliate, such as after deflecting a tail slam. It concludes by describing the boss's defeat, where she falls into the icy depths, leading the player to a new area."
+    },
+    {
+      "fused_score": 0.37981334924697874,
+      "bm25_score": 0.0,
+      "dense_score": 0.5425904989242554,
+      "metadata": {
+        "source_file": "61.Lingxuzi.md",
+        "h3_title": "",
+        "alt_text": "Wukong Wolves 46.jpg",
+        "h1_title": "Lingxuzi",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/81/Wukong_Wolves_46.jpg",
+        "h2_title": "Lingxuzi Boss Fight and Guide"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Lingxuzi, a mandatory boss fight in the game \"Black Myth Wukong\". Described as a \"towering Wolf Guai\" and a \"Yaoguai King,\" he is the player's first significant challenge against a large, powerful enemy. Despite his strength, the text notes that his attacks are clearly telegraphed, and it lists the rewards for defeating him.\n\nImage Summary:\nThis image depicts a dynamic moment from the described boss fight. A player character is in the foreground, facing off against the massive, white-furred, wolf-like creature, Lingxuzi, who looms over them with glowing red eyes. The on-screen interface, including a health bar labeled \"Lingxuzi,\" confirms the identity of the boss. The motion blur and dramatic scale difference visually reinforce the text's description of a challenging battle against a \"large hulking beast.\"\n\nFollowing Text Summary:\nThis text provides a detailed strategy guide for defeating Lingxuzi. It breaks down his specific attack patterns, such as leaping strikes, a damaging howl, and a powerful bellyflop from a rooftop. The guide advises players on when to attack, how to dodge specific moves, and suggests using spells like \"Red Waves\" and \"Immobilize\" to gain an advantage. The core strategy emphasized is patience, waiting for openings to punish the boss's slow but powerful attacks."
+    }
+  ]
+}

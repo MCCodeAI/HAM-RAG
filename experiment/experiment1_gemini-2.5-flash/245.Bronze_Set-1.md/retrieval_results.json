@@ -1,0 +1,508 @@
+{
+  "question": "Can you give me an introduction to the Bronze Set in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "245.Bronze_Set-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.817987823486328,
+      "bm25_score": 1.0,
+      "dense_score": 0.7399826049804688,
+      "metadata": {
+        "source_file": "245.Bronze_Set.md",
+        "h1_title": "Bronze Set",
+        "chunk_index": 1
+      },
+      "document": "The Bronze Set of Armor and Gear in Black Myth: Wukong consists of four Rare pieces. It is advanced, with two special stats, and a Unique Effect too. The Bronze Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6361154307086435,
+      "bm25_score": 0.6159348650638156,
+      "dense_score": 0.644764244556427,
+      "metadata": {
+        "source_file": "257.Golden_Set.md",
+        "h1_title": "Golden Set",
+        "chunk_index": 1
+      },
+      "document": "The Golden Set of Armor and Gear in Black Myth: Wukong consists of four Legendary pieces. It is high-end, mid-game gear. The Golden Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6281606603662866,
+      "bm25_score": 0.5766823851402264,
+      "dense_score": 0.6502227783203125,
+      "metadata": {
+        "source_file": "252.Iron_Set.md",
+        "h1_title": "Iron Set",
+        "chunk_index": 1
+      },
+      "document": "The Iron Set of Armor and Gear in Black Myth: Wukong consists of four Legendary pieces. It is high-end, early game gear with high stats and a Unique Effect. The Iron Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6276474882323709,
+      "bm25_score": 0.6159348650638156,
+      "dense_score": 0.6326671838760376,
+      "metadata": {
+        "source_file": "246.Ebongold_Set.md",
+        "h1_title": "Ebongold Set",
+        "chunk_index": 1
+      },
+      "document": "The Ebongold Set of Armor and Gear in Black Myth: Wukong consists of three Rare pieces. It is advanced, with a special stat, and a Unique Effect too. The Ebongold Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6246907602471112,
+      "bm25_score": 0.6266233559191225,
+      "dense_score": 0.6238625049591064,
+      "metadata": {
+        "source_file": "239.Default_Set.md",
+        "h1_title": "Default Set",
+        "chunk_index": 1
+      },
+      "document": "The Default set of Armor and Gear in Black Myth: Wukong consists of three pieces. It is basic, with no special stats or unique effects. The Default Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.611151801447143,
+      "bm25_score": 0.5766823851402264,
+      "dense_score": 0.6259244084358215,
+      "metadata": {
+        "source_file": "240.Folk_Set.md",
+        "h1_title": "Folk Set",
+        "chunk_index": 1
+      },
+      "document": "The Folk set of Armor and Gear in Black Myth: Wukong consists of four Uncommon pieces. It is basic, with no special stats or unique effects, and is only available to those who have the Deluxe Edition of the game. The Folk Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.608100031104291,
+      "bm25_score": 0.6056150737292386,
+      "dense_score": 0.6091650128364563,
+      "metadata": {
+        "source_file": "243.Serpentscale_Set.md",
+        "h1_title": "Serpentscale Set",
+        "chunk_index": 1
+      },
+      "document": "The Serpentscale Set of Armor and Gear in Black Myth: Wukong consists of three Uncommon pieces. It is slightly advanced with special stats and a Unique Effect. The Serpentscale Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6018720437461338,
+      "bm25_score": 0.6667671764473788,
+      "dense_score": 0.5740598440170288,
+      "metadata": {
+        "source_file": "284.Bronze_Buddha_Pendant.md",
+        "h1_title": "Bronze Buddha Pendant",
+        "chunk_index": 1
+      },
+      "document": "The Bronze Buddha Pendant is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    },
+    {
+      "fused_score": 0.6012897003848521,
+      "bm25_score": 0.6159348650638156,
+      "dense_score": 0.5950132012367249,
+      "metadata": {
+        "source_file": "251.Loongscale_Set.md",
+        "h1_title": "Loongscale Set",
+        "chunk_index": 1
+      },
+      "document": "The Loongscale Set of Armor and Gear in Black Myth: Wukong consists of three Epic pieces. It is high-end, early game gear. The Loongscale Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.5958984081848245,
+      "bm25_score": 0.5956447736765879,
+      "dense_score": 0.5960071086883545,
+      "metadata": {
+        "source_file": "264.Bull_King's_Set.md",
+        "h1_title": "Bull King's Set",
+        "chunk_index": 1
+      },
+      "document": "The Bull King's Set of Armor and Gear in Black Myth: Wukong consists of four Mythical pieces. It is high-end, end-game gear. The Bull King's Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.5897977513935213,
+      "bm25_score": 0.6056150737292386,
+      "dense_score": 0.5830188989639282,
+      "metadata": {
+        "source_file": "241.Pilgrim_Set.md",
+        "h1_title": "Pilgrim Set",
+        "chunk_index": 1
+      },
+      "document": "The Pilgrim set of Armor and Gear in Black Myth: Wukong consists of four Uncommon pieces. It is basic, with no special stats. Although, it does have a Unique Effect. The Pilgrim Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.4368904232978821,
+      "bm25_score": 0.0,
+      "dense_score": 0.6241291761398315,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "217.Bronze_Cloud_Staff.md",
+        "h1_title": "Bronze Cloud Staff"
+      },
+      "document": "The Bronze Cloud Staff is another basic weapon you get at the beginning of Black Myth: Wukong. However, it is exclusive to the Deluxe Edition of the game. It comes with slightly improved stats compared to the Willow Wood Staff. Despite that, before long you will want to switch to one of the other Weapons when you get them due to its low damage."
+    },
+    {
+      "fused_score": 0.43455775976181027,
+      "bm25_score": 0.0,
+      "dense_score": 0.620796799659729,
+      "metadata": {
+        "chunk_index": 5,
+        "h1_title": "Bronze Set",
+        "source_file": "245.Bronze_Set.md"
+      },
+      "document": "The full Bronze Set of Armor and Gear is located within the secret area of Chapter 1 - Black Wind Mountain. You can craft the pieces once you defeat Elder Jinchi in the Secret: Ancient Guanyin Temple area. To access this area, you will need to ring all three bells in Black Wind Mountain"
+    },
+    {
+      "fused_score": 0.42724108695983887,
+      "bm25_score": 0.0,
+      "dense_score": 0.610344409942627,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "266.Monkey_King_Set.md",
+        "h1_title": "Monkey King Set"
+      },
+      "document": "The Monkey King Set of Armor and Gear in Black Myth: Wukong consists of four Mythical pieces. It is high-end, end-game gear and one of the most powerful sets in the game. The Monkey King Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.42455940842628476,
+      "bm25_score": 0.0,
+      "dense_score": 0.6065134406089783,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Non-Pure Set",
+        "source_file": "258.Non-Pure_Set.md"
+      },
+      "document": "The Non-Pure Set of Armor and Gear in Black Myth: Wukong consists of four Legendary pieces. It is high-end, mid-game gear with special stats and a Unique Effect. The Non-Pure Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.41868456602096554,
+      "bm25_score": 0.0,
+      "dense_score": 0.5981208086013794,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Armor and Gear",
+        "source_file": "238.Armor_and_Gear.md"
+      },
+      "document": "Armor and Gear form the core of your defence in Black Myth: Wukong. The defense buffs and extra buffs are vital for suvival as you progress through the game's chapters in our Walkthrough. Armor and Gear sets also come with set bonuses that are unlocked upon equipping several pieces of gear within the same set."
+    },
+    {
+      "fused_score": 0.4075880169868469,
+      "bm25_score": 0.0,
+      "dense_score": 0.5822685956954956,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "source_file": "1.black-myth-wukong.md",
+        "h2_title": "Gourds, Gear, and Key Items",
+        "chunk_index": 18
+      },
+      "document": "There is much treasure to find in Black Myth: Wukong, and much of it can improve your abilities. Find or craft new armor and weapons, upgrade and swap between Gourd Soaks and Drinks, and harness the power of mysterious Key Items with our guides."
+    },
+    {
+      "fused_score": 0.4070099830627441,
+      "bm25_score": 0.0,
+      "dense_score": 0.5814428329467773,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "265.Yaksha_Outrage_Set.md",
+        "h1_title": "Yaksha Outrage Set"
+      },
+      "document": "The Yaksha Outrage Set of Armor and Gear in Black Myth: Wukong consists of four Legendary pieces. It is high-end, end-game gear with powerful stats. The Yaksha Outrage Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.40209102034568783,
+      "bm25_score": 0.0,
+      "dense_score": 0.5744157433509827,
+      "metadata": {
+        "h1_title": "Bronze Set",
+        "chunk_index": 2,
+        "source_file": "245.Bronze_Set.md"
+      },
+      "document": "* Bronze Monkey Mask (headgear) - 16 Defense, 3% Burn Resistance\n  * Bronze Brocade Battlerobe (body) - 29 Defense\n  * Bronze armguard (arms) - 12 Defense, 4% Burn Resistance, Performing light attack folling Evanescene directly triggers the finisher of light attack combo\n  * Bronze Buskins (legs) - 17 Defense"
+    },
+    {
+      "fused_score": 0.3996090710163116,
+      "bm25_score": 0.0,
+      "dense_score": 0.5708701014518738,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "h1_title": "Curios",
+        "chunk_index": 1
+      },
+      "document": "Curios in Black Myth: Wukong act as accessories, equipment you can equip to boost your stats or unlock new buffs. Most of these can be found in boxes throughout the game's chapters. However, some are dropped by bosses or unlocked in other, more unique ways."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6073342478562558,
+      "bm25_score": 0.6437786540353181,
+      "dense_score": 0.5917152166366577,
+      "metadata": {
+        "source_file": "241.Pilgrim_Set.md",
+        "h1_title": "Pilgrim Set",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/ee/Pilgrim%27s_Garb_1.jpg",
+        "alt_text": "Pilgrim's Garb 1.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Pilgrim Set,\" an Uncommon armor set in the game \"Black Myth: Wukong.\" It lists the four pieces of the set, their individual defense stats, and the set bonuses, which include increased sprint speed and a stacking attack boost while sprinting. It also states that the ability to craft this set is unlocked early in the game.\n\nImage Summary:\nThis image displays the in-game \"Craft Armor\" menu, illustrating the information provided in the surrounding text. It shows a monkey-like character and highlights the \"Pilgrim's Garb\" chest piece from the \"Pilgrim Set.\" The menu details the item's stats, its \"Swift Pilgrim\" set bonus, and the required crafting materials (\"Yarn\" and \"Will\"), confirming the player has enough resources to create it.\n\nFollowing Text Summary:\nThis text provides the specific crafting recipes"
+    },
+    {
+      "fused_score": 0.6068722570359462,
+      "bm25_score": 0.7391932290195602,
+      "dense_score": 0.5501632690429688,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Black-myth-wukong-tri-point-double-edged-spear.jpg",
+        "alt_text": "Black-myth-wukong-tri-point-double-edged-spear.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is an introduction to a weapons guide for the game \"Black Myth: Wukong.\" It explains that players can unlock and craft new weapons by defeating bosses. The text sets up a detailed list of all weapons in the game, beginning with a table format for the weapons found in \"Chapter 1: Black Cloud, Red Fire Map.\"\n\nImage Summary:\nBased on the context of the weapons guide, this image serves as a visual introduction to the \"Black Myth: Wukong Weapons Locations\" section. It features a character, who appears to be a monkey-like figure, wearing ornate armor and holding a large, intricately designed weapon. The image showcases the game's aesthetic and the type of equipment the guide will detail.\n\nFollowing Text Summary:\nThere is no following text provided. This indicates the image is immediately followed by the weapon list or table that was described in the preceding text."
+    },
+    {
+      "fused_score": 0.6051173884623406,
+      "bm25_score": 0.656939771093646,
+      "dense_score": 0.5829077959060669,
+      "metadata": {
+        "source_file": "246.Ebongold_Set.md",
+        "h1_title": "Ebongold Set",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/61/Ebongold_Silk_Robe.jpg",
+        "alt_text": "Ebongold Silk Robe.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Ebongold Set,\" a three-piece rare armor set in the game \"Black Myth: Wukong.\" It lists the individual pieces (Robe, Armguard, Gaiters), their stats, and a unique set bonus called \"Dance of the Black Wind.\" The text explains that the set becomes available for crafting after defeating a specific boss at the end of Chapter 1.\n\nImage Summary:\nThis image is a screenshot of the in-game \"Craft Armor\" menu, visually demonstrating the information from the text. It shows the \"Ebongold Silk Robe,\" a chest piece from the \"Ebongold Set,\" highlighting its defense stat, its contribution to the \"Dance of the Black Wind\" set bonus, and the materials required for crafting (Yarn, Silk, and Will). A character model wearing the armor is displayed on the right alongside character statistics.\n\nFollowing Text Summary:\nThis text provides the specific crafting recipes for each piece of the Ebongold Set, detailing the exact amounts of Yarn, Silk, and Will needed. It also mentions that the armor can be upgraded later in the game and directs the reader to other guides for finding different items within the game."
+    },
+    {
+      "fused_score": 0.5963824403688861,
+      "bm25_score": 0.6120354772957013,
+      "dense_score": 0.5896739959716797,
+      "metadata": {
+        "source_file": "247.Galeguard_Set.md",
+        "h1_title": "Galeguard Set",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a8/Wukong_Fright_45.jpg",
+        "alt_text": "Wukong Fright 45.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Galeguard Set,\" a four-piece rare armor set in the game \"Black Myth: Wukong.\" It details the stats for each piece (headgear, body, arms, legs) and the set bonuses, which are related to performing \"perfect dodges.\" The text explicitly states that this set is unlocked after defeating a mandatory boss called the \"Stone Vanguard.\"\n\nImage Summary:\nThis image is a gameplay screenshot depicting the boss fight against the \"Stone Vanguard,\" which is a large, rock-like creature. A player character is shown in the foreground, facing the boss in a dry, rocky environment. The name \"Stone Vanguard\" is visible above a health bar, confirming that this is the specific encounter mentioned in the text that must be completed to unlock the Galeguard Set.\n\nFollowing Text Summary:\nThis text provides instructions for crafting the Galeguard Set after it has been unlocked by defeating the boss. It lists the specific materials (Yarn, Silk) and currency (Will) required for each of the four armor pieces. It also mentions that the armor can be upgraded later in the game."
+    },
+    {
+      "fused_score": 0.5792325960135741,
+      "bm25_score": 0.6228213464340514,
+      "dense_score": 0.5605517029762268,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/94/Black-myth-wukong-bishui-beast-staff.jpg",
+        "alt_text": "Black-myth-wukong-bishui-beast-staff.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is an introduction to a weapons guide for the game \"Black Myth: Wukong.\" It explains that players can unlock and craft new weapons by defeating bosses and collecting materials. The text sets up a detailed table that will list each weapon's stats, effects, and how to obtain it, beginning with the first chapter of the game.\n\nImage Summary:\nBased on the context of a weapons guide, this image serves as a visual header for the \"Black Myth: Wukong Weapons Locations\" section. It showcases a character in ornate armor holding a detailed weapon, likely a staff with a golden, beast-like head, representing the type of equipment players can acquire in the game.\n\nFollowing Text Summary:\nThere is no text following the image, indicating that it is immediately followed by the weapon information table described in the preceding text."
+    },
+    {
+      "fused_score": 0.5771472773707074,
+      "bm25_score": 0.6033865484119,
+      "dense_score": 0.5659018754959106,
+      "metadata": {
+        "source_file": "251.Loongscale_Set.md",
+        "h1_title": "Loongscale Set",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a5/Loongscale_Greaves_2.jpg",
+        "alt_text": "Loongscale Greaves 2.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Loongscale Set,\" a three-piece Epic armor set in \"Black Myth: Wukong.\" It details the individual stats for the body, arm, and leg pieces, including their defense values and shock resistance. It also describes the set bonus, \"Thunder Veins,\" which activates when all three pieces are equipped to reduce the duration of the \"Shocked\" state and increase Thunder damage. The set is craftable after defeating a specific boss.\n\nImage Summary:\nThis image shows the \"Loongscale Greaves,\" the leg armor from the Loongscale Set, within the game's equipment menu. The display confirms the item's stats mentioned in the text: 32 Defense and 3 Shock Resistance. It also lists the \"Thunder Veins\" set bonus. The greaves are highlighted in the inventory and shown as \"Equipped\" on the character model to the right.\n\nFollowing Text Summary:\nThis text provides the crafting requirements for the Loongscale Set, specifying that the greaves shown in the image require 2 Silk, 1 Cold Iron Leaves, and 2,700 Will to create. It also notes that the armor can be upgraded later in the game and points readers to other guides for finding items."
+    },
+    {
+      "fused_score": 0.5665652600686881,
+      "bm25_score": 0.6202590160108719,
+      "dense_score": 0.5435536503791809,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c7/Black-myth-wukong-spider-celestial-staff.jpg",
+        "alt_text": "Black-myth-wukong-spider-celestial-staff.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is an introduction to a guide on weapons in the game \"Black Myth: Wukong\". It explains that players can unlock and craft new weapons by defeating bosses and collecting materials. The text sets up a detailed table that will list all the weapons, their stats, effects, and how to obtain them, starting with the first chapter.\n\nImage Summary:\nBased on the context, this image displays a character from the game \"Black Myth: Wukong\" holding an ornate, silver-colored weapon. The weapon has a complex, possibly skeletal or insect-like design. The image serves as a visual example for the \"Weapons Locations\" guide, illustrating the type of collectible gear players can find.\n\nFollowing Text Summary:\nThere is no following text, which indicates that the image is positioned directly before the start of the detailed weapon table mentioned in the preceding text."
+    },
+    {
+      "fused_score": 0.5648469869208319,
+      "bm25_score": 0.610734205746645,
+      "dense_score": 0.5451810359954834,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0a/Black-myth-wukong-chu-bai-spear.jpg",
+        "alt_text": "Black-myth-wukong-chu-bai-spear.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is an introduction to a guide on weapons in the video game \"Black Myth: Wukong\". It explains that players can unlock and craft new weapons by defeating bosses and gathering materials. The text sets up a detailed table that will list all the weapons in the game, starting with those found in \"Chapter 1: Black Cloud, Red Fire Map,\" detailing their stats, effects, and how to obtain them.\n\nImage Summary:\nBased on the context, this image serves as a visual header for the \"Black Myth: Wukong Weapons Locations\" guide. It displays a character in ornate black and gold armor holding a large, intricately designed polearm. The image visually represents the subject of the guide—the powerful and unique weapons that players can acquire in the game—and is placed immediately before a table that will list these items.\n\nFollowing Text Summary:\nThere is no text following the image, which indicates that the image is positioned directly before the start of the weapon list or table mentioned in the preceding text."
+    },
+    {
+      "fused_score": 0.4377984046936035,
+      "bm25_score": 0.0,
+      "dense_score": 0.6254262924194336,
+      "metadata": {
+        "source_file": "264.Bull_King's_Set.md",
+        "h1_title": "Bull King's Set",
+        "alt_text": "Bishui Cave Walkthrough \\(39\\).png",
+        "h2_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c0/Bishui_Cave_Walkthrough_%2839%29.png",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Bull King's Set,\" a high-end, four-piece mythical armor set in the game \"Black Myth: Wukong.\" It details the individual stats and resistances of each piece (Mask, Armor, Bracers, Greaves) and the set bonuses granted for wearing multiple pieces. The text states that the set is found in the secret Bishui Cave within Chapter 5 and becomes craftable after defeating the \"Bishui Golden-Eyed Beast.\"\n\nImage Summary:\nBased on the context, this image depicts the player character confronting the \"Bishui Golden-Eyed Beast\" in the Bishui Cave. The scene shows a large, fiery, bull-like monster in a cavernous area characterized by both flowing lava and large ice crystals. This battle is a necessary step for the player to acquire the materials needed to craft the Bull King's Set.\n\nFollowing Text Summary:\nThe text provides the specific crafting recipes for each piece of the Bull King's Set, listing required materials like \"The Bull King's Iron Horn,\" which is presumably obtained from the beast in the image. It confirms the armor is of mythical quality and cannot be upgraded, and also mentions a video guide for finding the secret area where this encounter takes place."
+    },
+    {
+      "fused_score": 0.41132149696350095,
+      "bm25_score": 0.0,
+      "dense_score": 0.5876021385192871,
+      "metadata": {
+        "alt_text": "Tiger Hide Loincloth.jpg",
+        "h1_title": "Default Set",
+        "h2_title": "",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d5/Tiger_Hide_Loincloth.jpg",
+        "source_file": "239.Default_Set.md"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Default Set\" of armor in the game \"Black Myth: Wukong.\" This is a basic, three-piece starting set with no special effects, automatically equipped at the beginning of the game. It includes the Tiger Hide Loincloth (body piece), which provides 5 Defense, and serves as initial protection for the player.\n\nImage Summary:\nThis image is a screenshot of the in-game \"Equipment\" menu, visually representing the \"Default Set\" described in the text. It shows a monkey-like character with the \"Tiger Hide Loincloth\" equipped in the \"Body\" slot. The item's details confirm it is a \"Common\" piece providing 5 Defense, consistent with the information in the preceding text.\n\nFollowing Text Summary:\nThe text reiterates that the Default Set is starting armor and cannot be crafted. It then directs the reader to other guides for finding different types of in-game items, suggesting this content is part of a larger collection of game guides."
+    },
+    {
+      "fused_score": 0.40686311721801754,
+      "bm25_score": 0.0,
+      "dense_score": 0.581233024597168,
+      "metadata": {
+        "alt_text": "How To Claim Deluxe Edition Items \\(4\\).png",
+        "h2_title": "What Do You Get in the Black Myth: Wukong Deluxe Edition?",
+        "h3_title": "Armor",
+        "h1_title": "How to Claim Deluxe Edition Items",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/60/How_To_Claim_Deluxe_Edition_Items_%284%29.png",
+        "source_file": "206.How_to_Claim_Deluxe_Edition_Items.md"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a guide for the game \"Black Myth: Wukong,\" explaining the contents of the Deluxe Edition. It specifically begins to list the \"Folk Opera\" armor set, which includes a mask, armor, bracers, and buskins, as part of the bonus items.\n\nImage Summary:\nThis image visually showcases the \"Folk Opera\" armor set mentioned in the text. It features a character in a desolate, rocky landscape wearing the complete, ornate armor, which includes a distinctive red mask, a blue and gold chest piece, and matching red bracers and leg coverings. The character is holding a staff-like weapon.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.39343373775482177,
+      "bm25_score": 0.0,
+      "dense_score": 0.5620481967926025,
+      "metadata": {
+        "alt_text": "WukongHeader.jpg",
+        "h1_title": "Black Myth: Wukong",
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "h2_title": "",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is the main heading for the document, identifying the subject as \"Black Myth: Wukong\".\n\nImage Summary:\nThis image serves as a title banner for a \"Wiki Guide\" about the game \"Black Myth: Wukong.\" It features a character with monkey-like features wearing ornate, dark armor with gold embellishments. Based on the context, this character is the \"Monkey Warrior\" protagonist of the game.\n\nFollowing Text Summary:\nThe following text introduces the guide for \"Black Myth: Wukong,\" an action RPG releasing on August 20, 2024. It explains that players will control a Monkey Warrior in a world based on the Chinese tale \"Journey to the West,\" fighting creatures called Yaoguai and collecting relics."
+    },
+    {
+      "fused_score": 0.38878560066223145,
+      "bm25_score": 0.0,
+      "dense_score": 0.5554080009460449,
+      "metadata": {
+        "alt_text": "Furnace Valley Walkthrough \\(83\\).png",
+        "h3_title": "",
+        "h1_title": "Yin-Yang Daoist Robe",
+        "h2_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fe/Furnace_Valley_Walkthrough_%2883%29.png",
+        "source_file": "262.Yin-Yang_Daoist_Robe.md"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Yin-Yang Daoist Robe,\" a unique piece of armor in the game \"Black Myth: Wukong.\" It details the robe's defensive stats and its special ability, which shifts between a defensive \"Yang state\" at high health and an offensive \"Yin state\" at low health. The text also explains that the robe is obtained by defeating a specific boss in Chapter 5.\n\nImage Summary:\nThis image likely serves as a visual aid for the accompanying article. It depicts two figures in a desolate, misty landscape with a reflective, water-like surface. The figure in the foreground wears dark, intricate armor, while the figure in the background wears a light-colored robe, possibly representing the \"Yin\" and \"Yang\" theme of the armor discussed in the text. The scene may be illustrating the boss encounter required to obtain the Yin-Yang Daoist Robe.\n\nFollowing Text Summary:\nThis text provides additional gameplay information, noting that armor can be upgraded. It also directs the reader to other guides for \"Black Myth: Wukong\" that cover the locations of different types of items, such as weapons, spells, and consumables."
+    },
+    {
+      "fused_score": 0.3876617431640625,
+      "bm25_score": 0.0,
+      "dense_score": 0.553802490234375,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "h3_title": "",
+        "h1_title": "Weapons",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/cf/Black-myth-wukong-staff-of-blazing-karma.jpg",
+        "alt_text": "Black-myth-wukong-staff-of-blazing-karma.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for the game \"Black Myth: Wukong\" that details how to acquire various weapons. It explains that players can unlock and craft new weapons, which offer different stats and unique effects, by defeating bosses throughout the game. The text sets up a table that will list all the weapons, their attributes, and the requirements to obtain them, starting with the first chapter.\n\nImage Summary:\nBased on the context, this image serves as a visual header for the \"Black Myth: Wukong Weapons Locations\" section of the guide. It depicts a character, likely the game's protagonist, wearing ornate armor and holding a large, detailed weapon with glowing elements. The image showcases the type of character and equipment that the accompanying guide will discuss.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.3848677039146423,
+      "bm25_score": 0.0,
+      "dense_score": 0.5498110055923462,
+      "metadata": {
+        "h1_title": "Mountain-Shaking Claw",
+        "alt_text": "Wukong Turtle 35.jpg",
+        "h3_title": "",
+        "h2_title": "",
+        "source_file": "397.Mountain-Shaking_Claw.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9d/Wukong_Turtle_35.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a unique crafting material in the game \"Black Myth: Wukong\" called the \"Mountain-Shaking Claw.\" To obtain this item, which is used to craft the Golden Loong Staff, the player must defeat a boss named Cyan Loong.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle described in the text. The player character is in the foreground, facing a large, dark, monstrous creature identified by its health bar as \"Cyan Loong.\" The fight takes place in a stormy, desolate landscape, and this encounter is necessary to acquire the \"Mountain-Shaking Claw\" material.\n\nFollowing Text Summary:\nThe text serves as a navigational guide, directing the reader to other resources and guides for \"Black Myth: Wukong,\" covering topics like weapons, armor, and various other in-game items."
+    },
+    {
+      "fused_score": 0.3834817409515381,
+      "bm25_score": 0.0,
+      "dense_score": 0.5478310585021973,
+      "metadata": {
+        "h3_title": "",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "h1_title": "Weapons",
+        "alt_text": "Loongwreathe Staff .jpg",
+        "source_file": "215.Weapons.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d9/Loongwreathe_Staff_.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a guide on weapons in the game *Black Myth: Wukong*. It explains that players can unlock and craft new weapons by defeating bosses and gathering materials. The text then sets up a table that will list all the weapons from \"Chapter 1: Black Cloud, Red Fire Map,\" detailing their stats, effects, and unlock requirements.\n\nImage Summary:\nThis image is a screenshot from the game, displaying an ornate staff-like weapon with a dragon-like creature coiled around its top. In the background, a shadowy, monkey-like character is visible. To the right, a column of icons and numbers represents the weapon's in-game statistics. Given the context, this image serves as a visual example of a weapon and its stats, likely corresponding to the first entry in the weapon list introduced by the preceding text.\n\nFollowing Text Summary:\nThere is no following text, which indicates that this image is placed at the very beginning of the detailed weapon list, immediately after the table headers."
+    },
+    {
+      "fused_score": 0.3825726747512817,
+      "bm25_score": 0.0,
+      "dense_score": 0.546532392501831,
+      "metadata": {
+        "h3_title": "",
+        "h2_title": "",
+        "source_file": "390.Flame_Ebongold.md",
+        "h1_title": "Flame Ebongold",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b8/Flame_Ebongold.jpg",
+        "alt_text": "Flame Ebongold.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"Flame Ebongold\" as a unique crafting material from the game \"Black Myth: Wukong.\" It is used to craft special weapons and armor, such as the Wind Bear Staff, which become available after defeating a boss.\n\nImage Summary:\nThis image displays the \"Flame Ebongold\" item within the game's inventory screen. The item is highlighted, showing it is a \"Rare\" and \"Special Crafting Material\" used for making weapons. The player currently possesses one of this item, which is visually represented as an ornate, golden statuette on a dark, gnarled stand.\n\nFollowing Text Summary:\nThis text explains how to acquire the Flame Ebongold: the player must defeat a boss named \"Black Bear Guai\" in the Black Wind Cave. It also directs the reader to other game guides for finding more items, weapons, and gear."
+    },
+    {
+      "fused_score": 0.3791718542575836,
+      "bm25_score": 0.0,
+      "dense_score": 0.5416740775108337,
+      "metadata": {
+        "h1_title": "Vajra Armguard",
+        "alt_text": "Wukong Thunderclap 30.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6f/Wukong_Thunderclap_30.jpg",
+        "h2_title": "",
+        "source_file": "256.Vajra_Armguard.md",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Vajra Armguard,\" a unique piece of armor in the game \"Black Myth: Wukong.\" It provides 20 Defense and moderately reduces the cooldown of mysticism spells. To obtain it, the player must repeatedly defeat an enemy called the \"Clay Vajra\" in the New Thunderclap Temple area.\n\nImage Summary:\nThis image is a screenshot from the game, illustrating a combat encounter. In a snowy courtyard in front of a temple, a player character is fighting a centaur-like enemy made of a clay-like material and wielding a flaming spear. Based on the context, this enemy is the \"Clay Vajra\" that players must defeat to acquire the \"Vajra Armguard.\"\n\nFollowing Text Summary:\nThis text provides additional tips for the game, explaining that armor can be upgraded. It also directs the reader to other guides for finding various in-game items, such as weapons, spells, and ingredients."
+    },
+    {
+      "fused_score": 0.3790380477905273,
+      "bm25_score": 0.0,
+      "dense_score": 0.5414829254150391,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Virtuous Bamboo Engraving Location",
+        "h1_title": "Virtuous Bamboo Engraving",
+        "h3_title": "",
+        "alt_text": "Wukong YellowFlower 14.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/86/Wukong_YellowFlower_14.jpg",
+        "source_file": "293.Virtuous_Bamboo_Engraving.md"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Virtuous Bamboo Engraving,\" an equippable item in the game \"Black Myth: Wukong\" that slightly increases the player's Might recovery rate. It explains that this item cannot be upgraded and provides its location, stating that the best place to acquire it is by defeating \"Snake Heads\" enemies at the entrance to the \"Temple of Yellow Flowers.\"\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" visually illustrating the location described in the text. It shows a player character in a forested area with stone paths and temple-like ruins, which corresponds to the \"Temple of Yellow Flowers entrance.\" A red circle highlights a specific spot in the scene, likely indicating the area where the player can find the enemies that drop the \"Virtuous Bamboo Engraving\" item.\n\nFollowing Text Summary:\nThe text concludes the guide by encouraging the reader to explore other guides for \"Black Myth: Wukong.\" It lists other available guides for finding items such as Drinks, Soaks, Weapons, and Armor sets in the game."
+    },
+    {
+      "fused_score": 0.3780128240585327,
+      "bm25_score": 0.0,
+      "dense_score": 0.5400183200836182,
+      "metadata": {
+        "source_file": "283.Gold_Spikeplate.md",
+        "h1_title": "Gold Spikeplate",
+        "h2_title": "Black Myth: Wukong Gold Spikeplate Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b2/Wukong_Longevity_2.jpg",
+        "alt_text": "Wukong Longevity 2.jpg",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Gold Spikeplate,\" a non-upgradable Curios item in the game \"Black Myth: Wukong\" that increases defense and damages surrounding enemies when the player is hit. To acquire it, the player must go to the Valley of Ecstasy, Longevity Road Shrine area and defeat an enemy called the \"Dark-faced Overlord.\"\n\nImage Summary:\nThis image from \"Black Myth: Wukong\" illustrates the guide's instructions by showing the player character in combat with the \"Dark-faced Overlord.\" The large, blue-skinned creature is the boss that must be defeated in this snowy forest environment to obtain the Gold Spikeplate item.\n\nFollowing Text Summary:\nThe following text concludes the guide by encouraging readers to explore other available guides for the game, which cover the locations of different items such as Drinks, Soaks, Weapons, and Armor sets."
+    }
+  ]
+}

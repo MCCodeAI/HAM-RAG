@@ -1,0 +1,705 @@
+{
+  "question": "How do you defeat the boss King of Flowing Sands and Second Rat Prince in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "Qwen2.5-7B-Instruct-Local"
+  },
+  "filename": "73.King_of_Flowing_Sands_and_Second_Rat_Prince-1.md",
+  "difficulty": "3",
+  "doc_difficulty": "2",
+  "text_results": [
+    {
+      "fused_score": 0.7469044208526611,
+      "bm25_score": 1.0,
+      "dense_score": 0.638434886932373,
+      "metadata": {
+        "source_file": "172.Arhat_Gold_Piece.md",
+        "h1_title": "Arhat Gold Piece",
+        "chunk_index": 2
+      },
+      "document": "To summon the First Prince of Flowing Sands, you will first need to defeat King of Flowing Sand and Second Rat Prince. They are a mandatory boss, so you can't miss them. From there, you can then use the Pungent Flesh Chunk to summon the First Prince of Flowing Sands."
+    },
+    {
+      "fused_score": 0.7425777682883166,
+      "bm25_score": 0.824860973233191,
+      "dense_score": 0.7073135375976562,
+      "metadata": {
+        "source_file": "73.King_of_Flowing_Sands_and_Second_Rat_Prince.md",
+        "h1_title": "King of Flowing Sands and Second Rat Prince",
+        "chunk_index": 1
+      },
+      "document": "The King of Flowing Sands and Second Rat Prince are a required Yaoguai Chief miniboss that you can encounter in Chapter 2 of Black Myth Wukong. As a required boss fight, you'll encounter them blocking the path leading out of the Sandgate Village, connecting to both the Fright Cliff and Crouching Tiger Temple."
+    },
+    {
+      "fused_score": 0.7341131316264711,
+      "bm25_score": 0.9470290497409775,
+      "dense_score": 0.6428634524345398,
+      "metadata": {
+        "source_file": "173.Loong_Scales.md",
+        "h1_title": "Loong Scales",
+        "h2_title": "Black Myth: Wukong Loong Scales Location",
+        "chunk_index": 4
+      },
+      "document": "To defeat the First Prince of Flowing Sands, you will need to obtain the Pungent Flesh Chunk from defeating the King of Flowing Sand and Second Rat Prince in Sandgate Village. This is a mandatory boss, so you can't miss them."
+    },
+    {
+      "fused_score": 0.6870731827194088,
+      "bm25_score": 0.8547454663695871,
+      "dense_score": 0.6152136325836182,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 2 Secrets",
+        "h2_title": "King of Flowing Sands and Second Rat Prince - Missable Spirit, Item, and Hidden Boss",
+        "chunk_index": 19
+      },
+      "document": "When you start the fight, you'll see two health bars. If you defeat the Second Rant Prince first, you won't be able to obtain the Second Rat Prince's Spirit. Nor will you get the Pungent Flesh Chunk. Instead, the King of Flowing Sands will run into the nearby cave and call upon the First Prince of Flowing Sands."
+    },
+    {
+      "fused_score": 0.6690649757614193,
+      "bm25_score": 0.842499160048186,
+      "dense_score": 0.5947360396385193,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 2 Secrets",
+        "h2_title": "King of Flowing Sands and Second Rat Prince - Missable Spirit, Item, and Hidden Boss",
+        "chunk_index": 18
+      },
+      "document": "The fight against the King of Flowing Sands and Second Rat Prince can either result in a missable spirit or another boss being hidden, depending on the choices you make."
+    },
+    {
+      "fused_score": 0.6539509457512378,
+      "bm25_score": 0.6660790980404215,
+      "dense_score": 0.6487531661987305,
+      "metadata": {
+        "source_file": "74.First_Prince_of_Flowing_Sands.md",
+        "h1_title": "First Prince of Flowing Sands",
+        "chunk_index": 1
+      },
+      "document": "The First Prince of Flowing Sands is an optional Yaoguai Chief miniboss that you can encounter in Chapter 2 of Black Myth Wukong. As an optional foe, you can seek out this boss just past the Sandgate Village in a large valley cave, and will need to defeat him to unlock more than one secret boss."
+    },
+    {
+      "fused_score": 0.6465428817177904,
+      "bm25_score": 0.7067468324982764,
+      "dense_score": 0.6207411885261536,
+      "metadata": {
+        "source_file": "409.Blood_of_the_Iron_Bull.md",
+        "h1_title": "Blood of the Iron Bull",
+        "h2_title": "Blood of the Iron Bull Locations",
+        "h3_title": "Blood of the Iron Bull Location 7",
+        "chunk_index": 16
+      },
+      "document": "Additionally, just onwards from this fight, as you progress on the main story path, you will come across the King of Flowing Sands and Second Rat Prince at the Sandgate Village \\- Valley of Despair Shrine in Yellow Wind Ridge. This is a mandatory boss, so you can't miss them."
+    },
+    {
+      "fused_score": 0.6378035572486367,
+      "bm25_score": 0.7360287200468271,
+      "dense_score": 0.5957070589065552,
+      "metadata": {
+        "source_file": "116.Yellow_Loong.md",
+        "h1_title": "Yellow Loong",
+        "h2_title": "Where to Find Yellow Loong",
+        "chunk_index": 7
+      },
+      "document": "Head through the Sandgate Village and defeat the King of Flowing Sand and his Second Rat Prince son. After defeating the pair (or only the son), head left from the boss arena and into the Valley of Despair."
+    },
+    {
+      "fused_score": 0.44975057244300837,
+      "bm25_score": 0.0,
+      "dense_score": 0.6425008177757263,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "chunk_index": 56,
+        "h2_title": "Yaoguai Chief Mini-Boss Fight - King of Flowing Sands and Second Rat Prince",
+        "h1_title": "Sandgate Village Walkthrough"
+      },
+      "document": "There’s one very important thing to get out of the way before discussing the rest of the fight. Despite the name, the Rat King of Flowing Sands is not your true target, and in reality you can complete this battle as soon as you defeat his son, the Second Rat Prince. However, if you choose to engage in regicide yourself, know that the prince will become enraged at the death of his father, and will gain a massive damage increase with empowered moves. But for all this risk, there is a reward — defeating the empowered Rat Prince will allow you to absorb his Spirit to use in attacks, which you **can’t gain otherwise**!"
+    },
+    {
+      "fused_score": 0.438328206539154,
+      "bm25_score": 0.0,
+      "dense_score": 0.6261831521987915,
+      "metadata": {
+        "chunk_index": 49,
+        "h2_title": "Rockrest Flat",
+        "h1_title": "Fright Cliff Walkthrough",
+        "source_file": "15.Fright_Cliff_Walkthrough.md"
+      },
+      "document": "Taking a closer look at the sandfall behind this enemy, you’ll find that its actually a magic barrier that can be dispelled, but only if you were able to crack the wall near the First Prince of Flowing Sand and find the Loong Scales. Once you have them, you’ll be able to interact with the sandfall and remove it, opening a door to a very tough secret boss fight - the Black Loong. Due to its difficulty, and some ways to make the fight easier you’ll unlock later, we recommend saving him for later."
+    },
+    {
+      "fused_score": 0.4311359107494354,
+      "bm25_score": 0.0,
+      "dense_score": 0.6159084439277649,
+      "metadata": {
+        "h1_title": "How to Defeat the Stone Vanguard With Another Boss",
+        "source_file": "203.How_to_Defeat_the_Stone_Vanguard_With_Another_Boss.md",
+        "chunk_index": 1
+      },
+      "document": "Black Myth Wukong features a staggering amount of tough bosses to defeat, but often hides some secret weakpoints and strategies to defeat them. The Stone Vanguard boss in Chapter 2 in particular has one big weakness - the ability to summon a second boss to defeat him for you! This page contains information on how to summon the Shigandang Yaoguai King boss to defeat the Stone Vanguard for you."
+    },
+    {
+      "fused_score": 0.42356034517288205,
+      "bm25_score": 0.0,
+      "dense_score": 0.6050862073898315,
+      "metadata": {
+        "chunk_index": 11,
+        "h1_title": "Mad Tiger Spirit",
+        "h2_title": "Mad Tiger Fight",
+        "source_file": "476.Mad_Tiger_Spirit.md"
+      },
+      "document": "Some bosses in Black Myth: Wukong can be handled with pure aggression, but this is not one of them. Choosing your moments wisely is imperative in this fight, and try not to get greedy. If you've got one hit left in your combo, but the boss is recovering, leave it. Retreat and attack again once the Mad Tiger is done with its next combo."
+    },
+    {
+      "fused_score": 0.4215792834758758,
+      "bm25_score": 0.0,
+      "dense_score": 0.6022561192512512,
+      "metadata": {
+        "source_file": "133.Quick_as_Fire,_Fast_as_Wind.md",
+        "chunk_index": 1,
+        "h1_title": "Quick as Fire, Fast as Wind"
+      },
+      "document": "Quick as Fire, Fast as Wind at Yoaguai Chiefs you'll go up against in Chapter 5 in Black Myth: Wukong. The pair of heads will attack using fire, and are the last bosses you'll fight as part of the Woods of Ember pathway."
+    },
+    {
+      "fused_score": 0.41901643276214595,
+      "bm25_score": 0.0,
+      "dense_score": 0.5985949039459229,
+      "metadata": {
+        "h1_title": "Sandgate Village Walkthrough",
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong's Chapter 2 begins at the outskirts of a Village in the Yellow Wind Ridge, which spreads out to reach multiple areas. Below you'll find a guide for the first major area of Yellow Wind Ridge: Sandgate Village, as well as how to defeat its many bosses that include Lang-Li-Guhh-Baw, the Earth Wolf, the King of Flowing Sands and his First and Second Rat Princes."
+    },
+    {
+      "fused_score": 0.41678290367126464,
+      "bm25_score": 0.0,
+      "dense_score": 0.5954041481018066,
+      "metadata": {
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md",
+        "h2_title": "List of Chapter 2 Bosses",
+        "h1_title": "Chapter 2 Walkthrough Sections",
+        "chunk_index": 5
+      },
+      "document": "Below you will find a list of all known Bosses in Chapter 2 of Black Myth Wukong, in the order they are listed in the journal. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them."
+    },
+    {
+      "fused_score": 0.4165119528770447,
+      "bm25_score": 0.0,
+      "dense_score": 0.5950170755386353,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "66.Black_Wind_King.md",
+        "h1_title": "Black Wind King"
+      },
+      "document": "The Black Wind King is a required Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located in the middle of Black Wind Cave, this is the first of two forms you'll fight the self-imposed King of Black Wind Mountain. Even in his human form, he can be incredibly powerful."
+    },
+    {
+      "fused_score": 0.41335237622261045,
+      "bm25_score": 0.0,
+      "dense_score": 0.5905033946037292,
+      "metadata": {
+        "source_file": "55.Boss_List_and_Guides.md",
+        "h1_title": "Boss List and Guides",
+        "h2_title": "List of Bosses and Boss Locations",
+        "chunk_index": 6
+      },
+      "document": "Below you will find a list of all known Bosses in Black Myth Wukong, in the order they are listed, which is divided up by chapter. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them."
+    },
+    {
+      "fused_score": 0.4109287142753601,
+      "bm25_score": 0.0,
+      "dense_score": 0.5870410203933716,
+      "metadata": {
+        "h2_title": "List of Chapter 1 Bosses",
+        "h1_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "7.Chapter_1_-_Black_Cloud,_Red_Fire.md",
+        "chunk_index": 5
+      },
+      "document": "Below you will find a list of all known Bosses in Chapter 1 of Black Myth Wukong, in the order they are listed in the journal. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them."
+    },
+    {
+      "fused_score": 0.4107414186000824,
+      "bm25_score": 0.0,
+      "dense_score": 0.5867734551429749,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Boss List and Guides",
+        "source_file": "55.Boss_List_and_Guides.md"
+      },
+      "document": "Black Myth: Wukong will have you retracing the journey of Sun Wukong, and along the way you'll face an overwhelming amount of deadly Yaoguai Bosses that are as dangerous as they are formidable. This page lists all known Yaoguai Chief and Yaoguai King Bosses found in Black Myth: Wukong, including where to find secret bosses and strategies to defeat them."
+    },
+    {
+      "fused_score": 0.41072823405265807,
+      "bm25_score": 0.0,
+      "dense_score": 0.5867546200752258,
+      "metadata": {
+        "h2_title": "Valley of Despair",
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "h1_title": "Sandgate Village Walkthrough",
+        "h3_title": "Yaoguai Chief Mini-Boss Fight - First Prince of Flowing Sands",
+        "chunk_index": 81
+      },
+      "document": "If you didn’t kill the King of Flowing Sands when fighting him and his second son, he’ll have snuck over here to summon his even bigger first son to beat you into a pulp (the First Prince however, will promptly deal with the King himself). If you killed both King and Prince, you can instead toss down the Pungent Flesh Chunk to rouse the Prince out of his lair."
+    },
+    {
+      "fused_score": 0.2991315820265269,
+      "bm25_score": 0.9971052734217564,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 2 Secrets",
+        "h2_title": "King of Flowing Sands and Second Rat Prince - Missable Spirit, Item, and Hidden Boss",
+        "h3_title": "Relevant Guide Pages",
+        "chunk_index": 21
+      },
+      "document": "* King of Flowing Sands and Second Rat Prince\n  * First Prince of Flowing Sands\n  * Pungent Flesh Chunk"
+    },
+    {
+      "fused_score": 0.246200160816113,
+      "bm25_score": 0.8206672027203767,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "410.Mind_Core.md",
+        "h1_title": "Mind Core",
+        "h2_title": "Black Myth: Wukong Mind Core Locations",
+        "h3_title": "Mind Core Location 3",
+        "chunk_index": 11
+      },
+      "document": "You will need to obtain the Loong Scales from Chapter 2 - Yellow Wind Ridge before you are able to access the secret area behind it. This will require you to defeat the King of Flowing Sands and Second Rat Prince and First Prince of Flowing Sands. The video guide below will take you through how to obtain the Loong Scales."
+    },
+    {
+      "fused_score": 0.23956323971033716,
+      "bm25_score": 0.7985441323677905,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "410.Mind_Core.md",
+        "h1_title": "Mind Core",
+        "h2_title": "Black Myth: Wukong Mind Core Locations",
+        "h3_title": "Mind Core Location 7",
+        "chunk_index": 18
+      },
+      "document": "You will need to obtain the Loong Scales from Chapter 2 - Yellow Wind Ridge before you are able to access the secret area behind the sand waterfall. This will require you to defeat the King of Flowing Sands and Second Rat Prince and First Prince of Flowing Sands. The video guide below will take you through how to obtain the Loong Scales."
+    },
+    {
+      "fused_score": 0.2382233554729738,
+      "bm25_score": 0.7940778515765794,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "74.First_Prince_of_Flowing_Sands.md",
+        "h1_title": "First Prince of Flowing Sands",
+        "h2_title": "Where to Find First Prince of Flowing Sands",
+        "chunk_index": 3
+      },
+      "document": "While you can find the First Prince of Flowing Sands in the Valley of Despair beyond the Sandgate Village in Chapter 2's Yellow Wind Ridge. However, depending on how you deal with his father and brother - the King of Flowing Sands and Second Rat Prince - there are a few ways he can appear."
+    },
+    {
+      "fused_score": 0.23368284974327397,
+      "bm25_score": 0.7789428324775799,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "All Hidden Trophies and Achievements in Black Myth: Wukong",
+        "h3_title": "Cursed Clan",
+        "chunk_index": 88
+      },
+      "document": "**Defeat the Rat King and Second Rat Prince.**"
+    },
+    {
+      "fused_score": 0.22837909043503007,
+      "bm25_score": 0.7612636347834336,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "75.Mother_of_Stones.md",
+        "h1_title": "Mother of Stones",
+        "h2_title": "Where to Find the Mother of Stones",
+        "chunk_index": 3
+      },
+      "document": "You can encounter the Mother of Stones boss while exploring the Fright Cliff area, which becomes available after defeating the King of Flowing Sands and his Second Rat Prince, and then heading right to cross a rope bridge."
+    },
+    {
+      "fused_score": 0.22833766762843344,
+      "bm25_score": 0.7611255587614448,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "h1_title": "Sandgate Village Walkthrough",
+        "chunk_index": 2
+      },
+      "document": "* **Jump to A Section:**\n* **Village Entrance**\n  - Yaoguai Chief - Lang-Li-Guhh-Baw\n  - Yaoguai Chief - Earth Wolf\n  - Yaoguai Chief - King of Flowing Sands and Second Rat Prince\n* **Valley of Despair**\n  - Yaoguai Chief - First Prince of Flowing Sands"
+    },
+    {
+      "fused_score": 0.2120240497494829,
+      "bm25_score": 0.7067468324982764,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "436.Gore-Eye_Daoist.md",
+        "h1_title": "Gore-Eye Daoist",
+        "h2_title": "Where to Find the Gore-Eye Daoist",
+        "chunk_index": 3
+      },
+      "document": "As an optional boss, the Gore-Eye Daoist is easy to miss if you enter the Yellow Wind Formation through other routes. He lies on the road behind the large stone door featured where you can fight the King of Flowing Sands and Second Rat Prince."
+    },
+    {
+      "fused_score": 0.20348923055301674,
+      "bm25_score": 0.6782974351767225,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "h1_title": "Fright Cliff Walkthrough",
+        "chunk_index": 3
+      },
+      "document": "Fright Cliff is one of the two sub-regions you’ll need to explore in Chapter 2 of Black Myth Wukong in order to unlock the large sealed doors that lead to the end of the chapter. You can first reach this area by heading through the Sandgate Village and defeating the King of Flowing Sands and Second Rat Prince, and then crossing the bridge to the right of the sealed door."
+    },
+    {
+      "fused_score": 0.20166944299667094,
+      "bm25_score": 0.6722314766555698,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "315.Golden_Lining.md",
+        "h1_title": "Golden Lining",
+        "h2_title": "Black Myth: Wukong Golden Lining Location",
+        "chunk_index": 5
+      },
+      "document": "The Loong Scales can be found by defeating the First Prince of Flowing Sands in Yellow Wind Ridge. The boss is located underneath the arena where you fight the King of Flowing Sand and Second Rat Prince upon throwing the Pungent Flesh Chunk off the cliff. Get the boss to destroy the mural wall in the arena, or use a powerful Transformation ability and head through to pick up the Key Item."
+    },
+    {
+      "fused_score": 0.20121666766805255,
+      "bm25_score": 0.6707222255601751,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "204.How_to_Unlock_the_Secret_Loong_Dragon_Bosses.md",
+        "h1_title": "How to Unlock the Secret Loong Dragon Bosses",
+        "h2_title": "How to Get the Loong Scales",
+        "chunk_index": 4
+      },
+      "document": "The item you're looking for is the **Loong Scales** , and they're cleverly hidden away just beyond Sandgate Village. After the mini-boss fight against the King of Flowing Sands and Second Rat Prince, follow the golden trail to find the next Keeper's Shrine. From here, enter the nearby cave."
+    },
+    {
+      "fused_score": 0.19729206932104854,
+      "bm25_score": 0.6576402310701618,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "h1_title": "Drunken Boar Questline",
+        "h2_title": "At the Crouching Tiger Temple",
+        "chunk_index": 11
+      },
+      "document": "This “senior brother” is the First Prince of Flowing Sands — aka the giant rat Yaoguai Chief that you can fight in the **Valley of Despair** on the road from Sandgate Village to the **Crouching Tiger Temple**. If you didn’t kill the rat king, **he’ll summon the prince to fight you**. Otherwise, you can use the **Pungent Flesh Chunk** to summon and defeat him yourself."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7059913516044616,
+      "bm25_score": 1.0,
+      "dense_score": 0.579987645149231,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/43/Wukong_Sandgate_49.jpg",
+        "alt_text": "Wukong Sandgate 49.jpg"
+      },
+      "document": "This is a screenshot from a video game showing an intense boss battle in a sandy, arid environment. A large, monstrous enemy, identified by a health bar as \"King of Flowing Sands,\" is mid-swing with a massive mace, kicking up dust. A smaller, player-controlled character is dodging the attack. A second health bar indicates another boss is present, the \"Second Rat Prince.\""
+    },
+    {
+      "fused_score": 0.6674159838014039,
+      "bm25_score": 0.9094991727846174,
+      "dense_score": 0.563666045665741,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1b/Wukong_Sandgate_56.jpg",
+        "alt_text": "Wukong Sandgate 56.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, depicting a boss battle in a dusty, rocky environment. The player character, viewed from behind, is confronting a large, armored, rat-like monster wielding a massive spiked mace. The on-screen interface displays two boss health bars labeled \"King of Flowing Sands\" and \"Second Rat Prince,\" along with various ability icons."
+    },
+    {
+      "fused_score": 0.6623532246027444,
+      "bm25_score": 0.8937690292709582,
+      "dense_score": 0.5631750226020813,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/ca/Wukong_Sandgate_51.jpg",
+        "alt_text": "Wukong Sandgate 51.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a boss battle in a desolate, sandy environment. The player character, viewed from behind, is facing two bosses whose health bars are labeled \"King of Flowing Sands\" and \"Second Rat Prince.\" One of the bosses, an armored figure wielding a large mace, can be seen in the distance, and a line of dialogue at the bottom of the screen reads, \"Bear the wrath of a king!\"."
+    },
+    {
+      "fused_score": 0.6529160002546808,
+      "bm25_score": 0.8767023813980492,
+      "dense_score": 0.5570075511932373,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4a/Wukong_Sandgate_50.jpg",
+        "alt_text": "Wukong Sandgate 50.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game set in a desolate, rocky wasteland. The player character, viewed from behind, wields a glowing sword and is facing a boss battle against two opponents. The enemies are identified by on-screen health bars as \"King of Flowing Sands,\" a large armored warrior with a mace, and \"Second Rat Prince,\" a smaller, horned creature clinging to a stone pillar."
+    },
+    {
+      "fused_score": 0.6328887426971044,
+      "bm25_score": 0.8671365857517208,
+      "dense_score": 0.5324968099594116,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/32/Wukong_Sandgate_53.jpg",
+        "alt_text": "Wukong Sandgate 53.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a combat encounter in a dimly lit, sandy arena. The user interface is visible, displaying two prominent health bars for enemies named \"King of Flowing Sands\" and \"Second Rat Prince.\" In the foreground, a character is shown in blurred motion, while a larger, armored figure stands in the background."
+    },
+    {
+      "fused_score": 0.5281784868983395,
+      "bm25_score": 0.4791402541094247,
+      "dense_score": 0.549194872379303,
+      "metadata": {
+        "source_file": "204.How_to_Unlock_the_Secret_Loong_Dragon_Bosses.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/be/Secret_Loong_Bosses_%2812%29.png",
+        "alt_text": "Secret Loong Bosses \\(12\\).png"
+      },
+      "document": "This is a screenshot from a third-person action video game. The player's character, seen from behind and wielding a long staff, is in the middle of a boss battle against an enemy named \"First Prince of Flowing Sands,\" as indicated by the health bar at the bottom of the screen. The fight takes place in a rocky, cavernous area, with a massive cloud of dust and debris exploding outwards from the boss's location. The user interface, showing health, items, and abilities, is visible on the screen."
+    },
+    {
+      "fused_score": 0.5231739046784694,
+      "bm25_score": 0.493729333947915,
+      "dense_score": 0.5357930064201355,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/25/Wukong_Sandgate_75.jpg",
+        "alt_text": "Wukong Sandgate 75.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle. A massive, beast-like creature, identified by its health bar as the \"First Prince of Flowing Sands,\" is shown lunging towards a much smaller, player-controlled character. The character is on sandy ground, facing the creature with a long weapon. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.5211074900883624,
+      "bm25_score": 0.516092066055599,
+      "dense_score": 0.5232569575309753,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/18/Wukong_Sandgate_58.jpg",
+        "alt_text": "Wukong Sandgate 58.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a character in the midst of a boss battle. The player's character, wielding a long staff, faces an enemy identified by a health bar as the \"Second Rat Prince.\" The scene is chaotic, with the boss unleashing a powerful ground attack that creates a massive shockwave of golden energy, dust, and flying rocks in a cavernous, rocky environment."
+    },
+    {
+      "fused_score": 0.5177493072943693,
+      "bm25_score": 0.5055174355363866,
+      "dense_score": 0.5229915380477905,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/53/Wukong_Sandgate_74.jpg",
+        "alt_text": "Wukong Sandgate 74.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle. A player character in the foreground is facing a large, aggressive, boar-like monster with glowing eyes, identified by a health bar as the \"First Prince of Flowing Sands.\" The creature is charging forward in a dusty, dimly lit, rocky environment, kicking up debris. The game's user interface is visible on the screen."
+    },
+    {
+      "fused_score": 0.5038286133862553,
+      "bm25_score": 0.488039071115195,
+      "dense_score": 0.5105955600738525,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/75/Wukong_Sandgate_73.jpg",
+        "alt_text": "Wukong Sandgate 73.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a boss battle from the player's perspective. The player is confronting a large, menacing, beast-like creature with brown fur, sharp teeth, and a glowing eye in a dimly lit, sandy cave. A health bar at the bottom of the screen identifies the creature as the \"First Prince of Flowing Sands.\" Various other user interface elements for combat are visible on the screen."
+    },
+    {
+      "fused_score": 0.49587775663986877,
+      "bm25_score": 0.4468401735509461,
+      "dense_score": 0.5168938636779785,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5a/Wukong_Sandgate_76.jpg",
+        "alt_text": "Wukong Sandgate 76.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting an intense boss battle. A player character in dark armor is engaged in close combat with a colossal, pale-skinned monster identified as the \"First Prince of Flowing Sands.\" The massive creature is hunched over the player, glowing with golden energy and surrounded by sparks, indicating a moment of high action in a dark, rocky environment. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.4935522638055754,
+      "bm25_score": 0.4672558977514745,
+      "dense_score": 0.5048221349716187,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/24/Wukong_Sandgate_60.jpg",
+        "alt_text": "Wukong Sandgate 60.jpg"
+      },
+      "document": "This is a video game screenshot capturing a dynamic combat scene in a barren, rocky landscape. A character in dark armor is in a motion-blurred action pose, swinging a large mace with a flaming head. They are facing a large, muscular, beast-like enemy, identified by a health bar as the \"Second Rat Prince.\""
+    },
+    {
+      "fused_score": 0.3729963958263397,
+      "bm25_score": 0.0,
+      "dense_score": 0.5328519940376282,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 63.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_LowerHollow_63.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a curved sword, is facing a large, black, boar-like creature with glowing eyes named \"Zhu Bajie\" in a dark, rocky, and wet environment. The user interface displays a tutorial for light and heavy attacks, along with the boss's health bar at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.35294532775878906,
+      "bm25_score": 0.0,
+      "dense_score": 0.5042076110839844,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f1/Wukong_LowerHollow_50.jpg",
+        "alt_text": "Wukong LowerHollow 50.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a dramatic boss battle. A heavily armored character is in combat with a large, monstrous, pig-like creature identified by a health bar as \"Zhu Bajie.\" Their weapons are clashing, creating a bright explosion of fire and sparks in a dark, murky environment."
+    },
+    {
+      "fused_score": 0.3526281058788299,
+      "bm25_score": 0.0,
+      "dense_score": 0.5037544369697571,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/33/Wukong_LowerHollow_61.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 61.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character engaged in a boss fight. The character, wielding a large, ornate staff, is standing in a dark, rocky area filled with a viscous black liquid. They are facing a large, amorphous, black sludge-like creature identified by a health bar at the bottom of the screen as \"Zhu Bajie.\" The game's user interface, including health bars, ability icons, and button prompts, is visible around the edges of the screen."
+    },
+    {
+      "fused_score": 0.3510030686855316,
+      "bm25_score": 0.0,
+      "dense_score": 0.5014329552650452,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "alt_text": "Wukong Yellow 56.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Wukong_Yellow_56.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a boss battle in a rocky, sandy cavern. The player's character, armed with a staff, is facing a large, monstrous enemy identified by a health bar as \"Yellow Wind Sage.\" The boss is in mid-attack, swinging a large, golden, three-pronged weapon that is creating a bright, explosive flash of light."
+    },
+    {
+      "fused_score": 0.3494456231594085,
+      "bm25_score": 0.0,
+      "dense_score": 0.4992080330848694,
+      "metadata": {
+        "alt_text": "Wukong Yellow 70.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d1/Wukong_Yellow_70.jpg",
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game showing a boss fight against a large, fiery creature named \"Yellow Wind Sage\" in a sandy environment. The user interface is visible, displaying the enemy's health bar and on-screen instructions for a \"Light Attack 'Moon Dance'\" and a \"Heavy Attack 'Moon Chase'\"."
+    },
+    {
+      "fused_score": 0.3469993889331817,
+      "bm25_score": 0.0,
+      "dense_score": 0.49571341276168823,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8a/Wukong_LowerHollow_42.jpg",
+        "alt_text": "Wukong LowerHollow 42.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from an action video game, capturing an intense combat scene. A player character is fighting a large, anthropomorphic pig-like boss named \"Zhu Bajie,\" who has glowing red eyes and is swinging a large, rake-like weapon. The battle takes place in a dimly lit, traditional-style setting with pink petals floating in the air, and the game's user interface is visible on the screen."
+    },
+    {
+      "fused_score": 0.3458377718925476,
+      "bm25_score": 0.0,
+      "dense_score": 0.4940539598464966,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/89/Secrets_Wukong_%282%29.png",
+        "alt_text": "Secrets Wukong \\(2\\).png"
+      },
+      "document": "This is a screenshot from a video game, showing a warrior character confronting a large, monstrous boss named \"Black Loong.\" The battle takes place in a desolate, rocky landscape with a stone lantern in the background. The boss is a crouched, reptilian creature holding a large, spiked mace, while the player character is seen from behind, ready for combat."
+    },
+    {
+      "fused_score": 0.34561943411827084,
+      "bm25_score": 0.0,
+      "dense_score": 0.49374204874038696,
+      "metadata": {
+        "source_file": "61.Lingxuzi.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bc/Wukong_Wolves_54.jpg",
+        "alt_text": "Wukong Wolves 54.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle. A human character is in a low stance, facing a massive, horned monster covered in shaggy, greyish-white fur. The fight takes place on a stone-paved ground in a dark, forested area with traditional East Asian architecture in the background. The monster, identified by a health bar as \"Lingxuzi,\" has a glowing red weak point on its shoulder, and a streak of light suggests a fast-paced attack is in progress."
+    },
+    {
+      "fused_score": 0.257215446451125,
+      "bm25_score": 0.85738482150375,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/15/Wukong_Sandgate_52.jpg",
+        "alt_text": "Wukong Sandgate 52.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a chaotic battle in a sandy, ruinous environment. In the center of the frame, a large explosion of dust and rock erupts from a stone pedestal. A character is visible on the left, while a large, armored enemy is partially obscured by the blast on the right. The game's user interface is visible, showing two boss health bars for \"King of Flowing Sands\" and \"Second Rat Prince.\""
+    },
+    {
+      "fused_score": 0.20487524676821553,
+      "bm25_score": 0.6829174892273852,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.13316039563607002,
+      "bm25_score": 0.4438679854535667,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "171.Pungent_Flesh_Chunk.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3f/Pungent_Flesh_Chunk_USe.jpg",
+        "alt_text": "Pungent Flesh Chunk USe.jpg"
+      },
+      "document": "This is a screenshot from a video game, depicting a battle with a large, monstrous creature in a sandy, rocky environment. The creature has pale skin, a dark, shaggy mane, and is identified by a health bar at the bottom of the screen as the \"First Prince of Flowing Sands.\" The scene is dynamic, with the monster kicking up dust as it moves, and various game interface elements are visible."
+    },
+    {
+      "fused_score": 0.12546732418178588,
+      "bm25_score": 0.4182244139392863,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/89/Wukong_Sandgate_57.jpg",
+        "alt_text": "Wukong Sandgate 57.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game set in a bleak, rocky wasteland. In the foreground, a character is in mid-motion, seemingly dodging or running. In the distance, a large, monstrous enemy with a glowing eye, identified by a health bar as \"Second Rat Prince,\" is launching a fiery projectile. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.11855584942967529,
+      "bm25_score": 0.3951861647655843,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b5/Wukong_Sandgate_59.jpg",
+        "alt_text": "Wukong Sandgate 59.jpg"
+      },
+      "document": "This is a screenshot from a video game capturing a dynamic combat scene. A character is on the ground while an enemy, identified by a health bar as \"Second Rat Prince,\" appears to be executing an attack, indicated by a glowing, explosive effect at its feet. The entire image has a motion blur effect, suggesting fast-paced action in a dusty, barren environment. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.11736396675828249,
+      "bm25_score": 0.3912132225276083,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b4/Wukong_Sandgate_55.jpg",
+        "alt_text": "Wukong Sandgate 55.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a barren, rocky desert. The player character, armed with a staff, is facing a large, imposing, armored creature identified by a health bar as the \"King of Flowing Sands.\" The game's user interface is visible, displaying health bars for the enemies, player status, ability icons, and a line of dialogue that reads, \"My head! Help, Pal!\"."
+    },
+    {
+      "fused_score": 0.09591842377729169,
+      "bm25_score": 0.31972807925763896,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7a/Wukong_BlackWind_11.jpg",
+        "alt_text": "Wukong BlackWind 11.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a dark, outdoor environment at night. In the center, a monkey-like warrior is drinking from a gourd, surrounded by a faint green glow and smoke. The game's user interface is visible, including a large health bar for an enemy named \"Black Wind King,\" indicating a boss battle is in progress."
+    },
+    {
+      "fused_score": 0.08819272029098177,
+      "bm25_score": 0.29397573430327256,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b1/Black-myth-wukong-celestial-taiyi-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-taiyi-pill.jpg"
+      },
+      "document": "A small, mottled sphere with a patch of orange-gold rests inside an ornate, leaf-shaped dish. The dish is pale blue with intricate, flowing gold accents and veining, all set against a solid black background."
+    }
+  ]
+}

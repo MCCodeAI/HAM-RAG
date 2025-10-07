@@ -1,0 +1,820 @@
+{
+  "question": "Where is the Yellow-Robed Squire located in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "deepseek-v3"
+  },
+  "filename": "83.Yellow-Robed_Squire-2.md",
+  "difficulty": "2",
+  "doc_difficulty": "3",
+  "text_results": [
+    {
+      "fused_score": 0.8532538175582884,
+      "bm25_score": 1.0,
+      "dense_score": 0.7903625965118408,
+      "metadata": {
+        "source_file": "83.Yellow-Robed_Squire.md",
+        "h1_title": "Yellow-Robed Squire",
+        "chunk_index": 1
+      },
+      "document": "The Yellow-Robed Squire is a optional Character questline culminating in a boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located at the far end of the Fright Cliff, you'll first have to fetch several items for this Drunken Boar before you can fight him to unlock a Secret Area. \n\n  * **Rewards:** Snout Mask, 1102 Experience, 1037 Will"
+    },
+    {
+      "fused_score": 0.7624587877754367,
+      "bm25_score": 0.9338639922155266,
+      "dense_score": 0.6889994144439697,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "chunk_index": 1
+      },
+      "document": "Just like in Chapter 1, Chapter 2 of Black Myth: Wukong has a secret area for you to discover. Accessing this one involves an NPC questline, so here's everything you need to know from how to find the drunken boar that will get you into the Kingdom of Sahali. \n\n**Jump to:**\n\n  * How to Find the Yellow-Robed Squire (Drunken Boar NPC)\n* How to Get the Sobering Stone Method 1\n* How to Get the Sobering Stone Method 2\n* Take the Sobering Stone to the Yellow-Robed Squire\n* How to Find the Boar at Crouching Tiger Temple\n* How to Find the Boar After the Crouching Tiger Temple"
+    },
+    {
+      "fused_score": 0.7206789588263279,
+      "bm25_score": 0.833742232895774,
+      "dense_score": 0.6722232699394226,
+      "metadata": {
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "h1_title": "Drunken Boar Questline",
+        "chunk_index": 1
+      },
+      "document": "The Drunken Boar (aka Drunken Pig or his official name, the Yellow-Robed Squire) is a character you can meet and also fight in Chapter 2 of Black Myth Wukong. This character will ask you to complete a side quest for him that will unlock Chapter 2’s Secret Area: The Kingdom of Sahali."
+    },
+    {
+      "fused_score": 0.7165535374526426,
+      "bm25_score": 0.8751587020172827,
+      "dense_score": 0.6485798954963684,
+      "metadata": {
+        "source_file": "83.Yellow-Robed_Squire.md",
+        "h1_title": "Yellow-Robed Squire",
+        "h1_content": "The Yellow-Robed Squire is a optional Character questline culminating in a boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located at the far end of the Fright Cliff, you'll first have to fetch several items for this Drunken Boar before you can fight him to unlock a Secret Area.\n* **Rewards:** Snout Mask, 1102 Experience, 1037 Will",
+        "h2_title": "Where to Find the Yellow-Robed Squire",
+        "chunk_index": 2
+      },
+      "document": "You can find the Drunken Boar while exploring the Fright Cliff region, by heading all the way to the back of the Rockrest Flat beyond the Shrine, to a large open field past where a Spearbone enemy guards a small breakable wooden fence.\nBefore you fight the Yellow-Robed Squire, you'll first need to sober him up with an appropriately named Sobering Stone. One can be bought from the Man-in-Stone after you've completed his questline earlier in the region and he's opened his shop. If you don't want to buy one, you can also find one in a glowing pot located in the Windrest Hamlet just past the Windrest Bridge in the Yellow Wind Formation area. Search for a large house on the left as you enter the village, and you'll find it in an alcove guarded by a Blazebone enemy.\nAfter sobering up, the Drunken Boar will then head to the Crouching Tiger Temple, and there request that you get him some tasty Jade Lotus -- which can be harvested in most pools of water.\nFinally, the Yellow-Robed Squire will return to near where you first met him, looking for a missing Gold Piece held by one of the Rat Princes. You can find this by defeating the First Prince of Flowing Sands in the Valley of Despair, and obtaning the Arhat Gold Piece from him. Return to Rockrest Flat, and the boar will fight you for the gold."
+    },
+    {
+      "fused_score": 0.6944241566948204,
+      "bm25_score": 0.8261752073937353,
+      "dense_score": 0.6379594206809998,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 2 Secrets",
+        "h1_content": "Chapter 2 has a lot more secrets to uncover, including another hidden area that opens up after finishing a side quest and some Key Items that will help you reach missable bosses.",
+        "h2_title": "The Druken Boar and the Kindgom of Sahali",
+        "chunk_index": 21
+      },
+      "document": "The drunken boar (or the Yellow-Robed Squire as he's officially known) can be tricky to find, tucked away at the back of Rockrest Flat. But if you want to unlock the chapter's hidden area, you must complete his side quest. The questline has multiple steps, which start with you needing to bring him a Sobering Stone, either from the Windrest Hamlet or from the Man-in-Stone (once he becomes a merchant).\nWhen he's sobered up, find him again at the Crouching Tiger Temple and bring him a Jade Lotus. After one more interaction with him, back at Rockrest Flat, you'll have to fight him to enter the secret Kingdom of Sahali.\n### Relevant Guide Pages\n* Drunken Boar Questline\n* Yellow-Robed Squire Fight\n* How to Unlock the Chapter 2 Secret Area\n* Chapter 2 Secret - Kingdom of Sahali Walkthrough"
+    },
+    {
+      "fused_score": 0.692543878990352,
+      "bm25_score": 0.8191743984419105,
+      "dense_score": 0.6382736563682556,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "h1_content": "Just like in Chapter 1, Chapter 2 of Black Myth: Wukong has a secret area for you to discover. Accessing this one involves an NPC questline, so here's everything you need to know from how to find the drunken boar that will get you into the Kingdom of Sahali.\n**Jump to:**\n* How to Find the Yellow-Robed Squire (Drunken Boar NPC)\n* How to Get the Sobering Stone Method 1\n* How to Get the Sobering Stone Method 2\n* Take the Sobering Stone to the Yellow-Robed Squire\n* How to Find the Boar at Crouching Tiger Temple\n* How to Find the Boar After the Crouching Tiger Temple",
+        "h2_title": "How to Find the Yellow-Robed Squire (Drunken Boar NPC)",
+        "chunk_index": 2
+      },
+      "document": "The first step to getting into the Chapter 2 secret area is to find the **Yellow-Robed Squire.** You won't be able to do this until you pass through Sandgate Village and into Fright Cliff. Pass by the Squall Hideout Keeper’s Shrine and continue on the Rockrest Flat.\nTo the right, there's a set of stairs leading up to the sandfall. On the left, you'll find the entrance to an arena where you can fight the Stone Vanguard. If you go straight ahead, however, you'll see a small pathway that looks like it's blocked by a wooden fence.\nSmash through the fence and go straight ahead to find the Yellow-Robed Squire on the rock. Unfortunately, you won't get much out of him except for retching and mentions of jars from Windrest until you find a **key itemcalled the Sobering Stone**. There are two ways to get hold of the item, so here's what you need to know."
+    },
+    {
+      "fused_score": 0.6775708205126573,
+      "bm25_score": 0.7520793698307041,
+      "dense_score": 0.6456385850906372,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "h1_content": "Just like in Chapter 1, Chapter 2 of Black Myth: Wukong has a secret area for you to discover. Accessing this one involves an NPC questline, so here's everything you need to know from how to find the drunken boar that will get you into the Kingdom of Sahali.\n**Jump to:**\n* How to Find the Yellow-Robed Squire (Drunken Boar NPC)\n* How to Get the Sobering Stone Method 1\n* How to Get the Sobering Stone Method 2\n* Take the Sobering Stone to the Yellow-Robed Squire\n* How to Find the Boar at Crouching Tiger Temple\n* How to Find the Boar After the Crouching Tiger Temple",
+        "h2_title": "How to Find the Boar at Crouching Tiger Temple",
+        "chunk_index": 6
+      },
+      "document": "From the Temple Entrance Keeper's Shrine, head up the stairs and take the turning on the right just before you reach the top. You'll see the Yellow-Robed Squire slouched against the wall. When you speak to him he'll ask you for a treat of a **Jade Lotus**. If you don't have any of these, look for areas where there's water. You just need one; when you have it, bring it back to him and he'll move on from the Crouching Tiger Temple."
+    },
+    {
+      "fused_score": 0.6681413958467383,
+      "bm25_score": 0.6537502838496826,
+      "dense_score": 0.6743090152740479,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "h1_content": "Just like in Chapter 1, Chapter 2 of Black Myth: Wukong has a secret area for you to discover. Accessing this one involves an NPC questline, so here's everything you need to know from how to find the drunken boar that will get you into the Kingdom of Sahali.\n**Jump to:**\n* How to Find the Yellow-Robed Squire (Drunken Boar NPC)\n* How to Get the Sobering Stone Method 1\n* How to Get the Sobering Stone Method 2\n* Take the Sobering Stone to the Yellow-Robed Squire\n* How to Find the Boar at Crouching Tiger Temple\n* How to Find the Boar After the Crouching Tiger Temple",
+        "h2_title": "How to Find the Boar After the Crouching Tiger Temple",
+        "chunk_index": 7
+      },
+      "document": "Thankfully, it's not too hard to find the Yellow-Robed Squire again but you'll need to have beaten the First Prince of Flowing Sands and grabbed the Arhat Gold Piece before you can continue. When you've met these conditions, he returns to the area where you first found him. This time, however, he won't be sitting on the rock.\nInstead, look to the slope on the right when you first enter the area, to see him standing waiting. Approach him, and he won't be too happy about you having the gold piece, sparking a duel between the two of you.\nBeating him will reward you with the Snout Mask headgear piece, but you'll also be able to go into the door that's at the top of the slope here. Entering this will trigger a cutscene and you'll be transported to the Kingdom of Sahali."
+    },
+    {
+      "fused_score": 0.6561213816427692,
+      "bm25_score": 0.7004732175745916,
+      "dense_score": 0.6371134519577026,
+      "metadata": {
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "h1_title": "Drunken Boar Questline",
+        "h1_content": "The Drunken Boar (aka Drunken Pig or his official name, the Yellow-Robed Squire) is a character you can meet and also fight in Chapter 2 of Black Myth Wukong. This character will ask you to complete a side quest for him that will unlock Chapter 2’s Secret Area: The Kingdom of Sahali.",
+        "h2_title": "Where to Find the Drunken Boar",
+        "chunk_index": 2
+      },
+      "document": "You can first meet the Yellow-Robed Squire Boar in the Fright Cliff region of the Yellow Wind Ridge. Head through the Fright Cliff area to reach the **Rockrest Flat Shrine** , and continue to the back of this area past a small destructible wooden fence to find a large dry field.\nIn this large open field, you’ll find a friendly boar-like Guai resting on a rock. He’s apparently extremely inebriated, and needs you to help him find something to sober him up. He’ll mention “**Windrest** ” if you talk to him again, providing a clue to where you can find such an ingredient."
+    },
+    {
+      "fused_score": 0.5638245031944061,
+      "bm25_score": 0.43172986828987636,
+      "dense_score": 0.6204364895820618,
+      "metadata": {
+        "source_file": "85.Fuban.md",
+        "h1_title": "Fuban",
+        "h1_content": "Fuban is a secret optional Yaoguai King boss fight that you can encounter in Chapter 2's secret area in Black Myth Wukong. Located in the Kingdom of Sahali locked away in the past, you'll need to help fulfill a drunken Boar's quest to access this area.\n* **Rewards:** Wind Tamer, Sky-Piercing Horn",
+        "h2_title": "Where to Find Fuban",
+        "chunk_index": 2
+      },
+      "document": "The Kingdom of Sahali is a Chapter 2 Secret area that can only be accessed by meeting the Yellow-Robed Square in Fright Cliff (aka the Drunken Boar), and helping him in his search for the \"Realm of Gold\" which requires a few steps (and for you to best him in combat).\nIn order to unlock this secret area, you need to find the Drunk Boar (the Yellow-Robed Squire) who can be found in the Rockrest Flat part of the Fright Cliff region in Chapter 2. Head straight to the back of the area from the shrine to find a small breakable wooden fence protected by a Spearbone enemy.\nIn this large open field, you’ll find a friendly boar-like Guai resting on a rock. He’s apparently extremely inebriated, and needs you to help him find something to sober him up. He’ll mention “Windrest” if you talk to him again, providing a clue to where you can find such an ingredient.\nThere are two ways to get the item required:\n* If you complete the Man-in-Stone’s questline, you’ll find that the Man-in-Stone sells a **Sobering Stone** if you don’t want to explore.\n* To locate the stone itself, you’ll need to head through the Yellow Wind Formation to the Windrest Hamlet, which is across the Windrest Bridge up the road past the Crouching Tiger Temple. Once you enter the hamlet, take a left to find a large building guarded by a Rat Soldier and Rat Imperial Guard. On the left side when looking at the large building, defeat a Blazebone monster, and then look to the right for a small alcove, where you can spot a glowing pot. Break the pot, and you’ll find the **Sobering Stone**.\nWhen you return it to the Drunken Boar, he’ll thank you, and declare that he’s now off in search of a meaty meal. He doesn’t actually want you to get some for him, and will set off himself to the Crouching Tiger Temple.\nAt the temple entrance, start to head up the stairs, and then turn right before the top — opposite where the Meditation Spot is. You’ll find the Boar resting against a far wall under one of the giant tiger sculptures.He’ll complain of the poor meat quality, and instead ask that you bring him a **Jade Lotus**. If you don’t already have plenty gathered, you’ll find Jade Lotus to harvest in most ponds and bodies of water, like the one right at the start of the chapter.\nWhen you give the Boar the Jade Lotus, he’ll relay some interesting information about a “Realm of Gold” that he’s seeking, and will leave the temple.\nThis “senior brother” is the First Prince of Flowing Sand — aka the giant rat Yaoguai Chief that you can fight in the Valley of Despair on the road from Sandgate Village to the Crouching Tiger Temple. If you didn’t kill the rat king, he’ll summon the prince to fight you. Otherwise, you can use the Pungent Flesh Chunk to summon and defeat him yourself. He’ll drop the Arhat Gold Piece when defeated, which is the gold the Boar needs.\nThe Boar will actually return to near where you first met him at the Rockrest Flat area of the Fright Cliff. However, instead of sitting on a rock, he’ll now be standing over by the stairs leading to a large door you can’t access yet.\nUnfortunately, he’s not too pleased that you’re in possession of the gold, and will challenge you to a duel. Upon defeat, he’ll relent and offer to let you join him in exploring the Realm of Gold together, before vanishing off behind the giant gate up the stairs.\nOnce you follow him through the large gate with the small crawlspace, you’ll find yourself overlooking an ancient and forgotten kingdom, and suddenly be transported into the past and into the Kingdom of Sahali.\nAfter besting the \"Tiger Vanguard\", you'll find none other than the Yellow Rat Sage, who needs your help defeating a giant scarab Guai in the sands below."
+    },
+    {
+      "fused_score": 0.5584934235629612,
+      "bm25_score": 0.3749365412583529,
+      "dense_score": 0.6371606588363647,
+      "metadata": {
+        "source_file": "86.Yellow_Wind_Sage.md",
+        "h1_title": "Yellow Wind Sage",
+        "chunk_index": 1
+      },
+      "document": "The Yellow Wind Sage is a required Yaoguai King and the final boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located at the center of the large black tornado in the Yellow Wind Formation in the center of the region, you'll need two Key Items to open a path to him. \n\n  * **Rewards:** Samahdi Wind Agate, Cold Iron Leaves x2, Refined Iron Sand x1, Silk x5, Yaoguai Core x2, Mind Core x1, 2583 Experience, 1944 Will"
+    },
+    {
+      "fused_score": 0.45152535438537594,
+      "bm25_score": 0.0,
+      "dense_score": 0.6450362205505371,
+      "metadata": {
+        "h1_title": "Yellowbrow",
+        "chunk_index": 1,
+        "source_file": "108.Yellowbrow.md"
+      },
+      "document": "Yellowbrow is a required Yaoguai King fight that you can encounter at the end of Chapter 3 in Black Myth Wukong. Located at the end of the New Thunderclap Temple, you'll have to defeat him twice in a drawn out battle to claim the Sage's Relic he guards. \n\n  * Rewards: Cosmo Radiance, Cold Iron Leaves x3, Fine Gold Thread x2, Gold Tree Core, Refined Iron Sand x2, Mind Core, 4330 Experience, 2267 Will"
+    },
+    {
+      "fused_score": 0.44462149143218993,
+      "bm25_score": 0.0,
+      "dense_score": 0.6351735591888428,
+      "metadata": {
+        "h2_title": "Chapter 3 Walkthrough Sections",
+        "h1_title": "Chapter 3 - White Snow, Ice Cold",
+        "h1_content": "White Snow, Ice Cold is the third Chapter of Black Myth Wukong, taking place in The New West where the Destined One must outwit the dangerous lord of the land, Yellowbrow, and escape his pagoda realm prison. This Walkthrough is divided up by the major regions in this chapter within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way.",
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md",
+        "chunk_index": 2
+      },
+      "document": "Chapter 3 of Black Myth: Wukong takes place in the frigid mountains of The New West, where the devious Yellowbrow has taken control of one of the Great Sage's six senses for his own ends.\nSee the links below to get started with help for a particular section:\n* **Snowhill Path**\n* **Pagoda Realm**\n* **Bitter Lake**\n* **Valley of Ecstasy**\n* **New Thunderclap Temple**"
+    },
+    {
+      "fused_score": 0.440023922920227,
+      "bm25_score": 0.0,
+      "dense_score": 0.6286056041717529,
+      "metadata": {
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Temple of Yellow Flowers Walkthrough"
+      },
+      "document": "The Temple of Yellow Flowers is the final main area of Black Myth: Wukong's Chapter 4, located high above the Webbed Hollow on. Below you'll find a guide for the final area of The Webbed Hollow, including how to track down the Violet Spider and defeat the Hundred-Eyed Daoist Master, as well as getting a rematch with the Venom Daoist to unlock a Secret Area, and finding the last Purple Talisman Altar. \n\n  * **Jump to a Section**\n* **Mountain Trail**\n* **Forest of Ferocity**\n  - Yaoguai Chief - Commander Beetle\n* **Temple Entrance**\n  - Yaoguai Chief - Fungiwoman\n  - Boss Fight - Venom Daoist\n* **Court of Illuminatio**\n  - Boss Fight - Supreme Inspector\n  - Yaoguai King - Hundred-Eyed Daoist Master\n\nAfter defeating the Violet Spider, you'll have to escape her spider swarm as she retreats, but luckily you'll be plucked to safety by the one Spider Sister that seems to be on your side. \n\n\n\nWhen you untangle yourself from the webbing, you'll find yourself high above the Webbed Hollow, on a mountain path leading to a large temple filled with Daoist martial artists."
+    },
+    {
+      "fused_score": 0.43971183300018307,
+      "bm25_score": 0.0,
+      "dense_score": 0.628159761428833,
+      "metadata": {
+        "h1_title": "Chapter 2 Walkthrough Sections",
+        "chunk_index": 2,
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md"
+      },
+      "document": "Chapter 2 of Black Myth: Wukong takes place in the arid badlands of the Yellow Wind Ridge, where a mysterious Rat Sage has taken control of the region with his Yaoguai army. \n\nSee the links below to get started with help for a particular section: \n\n  * **Sandgate Village**\n* **Fright Cliff**\n* **Crouching Tiger Temple**\n* **Yellow Sand Formation**\n* **Chapter 2 Secret - Kingdom of Sahali**"
+    },
+    {
+      "fused_score": 0.438615345954895,
+      "bm25_score": 0.0,
+      "dense_score": 0.6265933513641357,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Yellow Sand Formation Walkthrough"
+      },
+      "document": "The Yellow Sand Formation is final main region of Chapter 2 in the Yellow Wind Ridge of Black Myth: Wukong. Below you'll find a guide both for exploring the optional area of the Windrest Hamlet and the Tiger's Acolyte, as well as the final main boss fight against the Yellow Wind Sage. \n\n  * **Jump to A Section:**\n* **Windrest Bridge**\n* **Windrest Hamlet**\n  - Yaoguai Chief - Tiger's Acolyte\n* **Windseal Gate**\n  - Yaoguai Chief - Gore-Eye Daoist\n  - Yaoguai King - Yellow Wind Sage\n\nThe Yellow Wind Formation is the final sub-region you’ll need to explore in Chapter 2 of Black Myth Wukong to reach the Chapter Boss, but also includes a large optional village area of Windrest, and several paths leading to the boss from sealed stone doors. With multiple entrances and exits to this area, we’ll start with the first Shrine on the other side of the Crouching Tiger Temple. \n\n\n\nOnce the Tiger Vanguard boss has been defeated, you can exit the temple by heading down the steps on the far side. \n\n\n\nA large area has a sloping path leading up to the right, with several plants to harvest including Aged Ginseng, Fragrant Jade Flowers, and a Lingzhiling in disguise. \n\n\n\nFurther up, you’ll find a Rat Soldier and Rat Archer guarding a large statue embedded in the rock wall with a small turtle chest at its altar. Clear out the foes, and then open it to find a **Copper Pill** Soak for your Gourd. This one in particular has an impressive effect to negate the cost of Rock Solid when used soon after using the gourd."
+    },
+    {
+      "fused_score": 0.43739335536956786,
+      "bm25_score": 0.0,
+      "dense_score": 0.6248476505279541,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Gold Armored Rhino",
+        "source_file": "154.Gold_Armored_Rhino.md"
+      },
+      "document": "Gold Armored Rhino is one of the main Yaoguai Chiefs you'll need to find in Chapter 6 of Black Myth: Wukong. You can find it at the Rhino Watch Slope, which the Feng-Tail General will conveniently take you to."
+    },
+    {
+      "fused_score": 0.4338167548179626,
+      "bm25_score": 0.0,
+      "dense_score": 0.6197382211685181,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Yellow Loong",
+        "source_file": "116.Yellow_Loong.md"
+      },
+      "document": "Yellow Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 4 of Black Myth Wukong. Hiding across several rope bridges outside the middle of the Webbed Hollow, this boss can't be activated until you obtain a Key Item in the previous chapter. Yellow Loong is the final of four Loong Dragons that can be defeated to earn powerful weapon crafting materials. \n\n  * Rewards: Golden Lining Transformation Spell, Sea-Supporting Tendon, Golden Carp Curio, Kun Steel, Loong Pearl, Mind Core, 6998 Experience, 5049 Will"
+    },
+    {
+      "fused_score": 0.43378095626831054,
+      "bm25_score": 0.0,
+      "dense_score": 0.6196870803833008,
+      "metadata": {
+        "h1_title": "Sandgate Village Walkthrough",
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong's Chapter 2 begins at the outskirts of a Village in the Yellow Wind Ridge, which spreads out to reach multiple areas. Below you'll find a guide for the first major area of Yellow Wind Ridge: Sandgate Village, as well as how to defeat its many bosses that include Lang-Li-Guhh-Baw, the Earth Wolf, the King of Flowing Sands and his First and Second Rat Princes. \n\n  * **Jump to A Section:**\n* **Village Entrance**\n  - Yaoguai Chief - Lang-Li-Guhh-Baw\n  - Yaoguai Chief - Earth Wolf\n  - Yaoguai Chief - King of Flowing Sands and Second Rat Prince\n* **Valley of Despair**\n  - Yaoguai Chief - First Prince of Flowing Sands\n\n\n\nIn Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.43123170733451843,
+      "bm25_score": 0.0,
+      "dense_score": 0.6160452961921692,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Chapter 2 - Yellow Sand, Desolate Dusk",
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md"
+      },
+      "document": "Yellow Sand, Desolate Dusk is the second Chapter of Black Myth Wukong, taking place on the Yellow Wind Ridge where the Destined One meets a strange headless musician. This Walkthrough is divided up by the major regions in this chapter within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way."
+    },
+    {
+      "fused_score": 0.2474406640677399,
+      "bm25_score": 0.8248022135591331,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "h1_content": "Just like in Chapter 1, Chapter 2 of Black Myth: Wukong has a secret area for you to discover. Accessing this one involves an NPC questline, so here's everything you need to know from how to find the drunken boar that will get you into the Kingdom of Sahali.\n**Jump to:**\n* How to Find the Yellow-Robed Squire (Drunken Boar NPC)\n* How to Get the Sobering Stone Method 1\n* How to Get the Sobering Stone Method 2\n* Take the Sobering Stone to the Yellow-Robed Squire\n* How to Find the Boar at Crouching Tiger Temple\n* How to Find the Boar After the Crouching Tiger Temple",
+        "h2_title": "Take the Sobering Stone to the Yellow-Robed Squire",
+        "chunk_index": 5
+      },
+      "document": "Once you have the Sobering Stone, bring it back to the Yellow-Robed Squire in Rockrest Flat. Once you've given the boar the stone, he'll move on to the Crouching Tiger Temple."
+    },
+    {
+      "fused_score": 0.22445965701863255,
+      "bm25_score": 0.7481988567287752,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "h1_title": "Drunken Boar Questline",
+        "h1_content": "The Drunken Boar (aka Drunken Pig or his official name, the Yellow-Robed Squire) is a character you can meet and also fight in Chapter 2 of Black Myth Wukong. This character will ask you to complete a side quest for him that will unlock Chapter 2’s Secret Area: The Kingdom of Sahali.",
+        "h2_title": "Return to Rockrest Flat",
+        "chunk_index": 5
+      },
+      "document": "Though he doesn’t say where he’s going, the Boar will actually return to **near where you first met him** at the **Rockrest Flat** area of the Fright Cliff. However, instead of sitting on a rock, he’ll now be standing over by the stairs leading to a large door you can’t access yet.\nUnfortunately, he’s not too pleased that you’re in possession of the gold, and the Yellow-Robed Squire will challenge you to a duel!"
+    },
+    {
+      "fused_score": 0.15855544244114037,
+      "bm25_score": 0.5285181414704679,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md",
+        "h1_title": "Chapter 2 Walkthrough Sections",
+        "h1_content": "Chapter 2 of Black Myth: Wukong takes place in the arid badlands of the Yellow Wind Ridge, where a mysterious Rat Sage has taken control of the region with his Yaoguai army.\nSee the links below to get started with help for a particular section:\n* **Sandgate Village**\n* **Fright Cliff**\n* **Crouching Tiger Temple**\n* **Yellow Sand Formation**\n* **Chapter 2 Secret - Kingdom of Sahali**",
+        "h2_title": "List of Chapter 2 Bosses",
+        "chunk_index": 3
+      },
+      "document": "Below you will find a list of all known Bosses in Chapter 2 of Black Myth Wukong, in the order they are listed in the journal. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them.\nName | Location | Reward | Checkbox\n---|---|---|---\n**Yaoguai Chief Boss List** | **Yaoguai Chief Boss List** | **Yaoguai Chief Boss List** | **Yaoguai Chief Boss List**\nEarth Wolf | Sandgate Village (Village Entrance) | Earth Wolf Spirit Stone Spirit x1 | **Earth Wolf**\nKing of Flowing Sands and Second Rat Prince | Sandgate Village (Village Entrance) | Second Rat Prince Spirit* Pungent Flesh Chunk* Blood of the Iron Bull x2 Silk x2 Yaoguai Core x2 Stone Spirit x1 | **King of Flowing Sands and Second Rat Prince**\nFirst Prince of Flowing Sands | Sandgate Village (Valley of Despair) | Arhat Gold Piece Silk x2 Yarn x2 | **First Prince of Flowing Sands**\nTiger's Acolyte | Yellow Sand Formation (Windrest Hamlet) | Tiger's Acolyte Spirit Old Rattle-Drum Blood of the Iron Bull Silk x2 Yarn x2 | **Tiger's Acolyte**\nMother of Stones | Fright Cliff (Squall Hideout) | Stone Essence Yaoguai Core x1 Stone Spirit x1 | **Mother of Stones**\nGore-Eye Daoist | Yellow Sand Formation (Windseal Gate) | Gore-Eye Daoist Spirit Silk x2 | **Gore-Eye Daoist**\nMad Tiger | Sandgate Village (Bottom of the Well) | Mad Tiger Spirit Blood of the Iron Bull Yaoguai Core x1 Stone Spirit x1 | **Mad Tiger**\n\"Tiger Vanguard\" | Kingdom of Sahali (Sandgate Pass) | Tiger Tally Silk x2 Yarn x2 | **Tiger Vanguard (Kingdom of Sahali)**\nLang-Li-Guhh-Baw | Sandgate Village (Village Entrance) | Evil Repelling Medicament Formula Tadpole Silk x2 Yarn x2 | **Lang-Li-Guhh-Baw**\nYaoguai King List | Yaoguai King List | Yaoguai King List | Yaoguai King List\nTiger Vanguard | Crouching Tiger Temple (Temple Entrance) | Rock Solid Spell Keeness of Tiger Mind Core x1 Silk x3 | **Tiger Vanguard**\nStone Vanguard | Fright Cliff (Rockrest Flat) | Sterness of Stone Mind Core x1 Yaoguai Core x2 | **Stone Vanguard**\nShigandang | Fright Cliff (Rockrest Flat) | Heart of Stone Skhanda of Feeling Mind Core x1 Yaoguai Core x2 | **Shigandang**\nYellow Wind Sage | Yellow Wind Formation (Windseal Gate) | Samahdi Wind Agate Cold Iron Leaves x2 Refined Iron Sand x1 Silk x5 Yaoguai Core x2 Mind Core x1 | **Yellow Wind Sage**\nBlack Loong | Fright Cliff (Hidden Loong Cavern) | Tridacna Pendant Thunderbone Loong Pearl x1 Refined Iron Sand x2 Mind Core x1 | **Black Loong**\nFuban | Kingdom of Sahali (Sandgate Bound) | Wind Tamer Sky-Piercing Horn | **Fuban**\nCharacter Boss List | Character Boss List | Character Boss List | Character Boss List\nMan-in-Stone | Fright Cliff (Squall Hideout) | Azure Dust Spell | **Man-in-Stone**\nYellow-Robed Squire | Fright Cliff (Rockrest Flat) | Snout Mask | **Yellow-Robed Squire**"
+    },
+    {
+      "fused_score": 0.13727969010189597,
+      "bm25_score": 0.4575989670063199,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "h1_title": "Fright Cliff Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "Fright Cliff is one of two possible second main regions of Chapter 2 in the Yellow Wind Ridge of Black Myth: Wukong. Below you'll find a guide for the Fright Cliff Region and its side quests for the Man-in-Stone and Yellow-Robed Squire, as well as how to defeat its many bosses that include the Mother of Stones and Stone Vanguard to get the Sterness of Stone. \n\n  * **Jump to A Section:**\n* **Squall Hideout**\n  - Yaoguai Chief - Mother of Stones\n* **Rockrest Flat**\n  - Yaoguai King - Stone Vanguard\n* **Rock Crash Platform**\n\n\n\nFright Cliff is one of the two sub-regions you’ll need to explore in Chapter 2 of Black Myth Wukong in order to unlock the large sealed doors that lead to the end of the chapter. You can first reach this area by heading through the Sandgate Village and defeating the King of Flowing Sands and Second Rat Prince, and then crossing the bridge to the right of the sealed door. \n\n\n\nAs you cross the bridge, you can harvest some Licorice on the other side, and look to the left to spot a large archway in the distance, with a whirling black tornado even further left in a canyon separating the Fright Cliffs from the Crouching Tiger Temple. \n\n\n\nHeading toward the archway in the distance, you can find a green Wisp to absorb on the left side of the broken rock pathway, and on the right is a new type of enemy that will try to ambush you. This Pitstone is a mass of rock and skulls on legs, and will try to use its weight to jump down on you, and perform somersaults to use its momentum to slam into you. If they prove to be a problem to evade, consider using the Thrust Stance to charge up attacks from a distance and shatter them. \n\n\n\nAt the foot of the large archway stands another new enemy, the Spearbone. These warriors with horse skull heads adorned with brambles are very durable enemies, and will roar before stabbing and slashing with their hefty spears. Since they are slow to hit, engage in light attack combos and watch their moments to know when to dodge or try a strike through. \n\n\n\nAs you enter the Fright Cliff proper, another Pitstone enemy waits up the path, with a Blazebone enemy on a ledge to the right to try and pepper you with projectiles. \n\n\n\nMake sure not to lock on and face the smaller threat, or you’ll be rammed by the Pitstone. Instead use your Cloud Step to get around and sneak attack."
+    },
+    {
+      "fused_score": 0.13563018392488096,
+      "bm25_score": 0.4521006130829366,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "h1_title": "Chapter 2 Secret - Kingdom of Sahali Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "The Kingdom of Sahali is a Secret Area found in Chapter 2's Yellow Wind Ridge of Black Myth Wukong. Below you'll find a guide to accessing the kingdom of the past by undertaking the Drunk Boar's Questline to find a Sobering Stone, and how to defeat the Tiger Vanguard and secret Yaoguai King Boss, Fuban. \n\n  * Jump to a Section:\n* **How to Access the Kingdom of Sahali**\n  - Yaoguai Chief - \"Tiger Vanguard\"\n* **Sandgate Bound**\n  - Yaoguai King - Fuban\n\nThis Chapter 2 Secret can only be accessed by meeting the Yellow-Robed Square in Fright Cliff (aka the Drunken Boar), and helping him in his search for the \"Realm of Gold\" which requires a few steps (and for you to best him in combat)."
+    },
+    {
+      "fused_score": 0.12249142144592473,
+      "bm25_score": 0.40830473815308244,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "167.Secret_Bosses_in_Black_Myth_Wukong.md",
+        "h1_title": "Secret Bosses in Chapter 4",
+        "h1_content": "Chapter 4 brings a conclusion to the run of secret Loong bosses, but is also packed with plenty of hidden bosses, including 3 in a secret area.",
+        "h2_title": "Daoist Mi",
+        "chunk_index": 22
+      },
+      "document": "Daoist Mi can be found near the Petalfall Hamlet Keeper's Shrine. He'll ask you to find Violet Hail for him, which you can get from the yellow-robed enemies in the area. Return to him with Violet Hail and you'll get to fight him and gain a spell!\n### Don't Miss This Boss!\nJust like The Scorpionlord, you won't be able to fight Daoist Mi if you head straight for The Duskveil. We'd recommend tackling him second, as you make your way up to Cloudnest Peak."
+    },
+    {
+      "fused_score": 0.11561661601213036,
+      "bm25_score": 0.38538872004043456,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 4 Secrets",
+        "h1_content": "",
+        "h2_title": "Daoist Mi and the Snake Lady - Purple Cloud Mountain",
+        "chunk_index": 40
+      },
+      "document": "As you begin to follow the path in Purple Cloud Mountain, you'll encounter a weeping snake curled around a tree. To help her out, you need to find the Daoist Mi, who waits near the Petalfall Hamlet. He'll ask you to find Violet Hail for him, which you can obtain from the yellow-robed enemies in the area. Once you have it, Daoist Mi will become a boss with two phases.\n### Don't Miss This Boss!\nJust like The Scorpionlord, you won't be able to fight Daoist Mi if you head straight for The Duskveil. We'd recommend tackling him second, as you make you way up to Cloudnest Peak."
+    },
+    {
+      "fused_score": 0.10888208639072247,
+      "bm25_score": 0.3629402879690749,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "121.Fungiwoman.md",
+        "h1_title": "Fungiwoman",
+        "chunk_index": 1
+      },
+      "document": "The Fungiwoman is an optional Yaoguai Chief boss fight that you can find during Chapter 4 of Black Myth Wukong, though she is not officially tracked as a yaoguai chief in your journal. Located in the Temple of Yellow Flowers on a high hill, she hides among Monkey-Head Mushrooms. \n\n  * Rewards: Fungiwoman Spirit, Monkey-Head Fungus Seed, Knot of Voidness, 1562 Experience, 1473 Will"
+    },
+    {
+      "fused_score": 0.10134822987902395,
+      "bm25_score": 0.33782743293007983,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "h1_title": "Chapter 2 Secret - Kingdom of Sahali Walkthrough",
+        "h1_content": "The Kingdom of Sahali is a Secret Area found in Chapter 2's Yellow Wind Ridge of Black Myth Wukong. Below you'll find a guide to accessing the kingdom of the past by undertaking the Drunk Boar's Questline to find a Sobering Stone, and how to defeat the Tiger Vanguard and secret Yaoguai King Boss, Fuban.\n* Jump to a Section:\n* **How to Access the Kingdom of Sahali**\n- Yaoguai Chief - \"Tiger Vanguard\"\n* **Sandgate Bound**\n- Yaoguai King - Fuban\nThis Chapter 2 Secret can only be accessed by meeting the Yellow-Robed Square in Fright Cliff (aka the Drunken Boar), and helping him in his search for the \"Realm of Gold\" which requires a few steps (and for you to best him in combat).",
+        "h2_title": "How to Access the Kingdom of Sahali",
+        "chunk_index": 2
+      },
+      "document": "In order to unlock this secret area, you need to find the Drunk Boar (the Yellow-Robed Squire) who can be found in the Rockrest Flat part of the Fright Cliff region in Chapter 2. Head straight to the back of the area from the shrine to find a small breakable wooden fence protected by a Spearbone enemy.\nIn this large open field, you’ll find a friendly boar-like Guai resting on a rock. He’s apparently extremely inebriated, and needs you to help him find something to sober him up. He’ll mention “Windrest” if you talk to him again, providing a clue to where you can find such an ingredient.\nThere are two ways to get the item required:\n* If you complete the Man-in-Stone’s questline, you’ll find that the Man-in-Stone sells a **Sobering Stone** if you don’t want to explore.\n* To locate the stone itself, you’ll need to head through the Yellow Wind Formation to the Windrest Hamlet, which is across the Windrest Bridge up the road past the Crouching Tiger Temple. Once you enter the hamlet, take a left to find a large building guarded by a Rat Soldier and Rat Imperial Guard. On the left side when looking at the large building, defeat a Blazebone monster, and then look to the right for a small alcove, where you can spot a glowing pot. Break the pot, and you’ll find the **Sobering Stone**.\nWhen you return it to the Drunken Boar, he’ll thank you, and declare that he’s now off in search of a meaty meal. He doesn’t actually want you to get some for him, and will set off himself to the Crouching Tiger Temple.\nAt the temple entrance, start to head up the stairs, and then turn right before the top — opposite where the Meditation Spot is. You’ll find the Boar resting against a far wall under one of the giant tiger sculptures.He’ll complain of the poor meat quality, and instead ask that you bring him a **Jade Lotus**. If you don’t already have plenty gathered, you’ll find Jade Lotus to harvest in most ponds and bodies of water, like the one right at the start of the chapter.\nWhen you give the Boar the Jade Lotus, he’ll relay some interesting information about a “Realm of Gold” that he’s seeking. Apparently he spoke to one of the rats, who said “our senior brother gave me a piece of gold. I’ll need it here when the time’s right.” He’ll then proclaim that the time is right, and will leave the temple.\nThis “senior brother” is the First Prince of Flowing Sand — aka the giant rat Yaoguai Chief that you can fight in the Valley of Despair on the road from Sandgate Village to the Crouching Tiger Temple. If you didn’t kill the rat king, he’ll summon the prince to fight you. Otherwise, you can use the Pungent Flesh Chunk to summon and defeat him yourself. He’ll drop the Arhat Gold Piece when defeated, which is the gold the Boar needs.\nThe Boar will actually return to near where you first met him at the Rockrest Flat area of the Fright Cliff. However, instead of sitting on a rock, he’ll now be standing over by the stairs leading to a large door you can’t access yet.\nUnfortunately, he’s not too pleased that you’re in possession of the gold, and will challenge you to a duel. Upon defeat, he’ll relent and offer to let you join him in exploring the Realm of Gold together, before vanishing off behind the giant gate up the stairs.\nOnce you follow him through the large gate with the small crawlspace, you’ll find yourself overlooking an ancient and forgotten kingdom, and suddenly be transported into the past and into the Kingdom of Sahali"
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7458784461021423,
+      "bm25_score": 1.0,
+      "dense_score": 0.6369692087173462,
+      "metadata": {
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "h1_title": "Drunken Boar Questline",
+        "h2_title": "Boss Fight - Yellow-Robed Squire",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c3/Wukong_Sahali_2.jpg",
+        "alt_text": "Wukong Sahali 2.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a character from the \"Drunken Boar Questline\" named the Yellow-Robed Squire. This character is a formidable boss in Chapter 2 of a game called \"Black Myth Wukong.\" The text explains that to win the duel, the player must be reactive, as the Squire frequently uses dust clouds to hide his movements and blindside the player.\n\nImage Summary:\nThis image depicts the \"Boss Fight - Yellow-Robed Squire\" described in the text. From a third-person perspective, the player character faces the Yellow-Robed Squire, a large, boar-like enemy. As mentioned in the context, the Squire is shown kicking up a large cloud of dust, partially obscuring his form and illustrating his signature tactic of masking his movements during the fight. A health bar at the bottom of the screen confirms the enemy's identity.\n\nFollowing Text Summary:\nThe text provides a detailed guide to the Yellow-Robed Squire's attack patterns, which consistently involve using sand and dust. These attacks include charges from behind a dust cloud, claw swipes, and summoning sand-based weapons like a bladed ring or a spear. The text offers strategies for countering these moves and explains that defeating the Squire rewards the player with new gear and access to a secret area, \"The Kingdom of Sahali.\""
+    },
+    {
+      "fused_score": 0.735895676227001,
+      "bm25_score": 0.9728526897284313,
+      "dense_score": 0.6343426704406738,
+      "metadata": {
+        "source_file": "83.Yellow-Robed_Squire.md",
+        "h1_title": "Yellow-Robed Squire",
+        "h2_title": "Yellow-Robed Squire Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/07/Wukong_Sahali_9.jpg",
+        "alt_text": "Wukong Sahali 9.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Yellow-Robed Squire,\" an optional boss described as a \"Drunken Boar\" in the game \"Black Myth Wukong.\" It provides a guide to his boss fight, detailing his various attacks which heavily involve using dust clouds and sand to obscure his movements before striking with his tusks, claws, or summoned sand weapons.\n\nImage Summary:\nThis image, from the \"Yellow-Robed Squire Boss Fight and Guide,\" depicts a combat encounter in a dusty, barren landscape. A player character is facing the \"Yellow-Robed Squire,\" who is in the middle of an attack indicated by a red, explosive effect. The air is filled with sand-like particles, visually representing the dust clouds the boss uses to mask his movements as described in the guide.\n\nFollowing Text Summary:\nThis text provides a strategy for defeating the Yellow-Robed Squire, advising players to move out of his sand clouds before counter-attacking. Upon defeat, the Squire yields, rewards the player with a \"Snout Mask\" and other items, and grants access to a secret area called \"The Kingdom of Sahali.\""
+    },
+    {
+      "fused_score": 0.6620879572864721,
+      "bm25_score": 0.860456798552258,
+      "dense_score": 0.5770727396011353,
+      "metadata": {
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "h1_title": "Drunken Boar Questline",
+        "h2_title": "Boss Fight - Yellow-Robed Squire",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/01/Wukong_Sahali_4.jpg",
+        "alt_text": "Wukong Sahali 4.jpg"
+      },
+      "document": "**Preceding Text Summary:**\nThe text introduces a character from the game \"Black Myth Wukong\" known as the Drunken Boar or the Yellow-Robed Squire. This character is part of a side quest that leads to a secret area. The text begins to describe the boss fight against him, noting that he is a formidable opponent who uses dust clouds to mask his movements, followed by fast charges and claw attacks.\n\n**Image Summary:**\nThis image illustrates the \"Boss Fight - Yellow-Robed Squire\" described in the text. It shows a player character in combat with the large, boar-like enemy in a rocky, arid landscape. The boss is identified by a health bar labeled \"Yellow-Robed Squire.\" The scene captures a moment of action, with particle effects suggesting an attack, which aligns with the text's description of the boss using sand and dust. The on-screen interface displays the player's abilities, including \"Rock Solid,\" a move mentioned in the text as a way to counter the boss.\n\n**Following Text Summary:**\nThe text continues to detail the boss's attack patterns, which include creating weapons from sand, such as a bladed ring or a spear. It provides a strategy for winning the fight, which involves moving out of the boss's sand clouds to attack from a distance. Upon defeat, the Yellow-Robed Squire grants the player access to a secret area, \"The Kingdom of Sahali,\" and rewards them with a piece of headgear."
+    },
+    {
+      "fused_score": 0.6540347828630421,
+      "bm25_score": 0.7944428172918867,
+      "dense_score": 0.5938599109649658,
+      "metadata": {
+        "source_file": "83.Yellow-Robed_Squire.md",
+        "h1_title": "Yellow-Robed Squire",
+        "h2_title": "Where to Find the Yellow-Robed Squire",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4f/Wukong_Yellow_34.jpg",
+        "alt_text": "Wukong Yellow 34.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional character questline for the \"Yellow-Robed Squire,\" also called the \"Drunken Boar.\" It details how to find this character in the Fright Cliff region and explains the first step of the quest: the player must acquire a \"Sobering Stone\" to sober him up before they can proceed.\n\nImage Summary:\nThis image depicts the second step of the \"Yellow-Robed Squire\" questline. A player character stands before the large, boar-like Squire in a temple-like setting. The dialogue at the bottom of the screen, \"I've been craving a taste of that juicy Jade Lotus. Can you find me some in this barren land?\", shows the Squire giving the player their next task after being sobered up.\n\nFollowing Text Summary:\nThe text describes the remaining steps of the quest after the scene shown in the image. Once the player brings the Squire the requested Jade Lotus, he will ask for a Gold Piece. The player must defeat another character, the \"First Prince of Flowing Sands,\" to obtain this item. Returning the Gold Piece to the Squire will trigger a fight with him."
+    },
+    {
+      "fused_score": 0.6316080393980753,
+      "bm25_score": 0.6948812811211784,
+      "dense_score": 0.6044909358024597,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "h2_title": "How to Find the Boar After the Crouching Tiger Temple",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Chapter_2_Secret_Area_%289%29.png",
+        "alt_text": "Chapter 2 Secret Area \\(9\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe guide explains that to find a secret area in Chapter 2, the player must first defeat a specific boss and collect a gold piece. Afterward, an NPC known as the \"Yellow-Robed Squire\" or \"the boar\" will reappear in the area where the player first met him, but in a different spot.\n\nImage Summary:\nThis image illustrates the duel that occurs between the player character and the \"Yellow-Robed Squire.\" A smaller character wielding a glowing staff is shown in combat against a large, imposing, boar-like humanoid figure in a rocky, outdoor setting with a structure in the background.\n\nFollowing Text Summary:\nThe guide states that approaching the Yellow-Robed Squire on a nearby slope will anger him and trigger this duel. Defeating him rewards the player with a piece of headgear and unlocks a door that leads to the secret area, the Kingdom of Sahali."
+    },
+    {
+      "fused_score": 0.6272637922432494,
+      "bm25_score": 0.6820965074388424,
+      "dense_score": 0.6037640571594238,
+      "metadata": {
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "h1_title": "Drunken Boar Questline",
+        "h2_title": "Return to Rockrest Flat",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ae/Wukong_Sahali_1.jpg",
+        "alt_text": "Wukong Sahali 1.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a character named the Drunken Boar (or Yellow-Robed Squire) who provides a side quest in a game. This part of the guide, titled \"Return to Rockrest Flat,\" indicates that the player needs to go back to this specific location to find the character again.\n\nImage Summary:\nThis image visually guides the player to the location described in the text. It depicts a character running through a dry, rocky landscape towards another character, the Yellow-Robed Squire, who is standing near a set of stairs. These stairs lead up to a large gate built into the surrounding cliffs, matching the description of where to find him in Rockrest Flat.\n\nFollowing Text Summary:\nThe text confirms that the Drunken Boar can be found at Rockrest Flat, near where he was first met. It specifies that he is now standing by the stairs leading to a large door, as shown in the image. This encounter is not friendly, as the Yellow-Robed Squire will challenge the player to a duel."
+    },
+    {
+      "fused_score": 0.42801872491836546,
+      "bm25_score": 0.0,
+      "dense_score": 0.6114553213119507,
+      "metadata": {
+        "alt_text": "Chapter 2 Secret Area \\(7\\).png",
+        "h2_title": "How to Find the Boar at Crouching Tiger Temple",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f4/Chapter_2_Secret_Area_%287%29.png",
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" explaining how to access a secret area in Chapter 2. It states that this requires completing a quest for an NPC described as a \"drunken boar.\" The guide is currently at the section titled \"How to Find the Boar at Crouching Tiger Temple.\"\n\nImage Summary:\nThis image serves as a visual reference for the guide, showing the player character encountering the boar NPC at the Crouching Tiger Temple. The large, anthropomorphic boar is slouched against a carved stone wall and is initiating a quest by asking the player, \"Help me score a tasty treat, will you?\".\n\nFollowing Text Summary:\nThe text provides instructions for the player after finding the boar shown in the image. It identifies the character as the \"Yellow-Robed Squire\" and explains that the player must give him a \"Jade Lotus\" as a treat. Once he receives the item, he will move from this location, allowing the quest to progress."
+    },
+    {
+      "fused_score": 0.42595321536064146,
+      "bm25_score": 0.0,
+      "dense_score": 0.608504593372345,
+      "metadata": {
+        "h3_title": "",
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "alt_text": "Chapter 2 Secret Area \\(2\\).png",
+        "h2_title": "How to Find the Yellow-Robed Squire (Drunken Boar NPC)",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/29/Chapter_2_Secret_Area_%282%29.png"
+      },
+      "document": "Preceding Text Summary:\nThis section of a guide explains how to find the \"Yellow-Robed Squire,\" a drunken boar NPC, which is the first step to unlocking a secret area in Chapter 2. To do this, the player must travel to a location called Rockrest Flat.\n\nImage Summary:\nThis image serves as a visual guide, showing the player's character in a rocky, arid area. A large red arrow points towards a specific path, indicating the direction the player must travel from their current position at Rockrest Flat to proceed with the quest.\n\nFollowing Text Summary:\nThe text describes the area shown in the image, noting a path straight ahead that is blocked by a wooden fence. It instructs the player to smash through this fence to find the Yellow-Robed Squire. To progress further, the player will then need to find a key item called the \"Sobering Stone.\""
+    },
+    {
+      "fused_score": 0.4226814866065979,
+      "bm25_score": 0.0,
+      "dense_score": 0.6038306951522827,
+      "metadata": {
+        "alt_text": "Chapter 2 Secret Area .png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fc/Chapter_2_Secret_Area_.png",
+        "h3_title": "",
+        "h2_title": "How to Find the Yellow-Robed Squire (Drunken Boar NPC)",
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area"
+      },
+      "document": "Preceding Text Summary:\nThis text is from a guide on how to access a secret area in Chapter 2 of a game. It explains that the first step involves finding a specific non-player character (NPC) known as the \"Yellow-Robed Squire\" or the \"Drunken Boar.\"\n\nImage Summary:\nThis image visually depicts the \"Yellow-Robed Squire,\" a large, boar-like creature, sitting on a rocky ledge in a desolate, mountainous environment. The character's slumped posture suggests it is the \"Drunken Boar\" mentioned in the guide, and the image serves to show players what this character looks like and where to find it.\n\nFollowing Text Summary:\nThis text provides detailed instructions for finding the Yellow-Robed Squire. It directs the player to a specific path, behind a breakable wooden fence, where the character is found on a rock. The text explains that the character is too drunk to interact with and that the player must first find a \"Sobering Stone\" to advance the quest."
+    },
+    {
+      "fused_score": 0.4218880772590637,
+      "bm25_score": 0.0,
+      "dense_score": 0.6026972532272339,
+      "metadata": {
+        "h1_title": "Dark Thunder",
+        "h3_title": "Horse Guai Yellow Wind Ridge Location",
+        "alt_text": "Wukong Sandgate 45.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bf/Wukong_Sandgate_45.jpg",
+        "source_file": "316.Dark_Thunder.md",
+        "h2_title": "Black Myth: Wukong Dark Thunder Location"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a guide for the game \"Black Myth: Wukong.\" It explains that to acquire the \"Dark Thunder\" spell, the player must find a character called the \"Horse Guai\" in five different locations. The text provides specific instructions for finding the Horse Guai in the \"Yellow Wind Ridge\" area, stating it is tied to a post near a statue in Sandgate Village.\n\nImage Summary:\nThis image serves as a visual guide, illustrating the location of the \"Horse Guai\" in Yellow Wind Ridge as described in the text. It shows a player character on a wooden platform approaching a large, blue-skinned creature (the Horse Guai) who is tied to a post next to a large statue, confirming the instructions provided in the guide.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.4107007801532745,
+      "bm25_score": 0.0,
+      "dense_score": 0.5867154002189636,
+      "metadata": {
+        "h1_title": "Celestial Taiyi Pill Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e2/Yellow_Wind_Taiyi.jpg",
+        "h2_title": "Yellow Wind Ridge Celestial Taiyi Pill",
+        "h3_title": "",
+        "alt_text": "Yellow Wind Taiyi.jpg",
+        "source_file": "421.Celestial_Taiyi_Pill_Locations.md"
+      },
+      "document": "Preceding Text Summary:\nThis text is a guide for the game \"Black Myth: Wukong,\" explaining that Celestial Taiyi Pills are collectible items used to increase the player's maximum Mana. It lists several locations where these pills can be found, with this specific section focusing on the one in Yellow Wind Ridge.\n\nImage Summary:\nThis in-game screenshot shows the player character in a rocky, outdoor area, standing before a glowing, ornate container on a stone ledge. An on-screen prompt \"Open\" indicates that the player can interact with the container. Based on the context, this image illustrates the exact location of the Yellow Wind Ridge Celestial Taiyi Pill, which is inside the container.\n\nFollowing Text Summary:\nThis text provides a walkthrough to find the Celestial Taiyi Pill shown in the image. It directs the player to start from the Rock Clash Platform Keeper's Shrine, follow a path, defeat an enemy called the Rat Governor Spirit, and find the pill on a small side path to the right before reaching a Meditation Spot."
+    },
+    {
+      "fused_score": 0.4100239872932434,
+      "bm25_score": 0.0,
+      "dense_score": 0.585748553276062,
+      "metadata": {
+        "alt_text": "Rat Imperial Guard Location.jpg",
+        "source_file": "430.Rat_Imperial_Guard_Spirit.md",
+        "h1_title": "Rat Imperial Guard Spirit",
+        "h3_title": "",
+        "h2_title": "Rat Imperial Guard Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/66/Rat_Imperial_Guard_Location.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text provides instructions on how to find a foe called the \"Rat Imperial Guard\" in the game \"Black Myth: Wukong.\" To do so, the player must first go to Crouching Tiger Temple, defeat a different enemy, and then proceed through a town where the Rat Imperial Guard is located on a roof.\n\nImage Summary:\nThis image is a screenshot from the game, showing a player character with a staff approaching a large, traditional temple gate in a dark, wooded environment. Based on the context, this image likely illustrates the \"Crouching Tiger Temple,\" which is the starting point for the path to the Rat Imperial Guard, serving as a visual landmark for the player.\n\nFollowing Text Summary:\nThere is no text following the image."
+    },
+    {
+      "fused_score": 0.4092540681362152,
+      "bm25_score": 0.0,
+      "dense_score": 0.5846486687660217,
+      "metadata": {
+        "source_file": "440.Red-Haired_Yaksha_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/df/Red-haired_yaksha_location.jpg",
+        "alt_text": "Red-haired yaksha location.jpg",
+        "h1_title": "Red-Haired Yaksha Spirit",
+        "h2_title": "Red-Haired Yaksha Location",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a guide for the game \"Black Myth: Wukong,\" introducing a foe named the Red-Haired Yaksha. It explains that this section will detail the foe's location, providing specific directions to find it waiting in a room at the end of a corridor.\n\nImage Summary:\nThis image visually illustrates the location described in the text. From a third-person perspective, the player character is shown at the end of a corridor, looking into a snowy, temple-like room. In the distance, a figure, presumably the Red-Haired Yaksha, is sitting and waiting, confirming the directions provided in the preceding guide.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.4082557141780853,
+      "bm25_score": 0.0,
+      "dense_score": 0.5832224488258362,
+      "metadata": {
+        "h1_title": "Golden Lining",
+        "source_file": "315.Golden_Lining.md",
+        "h2_title": "Black Myth: Wukong Golden Lining Location",
+        "alt_text": "Wukong LowerHollow 10.jpg",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/97/Wukong_LowerHollow_10.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a guide for the game \"Black Myth: Wukong,\" detailing how to obtain the \"Golden Lining\" transformation spell. It explains that players must first defeat three bosses—Black Loong, Red Loong, and Cyan Loong—in various locations. The guide then states that the final step is to find and defeat the fourth boss, Yellow Loong, who is located at the \"Relief of the Fallen Loong Shrine\" in an area called \"The Webbed Hollow.\"\n\nImage Summary:\nThis image serves as a visual guide, showing the player the location of the \"Relief of the Fallen Loong Shrine.\" The scene depicts a player character in a lush, rocky valley, with a red arrow pointing directly to a small, traditional shrine perched on a distant cliff. This is the destination described in the text where the player will find the final boss needed to acquire the Golden Lining spell.\n\nFollowing Text Summary:\nThe following text confirms that upon defeating the boss at the location shown in the image, the player will be rewarded with the \"Golden Lining Transformation spell.\" It also suggests that a different guide page offers tips on how to win this specific boss fight."
+    },
+    {
+      "fused_score": 0.40480532646179196,
+      "bm25_score": 0.0,
+      "dense_score": 0.5782933235168457,
+      "metadata": {
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "h1_title": "Drunken Boar Questline",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/07/Wukong_Sahali_9.jpg",
+        "h2_title": "Boss Fight - Yellow-Robed Squire",
+        "h3_title": "",
+        "alt_text": "Wukong Sahali 9.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a boss fight from the \"Drunken Boar Questline\" against a character named the Yellow-Robed Squire. This formidable opponent's primary tactic is to hurl dust and sand to mask his movements before executing various attacks, including charges, claw swipes, and summoning sand-based weapons like a bladed ring or a spear.\n\nImage Summary:\nThis image is a screenshot from the described boss fight, showing the player character facing the \"Yellow-Robed Squire\" in a desolate, rocky environment. The air is filled with floating particles, visually representing the sand and dust clouds the boss uses to obscure his attacks, as detailed in the guide. The boss's health bar is visible at the bottom, confirming the ongoing duel.\n\nFollowing Text Summary:\nThe text provides a strategy for winning the fight, advising the player to use specific moves to create distance from the blinding sand clouds. Upon defeating the boss, the player is rewarded with new headgear and gains access to a secret area, \"The Kingdom of Sahali,\" advancing the questline."
+    },
+    {
+      "fused_score": 0.4038617134094238,
+      "bm25_score": 0.0,
+      "dense_score": 0.5769453048706055,
+      "metadata": {
+        "source_file": "65.Elder_Jinchi.md",
+        "h3_title": "",
+        "alt_text": "Wukong Bamboo 32.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ab/Wukong_Bamboo_32.jpg",
+        "h2_title": "Where to Find Elder Jinchi",
+        "h1_title": "Elder Jinchi"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide on how to find a secret boss named Elder Jinchi in the game \"Black Myth Wukong\". To do this, the player must locate and ring three bells. The text gives detailed instructions for finding the first bell, which is located in the Forest of Wolves at the end of an arena where an optional chief is fought.\n\nImage Summary:\nThis gameplay screenshot serves as a visual guide, showing the player's character running up a set of stone stairs in a misty, dense forest. A large red arrow points towards a small, shrine-like structure at the top of the stairs, indicating the location of the second bell needed to find Elder Jinchi.\n\nFollowing Text Summary:\nThe text describes the locations of the second and third bells, both of which are in the Bamboo Grove. After finding these, the player can access the boss. The text also includes a note advising the player to defeat another optional boss, the Wandering Wight, before facing Elder Jinchi to ensure they receive all possible rewards."
+    },
+    {
+      "fused_score": 0.40304723381996155,
+      "bm25_score": 0.0,
+      "dense_score": 0.5757817625999451,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/97/Wukong_LowerHollow_10.jpg",
+        "h2_title": "Where to Find Yellow Loong",
+        "alt_text": "Wukong LowerHollow 10.jpg",
+        "source_file": "116.Yellow_Loong.md",
+        "h1_title": "Yellow Loong",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional secret boss named Yellow Loong, found in Chapter 4 of a game. To reach this boss, the player must navigate to the end of an area called the \"Middle of the Webbed Hollow,\" cross two rope bridges, and exit the hollow.\n\nImage Summary:\nThis image serves as a visual guide, showing the player's view after exiting the hollow. The player character is on a path in a lush, rocky landscape, looking towards a pavilion on a cliff in the distance. A red arrow points directly to this pavilion, indicating it is the next destination.\n\nFollowing Text Summary:\nThe text confirms that the path shown leads up to a shrine and the pavilion highlighted in the image, which is where the Yellow Loong boss waits. However, to activate the boss fight, the player must first acquire a key item called the \"Loong Scales\" from a different area in a previous chapter."
+    },
+    {
+      "fused_score": 0.4025522708892822,
+      "bm25_score": 0.0,
+      "dense_score": 0.5750746726989746,
+      "metadata": {
+        "h1_title": "Scorpion Prince Spirit",
+        "h3_title": "",
+        "alt_text": "Scorpion Prince Location.jpg",
+        "h2_title": "Scorpion Prince Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/70/Scorpion_Prince_Location.jpg",
+        "source_file": "452.Scorpion_Prince_Spirit.md"
+      },
+      "document": "Preceding Text Summary:\nThe text provides instructions on how to find a foe named the Scorpion Prince in the game \"Black Myth: Wukong\". It describes a specific path leading to a courtyard in a settlement called the Webbed Hollow, where the Scorpion Prince is said to be waiting by a tree.\n\nImage Summary:\nThis image visually depicts the location described in the preceding text. It shows a character's view upon arriving at a dark, web-covered courtyard. In the center of the courtyard, next to a large tree, stands the Scorpion Prince, a large creature with a glowing, arched tail. The image serves as a visual guide to help the player identify the location and the foe.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.4015650987625122,
+      "bm25_score": 0.0,
+      "dense_score": 0.5736644268035889,
+      "metadata": {
+        "source_file": "432.Spearbone_Spirit.md",
+        "h1_title": "Spearbone Spirit",
+        "alt_text": "Spearbone Stairs.jpg",
+        "h2_title": "Spearbone Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/87/Spearbone_Stairs.jpg",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text provides instructions on how to find a foe named Spearbone in the game \"Black Myth: Wukong\". To locate him, the player must start at the Rockrest Flat Keeper's Shrine, turn right, and ascend a staircase to a platform where Spearbone is waiting.\n\nImage Summary:\nThis image visually demonstrates the instructions from the preceding text. It shows a character standing near a small, lit shrine, which corresponds to the \"Rockrest Flat Keeper's Shrine\". The character is positioned to follow the directions, looking towards a stone staircase on the right that leads up to a platform. On this platform, a figure, presumably Spearbone, can be seen waiting.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.4004187941551208,
+      "bm25_score": 0.0,
+      "dense_score": 0.5720268487930298,
+      "metadata": {
+        "h2_title": "Boss Fight - Yellow-Robed Squire",
+        "alt_text": "Wukong Sahali 5.jpg",
+        "h3_title": "",
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "h1_title": "Drunken Boar Questline",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/92/Wukong_Sahali_5.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a character from the \"Drunken Boar Questline\" known as the Yellow-Robed Squire. This character is a formidable boss who must be defeated in a duel. His fighting style involves using dust clouds to obscure his movements before executing various attacks, including tusk charges, claw swipes, jump attacks, and impaling thrusts.\n\nImage Summary:\nThis image from a video game guide illustrates a specific attack during the boss fight with the \"Yellow-Robed Squire.\" The large, boar-like boss, identified by the health bar at the bottom, is shown summoning his \"secret weapon,\" a glowing, barbed, bladed ring made of sand, while the player character is on the ground. This visual demonstrates one of the key moves the player needs to anticipate and counter.\n\nFollowing Text Summary:\nThe text further details the boss's attacks, specifically describing the combos he performs with the summoned ring blade seen in the image. It also mentions another ranged attack where he creates and throws a sand spear. A strategy is provided for the player, advising them to use a retreating move to create distance. Defeating the boss rewards the player with an item and unlocks a secret area, the Kingdom of Sahali."
+    },
+    {
+      "fused_score": 0.25030226950209344,
+      "bm25_score": 0.8343408983403114,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "221.Rat_Sage_Staff.md",
+        "h1_title": "Rat Sage Staff",
+        "h2_title": "Black Myth: Wukong Rat Sage Staff Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Wukong_Yellow_56.jpg",
+        "alt_text": "Wukong Yellow 56.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Rat Sage Staff,\" an Epic weapon in the game \"Black Myth: Wukong.\" It details the weapon's stats and unique sand-whirlwind effect. To acquire this staff, the player must defeat a mandatory boss named Yellow Wind Sage at the end of Chapter 2, located in Yellow Wind Ridge.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle against the \"Yellow Wind Sage,\" whose name is visible on the health bar. The player character is shown facing this large, imposing enemy in a sandy, cavernous environment. This visual illustrates the mandatory encounter that, according to the text, rewards the player with the Rat Sage Staff.\n\nFollowing Text Summary:\nThe text explains an alternative method for acquiring the Rat Sage Staff: crafting. It lists the specific materials and currency required for crafting the weapon at in-game Shrines. The section concludes by directing readers to other guides for finding different items within the game."
+    },
+    {
+      "fused_score": 0.23578901720928885,
+      "bm25_score": 0.7859633906976295,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "86.Yellow_Wind_Sage.md",
+        "h1_title": "Yellow Wind Sage",
+        "h2_title": "Where to Find the Yellow Wind Sage",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/cf/Wukong_Sandgate_62.jpg",
+        "alt_text": "Wukong Sandgate 62.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Yellow Wind Sage,\" a boss in Chapter 2 of a game called Black Myth Wukong. To access this boss, who is located in the Yellow Wind Formation, the player must find two specific Key Items.\n\nImage Summary:\nThis image visually demonstrates one of the locked paths to the Yellow Wind Sage. A player character stands before a large stone wall, with an on-screen message indicating that two items, \"Sterness of Stone\" and \"Keeness of Tiger,\" are required to proceed. A prompt near a small statue suggests the player can \"Use Tally\" here, presumably to open the way once they have the items.\n\nFollowing Text Summary:\nThis text identifies the \"Sterness of Stone\" and \"Keeness of Tiger\" as the two Key Items needed to open the doors leading to the Yellow Wind Sage. It explains that these items are obtained by defeating two other bosses: the Stone Vanguard and the Tiger Vanguard."
+    },
+    {
+      "fused_score": 0.2284304364200733,
+      "bm25_score": 0.761434788066911,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "83.Yellow-Robed_Squire.md",
+        "h1_title": "Yellow-Robed Squire",
+        "h2_title": "Yellow-Robed Squire Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c3/Wukong_Sahali_2.jpg",
+        "alt_text": "Wukong Sahali 2.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces the \"Yellow-Robed Squire,\" an optional boss fight against a character described as a \"Drunken Boar\" in Chapter 2. It begins a guide for the encounter, highlighting that the Squire is a formidable opponent who frequently uses dust clouds to mask his movements and blindside the player.\n\nImage Summary:\nThis image captures the boss fight against the Yellow-Robed Squire. From a player's perspective, it shows the boar-like boss in a dry, grassy area. The Squire is actively creating a large cloud of dust, visually demonstrating the key tactic mentioned in the guide where he obscures his movements to gain an advantage in the duel.\n\nFollowing Text Summary:\nThe following text provides a detailed breakdown of the Yellow-Robed Squire's attack patterns, most of which involve him throwing sand or dust before executing charges, claw swipes, or summoning sand-based weapons like a bladed ring or a spear. The guide offers a strategy to counter these moves and describes the rewards for defeating him, which include the \"Snout Mask\" and access to a new secret area."
+    },
+    {
+      "fused_score": 0.2230982393966273,
+      "bm25_score": 0.7436607979887576,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "h1_title": "Curios",
+        "h2_title": "Black Myth: Wukong Curios Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ae/Black-myth-wukong-Tablet_-of-the-Three-Supreme.jpg",
+        "alt_text": "Black-myth-wukong-Tablet -of-the-Three-Supreme.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces \"Curios,\" which are equippable accessories in the game \"Black Myth: Wukong\" that provide players with statistical boosts and buffs. It explains that a table will follow, listing all the Curios, their locations, and effects, allowing players to track their collection.\n\nImage Summary:\nBased on the context, this image displays one of the \"Curios\" from the game. It shows a small, rectangular wooden object with a full-length carving of a robed figure with a halo. This image serves as the visual representation for a specific item in the list of collectible game accessories.\n\nFollowing Text Summary:\nThere is no following text. This indicates the image is the first item in the first row of the table described in the preceding text, and would be followed by details such as the Curio's name, rarity, and effect."
+    },
+    {
+      "fused_score": 0.21007664856460775,
+      "bm25_score": 0.7002554952153592,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Yellow Wind Ridge Meditation Spots (Chapter 2)",
+        "h3_title": "The Rock, Sandgate Bound Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f5/The_Rock_Sandgate_Bound_Meditation_Spot.jpg",
+        "alt_text": "The Rock Sandgate Bound Meditation Spot.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is from a guide for the game \"Black Myth: Wukong,\" which explains that players can find \"Meditation Spots\" to gain free Skill Points. This section of the guide focuses on the six spots located in Chapter 2, specifically introducing \"The Rock, Sandgate Bound Meditation Spot\" in the Yellow Wind Ridge area.\n\nImage Summary:\nThis image serves as a visual guide, showing the location of \"The Rock, Sandgate Bound Meditation Spot.\" A character is seen from behind, standing on a rocky outcrop overlooking a vast, arid landscape with distant mountains and structures. An on-screen prompt invites the player to \"Meditate,\" which, according to the context, will grant a reward.\n\nFollowing Text Summary:\nThis text provides instructions for finding the Meditation Spot shown in the image. It explains that the spot is located in a secret area in Chapter 2, on top of a rock on the far left side of a desert area, and can be found after defeating a character named Fuban."
+    },
+    {
+      "fused_score": 0.20771455640995218,
+      "bm25_score": 0.6923818546998406,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "h1_title": "Drunken Boar Questline",
+        "h2_title": "Boss Fight - Yellow-Robed Squire",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Wukong_Sahali_7.jpg",
+        "alt_text": "Wukong Sahali 7.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a character named the Yellow-Robed Squire (also known as the Drunken Boar) who is a boss in a questline. To defeat him in a duel, the player must learn his attack patterns, which heavily involve him using dust clouds to obscure his movements. One of his main combos starts with a \"pocket sand\" attack, followed by two quick claw swipes and a final jump attack.\n\nImage Summary:\nThis image is a screenshot from the \"Boss Fight - Yellow-Robed Squire\" section. It visually depicts one of the attacks described in the text, showing the large, boar-like Yellow-Robed Squire in mid-motion, swiping with his long, extended claws at the player character, who is on the ground. The dusty, motion-blurred environment reinforces the description of a fast-paced fight where the boss uses sand and dust to his advantage.\n\nFollowing Text Summary:\nThe text continues to detail the Yellow-Robed Squire's other attack combos, including a dashing impaling thrust and the ability to summon sand-based weapons like a bladed ring or a spear. It provides a strategy for winning the fight by moving out of the sand clouds to attack from a distance. Defeating the boss rewards the player with headgear and grants access to a secret area, The Kingdom of Sahali."
+    },
+    {
+      "fused_score": 0.2069292489078062,
+      "bm25_score": 0.6897641630260207,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "420.Celestial_Nonary_Pill_Locations.md",
+        "h1_title": "Celestial Nonary Pill Locations",
+        "h2_title": "Yellow Wind Ridge Celestial Nonary Pill",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/18/Yellow_Wind_Nonary.jpg",
+        "alt_text": "Yellow Wind Nonary.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is from a guide for the game \"Black Myth: Wukong,\" explaining that \"Celestial Nonary Pills\" are collectible items that permanently increase a player's maximum stamina. The text lists several locations where these pills can be found and introduces the specific section for the \"Yellow Wind Ridge Celestial Nonary Pill.\"\n\nImage Summary:\nThis image serves as a visual guide, showing the player character in a dimly lit, rocky alcove. The character is standing in front of a stone pedestal holding a glowing container, with an \"Open\" prompt indicating it can be interacted with. Based on the context, this container holds the Celestial Nonary Pill for the Yellow Wind Ridge area.\n\nFollowing Text Summary:\nThe following text provides detailed instructions on how to reach the location shown in the image. It describes a hidden path near a specific landmark, which involves squeezing through a crack in a wall and passing through a room to find the \"rock alcove\" where the Celestial Nonary Pill is located."
+    },
+    {
+      "fused_score": 0.2064909721813441,
+      "bm25_score": 0.6883032406044803,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "392.Samadhi_Wind_Agate.md",
+        "h1_title": "Samadhi Wind Agate",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b3/Wukong_Yellow_52.jpg",
+        "alt_text": "Wukong Yellow 52.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes \"Samadhi Wind Agate,\" a unique crafting material in the game \"Black Myth: Wukong.\" This material is used to craft special gear, such as the Rat Sage Staff. To acquire it, the player must defeat a boss named Yellow Wind Sage at a location called Yellow Wind Ridge.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" illustrating the boss battle described in the text. It shows a player character facing a large enemy identified by a health bar as \"Yellow Wind Sage.\" The confrontation takes place in a barren, sandy environment, with a prominent golden energy effect between the two figures, depicting an attack or a magical barrier. The image's purpose is to visually show the boss that must be defeated to obtain the Samadhi Wind Agate.\n\nFollowing Text Summary:\nThe following text serves as a navigational guide, encouraging readers to explore other related content. It points them towards comprehensive guides for \"Black Myth: Wukong,\" covering locations for all weapons, armor, and various other collectible items and abilities within the game."
+    },
+    {
+      "fused_score": 0.20606521642387846,
+      "bm25_score": 0.6868840547462616,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "83.Yellow-Robed_Squire.md",
+        "h1_title": "Yellow-Robed Squire",
+        "h2_title": "Yellow-Robed Squire Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Wukong_Sahali_7.jpg",
+        "alt_text": "Wukong Sahali 7.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Yellow-Robed Squire,\" an optional boss described as a \"Drunken Boar\" in a game guide. It begins a detailed breakdown of his boss fight, explaining that he uses dust clouds to obscure his movements. The guide describes his initial attacks, including a fast charge and a combo involving a \"pocket sand\" attack followed by two quick claw swipes and a delayed jump attack.\n\nImage Summary:\nThis image is a screenshot from the described boss fight, serving as a visual aid for the guide. It depicts the player character on the ground while the large, boar-like \"Yellow-Robed Squire\" lunges forward in a fast-moving attack with his long, extended claws. The sandy, windswept environment and the motion blur are consistent with the text's description of the boss using dust and quick movements.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, detailing more of the Yellow-Robed Squire's attacks, such as a dashing thrust and the ability to summon sand-based weapons like a bladed ring or a spear. It provides a strategy for defeating him and outlines the rewards and narrative outcome: upon defeat, the Squire leads the player to a secret area called \"The Kingdom of Sahali.\""
+    },
+    {
+      "fused_score": 0.20606521642387846,
+      "bm25_score": 0.6868840547462616,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "83.Yellow-Robed_Squire.md",
+        "h1_title": "Yellow-Robed Squire",
+        "h2_title": "Yellow-Robed Squire Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/54/Wukong_Sahali_8.jpg",
+        "alt_text": "Wukong Sahali 8.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional boss fight against a character named the \"Yellow-Robed Squire,\" also called the \"Drunken Boar,\" found in Chapter 2 of a game. It serves as a guide, detailing the boss's attack patterns, which primarily involve using dust clouds to obscure his movements, followed by various claw swipes, charges, and a special move where he summons a bladed ring.\n\nImage Summary:\nThis image is a screenshot from a video game, depicting the boss fight described in the text. From a third-person perspective, the player character is shown facing the \"Yellow-Robed Squire,\" a large, boar-like humanoid enemy wielding a weapon in a dry, grassy, and rocky environment. The on-screen interface, including the enemy's health bar, confirms the identity of the boss and the combat context, visually illustrating the encounter for the guide.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, describing the Squire's ranged sand spear attack and suggesting a specific combat tactic to counter his moves. Upon defeat, the Squire yields, rewarding the player with a \"Snout Mask\" and granting access to a new secret area called \"The Kingdom of Sahali.\""
+    },
+    {
+      "fused_score": 0.20375361230204392,
+      "bm25_score": 0.6791787076734798,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "409.Blood_of_the_Iron_Bull.md",
+        "h1_title": "Blood of the Iron Bull",
+        "h2_title": "Blood of the Iron Bull Locations",
+        "h3_title": "Blood of the Iron Bull Location 5",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/33/Blood_of_the_Iron_Bull_-_Specific_Location_Sandgate_Village_-_2.jpg",
+        "alt_text": "Blood of the Iron Bull - Specific Location Sandgate Village - 2.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" detailing how to find a rare crafting material called \"Blood of the Iron Bull.\" This specific section provides instructions for finding the fifth one, located in Chapter 2, Yellow Wind Ridge. The guide directs the player to head up a large hill where a chest containing the item can be found at the top.\n\nImage Summary:\nThis image serves as a visual aid for the guide, showing a screenshot from the game. It depicts the player character in a desolate, rocky, and hilly environment, standing before a dilapidated structure. This visual likely illustrates the \"large hill\" or the final location mentioned in the text where the \"Blood of the Iron Bull\" can be found.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.20300734215295724,
+      "bm25_score": 0.6766911405098575,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "421.Celestial_Taiyi_Pill_Locations.md",
+        "h1_title": "Celestial Taiyi Pill Locations",
+        "h2_title": "Black Wind Mountain Celestial Taiyi Pill",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/42/Black_Mountain_Taiyi.jpg",
+        "alt_text": "Black Mountain Taiyi.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"Celestial Taiyi Pills,\" which are collectible items in the game \"Black Myth: Wukong\" used to upgrade a player's maximum Mana. It then begins a guide for finding the specific pill located in the Black Wind Mountain area.\n\nImage Summary:\nBased on the surrounding text, this image from the game \"Black Myth: Wukong\" shows the location of the Celestial Taiyi Pill in Black Wind Mountain. The player character stands on a wooden platform within a temple area, looking at a wooden bench where the collectible item is located.\n\nFollowing Text Summary:\nThe text explains that to acquire the Celestial Taiyi Pill, the player must first defeat the \"Black Wind King\" boss. Afterward, the pill can be found by exploring the wooden platforms within the temple and locating it on a wooden bench."
+    },
+    {
+      "fused_score": 0.20222032120992497,
+      "bm25_score": 0.6740677373664166,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "h1_title": "Yellow Sand Formation Walkthrough",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/75/Wukong_Yellow_1.jpg",
+        "alt_text": "Wukong Yellow 1.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a walkthrough for the \"Yellow Sand Formation,\" the final main region of Chapter 2 in the game \"Black Myth: Wukong.\" It outlines the different sections of the area, including optional parts and main boss fights. The guide begins its instructions from the first shrine located after the \"Crouching Tiger Temple.\"\n\nImage Summary:\nThis image serves as a visual guide, showing the player's character overlooking the \"Yellow Sand Formation\" area from a high vantage point, likely the exit of the previously mentioned temple. The character is looking down at a winding, sloping path in a rocky, arid canyon, which is the next area to be explored according to the walkthrough.\n\nFollowing Text Summary:\nThe text describes the path visible in the image, instructing the player on what to do after defeating a boss and exiting the temple. It details that along this sloping path, the player can harvest several types of plants. Further up, the player will encounter specific enemies guarding a statue and a chest containing a \"Copper Pill Soak,\" an item for the player's gourd."
+    },
+    {
+      "fused_score": 0.2021728275860355,
+      "bm25_score": 0.673909425286785,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "135.Cloudy_Mist,_Misty_Cloud.md",
+        "h1_title": "Cloudy Mist, Misty Cloud",
+        "h2_title": "Cloudy Mist, Misty Cloud Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a6/Furnace_Valley_Walkthrough_%2854%29.png",
+        "alt_text": "Furnace Valley Walkthrough \\(54\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a boss fight from the game \"Black Myth: Wukong\" against a pair of chiefs named Cloudy Mist and Misty Cloud. It specifies that the player first encounters Cloudy Mist, who is described as a creature wielding a staff.\n\nImage Summary:\nThis image illustrates the beginning of the boss fight against Cloudy Mist. The player character is in the foreground, facing the robed, staff-wielding boss. As described in the accompanying text, Cloudy Mist is shown executing a primary attack: firing a bright white laser beam from a smaller face on its chest across the dark, rocky arena.\n\nFollowing Text Summary:\nThe text provides a detailed guide on how to defeat the boss duo. It explains that Cloudy Mist, the creature shown in the image, attacks with lasers and projectiles. The guide advises on how to dodge these attacks and describes how the second boss, Misty Cloud, will later join the fight with fire-based attacks, creating a fast-paced battle that requires specific strategies to overcome their teamwork."
+    }
+  ]
+}

@@ -1,0 +1,723 @@
+{
+  "question": "Can you give me an introduction to the Chitin Staff in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "Qwen2.5-7B-Instruct-Local"
+  },
+  "filename": "227.Chitin_Staff-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8652187943458556,
+      "bm25_score": 1.0,
+      "dense_score": 0.8074554204940796,
+      "metadata": {
+        "source_file": "227.Chitin_Staff.md",
+        "h1_title": "Chitin Staff",
+        "chunk_index": 1
+      },
+      "document": "The Chitin Staff is a weapon in Black Myth: Wukong. It comes with high stats, damage, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.6208050920574928,
+      "bm25_score": 0.678856476813245,
+      "dense_score": 0.5959259271621704,
+      "metadata": {
+        "source_file": "227.Chitin_Staff.md",
+        "h1_title": "Chitin Staff",
+        "h2_title": "Black Myth: Wukong Chitin Staff Location",
+        "chunk_index": 4
+      },
+      "document": "The Chitin Staff can be found in Chapter 4 - The Webbed Hollow, upon defeating [ The Second Sister] in the Village of Lanxi."
+    },
+    {
+      "fused_score": 0.6019544604121687,
+      "bm25_score": 0.5275751162565557,
+      "dense_score": 0.6338313221931458,
+      "metadata": {
+        "source_file": "218.Twin_Serpents_Staff.md",
+        "h1_title": "Twin Serpents Staff",
+        "chunk_index": 1
+      },
+      "document": "The Twin Serpents Staff is an Uncommon weapon in Black Myth: Wukong. It comes with slightly improved stats compared to the Willow Wood Staff you are given at the beginning of the game. This will likely be your weapon of choice for most of the early game before you switch out to one of the other Weapons in Chapter 2 and beyond."
+    },
+    {
+      "fused_score": 0.6008792825591507,
+      "bm25_score": 0.5710431960065969,
+      "dense_score": 0.6136661767959595,
+      "metadata": {
+        "source_file": "231.Bishui_Beast_Staff.md",
+        "h1_title": "Bishui Beast Staff",
+        "chunk_index": 1
+      },
+      "document": "The Bishui Beast Staff is a weapon in Black Myth: Wukong. It comes with solid stats and high critical hit chance, like the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.6007399704434928,
+      "bm25_score": 0.5834963409034598,
+      "dense_score": 0.6081300973892212,
+      "metadata": {
+        "source_file": "226.Spikeshaft_Staff.md",
+        "h1_title": "Spikeshaft Staff",
+        "chunk_index": 1
+      },
+      "document": "The Spikeshaft Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.5888392284099836,
+      "bm25_score": 0.5476662962253158,
+      "dense_score": 0.6064847707748413,
+      "metadata": {
+        "source_file": "230.Staff_of_Blazing_Karma.md",
+        "h1_title": "Staff of Blazing Karma",
+        "chunk_index": 1
+      },
+      "document": "The Staff of Blazing Karma is a weapon in Black Myth: Wukong. It comes with solid stats, excellent defense and resistance, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.5873836465728226,
+      "bm25_score": 0.5710431960065969,
+      "dense_score": 0.5943866968154907,
+      "metadata": {
+        "source_file": "235.Dark_Iron_Staff.md",
+        "h1_title": "Dark Iron Staff",
+        "chunk_index": 1
+      },
+      "document": "The Dark Iron Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.582108492459053,
+      "bm25_score": 0.5710431960065969,
+      "dense_score": 0.5868507623672485,
+      "metadata": {
+        "source_file": "228.Spider_Celestial_Staff.md",
+        "h1_title": "Spider Celestial Staff",
+        "chunk_index": 1
+      },
+      "document": "The Spider Celestial Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.5768431678001661,
+      "bm25_score": 0.5476662962253158,
+      "dense_score": 0.5893475413322449,
+      "metadata": {
+        "source_file": "236.Adept_Spine-Shooting_Fuban_Staff.md",
+        "h1_title": "Adept Spine-Shooting Fuban Staff",
+        "chunk_index": 1
+      },
+      "document": "The Adept Spine-Shooting Fuban Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.5762144604588043,
+      "bm25_score": 0.5366811882338561,
+      "dense_score": 0.5931572914123535,
+      "metadata": {
+        "source_file": "219.Wind_Bear_Staff.md",
+        "h1_title": "Wind Bear Staff",
+        "chunk_index": 1
+      },
+      "document": "The Wind Bear Staff is a Rare weapon in Black Myth: Wukong. It comes with solid stats, especially for the point in the game where you earn it. It is one of the best Weapons in the early game."
+    },
+    {
+      "fused_score": 0.5704139657866898,
+      "bm25_score": 0.5710431960065969,
+      "dense_score": 0.5701442956924438,
+      "metadata": {
+        "source_file": "234Stormflash_Loong_Staff.md",
+        "h1_title": "Stormflash Loong Staff",
+        "chunk_index": 1
+      },
+      "document": "The Stormflash Loong Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.557818460699227,
+      "bm25_score": 0.5261280941840893,
+      "dense_score": 0.5714000463485718,
+      "metadata": {
+        "source_file": "223.Kang-Jin_Staff.md",
+        "h1_title": "Kang-Jin Staff",
+        "chunk_index": 1
+      },
+      "document": "The Kang-Jin Staff is an Epic weapon in Black Myth: Wukong. It comes with solid stats, damage, and a decent, albeit easily outbeaten unique effect compared to the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.5577175284734515,
+      "bm25_score": 0.589580524401912,
+      "dense_score": 0.5440619587898254,
+      "metadata": {
+        "source_file": "221.Rat_Sage_Staff.md",
+        "h1_title": "Rat Sage Staff",
+        "chunk_index": 1
+      },
+      "document": "The Rat Sage Staff Staff is an Epic weapon in Black Myth: Wukong. It comes with solid stats, damage, and a decent, albeit easily outbeaten unique effect compared to the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.4383617103099823,
+      "bm25_score": 0.0,
+      "dense_score": 0.6262310147285461,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "229.Visionary_Centipede_Staff.md",
+        "h1_title": "Visionary Centipede Staff"
+      },
+      "document": "The Visionary Centipede Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, a high critical hit chance, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.43527081012725827,
+      "bm25_score": 0.0,
+      "dense_score": 0.6218154430389404,
+      "metadata": {
+        "source_file": "222.Cloud-Patterned_Stone_Staff.md",
+        "h1_title": "Cloud-Patterned Stone Staff",
+        "chunk_index": 1
+      },
+      "document": "The Cloud-Patterned Stone Staff is a Rare weapon in Black Myth: Wukong. It comes with solid stats, damage, and a decent, albeit easily outbeaten unique effect compared to the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.430746465921402,
+      "bm25_score": 0.0,
+      "dense_score": 0.6153520941734314,
+      "metadata": {
+        "source_file": "217.Bronze_Cloud_Staff.md",
+        "chunk_index": 1,
+        "h1_title": "Bronze Cloud Staff"
+      },
+      "document": "The Bronze Cloud Staff is another basic weapon you get at the beginning of Black Myth: Wukong. However, it is exclusive to the Deluxe Edition of the game. It comes with slightly improved stats compared to the Willow Wood Staff. Despite that, before long you will want to switch to one of the other Weapons when you get them due to its low damage."
+    },
+    {
+      "fused_score": 0.4279561400413513,
+      "bm25_score": 0.0,
+      "dense_score": 0.6113659143447876,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Willow Wood Staff",
+        "source_file": "216.Willow_Wood_Staff.md"
+      },
+      "document": "The Willow Wood Staff is the basic weapon you get at the beginning of Black Myth: Wukong. It comes with standard stats, little damage, and overall isn't much use beyond the initial opening moments of the game. Before long you will want to switch to one of the other Weapons."
+    },
+    {
+      "fused_score": 0.41905744671821593,
+      "bm25_score": 0.0,
+      "dense_score": 0.5986534953117371,
+      "metadata": {
+        "h1_title": "Loongwreathe Staff",
+        "chunk_index": 1,
+        "source_file": "220.Loongwreathe_Staff.md"
+      },
+      "document": "The Loongwreathe Staff is a Epic weapon in Black Myth: Wukong. It comes with great stats, damage, and a solid unique effect if you use the Pillar Stance. It is one of the best Weapons in the early-to-mid game."
+    },
+    {
+      "fused_score": 0.40486528277397155,
+      "bm25_score": 0.0,
+      "dense_score": 0.5783789753913879,
+      "metadata": {
+        "h1_title": "Golden Loong Staff",
+        "source_file": "224.Golden_Loong_Staff.md",
+        "chunk_index": 1
+      },
+      "document": "The Golden Loong Staff is an Mythical weapon in Black Myth: Wukong. It comes with solid stats, damage, and a decent, albeit easily outbeaten unique effect compared to the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.38068686723709105,
+      "bm25_score": 0.0,
+      "dense_score": 0.543838381767273,
+      "metadata": {
+        "h1_title": "Starlit Cloud-Bidden Antler",
+        "source_file": "396.Starlit_Cloud-Bidden_Antler.md",
+        "chunk_index": 1
+      },
+      "document": "Starlit Cloud-Bidden Antler is one of the unique materials in Black Myth: Wukong. It is used for weapon and armor crafting to craft unique gear unlocked upon defeating a boss."
+    },
+    {
+      "fused_score": 0.1952113526889338,
+      "bm25_score": 0.6507045089631127,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "h1_title": "Things Black Myth Wukong Doesn't Tell You",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong comes with an in-game journal with some hints and tips but even if you read the know-how and wisdom sections, there’s plenty that the game lets you figure out on your own. To give you a helping hand, here are some things that Black Myth: Wukong doesn’t tell you."
+    },
+    {
+      "fused_score": 0.18020412529580784,
+      "bm25_score": 0.6006804176526929,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "321.Wind_Tamer.md",
+        "h1_title": "Wind Tamer",
+        "chunk_index": 1
+      },
+      "document": "The Wind Tamer is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.18020412529580784,
+      "bm25_score": 0.6006804176526929,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "322.Weaver's_Needle.md",
+        "h1_title": "Weaver's Needle",
+        "chunk_index": 1
+      },
+      "document": "Weaver's Needle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.18020412529580784,
+      "bm25_score": 0.6006804176526929,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "323.Plantain_Fan.md",
+        "h1_title": "Plantain Fan",
+        "chunk_index": 1
+      },
+      "document": "Plantain Fan is one of the Vessels you can find in Black Myth: Wukong. Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.16603026473131985,
+      "bm25_score": 0.5534342157710662,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "320.Fireproof_Mantle.md",
+        "h1_title": "Fireproof Mantle",
+        "chunk_index": 1
+      },
+      "document": "The Fireproof Mantle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you powerful, active abilities that completely change combat for a brief moment, enhancing your power, defense, and more."
+    },
+    {
+      "fused_score": 0.1643828890709233,
+      "bm25_score": 0.5479429635697444,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "227.Chitin_Staff.md",
+        "h1_title": "Chitin Staff",
+        "h2_title": "Black Myth: Wukong Chitin Staff Location",
+        "chunk_index": 5
+      },
+      "document": "Weapons can be crafted throughout the game from the Shrines throughout the game's six chapters. Crafting weapons will require Will and various Crafting Materials from the game's locales and enemies. To craft the Chitin Staff you will need:"
+    },
+    {
+      "fused_score": 0.16108557755163125,
+      "bm25_score": 0.5369519251721042,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "chunk_index": 4
+      },
+      "document": "| Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Black Wind Mountain | Yellow Wind Ridge | The New West |\n| The Webbed Hollow | Flaming Mountains |                                                              |"
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6351233661174773,
+      "bm25_score": 1.0,
+      "dense_score": 0.4787476658821106,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.39174700640912063,
+      "bm25_score": 0.23034813878520358,
+      "dense_score": 0.46091794967651367,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/33/Wukong_LowerHollow_61.jpg",
+        "alt_text": "Wukong LowerHollow 61.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character engaged in a boss fight. The character, wielding a large, ornate staff, is standing in a dark, rocky area filled with a viscous black liquid. They are facing a large, amorphous, black sludge-like creature identified by a health bar at the bottom of the screen as \"Zhu Bajie.\" The game's user interface, including health bars, ability icons, and button prompts, is visible around the edges of the screen."
+    },
+    {
+      "fused_score": 0.3901534088413693,
+      "bm25_score": 0.21117304032404483,
+      "dense_score": 0.46685928106307983,
+      "metadata": {
+        "source_file": "219.Wind_Bear_Staff.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/87/Wind_Bear_Staff_2.jpg",
+        "alt_text": "Wind Bear Staff 2.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, displaying the statistics for a weapon called the \"Wind Bear Staff.\" The staff is of \"Rare\" quality, has an Attack value of 50, and a 4% Critical Hit Chance. Its unique effect is to \"Considerably increase the Critical Hit Chance of the Unveiling Strike of Cloud Step.\" A character wearing a white and black mask is shown holding the weapon."
+    },
+    {
+      "fused_score": 0.359456866979599,
+      "bm25_score": 0.0,
+      "dense_score": 0.5135098099708557,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a2/Wukong_Sandgate_10.jpg",
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "alt_text": "Wukong Sandgate 10.jpg"
+      },
+      "document": "This is a screenshot from a video game's menu, detailing a weapon called the \"Wind Bear Staff.\" The item is of \"Rare\" quality with a 50 Attack stat and a 4% Critical Hit Chance. Its unique effect is to \"Considerably increase the Critical Hit Chance of the Unveiling Strike of Cloud Step.\" The screen also displays the required crafting materials, such as \"Yaoguai Core\" and \"Stone Spirit,\" while a character is shown holding the ornate staff."
+    },
+    {
+      "fused_score": 0.35045086145401,
+      "bm25_score": 0.0,
+      "dense_score": 0.5006440877914429,
+      "metadata": {
+        "alt_text": "Black-myth-wukong-spikeshaft-staff.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bc/Black-myth-wukong-spikeshaft-staff.jpg",
+        "source_file": "215.Weapons.md"
+      },
+      "document": "A dimly lit, close-up view shows a warrior with monkey-like features wearing ornate dark armor with gold details. The character holds a large, formidable staff that is intricately decorated with spiky, golden motifs and green accents, all set against a dark background."
+    },
+    {
+      "fused_score": 0.34631383419036865,
+      "bm25_score": 0.0,
+      "dense_score": 0.4947340488433838,
+      "metadata": {
+        "alt_text": "Golden Loong Staff 1.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Golden_Loong_Staff_1.jpg",
+        "source_file": "224.Golden_Loong_Staff.md"
+      },
+      "document": "This is a screenshot of a video game's weapon crafting menu, showing the details for a \"Mythical\" weapon called the \"Golden Loong Staff.\" The staff has an attack power of 108 and a unique effect that enhances \"Pillar Stance\" moves. The player currently has \"Insufficient Materials\" to craft it, lacking the required \"Kun Steel\" and \"Will.\""
+    },
+    {
+      "fused_score": 0.3364160776138305,
+      "bm25_score": 0.0,
+      "dense_score": 0.4805943965911865,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "alt_text": "Golden Loong Staff.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/14/Golden_Loong_Staff.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a close-up of an ornate staff. The weapon features a dark green shaft and is topped with an intricately sculpted golden dragon or serpent. On the left, a user interface panel displays information about the \"staff,\" including the number 108 with a green upward arrow."
+    },
+    {
+      "fused_score": 0.3362440526485443,
+      "bm25_score": 0.0,
+      "dense_score": 0.4803486466407776,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d9/Loongwreathe_Staff_.jpg",
+        "alt_text": "Loongwreathe Staff .jpg"
+      },
+      "document": "This is a screenshot from a video game, focusing on an ornate staff. The weapon features a light-colored, coiled dragon sculpture with a green gem near the top, teal wrappings, and a tassel. In the dark background, a large, menacing figure with a fierce, ape-like face is partially visible. A vertical list of in-game statistics with icons and numbers is displayed on the right side of the screen."
+    },
+    {
+      "fused_score": 0.3261414349079132,
+      "bm25_score": 0.0,
+      "dense_score": 0.46591633558273315,
+      "metadata": {
+        "alt_text": "Kang-Jin Staff.jpg",
+        "source_file": "223.Kang-Jin_Staff.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0c/Kang-Jin_Staff.jpg"
+      },
+      "document": "This is a screenshot of a video game's \"Craft Weapons\" menu, showing the details for an \"Epic\" weapon called the \"Kang-Jin Staff.\" The staff has 70 Attack and a 6% Critical Hit Chance, with a unique effect that changes an ability to deal Thunder Damage. The player currently has \"Insufficient Materials\" to craft it, as they do not have the required 21,000 \"Will.\" The screen also displays the full crafting recipe, a 3D model of the ornate, dragon-themed staff, and its position in a crafting tree."
+    },
+    {
+      "fused_score": 0.324848473072052,
+      "bm25_score": 0.0,
+      "dense_score": 0.4640692472457886,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/cf/Black-myth-wukong-staff-of-blazing-karma.jpg",
+        "source_file": "215.Weapons.md",
+        "alt_text": "Black-myth-wukong-staff-of-blazing-karma.jpg"
+      },
+      "document": "A dimly lit, close-up image shows a warrior with monkey-like features wearing ornate, dark armor with intricate gold detailing. The figure is holding a large, heavy staff or mace, the head of which is gnarled and glows with an orange light, resembling hot embers."
+    },
+    {
+      "fused_score": 0.32336788177490233,
+      "bm25_score": 0.0,
+      "dense_score": 0.46195411682128906,
+      "metadata": {
+        "alt_text": "Black-myth-wukong-bishui-beast-staff.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/94/Black-myth-wukong-bishui-beast-staff.jpg",
+        "source_file": "215.Weapons.md"
+      },
+      "document": "In a dimly lit, close-up shot, a figure with simian features wearing ornate armor holds an elaborate staff. The staff is the central focus, featuring a detailed golden sculpture of a mythical beast's head at its top."
+    },
+    {
+      "fused_score": 0.3225162267684936,
+      "bm25_score": 0.0,
+      "dense_score": 0.4607374668121338,
+      "metadata": {
+        "alt_text": "Wukong Bamboo 25.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/29/Wukong_Bamboo_25.jpg",
+        "source_file": "63.Guangmou.md"
+      },
+      "document": "This is a screenshot from a third-person video game set in a lush bamboo forest. The player character, a monkey-like figure with a tail and a staff on their back, is in a combat stance facing an enemy named \"Guangmou\" and a shadowy creature. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.32160440683364866,
+      "bm25_score": 0.0,
+      "dense_score": 0.4594348669052124,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e3/Wukong_BlackWind_1.jpg",
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "alt_text": "Wukong BlackWind 1.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a character from behind holding a gnarled staff. The character stands before the dark entrance to a location identified by on-screen text as \"Black Wind Cave,\" with the name also displayed in Chinese characters (黑风洞). The cave is situated in a rocky, moss-covered environment, with a large tree whose branches, adorned with hanging paper talismans, extend over the entrance. A small, glowing green object is visible in the shadows to the right."
+    },
+    {
+      "fused_score": 0.31882330179214474,
+      "bm25_score": 0.0,
+      "dense_score": 0.45546185970306396,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/65/Cloud-Patterned_Stone_Staff_2.jpg",
+        "alt_text": "Cloud-Patterned Stone Staff 2.jpg",
+        "source_file": "222.Cloud-Patterned_Stone_Staff.md"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, displaying the details for a \"Rare\" weapon called the \"Cloud-Patterned Stone Staff\". The staff has an Attack value of 60, a Defense of 30, and a unique effect that \"Moderately increases the Damage executed by charged Smash Heavy Attacks.\" A character model is shown holding the weapon, and a quote is displayed at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3184557199478149,
+      "bm25_score": 0.0,
+      "dense_score": 0.4549367427825928,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6a/Wandering_Wight_.jpg",
+        "source_file": "270.Cat_Eye_Beads.md",
+        "alt_text": "Wandering Wight .jpg"
+      },
+      "document": "This is a third-person view of a character holding a staff, running along a muddy path in a dark, misty forest. In the distance, a massive, giant-like creature with a patterned head and a red garment stands in their way, surrounded by mossy trees and ancient stone ruins."
+    },
+    {
+      "fused_score": 0.3156948924064636,
+      "bm25_score": 0.0,
+      "dense_score": 0.4509927034378052,
+      "metadata": {
+        "alt_text": "Wukong Guanyin 9.jpg",
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2c/Wukong_Guanyin_9.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a combat scene from a third-person perspective. A player character, holding a long staff, is facing a large, monstrous, levitating enemy named \"Elder Jinchi.\" The enemy, dressed in a tattered robe, is airborne with its lower body glowing with fire and emitting sparks. The confrontation takes place at night in a courtyard in front of a traditional Japanese-style building surrounded by trees."
+    },
+    {
+      "fused_score": 0.3150586128234863,
+      "bm25_score": 0.0,
+      "dense_score": 0.45008373260498047,
+      "metadata": {
+        "alt_text": "Black-myth-wukong-stormflash-loong-staff.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Black-myth-wukong-stormflash-loong-staff.jpg",
+        "source_file": "215.Weapons.md"
+      },
+      "document": "A close-up shot focuses on an ornate, staff-like weapon with a silver, multi-pronged head and a serpentine figure coiled around its shaft. In the dimly lit background, a large, out-of-focus figure with simian features is visible, wearing elaborate dark armor with gold detailing."
+    },
+    {
+      "fused_score": 0.31481820344924927,
+      "bm25_score": 0.0,
+      "dense_score": 0.44974029064178467,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Willow_Wood_Staff.jpg",
+        "source_file": "216.Willow_Wood_Staff.md",
+        "alt_text": "Willow Wood Staff.jpg"
+      },
+      "document": "This is a screenshot of a video game's equipment menu. A monkey-like character is viewing the details of a \"Willow Wood Staff,\" which is a \"Common\" rarity weapon with an attack value of 30. The screen also displays the character's stats and a descriptive text for the staff."
+    },
+    {
+      "fused_score": 0.3146938681602478,
+      "bm25_score": 0.0,
+      "dense_score": 0.449562668800354,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0d/Wukong_Bitter_6.jpg",
+        "alt_text": "Wukong Bitter 6.jpg",
+        "source_file": "23.Bitter_Lake_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a long staff, confronts a large, serpentine creature named \"Chen Loong\" that is emerging from the water in a snowy, rocky environment. The creature is crackling with blue electrical energy, and on-screen dialogue warns that it is a \"nasty piece of work.\" The game's user interface, including health bars and ability icons, is visible."
+    },
+    {
+      "fused_score": 0.3145597279071808,
+      "bm25_score": 0.0,
+      "dense_score": 0.4493710398674011,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/42/Black_Mountain_Taiyi.jpg",
+        "source_file": "421.Celestial_Taiyi_Pill_Locations.md",
+        "alt_text": "Black Mountain Taiyi.jpg"
+      },
+      "document": "This is a video game screenshot depicting a monkey-like character holding an ornate staff. The character stands on a weathered wooden platform next to a table holding two golden bowls. The setting is a dark, lush grotto with a stone pagoda, a waterfall cascading down a mossy cliff, and bamboo plants in the background. Fallen leaves are scattered across the platform and float in the air."
+    },
+    {
+      "fused_score": 0.10367838075209079,
+      "bm25_score": 0.34559460250696933,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/62/Wukong_Bamboo_35.jpg",
+        "alt_text": "Wukong Bamboo 35.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a dark, forested environment. The player's character, armed with a staff, is on a rickety wooden bridge and is confronting a hostile, beast-like creature further ahead. The game's user interface, including health bars and ability icons, is visible, along with subtitles at the bottom that read, \"Come, come! Help a big brother and give them a drubbing!\""
+    },
+    {
+      "fused_score": 0.09492614093966731,
+      "bm25_score": 0.31642046979889105,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Yellow_35.jpg",
+        "alt_text": "Wukong Yellow 35.jpg"
+      },
+      "document": "This is a screenshot from a video game, set within the weathered stone courtyard of a temple or ruin. In the center, a warrior with monkey-like features, clad in ornate armor and holding a staff, stands ready. To the right, a large, anthropomorphic pig-like creature sits on the ground. The background is dominated by a massive, carved statue and walls filled with smaller figures in niches. Subtitles at the bottom read, \"It's the right time now. I'm taking it to the right place to give it a try.\""
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.06702394420116595,
+      "bm25_score": 0.22341314733721981,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Black-myth-wukong-celestial-nonary-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-nonary-pill.jpg"
+      },
+      "document": "A decorative object is shown against a solid black background. It features a textured, golden sphere that appears to be floating above a bowl shaped like a lotus flower. The lotus bowl has layered petals with a rustic, multi-toned finish in shades of dark blue, black, and bronze."
+    },
+    {
+      "fused_score": 0.06411708281500741,
+      "bm25_score": 0.21372360938335805,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "377.Crafting_Materials.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/31/Black-myth-wukong-celestial-ribbon.jpg",
+        "alt_text": "Black-myth-wukong-celestial-ribbon.jpg"
+      },
+      "document": "This is a digital illustration of a mat with a blue and purple gradient, partially rolled up against a solid black background."
+    },
+    {
+      "fused_score": 0.0621877679581444,
+      "bm25_score": 0.20729255986048134,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d5/Wukong_BlackWind_10.jpg",
+        "alt_text": "Wukong BlackWind 10.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game, set in a dark, leaf-strewn clearing at night. The player's character is confronting a swirling vortex of dark energy and white light particles. An on-screen health bar identifies this entity as the \"Black Wind King,\" with a line of dialogue below it that reads, \"I am the Black Wind!\"."
+    },
+    {
+      "fused_score": 0.06163866628201548,
+      "bm25_score": 0.20546222094005162,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "451.Apramana_Bat_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d8/Apramana_bat_location.jpg",
+        "alt_text": "Apramana bat location.jpg"
+      },
+      "document": "This is a third-person video game screenshot set in a bleak, snowy, and rocky landscape. The player character, a warrior-like figure in red and black attire carrying a long staff, is running through the snow. In the background, the massive, snow-dusted skeleton of a gigantic, serpentine creature arches over the terrain. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.06087550362918631,
+      "bm25_score": 0.20291834543062104,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/32/Wukong_BlackWind_8.jpg",
+        "alt_text": "Wukong BlackWind 8.jpg"
+      },
+      "document": "This is a screenshot from a video game, capturing a combat scene in a dark, outdoor courtyard in front of a traditional-style building. A character, viewed from behind, is facing a large, muscular, bald enemy identified by a health bar as \"Black Wind King.\" The enemy is in mid-air, wielding a long staff and creating a bright, shattering impact effect above."
+    },
+    {
+      "fused_score": 0.06072867265414485,
+      "bm25_score": 0.2024289088471495,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b8/Black-myth-wukong-fire-date-seed.jpg",
+        "alt_text": "Black-myth-wukong-fire-date-seed.jpg"
+      },
+      "document": "Against a solid black background, a dark, footed tray with a metallic sheen holds five small, light-colored, round objects."
+    },
+    {
+      "fused_score": 0.06072867265414485,
+      "bm25_score": 0.2024289088471495,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1d/Black-myth-wukong-millenium-ginseng-seed.jpg",
+        "alt_text": "Black-myth-wukong-millenium-ginseng-seed.jpg"
+      },
+      "document": "A shallow, dark, square tray holds several small, round, shriveled reddish-brown objects against a solid black background."
+    },
+    {
+      "fused_score": 0.06002228549783699,
+      "bm25_score": 0.20007428499278998,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/43/Black-myth-wukong-Cuo-Jin-Yin-Belt-Hook.jpg",
+        "alt_text": "Black-myth-wukong-Cuo-Jin-Yin-Belt-Hook.jpg"
+      },
+      "document": "A close-up photograph displays an ornate, double-headed, serpent-like object against a plain black background. The creature's curved body is decorated with intricate, scale-like patterns in shades of turquoise and blue, accented with metallic gold or bronze designs. One head features large, protruding black eyes and swirling patterns, while a second, more stylized head is depicted on the side of its body."
+    },
+    {
+      "fused_score": 0.05866192583385564,
+      "bm25_score": 0.19553975277951882,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5a/Black-myth-wukong-celestial-pear-seeds.jpg",
+        "alt_text": "Black-myth-wukong-celestial-pear-seeds.jpg"
+      },
+      "document": "A small, dark, square tray holds several round, lumpy, reddish-brown objects. The entire item is set against a plain black background."
+    },
+    {
+      "fused_score": 0.05768042217250542,
+      "bm25_score": 0.1922680739083514,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/17/Black-myth-wukong-gold-button.jpg",
+        "alt_text": "Black-myth-wukong-gold-button.jpg"
+      },
+      "document": "A polished golden sculpture of a stylized, smiling figure is set against a plain black background. The figure is in a seated or crouching pose next to a golden sphere."
+    },
+    {
+      "fused_score": 0.057518664927998564,
+      "bm25_score": 0.19172888309332856,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c6/Wukong_BlackWind_33.jpg",
+        "alt_text": "Wukong BlackWind 33.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a boss battle in a dark, wooded area with scattered fires. A massive, black, bear-like creature with glowing red eyes, identified by a health bar as \"Black Bear Guai,\" is in mid-air, seemingly performing a powerful downward attack on the player character below. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.056731222134384036,
+      "bm25_score": 0.18910407378128014,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/42/Cat_Eye_Beads_.jpg",
+        "alt_text": "Cat Eye Beads .jpg"
+      },
+      "document": "A coiled string of spherical beads is set against a solid black background. The beads are two-toned, with one part being a polished, vibrant green and the other a rough-textured, light beige."
+    },
+    {
+      "fused_score": 0.056731222134384036,
+      "bm25_score": 0.18910407378128014,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "349.Soaks.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c3/Black-myth-wukong-flame-mediator.jpg",
+        "alt_text": "Black-myth-wukong-flame-mediator.jpg"
+      },
+      "document": "A digital illustration shows a shallow, dark, stone-like bowl against a black background. Inside the bowl are several lumpy, glistening red pieces of various sizes."
+    },
+    {
+      "fused_score": 0.05581275675490098,
+      "bm25_score": 0.1860425225163366,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0a/Black-myth-wukong-chu-bai-spear.jpg",
+        "alt_text": "Black-myth-wukong-chu-bai-spear.jpg"
+      },
+      "document": "A figure with simian-like features is shown in dim lighting, wearing ornate black and gold armor. They are holding a large, intricately crafted polearm with a silver and gold blade."
+    }
+  ]
+}

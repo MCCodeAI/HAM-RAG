@@ -1,0 +1,796 @@
+{
+  "question": "Can you give a introduction to Rusty-Gold Cart in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "gemini-2.5-pro"
+  },
+  "filename": "142.Rusty-Gold_Cart-3.md",
+  "difficulty": "2",
+  "doc_difficulty": "3",
+  "text_results": [
+    {
+      "fused_score": 0.8021355748176575,
+      "bm25_score": 1.0,
+      "dense_score": 0.7173365354537964,
+      "metadata": {
+        "source_file": "142.Rusty-Gold_Cart.md",
+        "h1_title": "Rusty-Gold Cart",
+        "chunk_index": 1
+      },
+      "document": "Rusty-Gold Cart is a Yaoguai Chief boss fight that you'll go up against toward the end of Chapter 5 in Black Myth: Wukong. This is the final of the Five Element Carts and will allow you to get into the Chapter's Secret Area - Bishui Cave."
+    },
+    {
+      "fused_score": 0.7041660145612582,
+      "bm25_score": 0.9598334880974639,
+      "dense_score": 0.5945942401885986,
+      "metadata": {
+        "source_file": "211.How_to_Unlock_the_Chapter_5_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 5 Secret Area",
+        "chunk_index": 1
+      },
+      "document": "Completing an NPC's questline in Chapter 5 of Black Myth: Wukong will unveil a secret area and hidden bosses. The Five Element Carts guard passages throughout the Flaming Mountains, but you'll need to beat four of them if you want to enter Bishui Cave. Here's everything you need to know to complete this questline, including a detailed walkthrough below. \n\n  1. Defeat the Pale-Axe Stalwart\n  2. Defeat the Brown-Iron Cart\n  3. Defeat Gray-Bronze Cart\n  4. Speak to Pale-Axe Stalwart Again\n  5. Defeat Crimson-Silver Cart\n  6. Find the Cooling Slope\n  7. Defeat Rusty-Gold Cart\n  8. Speak to the Pale-Axe Stalwart One More Time"
+    },
+    {
+      "fused_score": 0.6732698253040266,
+      "bm25_score": 0.9522155295626165,
+      "dense_score": 0.5537216663360596,
+      "metadata": {
+        "source_file": "211.How_to_Unlock_the_Chapter_5_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 5 Secret Area",
+        "h1_content": "Completing an NPC's questline in Chapter 5 of Black Myth: Wukong will unveil a secret area and hidden bosses. The Five Element Carts guard passages throughout the Flaming Mountains, but you'll need to beat four of them if you want to enter Bishui Cave. Here's everything you need to know to complete this questline, including a detailed walkthrough below.\n1. Defeat the Pale-Axe Stalwart\n2. Defeat the Brown-Iron Cart\n3. Defeat Gray-Bronze Cart\n4. Speak to Pale-Axe Stalwart Again\n5. Defeat Crimson-Silver Cart\n6. Find the Cooling Slope\n7. Defeat Rusty-Gold Cart\n8. Speak to the Pale-Axe Stalwart One More Time",
+        "h2_title": "Speak to the Pale-Axe Stalwart One More Time",
+        "chunk_index": 10
+      },
+      "document": "Once the Rusty-Gold Cart is beaten, speak to the Pale-Axe Stalwart who lies by a rock nearby. After the conversation and the cutscene, you can then approach the frozen-over entrance and break through to head inside."
+    },
+    {
+      "fused_score": 0.5998196944689593,
+      "bm25_score": 0.5772246867735655,
+      "dense_score": 0.6095032691955566,
+      "metadata": {
+        "source_file": "137.Crimson-Silver_Cart.md",
+        "h1_title": "Crimson-Silver Cart",
+        "chunk_index": 1
+      },
+      "document": "Crimson-Silver Cart is a Yaoguai Chief boss fight that you'll go up against after defeating the Keeper of the Flaming Mountains and the Yin-Yang Fish in The Emerald Hall during Chapter 5 in Black Myth: Wukong. Blocking the pathway from top of the mountain, the cart is just one of the Five Element Carts you'll need to fight in this Chapter. \n\n\n\nFrom The Emerald Hall altar, go right and continue along the main path head up the stairs and onto the ashen path. Follow it up and around to the left, crossing over the bridge and heading toward the archway in the distance. \n\n\n\nStep through the archway and look to the left to see a treasure chest. Open this to find Blood of the Iron Bull and gold pieces. Proceed up the stairs to the right, past the bull guard, and fire will start to rain down on you -- which you know means another cart is not far off! \n\n\n\nTake the stairs up to the right and follow these up and into the dark cave. Then go right again, and up the next set of stairs to find the Crimson-Silver Cart"
+    },
+    {
+      "fused_score": 0.5536386143527778,
+      "bm25_score": 0.4625863271827014,
+      "dense_score": 0.5926610231399536,
+      "metadata": {
+        "source_file": "130.Brown-Iron_Cart.md",
+        "h1_title": "Brown-Iron Cart",
+        "chunk_index": 1
+      },
+      "document": "Brown-Iron Cart is a Yaoguai Chief boss fight that you'll go up against at the start of Chapter 5 in Black Myth: Wukong. Blocking the pathway from the Ashen Pass to the Camp of Seasons, the cart is just one of the Five Element Carts you'll need to fight in this Chapter."
+    },
+    {
+      "fused_score": 0.5514785887959671,
+      "bm25_score": 0.4642791357845307,
+      "dense_score": 0.5888497829437256,
+      "metadata": {
+        "source_file": "132.Gray-Bronze_Cart.md",
+        "h1_title": "Gray-Bronze Cart",
+        "chunk_index": 1
+      },
+      "document": "Gray-Bronze Cart is a Yaoguai Chief boss fight that you'll go up against at the start of Chapter 5 in Black Myth: Wukong. Blocking the pathway to the Ashen Pass II, the cart is just one of the Five Element Carts you'll need to fight in this Chapter."
+    },
+    {
+      "fused_score": 0.38587335944175716,
+      "bm25_score": 0.0,
+      "dense_score": 0.5512476563453674,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "380.Gold_Ridge_Beast.md",
+        "h1_title": "Gold Ridge Beast"
+      },
+      "document": "The Gold Ridge Beast is one of the Treasures in Black Myth: Wukong. Unlike other Crafting Materials, this can be sold as soon as you get it. \n\nThe item has no practical use, besides giving you some extra Will once sold. This is the highest rarity of Treasure and there is only one in the game. \n\n\n\nThe Gold Ridge Beast can be found in Chapter 2 - Yellow Wind Ridge within the secret Kingdom of Shahali area. It is located in a chest on the far side of the area. You must open this chest before you defeat Fuban as the area becomes inaccessible once the boss is defeated. \n\n\n\nA full walkthrough of how to access this area can be found below: \n\nBe sure to sell it at a vendor or the Shrine store as soon as you can. \n\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Weapons locations and Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.3794287025928497,
+      "bm25_score": 0.0,
+      "dense_score": 0.542041003704071,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Forest of Wolves Walkthrough",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi. \n\n  * **Jump to A Section:**\n* **Front Hills**\n  - Yaoguai Chief - Bullguard\n* **Outside the Forest**\n  - Yaoguai Chief - Guangzhi\n* **Guanyin Temple**\n  - Yaoguai King - Lingxuzi"
+    },
+    {
+      "fused_score": 0.3744138598442077,
+      "bm25_score": 0.0,
+      "dense_score": 0.5348769426345825,
+      "metadata": {
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md",
+        "h1_title": "Chapter 2 Walkthrough Sections",
+        "chunk_index": 2
+      },
+      "document": "Chapter 2 of Black Myth: Wukong takes place in the arid badlands of the Yellow Wind Ridge, where a mysterious Rat Sage has taken control of the region with his Yaoguai army. \n\nSee the links below to get started with help for a particular section: \n\n  * **Sandgate Village**\n* **Fright Cliff**\n* **Crouching Tiger Temple**\n* **Yellow Sand Formation**\n* **Chapter 2 Secret - Kingdom of Sahali**"
+    },
+    {
+      "fused_score": 0.3711623668670654,
+      "bm25_score": 0.0,
+      "dense_score": 0.5302319526672363,
+      "metadata": {
+        "source_file": "35.Chapter_5_-_Golden_Child,_Crimson_Blood.md",
+        "h1_title": "Chapter 5 - Golden Child, Crimson Blood",
+        "chunk_index": 1
+      },
+      "document": "Golden Child, Crimson Blood is the fifth Chapter of Black Myth: Wukong, taking place in The Flaming Mountains where five element carts guard the mysteries of the region. This Walkthrough is divided up by the major regions in this chapter marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way."
+    },
+    {
+      "fused_score": 0.36734460592269896,
+      "bm25_score": 0.0,
+      "dense_score": 0.5247780084609985,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "h1_title": "Sandgate Village Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 2 begins at the outskirts of a Village in the Yellow Wind Ridge, which spreads out to reach multiple areas. Below you'll find a guide for the first major area of Yellow Wind Ridge: Sandgate Village, as well as how to defeat its many bosses that include Lang-Li-Guhh-Baw, the Earth Wolf, the King of Flowing Sands and his First and Second Rat Princes. \n\n  * **Jump to A Section:**\n* **Village Entrance**\n  - Yaoguai Chief - Lang-Li-Guhh-Baw\n  - Yaoguai Chief - Earth Wolf\n  - Yaoguai Chief - King of Flowing Sands and Second Rat Prince\n* **Valley of Despair**\n  - Yaoguai Chief - First Prince of Flowing Sands\n\n\n\nIn Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.3646165311336517,
+      "bm25_score": 0.0,
+      "dense_score": 0.5208807587623596,
+      "metadata": {
+        "h1_title": "Chapter 2 Secret - Kingdom of Sahali Walkthrough",
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "h2_title": "How to Access the Kingdom of Sahali",
+        "h1_content": "The Kingdom of Sahali is a Secret Area found in Chapter 2's Yellow Wind Ridge of Black Myth Wukong. Below you'll find a guide to accessing the kingdom of the past by undertaking the Drunk Boar's Questline to find a Sobering Stone, and how to defeat the Tiger Vanguard and secret Yaoguai King Boss, Fuban.\n* Jump to a Section:\n* **How to Access the Kingdom of Sahali**\n- Yaoguai Chief - \"Tiger Vanguard\"\n* **Sandgate Bound**\n- Yaoguai King - Fuban\nThis Chapter 2 Secret can only be accessed by meeting the Yellow-Robed Square in Fright Cliff (aka the Drunken Boar), and helping him in his search for the \"Realm of Gold\" which requires a few steps (and for you to best him in combat).",
+        "chunk_index": 2
+      },
+      "document": "In order to unlock this secret area, you need to find the Drunk Boar (the Yellow-Robed Squire) who can be found in the Rockrest Flat part of the Fright Cliff region in Chapter 2. Head straight to the back of the area from the shrine to find a small breakable wooden fence protected by a Spearbone enemy.\nIn this large open field, you’ll find a friendly boar-like Guai resting on a rock. He’s apparently extremely inebriated, and needs you to help him find something to sober him up. He’ll mention “Windrest” if you talk to him again, providing a clue to where you can find such an ingredient.\nThere are two ways to get the item required:\n* If you complete the Man-in-Stone’s questline, you’ll find that the Man-in-Stone sells a **Sobering Stone** if you don’t want to explore.\n* To locate the stone itself, you’ll need to head through the Yellow Wind Formation to the Windrest Hamlet, which is across the Windrest Bridge up the road past the Crouching Tiger Temple. Once you enter the hamlet, take a left to find a large building guarded by a Rat Soldier and Rat Imperial Guard. On the left side when looking at the large building, defeat a Blazebone monster, and then look to the right for a small alcove, where you can spot a glowing pot. Break the pot, and you’ll find the **Sobering Stone**.\nWhen you return it to the Drunken Boar, he’ll thank you, and declare that he’s now off in search of a meaty meal. He doesn’t actually want you to get some for him, and will set off himself to the Crouching Tiger Temple.\nAt the temple entrance, start to head up the stairs, and then turn right before the top — opposite where the Meditation Spot is. You’ll find the Boar resting against a far wall under one of the giant tiger sculptures.He’ll complain of the poor meat quality, and instead ask that you bring him a **Jade Lotus**. If you don’t already have plenty gathered, you’ll find Jade Lotus to harvest in most ponds and bodies of water, like the one right at the start of the chapter.\nWhen you give the Boar the Jade Lotus, he’ll relay some interesting information about a “Realm of Gold” that he’s seeking. Apparently he spoke to one of the rats, who said “our senior brother gave me a piece of gold. I’ll need it here when the time’s right.” He’ll then proclaim that the time is right, and will leave the temple.\nThis “senior brother” is the First Prince of Flowing Sand — aka the giant rat Yaoguai Chief that you can fight in the Valley of Despair on the road from Sandgate Village to the Crouching Tiger Temple. If you didn’t kill the rat king, he’ll summon the prince to fight you. Otherwise, you can use the Pungent Flesh Chunk to summon and defeat him yourself. He’ll drop the Arhat Gold Piece when defeated, which is the gold the Boar needs.\nThe Boar will actually return to near where you first met him at the Rockrest Flat area of the Fright Cliff. However, instead of sitting on a rock, he’ll now be standing over by the stairs leading to a large door you can’t access yet.\nUnfortunately, he’s not too pleased that you’re in possession of the gold, and will challenge you to a duel. Upon defeat, he’ll relent and offer to let you join him in exploring the Realm of Gold together, before vanishing off behind the giant gate up the stairs.\nOnce you follow him through the large gate with the small crawlspace, you’ll find yourself overlooking an ancient and forgotten kingdom, and suddenly be transported into the past and into the Kingdom of Sahali"
+    },
+    {
+      "fused_score": 0.35973766446113586,
+      "bm25_score": 0.0,
+      "dense_score": 0.5139109492301941,
+      "metadata": {
+        "chunk_index": 3,
+        "h1_title": "The Forest of Wolves",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md"
+      },
+      "document": "While he may not be Sun Wukong, the Destined One is not above a bit of trickery and foolishness — as evidenced by luring some lesser Wolf Guais into trying to take a bite out of him disguised as a peach. \n\n\n\nThese basic enemies, the Wolf Scout and Wolf Swornsword, are perfect for getting a feel for some real combat. They tend to attack fairly slowly and draw out their sword slices giving you ample time to dodge even while using light combo attacks. \n\n\n\nSince the Destined One can dodge mid-attack, you should press your offense while dealing with these foes, and watch their movements to find the right time to leap out of the way. Your light combo attack comes in four sustained attacks, culminating in a strong overhead slam when performed uninterrupted. \n\nDefeating each of them will earn you a fair bit of Experience - seen by the yellow bar in the top right corner, as well as a bit of “**Will** ”, which serves as a form of currency. Given that you’ll need both to succeed in your adventure, it’s usually best to take on enemies you encounter rather than running past them. \n\n\n\nA voice will call out as you defeat the first two enemies, and we’ll be meeting the owner of this voice soon enough. For now, head straight up the woodland path, and you should spot a red plant to the right. Pluck it to gain some **Aged Ginseng** \\- a crafting material that we won’t be able to make use of until Chapter 2, but there’s no reason you can’t start stocking up on them now! \n\n\n\nWhen you reach the next Wolf Scout, you’ll be prompted to perform a Heavy Attack. Heavy Attacks work a bit differently here than in most other games: The more you land hits, the more your Focus bar in the bottom right corner grows. When it fills, you’ll gain a Focus Point, which allows you to add a Heavy Attack into your Light Attack Combos for massive damage. While you can still perform a Heavy Attack on its own, it will lack added punch without that Focus Point, and can’t be included in a combo attack without it. \n\nAlternatively, you can simply hold the Heavy Attack button to begin charging up your Focus, and letting go of the button will unleash the attack, which can be devastating on slow or unsuspecting enemies. It’s important to note that Focus won’t decay from performing light attacks, but you can’t keep the Focus from charging up, so knowing when to use which type of heavy attack can prove useful. \n\nHead up the stone stairway into a narrow path full of boulders, where the path splits in two: \n\n\n\nThe route on the left leads down to a Wolf Scout guarding a small gold chest, which contains 5 **Tiny Piece of Gold** \\- an item that can be sold at shops to earn more Will. \n\n\n\nTaking the path to the right leads to a stronger Wolf Stalwart. armed with a large axe. He’s built a bit tougher than the others, and has some hard-hitting and long reaching swings with his axe, as well as a quick shove attack that’s hard to anticipate and dodge before he follows it with a chop. \n\nIf you take a few hits, remember that you have a gourd of healing drink that you can use (LB/L1) to replenish a bit of your health, but it can only be used a few times. \n\n\n\nWith both enemies dead, you should start to notice a trail of gold leading you down the main path toward a shrine in a small rocky ravine. \n\nThese Shrines are your checkpoints, and offering incense at them will allow you to rest up, refill your healing gourd, travel to other shrines, and much more (some enemies — but not all — will respawn as well). You’ll also meet the owner of the voice on the wind - the Keeper of Black Wind Mountain. \n\nThis friendly guy will be your guide and mentor for this part of the world, and will bid you to set out in search of Guanyin Temple, which burned down long ago but has since been rebuilt - but not by human hands. As the Keeper departs, he’ll bestow you with the Incense Trail Talisman, which can let you warp back to the last Shrine you rested at."
+    },
+    {
+      "fused_score": 0.35763418674468994,
+      "bm25_score": 0.0,
+      "dense_score": 0.5109059810638428,
+      "metadata": {
+        "h1_title": "Endings Explained",
+        "h1_content": "Black Myth: Wukong has two endings and you can experience both in one playthrough if you complete them in the right order. One is the ending that happens naturally at the end of the game but is considered the bad ending, while the other is a secret ending only achieved by finding and completing several hidden areas and a side quest. On this page, we'll detail what both of the endings mean for The Destined One.",
+        "chunk_index": 2,
+        "source_file": "45.Endings_Explained.md",
+        "h2_title": "The Story So Far"
+      },
+      "document": "Black Myth: Wukong begins with Wukong fighting Erlang, The Sacred Divinity, and the Heavenly Kings. Despite putting up a good fight, Erlang and the kings are too strong, and Wukong runs off to the woods.\nErlang manages to catch up to Wukong and causes him to fall. And so, at the top of a mountain, Sun Wukong's story comes to an end and he's shown trapped inside of a rock.\nWe cut to The Old Monkey teaching a group about the tales of Sun Wukong, and he mentions the six relics where Wukong split himself. There is just one monkey who can venture through the lands to try and collect each of the Six Senses of the Great Sage, known as The Destined One."
+    },
+    {
+      "fused_score": 0.3575556635856628,
+      "bm25_score": 0.0,
+      "dense_score": 0.5107938051223755,
+      "metadata": {
+        "h1_title": "Bronze Set",
+        "source_file": "245.Bronze_Set.md",
+        "chunk_index": 1
+      },
+      "document": "The Bronze Set of Armor and Gear in Black Myth: Wukong consists of four Rare pieces. It is advanced, with two special stats, and a Unique Effect too. The Bronze Set of Armor and Gear comes with: \n\n  * Bronze Monkey Mask (headgear) - 16 Defense, 3% Burn Resistance\n  * Bronze Brocade Battlerobe (body) - 29 Defense\n  * Bronze armguard (arms) - 12 Defense, 4% Burn Resistance, Performing light attack folling Evanescene directly triggers the finisher of light attack combo\n  * Bronze Buskins (legs) - 17 Defense\n\nThe Set Bonus for the Ebongold Set is: \n\n  * Evil Crasher - Deals addition damage to the enemy upon crashing their immobilization (2 pieces equipped)\n  * Upon crashing the immobilization of the enemy, massively reduces the cooldown for Immobilize spell (4 pieces equipped)\n\nThe full Bronze Set of Armor and Gear is located within the secret area of Chapter 1 - Black Wind Mountain. You can craft the pieces once you defeat Elder Jinchi in the Secret: Ancient Guanyin Temple area. To access this area, you will need to ring all three bells in Black Wind Mountain \n\nOur video guide below has a full breakdown of how to access this secret area: \n\nThe Bronze Set of Armor and Gear can be crafted, as it is the only way to get it. To craft it you need the following: \n\n  * 4 Yarn, 1 Silk, 810 Will - headgear\n  * 5 Yarn, 2 Silk, 2,100 Will - body\n  * 1 Yarn, 1 Silk, 810 Will - arms\n  * 2 Yarn, 1 Silk, 1,080 Will - legs\n\nThe armor can also be upgraded, with Silk and Cold Iron Leaves once you reach Chen Loong and open the Zodiac Realm in The New West in Chapter 3. \n\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Weapons locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.3571868300437927,
+      "bm25_score": 0.0,
+      "dense_score": 0.510266900062561,
+      "metadata": {
+        "h1_title": "Chapter 2 - Yellow Sand, Desolate Dusk",
+        "chunk_index": 1,
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md"
+      },
+      "document": "Yellow Sand, Desolate Dusk is the second Chapter of Black Myth Wukong, taking place on the Yellow Wind Ridge where the Destined One meets a strange headless musician. This Walkthrough is divided up by the major regions in this chapter within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way."
+    },
+    {
+      "fused_score": 0.3559882879257202,
+      "bm25_score": 0.0,
+      "dense_score": 0.5085546970367432,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "257.Golden_Set.md",
+        "h1_title": "Golden Set"
+      },
+      "document": "The Golden Set of Armor and Gear in Black Myth: Wukong consists of four Legendary pieces. It is high-end, mid-game gear. The Golden Set of Armor and Gear comes with: \n\n  * Golden Mask of Fury (headgear) - 32 Defense, Upon successful hits from Spirit skills, grants massive Focus upon reverting\n  * Golden Embroidered Shirt (body) - 65 Defense\n  * Golden Armguard (arms) - 26 Defense, 5% Chill Resistance\n  * Golden Greaves (legs) - 39 Defense\n\nThe Set Bonus for the Golden Set is: \n\n  * Gilded Radiance - For a short duration after performing a spirit skill or using a Vessel considerably increases attack (2 pieces)\n  * Upon critical hits and defeats grants a small amount of Qi (4 pieces)\n\nThe full Golden Set of Armor and Gear is located within Chapter 3 - The New West. It is craftable at any Shrine upon finishing the chapter. Simply rest at the next Shrine to unlock it in the crafting menu \n\nThe Golden Set of Armor and Gear can be crafted, as it is the only way to get it. To craft it you need the following: \n\n  * 4 Cold Iron Leaves, 1 Fine Gold Thread, 6,000 Will - headgear\n  * 5 Cold Iron Leaves, 2 Fine Gold Thread, 8,000 Will - body\n  * 1 Cold Iron Leaves, 1 Fine Gold Thread, 3,600 Will - arms\n  * 2 Cold Iron Leaves, 1 Fine Gold Thread, 4,800 Will - legs\n\nThe armor can also be upgraded, with Fine Gold Thread and Cold Iron Leaves once you reach Chen Loong and open the Zodiac Realm in The New West in Chapter 3. \n\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Weapons locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.3558445513248443,
+      "bm25_score": 0.0,
+      "dense_score": 0.5083493590354919,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "49.Xu_Dog_Questline.md",
+        "h1_title": "Xu Dog Questline"
+      },
+      "document": "The Xu Dog is a friendly character and merchant you can meet in Chapter 2 of Black Myth Wukong. This character will teach you the art of crafting consumable medicine, and eventually allow you to invest in passive buffs."
+    },
+    {
+      "fused_score": 0.3550068736076355,
+      "bm25_score": 0.0,
+      "dense_score": 0.5071526765823364,
+      "metadata": {
+        "source_file": "7.Chapter_1_-_Black_Cloud,_Red_Fire.md",
+        "chunk_index": 2,
+        "h1_content": "Black Cloud, Red Fire is the first Chapter of Black Myth Wukong, taking place on Black Wind Mountain where the Destined One starts his adventure. This Walkthrough is divided up by the major regions in this chapter within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way.",
+        "h2_title": "Chapter 1 Walkthrough Sections",
+        "h1_title": "Chapter 1 - Black Cloud, Red Fire"
+      },
+      "document": "**Chapter 1** of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins.\nSee the links below to get started with help for a particular section:\n* **Forest of Wolves**\n* **Bamboo Grove**\n* **Black Wind Cave**\n* **Chapter 1 Secret - Ancient Guanyin Temple**"
+    },
+    {
+      "fused_score": 0.3545680701732635,
+      "bm25_score": 0.0,
+      "dense_score": 0.5065258145332336,
+      "metadata": {
+        "h1_title": "Snowhill Path Walkthrough",
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong's Chapter 3 begins in the freezing mountain trail toward The New West. Below you'll find a guide for the first major area of The New West: Snowhill Path, as well as how to win your first encounter with Macaque Chief, and defeat the mighty Kang-Jin Loong. \n\n  * **Jump to a Section:**\n* **Frost-Clad Pat**\n  - Yaoguai Chief - Macaque Chief\n* **Mirrormere**\n  - Yaoguai Queen - Kang-Jin Loong\n\nIn Black Myth Wukong's third chapter, the Destined One will travel far from the arid deserts to the snowy mountaintops of The New West, where you'll spy an odd character masquerading as a statue. \n\nOnce you've taken off your own disguise, you'll find yourself in a frozen cave full of giant statues with only one way forward. That way is blocked by a tough looking new enemy, the Monk Supporter. \n\n\n\nThese foes are fairly slow but durable, and will use the large stones they carry to try pummeling you with. Thankfully, they are fairly susceptible to being deflected with Rock Solid. \n\n\n\nHead up the stairs at the end of the path to reach a high ledge in the cave, and on the way down you'll meet another new enemy. These Cyan Bats like to cling to ceiling and drop down to ambush you. While they are way less durable than the Swift Bats of the Yellow Wind Ridge, they can dive at you with their spears, or send ice attack projectiles your way that will try to inflict you with frostbite. If they try to dart out of reach, use the Thrust Stance to chase them down. \n\n\n\nBe sure to look to the left as you head down from the ledge, and you'll find a small pool of water with some Jade Lotus, and another Monk Supporter guarding a**Small Chest** , likely containing some Cold Iron Leaves and other materials. \n\n\n\nHead upwards to a break in the cave as the snowy wind billows down, and prepare for the low visibility to mask another Cyan Bat hiding around the corner."
+    },
+    {
+      "fused_score": 0.26769919996111363,
+      "bm25_score": 0.8923306665370455,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "302.Flame_Orb.md",
+        "h1_title": "Flame Orb",
+        "h1_content": "The Flame Orb is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu.\nWith the Flame Orb equipped your Burn resistance is moderately increased, which is especially useful in the Flaming Mountains.\nCurios items in Black Myth: Wukong can't be upgraded, so you can't increase their power or potency. Therefore, the item will stay at its current power throughout the game. If you want a better buff or something else to fit your build, you will need to switch it out.",
+        "h2_title": "Black Myth: Wukong Flame Orb Location",
+        "chunk_index": 2
+      },
+      "document": "The Flame Orb is dropped upon defeating the Rusty-Gold Cart in The Flaming Mountains.\nFor even more guides and tips on finding all the items, be sure to check out our other guides. These include a breakdown of the Drinks locations, Soaks locations, where to find new Weapons, and all the Armor and Gear sets in the game."
+    },
+    {
+      "fused_score": 0.25373202996562794,
+      "bm25_score": 0.8457734332187598,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "38.Field_of_Fire_Walkthrough.md",
+        "h1_title": "Field of Fire Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "Field of Fire is the third main area of Chapter 5 in Black Myth: Wukong. Below, you'll find a detailed walkthrough of all the possible bosses there are to defeat in this section, along with conclusions to side quests, and key items to collect. \n\n  * **Jump to a Section:**\n* **Ashen Pass III**\n  - Boss Fight - Nine-Capped Lingzhi Guai\n* **Cooling Slope**\n  - Yaoguai Chief - Flint Vanguard\n  - Yaoguai Chief - Mother of Flamlings\n  - Yaoguai Chief - Baw-Lang-Lang\n  - Yaoguai Chief - Rusty-Gold Cart\n* **Fallen Furnace Crater**\n  - Yaoguai King - Red Boy\n  - Yaoguai King - Yaksha King\n\nAfter defeating the Keeper of the Flaming Mountains, the Yin-Yang Fish, and the Crimson-Silver Cart, you'll have climbed to the top of the Flaming Mountains and be closer to finding out where the Bull King is."
+    },
+    {
+      "fused_score": 0.24356948270621942,
+      "bm25_score": 0.8118982756873981,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "420.Celestial_Nonary_Pill_Locations.md",
+        "h1_title": "Celestial Nonary Pill Locations",
+        "h1_content": "**Celestial Nonary Pills** are items you can find in Black Myth: Wukong that permanently increase your maximum Stamina. Stamina is a core skill in Black Myth: Wukong that affects how far you can sprint and even how many combos you can produce. If you want as much Stamina as possible, here is where you can find each and every Celestial Nonary Pill.\n* Black Wind Mountain Celestial Nonary Pill\n* Yellow Wind Ridge Celestial Nonary Pill\n* Xu-Dog Celestial Nonary Pills\n* The New West Celestial Nonary Pill\n* The Webbed Hollow Celestial Nonary Pill\n* Flaming Mountains Celestial Nonary Pill",
+        "h2_title": "Flaming Mountains Celestial Nonary Pill",
+        "chunk_index": 7
+      },
+      "document": "The Celestial Nonary Pill in the Flaming Mountains is hidden in Chapter 5's secret area. There are a number of steps involved in reaching Bushui Cave. Here's what you need to do:\n* Defeat the Pale-Axe Stalwart at the beginning of Chapter 5. Exhaust all dialogue with him.\n* Defeat the Gray-Bronze Cart.\n* Defeat the Crimson-Silver Cart.\n* Speak to the Pale-Axe Stalwart again at the Crimson-Silver Cart location. Exhaust all dialogue with him.\n* Complete the Iron Ball challenge to remove all barriers on the hill.\n* Head back down the hill and take the new pathway on the left.\n* Run towards the large gate to the right of the Cooling Slope Keeper's Shrine and defeat the Rusty-Gold Cart.\n* Speak to the Pale-Axe Stalwart once again to open the gate to Bushui Cave.\nNow that you've made it to Chapter 5's secret area, fight your way through until you defeat Bottom Takes Top and Top Takes Bottom. Head up the stairs and take the path on the left to find the Celestial Nonary Pill in a small alcove."
+    },
+    {
+      "fused_score": 0.2393751210194341,
+      "bm25_score": 0.7979170700647803,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "35.Chapter_5_-_Golden_Child,_Crimson_Blood.md",
+        "h1_title": "Chapter 5 - Golden Child, Crimson Blood",
+        "h1_content": "Golden Child, Crimson Blood is the fifth Chapter of Black Myth: Wukong, taking place in The Flaming Mountains where five element carts guard the mysteries of the region. This Walkthrough is divided up by the major regions in this chapter marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way.",
+        "h2_title": "List of Chapter 5 Bosses",
+        "chunk_index": 3
+      },
+      "document": "Below you will find a list of all known Bosses in Chapter 5 of Black Myth Wukong, in the order they are listed in the journal. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them.\nName | Location | Reward | Checkbox\n---|---|---|---\nYaoguai Chief Boss List   |Yaoguai Chief Boss List|Yaoguai Chief Boss List|Yaoguai Chief Boss List\nBrown-Iron Cart (in the journal as Five Element Carts) |Woods of Ember (Ashen Pass I)|Refined Iron Sand|**Brown-Iron Cart**\nGray-Bronze Cart (in the journal as Five Element Carts) |Woods of Ember (Height of Ember)|Silk Cold Iron Leaves|**Gray-Bronze Cart**\nCrimson Silver-Cart (in the journal as Five Element Carts) |Furnace Valley (The Emerald Hall)|Refined Iron Sand|**Crimson Silver-Cart**\nRusty-Gold Cart (in the journal as Five Element Carts) |Field of Fire (Cooling Slope)|Flame Orb Cold Iron Leaves Fine Gold Thread Mind Core|**Rusty-Gold Cart**\nFather of Stones |Woods of Ember (Height of Ember)|Refined Iron Sand Knot of Voidness Father of Stones Spirit|**Father of Stones**\nQuick as Fire, Fast as Wind |Woods of Ember (Height of Ember)|Refined Iron Sand Gold Tree Core|**Quick as Fire, Fast as Wind**\nCloudy Mist, Misty Cloud |Furnace Valley (Valley Entrance)|Knot of Voidness Cold Iron Leaves Fine Gold Thread|**Cloudy Mist, Misty Cloud**\nTop Takes Bottom, Bottom Takes Top |Bishui Cave (Purge Pit)|Gold Tree Core Refined Iron Sand|**Top Takes Bottom, Bottom Takes Top**\nFlint Chief |Furnace Valley (Valley Entrance)|Samadhi Fire Crystal Knot of Voidness Flint Chief Spirit|**Flint Chief**\nFlint Vanguard |Field of Fire (Cooling Slope)|Samadhi Fire Crystal Knot of Voidness Silk Cold Iron Leaves Flint Vanguard Spirit|**Flint Vanguard**\nMother of Flamlings |Field of Fire (Cooling Slope)|Samadhi Fire Crystal Silk Cold Iron Leaves Knot of Voidness Mother of Flamlings Spirit|**Mother of Flamlings**\nBaw-Lang-Lang |Field of Fire/ Entrance to Bishui Cave (Cooling Slope)|Tadpole Silk Cold Iron Leaves|**Baw-Lang-Lang**\nNine-Capped Lingzhi Guai (not tracked in the journal) |Field of Fire (Ashen Pass III)|Earth Spirit Cap Silk Cold Iron Leaves Knot of Voidness Nine-Capped Lingzhi Seed|**Nine-Capped Lingzhi Guai**\nYaoguai King List |Yaoguai King List|Yaoguai King List|Yaoguai King List\nYin-Yang Fish |Furnace Valley (The Emerald Hall)|Celestial Ribbon Fine Gold Thread x 2 Yin-Yang Daoist Robe|**Yin-Yang Fish**\nBishui Golden-Eyed Beast |Bishui Cave (Corridor of Fire and Ice)|Bull King's Horn x 3 Bishui Beast Bit Celestial Ribbon Fine Gold Thread Mind Core Daoist's Basket of Fire and Water|**Bishui Golden-Eyed Beast**\nRed Boy |Field of Fire (Fallen Furnace Crater)|N/A|**Red Boy**\nYaksha King |Field of Fire (Fallen Furnace Crater)|Plantain Fan Find Gold Thread Celestial Ribbon Kun Steel 2x Gold Tree Core Mind Core|**Yaksha King**\nCharacter Boss List |Character Boss List|Character Boss List|Character Boss List\nKeeper of the Flaming Mountains |Furnace Valley (The Emerald Hall)|Celestial Ribbon Fine Gold Thread x 2 Yin-Yang Daoist Robe|**Keeper of the Flaming Mountains**\nPale-Axe Stalwart |Woods of Ember (Ashen Pass I)|N/A|**Pale-Axe Stalwart**"
+    },
+    {
+      "fused_score": 0.23568801069871093,
+      "bm25_score": 0.7856267023290364,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "474.Bull_Governor_Spirit.md",
+        "h1_title": "Bull Governor Spirit",
+        "h1_content": "The **Bull Governor** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Bull Governor offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about the Bull Governor, including where to find him, how to defeat him, and what power his Spirit gives you.\n* Bull Governor Location\n* Bull Governor Fight\n* Bull Governor Spirit",
+        "h2_title": "Bull Governor Location",
+        "chunk_index": 2
+      },
+      "document": "The Bull Governor can be found in Bushui Cave, which is the secret area in the Flaming Mountains. Unlocking the secret area and gaining access to Bushui Cave is a long process. Follow these instructions to get there:\n* Defeat the Pale-Axe Stalwart at the beginning of Chapter 5. Exhaust all dialogue with him.\n* Defeat the Gray-Bronze Cart.\n* Defeat the Crimson-Silver Cart.\n* Speak to the Pale-Axe Stalwart again at the Crimson-Silver Cart location. Exhaust all dialogue with him.\n* Complete the Iron Ball challenge to remove all barriers on the hill.\n* Head back down the hill and take the new pathway on the left.\n* Run towards the large gate to the right of the Cooling Slope Keeper's Shrine and defeat the Rusty-Gold Cart.\n* Speak to the Pale-Axe Stalwart once again to open the gate to Bushui Cave.\nOnce you make it into Bushui Cave, continue through the area until you come across Top Takes Bottom, Bottom Takes Top. Climb the stairs after defeating them and follow the path around to the right to find the Bull Governor.\nTurn left before turning right to collect a Celestial Nonary Pill."
+    },
+    {
+      "fused_score": 0.23559642343409265,
+      "bm25_score": 0.7853214114469755,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "141.Baw-Lang_Lang.md",
+        "h1_title": "Baw-Lang Lang",
+        "h1_content": "Baw-Lang-Lang is one of the six frog bosses you can find in Black Myth: Wukong. The fifth of the frogs, Baw-Lang-Lang can only be discovered once you've taken down the Five Element Carts and gained access to Bishui Cave.",
+        "h2_title": "How to Find Baw-Lang-Lang",
+        "chunk_index": 2
+      },
+      "document": "When you've beaten the Rusty-Gold Cart approach the frozen-over entrance and break through to head inside.\nThis doorway will take you to the chapter's secret area called the Bishui Cave. We'd recommend completing this before you finish up the chapter. But there's one last miniboss to fight before you teleport to the secret area.\nAs you head inside the cave, go down the slope. You'll see a large structure in the center of the room that's being hit by the light. This is what will teleport you to Bishui Cave, but first, you'll want to look to the left. Here you can find the fifth of the frog bosses in the game, called Baw-Lang-Lang."
+    },
+    {
+      "fused_score": 0.21517076379234268,
+      "bm25_score": 0.717235879307809,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "473.Top_Takes_Bottom,_Bottom_Takes_Top_Spirit.md",
+        "h1_title": "Top Takes Bottom, Bottom Takes Top Spirit",
+        "h1_content": "**Top Takes Bottom, Bottom Takes Top** are foes that you will face off against in Black Myth: Wukong. Once defeated, Top Takes Bottom and Bottom Takes Top offer up their Spirit for you to absorb, allowing you to use some of their powers for a short time. On this page, we will go over everything you need to know about Top Takes Bottom, Bottom Takes Top, including where to find them, how to defeat them, and what power their Spirit gives you.\n* Top Takes Bottom, Bottom Takes Top Location\n* Top Takes Bottom, Bottom Takes Top Fight\n* Top Takes Bottom, Bottom Takes Top Spirit",
+        "h2_title": "Top Takes Bottom, Bottom Takes Top Location",
+        "chunk_index": 2
+      },
+      "document": "Top Takes Bottom, Bottom Takes Top are enemies you will face in a boss fight in Bushui Cave, which is the secret area in the Flaming Mountains. Unlocking the secret area and gaining access to Bushui Cave is a long process. Follow these instructions to get there:\n* Defeat the Pale-Axe Stalwart at the beginning of Chapter 5. Exhaust all dialogue with him.\n* Defeat the Gray-Bronze Cart.\n* Defeat the Crimson-Silver Cart.\n* Speak to the Pale-Axe Stalwart again at the Crimson-Silver Cart location. Exhaust all dialogue with him.\n* Complete the Iron Ball challenge to remove all barriers on the hill.\n* Head back down the hill and take the new pathway on the left.\n* Run towards the large gate to the right of the Cooling Slope Keeper's Shrine and defeat the Rusty-Gold Cart.\n* Speak to the Pale-Axe Stalwart once again to open the gate to Bushui Cave.\nOnce you get into Bushui Cave, unlock the Purge Pit Keeper's Shrine and keep following the path deeper into the cave to encounter Top Takes Bottom, Bottom Takes Top.\nYou will not be able to absorb the Spirit immediately after defeating Top Takes Bottom, Bottom Takes Top.\nIf you haven't finished the Chapter yet, continue with the story and go back to the Emerald Hall afterward to find the Spirit. Run straight through the Hall from the nearby Keeper's Shrine and around the corner to the left. You will find the giant iron ball lodged in a cliff. You can collect the Spirit from there."
+    },
+    {
+      "fused_score": 0.21298926543444205,
+      "bm25_score": 0.7099642181148068,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "211.How_to_Unlock_the_Chapter_5_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 5 Secret Area",
+        "h1_content": "Completing an NPC's questline in Chapter 5 of Black Myth: Wukong will unveil a secret area and hidden bosses. The Five Element Carts guard passages throughout the Flaming Mountains, but you'll need to beat four of them if you want to enter Bishui Cave. Here's everything you need to know to complete this questline, including a detailed walkthrough below.\n1. Defeat the Pale-Axe Stalwart\n2. Defeat the Brown-Iron Cart\n3. Defeat Gray-Bronze Cart\n4. Speak to Pale-Axe Stalwart Again\n5. Defeat Crimson-Silver Cart\n6. Find the Cooling Slope\n7. Defeat Rusty-Gold Cart\n8. Speak to the Pale-Axe Stalwart One More Time",
+        "h2_title": "Defeat Rusty-Gold Cart",
+        "chunk_index": 9
+      },
+      "document": "The Rusty-Cold Cart is by far the most aggressive out of the four and will combine the movesets from them all. In addition to this, it will also spin around while spewing fire and try to punch and grab you.\nUse everything you've got including Body-Cooling Powder and the Fireproof Mantle to negate the fire damage while you take it down."
+    },
+    {
+      "fused_score": 0.20966982202713466,
+      "bm25_score": 0.6988994067571156,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h1_content": "You will come across several Meditation Spots scattered about the land as you're exploring in Black Myth: Wukong. These Meditation Spots not only provide a beautiful place to relax and enjoy the scenery but also supply you with one free Skill Point.\nSome of these Meditation Spots are very well hidden. Thankfully, though, we have directions to each and every Meditation Spot in the game so you can collect all those free Skill Points.\nClick the links below to head straight to a particular location!\n| Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Black Wind Mountain | Yellow Wind Ridge | The New West |\n| The Webbed Hollow | Flaming Mountains |                                                              |",
+        "h2_title": "Flaming Mountains Meditation Spots (Chapter 5)",
+        "chunk_index": 6
+      },
+      "document": "Here are instructions on how to find all Meditation Spots in Chapter 5.\n### The Relief, Camp of Seasons Meditation Spot\nThe first Meditation Spot is past the Brown-Iron Cart, through the cave, and up a set of stairs guarded by an archer. The Meditation Spot itself is at the top of a wooden structure.\n### The Buddha, Emerald Hall Meditation Spot\nHead into the Emerald Hall arena and turn around to face outside. Run to the edge of the balcony overlooking the grounds and turn right to find the Emerald Hall Meditation Spot.\n### The Crag, Ashen Pass III Meditation Spot\nMake your way to the Ashen Pass III Keeper's Shrine in the Field of Fire and explore the nearby clearing filled with mushrooms. Another small opening on the right will lead you straight to the Meditation Spot.\n### The Screen, Purge Pit Meditation Spot\nThe last Meditation Spot in Chapter 5 is in the secret area called Bushui Cave. Follow these instructions to unlock Bushui Cave:\n* Defeat the Pale-Axe Stalwart at the beginning of Chapter 5. Exhaust all dialogue with him.\n* Defeat the Gray-Bronze Cart.\n* Defeat the Crimson-Silver Cart.\n* Speak to the Pale-Axe Stalwart again at the Crimson-Silver Cart location. Exhaust all dialogue with him.\n* Complete the Iron Ball challenge to remove all barriers on the hill.\n* Head back down the hill and take the new pathway on the left.\n* Run towards the large gate to the right of the Cooling Slope Keeper's Shrine and defeat the Rusty-Gold Cart.\n* Speak to the Pale-Axe Stalwart once again to open the gate to Bushui Cave.\nOnce you're in, activate the first Keeper's Shrine and turn around so your back is facing the Shrine. Run down the stairs on the right to find the Meditation Spot."
+    },
+    {
+      "fused_score": 0.14096392683679027,
+      "bm25_score": 0.4698797561226343,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "55.Boss_List_and_Guides.md",
+        "h1_title": "Boss List and Guides",
+        "h1_content": "Black Myth: Wukong will have you retracing the journey of Sun Wukong, and along the way you'll face an overwhelming amount of deadly Yaoguai Bosses that are as dangerous as they are formidable. This page lists all known Yaoguai Chief and Yaoguai King Bosses found in Black Myth: Wukong, including where to find secret bosses and strategies to defeat them.",
+        "h2_title": "List of Bosses and Boss Locations",
+        "chunk_index": 3
+      },
+      "document": "Below you will find a list of all known Bosses in Black Myth Wukong, in the order they are listed, which is divided up by chapter. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them.\nNote that the map below has every boss location -- you'll need to select the map and boss type you are after or use the search function to find the specific boss you are after.\n### Yaoguai Chief Boss List\nName | Location | Reward | Checkbox\n---|---|---|---\nChapter 1 - Black Wind Mountain Yaoguai Chiefs   |||\nBullguard | Forest of Wolves (Front Hills) | Immobilize Spell                                             | **Bullguard**\nGuangzhi | Forest of Wolves (Outside the Forest)                        | Red Tide Spell                                               | **Guangzhi**\nWandering Wight (Not Tracked in Journal) | Forest of Wolves (Outside the Forest)                        | Wandering Wight Spirit Cat's Eye Beads                       | **Wandering Wight**\nGuangmou | Bamboo Grove (Snake Trail) | Guangmou Spirit Blood of the Iron Bull                       | **Guangmou**\nBaw-Li-Guhh-Lang | Bamboo Grove (Snake Trail)                                   | Baw-Li-Guhh-Lang Spirit Tadpole                              |**Baw-Li-Guhh-Lang**\n**Chapter 2 - Yellow Wind Ridge Yaoguai Chiefs**             |                                                              |                                                              |\nLang-Li-Guhh-Baw | Sandgate Village (Village Entrance) | Evil Repelling Medicament Formula Tadpole                    |**Lang-Li-Guhh-Baw**\nEarth Wolf | Sandgate Village (Village Entrance)                          | Earth Wolf Spirit                                            |**Earth Wolf**\nKing of Flowing Sands and Second Rat Prince | Sandgate Village (Village Entrance)                          | Second Rat Prince Spirit* Pungent Flesh Chunk* Blood of the Iron Bull x2 |**King of Flowing Sands and Second Rat Prince**\nFirst Prince of Flowing Sands | Sandgate Village (Valley of Despair)                         | Arhat Gold Piece                                             |**First Prince of Flowing Sands**\nMother of Stones | Fright Cliff (Squall Hideout) | Stone Essence                                                |**Mother of Stones**\nTiger's Acolyte | Yellow Sand Formation (Windrest Hamlet) | Tiger's Acolyte Spirit Old Rattle-Drum Blood of the Iron Bull |**Tiger's Acolyte**\nGore-Eye Daoist | Yellow Sand Formation (Windseal Gate)                        | Gore-Eye Daoist Spirit                                       |**Gore-Eye Daoist**\nMad Tiger | Sandgate Village (Bottom of the Well)                        | Mad Tiger Spirit Blood of the Iron Bull                      |**Mad Tiger**\n\"Tiger Vanguard\" | Kingdom of Sahali (Sandgate Pass) | Tiger Tally                                                  |**Tiger Vanguard (Kingdom of Sahali)**\n**Chapter 3 - The New West Yaoguai Chiefs**                  |                                                              |                                                              |\nCaptain Lotus-Vision | Pagoda Realm (Upper Pagoda) | Spirit of Captain Lotus-Vision Frostsprout Twig Mind Core    |**Captain Lotus-Vision**\nCaptain Void-Illusion | Valley of Ecstasy (Longevity Road) | Spirit of Captain Void-Illusion                              |**Captain Void-Illusion**\nCaptain Kalpa-Wave | Valley of Ecstasy (Longevity Road)                           | Spirit of Captain Kalpa-Wave                                 |**Captain Kalpa-Wave**\nApramana Bat | Bitter Lake (North Shore of the Bitter Lake) | Apramana Bat Spirit (After Completing Chapter 3)             |**Apramana Bat**\nLang-Li-Guhh-Lang | Valley of Ecstasy (Forest of Felicity)                       | Tadpole                                                      |**Lang-Li-Guhh-Lang**\nOld Ginseng Guai | Valley of Ecstasy (Towers of Karma)                          | Old Ginseng Guai Spirit Ginseng Cape Millennium Ginseng Seeds |**Old Ginseng Guai**\nNon-White | Valley of Ecstasy (Mindfulness Cliff)                        | Non-White Spirit                                             |**Non-White**\nNon-Pure | New Thunderclap Temple | Non-Pure Spirit                                              |**Non-Pure**\nNon-Able | Valley of Ecstasy (Brook of Bliss)                           | Non-Able Spirit                                              |**Non-Able**\nNon-Void | New Thunderclap Temple                                       | Non-Void Spirit                                              |**Non-Void**\nMonk from the Sea | New Thunderclap Temple                                       | Hoarfrost Transformation Spell                               |**Monk from the Sea**\nMacaque Chief | Snowhill Path (First Encounter) Warding Temple (Second Encounter) Mahavira Hall (Third Encounter) | Will, Circle of Fire Spell                                   |**Macaque Chief (Snowhill Path)** **Macaque Chief (Warding Temple)** **Macaque Chief (Mahavira Hall)**\n**Chapter 4 - Webbed Hollow Yaoguai Chiefs**                 |                                                              |                                                              |\nThe Sixth Sister                                             | N/A                                                          | N/A                                                          |**The Sixth Sister**\nThe Fifth Sister                                             | N/A                                                          | N/A                                                          |**The Fifth Sister**\nThe Fourth Sister                                            | N/A                                                          | N/A                                                          |**The Fourth Sister**\nThe Third Sister                                             | N/A                                                          | N/A                                                          |**The Third Sister**\nThe Second Sister | Village of Lanxi (Zhu Estate) | Venomous Hair Gold Tree Core                                 |**The Second Sister**\nThe First Sister                                             | N/A                                                          | N/A                                                          |**The First Sister**\nElder Amourworm | Webbed Hollow (Middle) (Vedure Bridge) | Proto-Amourworm                                              |**Elder Amourworm**\nCentipede Guai | Webbed Hollow (Middle) (The Bonevault)                       | Centipede Guai Spirit Knot of Voidness Gold Tree Core        |**Centipede Guai**\nBuddha's Right Hand | Webbed Hollow (Middle) (Cliff of Oblivion)                   | Buddha's Right Hand (Material)                               |**Buddha's Right Hand**\nBaw-Li-Guhh-Baw | Webbed Hollow (Lower) (Lower Hollow) | Buddha's Left Hand (Material)                                |**Baw-Li-Guhh-Baw**\nCommander Beetle | Temple of Yellow Flowers(Forest of Ferocity) | Commander Beetle Spirit                                      |**Commander Beetle**\nFungiwoman (Not Tracked in Journal) | Temple of Yellow Flowers (Temple Entrance)                   | Fungiwoman Spirit Monkey-Head Fungus Seed Knot of Voidness   |**Fungiwoman**\nDaoist Mi | Purple Cloud Mountain(Petalfall Village) | Violet Hail Transformation Spell                             |**Daoist Mi**\n**Chapter 5 - The Flaming Mountains Yaoguai Chiefs**         |                                                              |                                                              |\nBrown-Iron Cart (in the journal as Five Element Carts) | Woods of Ember (Ashen Pass I)                                | Refined Iron Sand                                            |**Brown-Iron Cart**\nGray-Bronze Cart (in the journal as Five Element Carts) | Woods of Ember (Height of Ember)                             | Silk Cold Iron Leaves                                        |**Gray-Bronze Cart**\nCrimson Silver-Cart (in the journal as Five Element Carts) | Furnace Valley (The Emerald Hall)                            | Refined Iron Sand                                            |**Crimson Silver-Cart**\nRusty-Gold Cart (in the journal as Five Element Carts) | Field of Fire (Cooling Slope)                                | Flame Orb Cold Iron Leaves Fine Gold Thread Mind Core        |**Rusty-Gold Cart**\nFather of Stones | Woods of Ember (Height of Ember)                             | Refined Iron Sand Knot of Voidness Father of Stones Spirit   |**Father of Stones**\nQuick as Fire, Fast as Wind | Woods of Ember (Height of Ember)                             | Refined Iron Sand Gold Tree Core                             |**Quick as Fire, Fast as Wind**\nCloudy Mist, Misty Cloud | Furnace Valley (Valley Entrance)                             | Knot of Voidness Cold Iron Leaves Fine Gold Thread           |**Cloudy Mist, Misty Cloud**\nTop Takes Bottom, Bottom Takes Top | Bishui Cave (Purge Pit)                                      | Gold Tree Core Refined Iron Sand                             |**Top Takes Bottom, Bottom Takes Top**\nFlint Chief | Furnace Valley (Valley Entrance)                             | Samadhi Fire Crystal Knot of Voidness Flint Chief Spirit     |**Flint Chief**\nFlint Vanguard | Field of Fire (Cooling Slope)                                | Samadhi Fire Crystal Knot of Voidness Silk Cold Iron Leaves Flint Vanguard Spirit |**Flint Vanguard**\nMother of Flamings | Field of Fire (Cooling Slope)                                | Samadhi Fire Crystal Silk Cold Iron Leaves Knot of Voidness Mother of Flamlings Spirit |**Mother of Flamlings**\nBaw-Lang-Lang | Field of Fire/ Entrance to Bishui Cave (Cooling Slope)       | Tadpole Silk Cold Iron Leaves                                |**Baw-Lang-Lang**\nNine-Capped Lingzhi Guai (not tracked in the journal) | Field of Fire (Ashen Pass III)                               | Earth Spirit Cap Silk Cold Iron Leaves Knot of Voidness Nine-Capped Lingzhi Seed |**Nine-Capped Lingzhi Guai**\nChapter 6 - Mount Huaguo Yaoguai Chiefs                      |                                                              |                                                              |\nSon of Stones | Foothills                                                    | Mind Core Cold Iron Leaves Fine Gold Thread                  |**Son of Stones**\nPoison Chief 1 (marked in journal just once) | Foothills                                                    | Mind Core Cold Iron Leaves Fine Gold Thread                  |**Poison Chief 1**\nPoison Chief 2 (marked in journal just once) | Foothills                                                    | Mind Core Cold Iron Leaves Fine Gold Thread                  |**Poison Chief 2**\nPoison Chief 3 (marked in journal just once) | Foothills                                                    | Mind Core Cold Iron Leaves Fine Gold Thread                  |**Poison Chief 3**\nPoison Chief 4 (marked in journal just once) | Foothills                                                    | Mind Core Cold Iron Leaves Fine Gold Thread                  |**Poison Chief 4**\nWater-Wood Beast | Foothills                                                    | Mind Core Refined Iron Sand                                  |**Water-Wood Beast**\nJiao-Loong of Waves | Foothills                                                    | Mind Core Waterward Orb Fine Gold Thread Cold Iron Leaves    |**Jiao-Loong of Waves**\nLang-Baw-Baw | Foothills                                                    | Celestial Birthstone Fragment Fine Gold Thread Cold Iron Leaves Tadpole |**Lang-Baw-Baw**\nGold Armored Rhino | Foothills                                                    | Gold Suozi Armor Mind Core Fine Gold Thread Cold Iron Leaves |**Gold Armored Rhino**\nCloudtreading Deer | Foothills                                                    | Lotus Silk Cloudtreaders Mind Core                           |**Cloudtreading Deer**\nFeng-Tail General | Foothills                                                    | Golden Feng-Tail Crown                                       |**Feng-Tail General**\nEmerald-Armed Mantis | Foothills                                                    | Dian-Cui Loong-Soaring Bracers Refined Iron Sand Mind Core   |**Emerald-Armed Mantis**\n### Yaoguai King List\nName | Location | Reward | Checkbox\n---|---|---|---\nChapter 1 - Black Wind Mountain Yaoguai Kings   |||\nLingxuzi |Forest of Wolves (Guanyin Temple)|Grey Wolf Mask|**Lingxuzi**\nRed Loong* |Forest of Wolves (Loong Claw Grove)|Boshan Censer Thunder Tail Loong Pearl x1 Mind Core x1|**Red Loong**\nElder Jinchi | Ancient Guanyin Temple|Fireproof Mantle|**Elder Jinchi**\nBlack Wind King | Black Wind Cave (Cave Interior)|Cloud Step Spell|**Black Wind King**\nBlack Bear Guai |Black Wind Cave (Bodhi Peak)|Craving Eyes Relic Flame Ebongold Mind Core x1|**Black Bear Guai**\nChapter 2 - Yellow Wind Ridge Yaoguai Kings |||\nTiger Vanguard |Crouching Tiger Temple (Temple Entrance)|Rock Solid Spell Keeness of Tiger Mind Core x1|**Tiger Vanguard**\nStone Vanguard |Fright Cliff (Rockrest Flat)|Sterness of Stone|**Stone Vanguard**\nShigandang |Fright Cliff (Rockrest Flat)|Heart of Stone Skhanda of Feeling Mind Core x1|**Shigandang**\nBlack Loong |Fright Cliff (Hidden Loong Cavern)|Tridacna Pendant Thunderbone Loong Pearl x1 Mind Core x1|**Black Loong**\nFuban |Kingdom of Sahali (Sandgate Bound)|Wind Tamer Sky-Piercing Horn|**Fuban**\nYellow Wind Sage |Yellow Wind Formation (Windseal Gate)|Samahdi Wind Agate Mind Core x1|**Yellow Wind Sage**\nChapter 3 - The New West Yaoguai Kings |||\nKang-Jin Loong |Snowhill Path (Mirrormere)|Starlit Cloud-Bidden Antler|**Kang-Jin Loong**\nKang-Jin Star |Bitter Lake (Turtle Island)|Loong Pearl Mind Core|**Kang-Jing Star**\nCaptain Wise-Voice |Pagoda Realm (Mani Wheel)|Spirit of Captain Wise-Voice Mind Core|**Captain Wise-Voice**\nCyan Loong |Bitter Lake (Turtle Island)|Breath of Fire Mountain-Shaking Claw Loong Pearl Mind Core|**Cyan Loong**\nYellowbrow |New Thunderclap Temple|Cosmo Radiance Cold Iron Leaves x3 Fine Gold Thread x2 Gold Tree Core Refined Iron Sand x2 Mind Core|**Yellowbrow**\nChapter 4 - Webbed Hollow Yaoguai Kings |||\nViolet Spider |Webbed Hollow (Lower) (Gathering Cave)|Spider Leg Gold Tree Core|**Violet Spider**\nYellow Loong |Webbed Hollow (Lower) (Relief of the Fallen Loong)|Golden Lining Transformation Spell Sea-Supporting Tendon Golden Carp Curio Kun Steel Loong Pearl|**Yellow Loong**\nThe Scorpionlord |Purple Cloud Mountain (Bounds of Deity's Abode)|Deathstinger (Material) Stained Jade Gourd Sky-Piercing Horn|**The Scorpionlord**\nThe Duskveil |Purple Cloud Mountain (Cloudnest Peak)|Weaver's Needle Vessel The Duskveil's Horn Kun Steel Double-Combed Rooster Blood|**The Duskveil**\nHundred-Eyed Daoist Master |Temple of Yellow Flowers (Court of Illumination)|Golden Glowing Eye Celestial Ribbon Kun Steel Sky-Piercing Horn|**Hundred-Eyed Daoist Master**\nChapter 5 - The Flaming Mountains Yaoguai Kings |||\nYin-Yang Fish |Furnace Valley (The Emerald Hall)|Celestial Ribbon Fine Gold Thread x 2 Yin-Yang Daoist Robe|**Yin-Yang Fish**\nBishui Golden-Eyed Beast |Bishui Cave (Corridor of Fire and Ice)|Bull King's Horn x 3 Bishui Beast Bit Celestial Ribbon Fine Gold Thread Mind Core Daoist's Basket of Fire and Water|**Bishui Golden-Eyed Beast**\nRed Boy |Field of Fire (Fallen Furnace Crater)|N/A|**Red Boy**\nYaksha King |Field of Fire (Fallen Furnace Crater)|Plantain Fan Find Gold Thread Celestial Ribbon Kun Steel 2x Gold Tree Core Mind Core|**Yaksha King**\nChapter 6 - Mount Huaguo Yaoguai King |||\nGiant Shigandang |Foothills|Skandha of Consciousness|**Giant Shigandang**\n* Despite appearing in Chapter 1, Red Loong cannot be unlocked until you have obtained a Key Item in Chapter 2.\n### Character Boss List\nName | Location | Reward | Checkbox\n---|---|---|---\nWhiteclad Noble | Bamboo Grove (Marsh of the White Mist) | Jade Fang | **Whiteclad Noble**\nMan-in-Stone | Fright Cliff (Squall Hideout) | Azure Dust Spell Merchant Shop | **Man-in-Stone**\nYellow-Robed Squire | Fright Cliff (Rockrest Flat) | Snout Mask | **Yellow-Robed Squire**\nChen Loong | Bitter Lake (North Shore of the Bitter Lake) | Ruyi Scroll | **Chen Loong**\nGreen-Capped Martialist | Valley of Ecstasy (Melon Field) | Spell-Binder Spell | **Green-Capped Martialist**\nYin Tiger | Zodiac Village | Ebon Flow Transformation Spell Extra Curio Slot | **Yin Tiger**\nZhu Bajie | Webbed Hollow (Lower) (Hut of Immortality) | Blood Stained Needle Jade Moon Rabbit | **Zhu Bajie**\nVenom Daoist | Webbed Hollow (Upper) (Pools of Shattered Jade Temple of Yellow Flowers (Temple Entrance) | Gold Tree Core | **Venom Daoist (Webbed Hollow)**\n**Venom Daoist (Temple of Yellow Flowers)** |  |  |\nKeeper of the Flaming Mountains | Furnace Valley (The Emerald Hall) | Celestial Ribbon Fine Gold Thread x 2 Yin-Yang Daoist Robe | **Keeper of the Flaming Mountains**\nPale-Axe Stalwart | Woods of Ember (Ashen Pass I) | N/A | **Pale-Axe Stalwart**\nSupreme Celestial Inspector | Foothills | Somersault Cloud Spell Celestial Ribbon Ascension Powder Formula Fine Gold Thread x 2 Gold Tree Core x 2 Mind Core | **Supreme Celestial Inspector**\nThe Stone Monkey (not tracked in the journal) | Water Curtain Cave | TBA | **The Stone Monkey**\nThe Great Sage's Broken Shell (doesn't appear in journal until NG+) | Water Curtain Cave | TBA | **The Great Sage's Broken Shell**\nErlang, The Sacred Divinity | Mount Mei | N/A | **Erlang, The Sacred Divinity**\nThe Four Heavenly Kings (not tracked in journal) | Mount Mei | N/A | **The Four Heavenly Kings**\nErlang Shen (not tracked in journal) | Mount Mei | Azure Dome Celestial Ribbon x 2 Kun Steel Tri-Point Double-Edged Spear | **Erlang Shen**"
+    },
+    {
+      "fused_score": 0.1257796464626478,
+      "bm25_score": 0.41926548820882603,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "h1_title": "Woods of Ember Walkthrough",
+        "h1_content": "Chapter 5 of Black Myth: Wukong begins in the Woods of Ember, with The Destined One and Zhu Bajie jumping straight into a fight. Below, you'll find a Walkthrough for the first major area of The Flaming Mountains called Woods of Ember, as well as information on the bosses you'll encounter along the way and items of interest.\n* **Jump to a Section:**\n* ** **Ashen Pass I\n- Boss Fight - Pale-Axe Stalwart\n- Yoaguai Chief - Brown-Iron Cart\n* **Camp of Seasons**\n* **Height of Ember**\n- Yoaguai Chief - Father of Stones\n- Yoaguai Chief - Gray-Bronze Cart\n- Yoaguai Chief - Quick as Fire, Fast as Wind\n* **Ashen Pass II**",
+        "h2_title": "Ashen Pass I",
+        "chunk_index": 2
+      },
+      "document": "There's no slow start to Chapter 5, as it begins with Zhu Bajie rushing across the first ashen pass in the Woods of Ember and straight into a fight against several Revenants.\nAs soon as you take control of The Destined One, you'll be helping Bajie tackle the zombie-like Yoaguais.\nWhen you've cleared the area, Bajie will launch into another anecdote. His monologue is soon interrupted by the bodies of the Revenants levitating and disappearing as if they're being recalled. Bajie immediately follows and tells you to catch up when you can.\nGo straight up once you regain control and through the large door. On the other side, you'll need to pass through a short tunnel to reach the **first Keeper's Shrine of the Chapter**.\nBe sure to check the Shrine Shop while you're here, and revisit the Zodiac Village to see what new items everyone has to offer.\n| The Flaming Mountain Shrine Shop          | The Flaming Mountain Shrine Shop    | The Flaming Mountain Shrine Shop | The Flaming Mountain Shrine Shop |\n| ----------------------------------------- | ----------------------------------- | -------------------------------- | -------------------------------- |\n| Evil Repelling Medicament (x5) - 270 Will | Body-Cooling Powder (x9) - 180 Will |                                  |                                  |\n| Mind Core (x6) - 2800 Will                | Find Gold Thread (x2) - 3000 Will   | Gold Tree Core (x1) - 4500 Will  |                                  |\n| Purple Lingzhi (x10) - 90 Will            | Fire Bellflower (x10) - 120 Will    | Flame Ore (x5) - 180 Will        | Fire Date (x3) - 360 Will        |\nDirectly ahead of the Keeper's Shrine, you'll see the area is ablaze and a solitary Revenant stands by the edge. There's not much to do in this area but just before the Revenant, you can find a **Purple Lingzhi** to pull from the ground. There's also a green Wisp to absorb just to the left of the field.\nOnce you've grabbed the Wisp, go in the opposite direction and past the Revenant Archer. On the other side of the underpass, you'll walk straight into another round of fighting. This time, you'll find the Revenants fighting Bull Sergeants.\nBefore you go over to them, harvest the **Fire Bellflower** by the Buddha statue on the right. Then, go straight up and into the midst of the fighting, to find the Pale-Axe Stalwart taking on nearby Revenants. Alongside the fighting, the area is also being pelted with firebombs so having the Fireproof Mantle Vessel here can help you focus more on the fighting and less on the fire attacks.\n### Boss Fight - Pale-Axe Stalwart\nThe health bar for the Pale-Axe Stalwart will appear as soon as you approach the open area. There will be Revenants and Bull Soldiers fighting around you, but you can ignore these and focus solely on the Pale-Axe Stalwart for this miniboss fight.\nHe uses a huge axe, so most of his attacks are slow swings. The main approach to this fight should be to dodge the slow attacks, then immediately follow up with a combo as he takes time to recover.\nOccasionally, he will kick at you or jump up in the air, raising his axe above him. When he does the latter, he will slam it down as he lands, but even with this move, dodging is still the way to go.\nThe most beneficial thing to you here is the fire from above. He is also impacted by the fire attacks, so watch where the projectiles land and bait him into standing in the vicinity of them. This will build up his Fire Damage, weakening his health bar while you attack, and also completely stagger him at times, leaving him vulnerable to longer combos and heavier attacks.\nWhen you've knocked his health bar almost all the way down, he will kneel. To make the area safer, clear out the rest of the fighting Yaoguais, then approach the Pale-Axe Stalwart, who will now become an NPC with his own side quest for you to complete.\nSpeak to the Pale-Axe Stalwart, who will be pleased you've not been harmed. Keep prompting him to talk so you exhaust all of his dialogue. Eventually, he'll tell you about the five element carts and ask you to destroy them.\nHe'll also hint that the coffin carts are guarding more than just the passes across the mountains, but we'll revisit that once the side quest is concluded.\nWhen his dialogue begins to repeat, resume your exploration of the area. First, go over to where there are four chests by the wall (opposite where you first entered the area). Two of the chests are already open, but there are two more to loot. Inside these, you'll find Cold Iron Leaves, Will, a Mind Core, and a Gold Tree Core.\nNow facing away from the chests, go right and up the stairs to begin your ascent of the mountain.\nAt the top of the stairs, you'll have another set of steps immediately to the left. But first, go to the treasure chests on the right. There's just one here to be looted, which will give you some gold to sell. Then, directly opposite the stairs, you can find another Fire Bellflower to be harvested.\nOnce you've collected everything, head up the next set of stairs. At the top of these steps, the health bar for the Brown-Iron Cart will appear and you can find it blocking the path to the left. However, there's also a broken set of stairs to the immediate right, which you can climb up. This will bring you to a small roof you can run along to collect a green Wisp.\nDash up the broken steps and run along the small path to get behind the cart. Drop down and you'll also be at the next Keeper's Shrine.\n### Yoaguai Chief - Brown-Iron Cart\nThe Brown-Iron Cart doesn't have much variation in attacks. If you approach it head-on, you'll want to use the Fireproof Mantle to help with its continuous fire attacks. But, you can also avoid these by sticking close to its arms. You'll just need to watch out for when it rears slightly up and slams its fists down. Thankfully, this attack can be dodged.\nIf you've taken the small path to get behind it as we suggested, and got to the Keeper's Shrine, you have the advantage. The cart can't turn around considering it's on such a small path, so you can ignore the fist-slamming attacks entirely and focus just on when it blows out fire all around it. Use the Fireproof Mantle and watch out for when it blows fire. As soon as it dies down, drop down and hit it relentlessly with combos. When it starts to get ready to unleash the fire, jump back up the little ledge to completely avoid it.\nWith the first of the five element carts down, go and activate the Camp of Seasons Keeper's Shrine. Rest here, then go back on yourself to see the Pale-Axe Stalwart again.\nInstead of finding him wherever you left him kneeling, you'll now see him by the edge of the cliff. As you come back down the stairs to the area where you fought him, you'll see a small set opposite with two Buddha statues on either side. Go up these and to the left, to find him overlooking the mountain. Talk to him and exhaust any new dialogue."
+    },
+    {
+      "fused_score": 0.12081726744061494,
+      "bm25_score": 0.40272422480204983,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "h1_title": "Woods of Ember Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "Chapter 5 of Black Myth: Wukong begins in the Woods of Ember, with The Destined One and Zhu Bajie jumping straight into a fight. Below, you'll find a Walkthrough for the first major area of The Flaming Mountains called Woods of Ember, as well as information on the bosses you'll encounter along the way and items of interest. \n\n  * **Jump to a Section:**\n* ** **Ashen Pass I\n  - Boss Fight - Pale-Axe Stalwart\n  - Yoaguai Chief - Brown-Iron Cart\n* **Camp of Seasons**\n* **Height of Ember**\n  - Yoaguai Chief - Father of Stones\n  - Yoaguai Chief - Gray-Bronze Cart\n  - Yoaguai Chief - Quick as Fire, Fast as Wind\n* **Ashen Pass II**"
+    },
+    {
+      "fused_score": 0.12081229045992187,
+      "bm25_score": 0.40270763486640626,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "211.How_to_Unlock_the_Chapter_5_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 5 Secret Area",
+        "h1_content": "Completing an NPC's questline in Chapter 5 of Black Myth: Wukong will unveil a secret area and hidden bosses. The Five Element Carts guard passages throughout the Flaming Mountains, but you'll need to beat four of them if you want to enter Bishui Cave. Here's everything you need to know to complete this questline, including a detailed walkthrough below.\n1. Defeat the Pale-Axe Stalwart\n2. Defeat the Brown-Iron Cart\n3. Defeat Gray-Bronze Cart\n4. Speak to Pale-Axe Stalwart Again\n5. Defeat Crimson-Silver Cart\n6. Find the Cooling Slope\n7. Defeat Rusty-Gold Cart\n8. Speak to the Pale-Axe Stalwart One More Time",
+        "h2_title": "Speak to Pale-Axe Stalwart Again",
+        "chunk_index": 5
+      },
+      "document": "The Pale-Axe Stalwart will move after you defeat the Brown-Iron Cart and Gray-Bronze Cart (as long as you've exhausted his dialogue). He'll appear as a marker next to the Keeper's Shrine called Camp of Seasons, which is the shrine that was unlocked after defeating Brown-Iron Cart.\nHowever, you can find him near where you first met him. He'll just be standing near the edge of the cliff. You'll get some more information from him about the carts, and he'll encourage you to continue on."
+    },
+    {
+      "fused_score": 0.12081229045992187,
+      "bm25_score": 0.40270763486640626,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "211.How_to_Unlock_the_Chapter_5_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 5 Secret Area",
+        "h1_content": "Completing an NPC's questline in Chapter 5 of Black Myth: Wukong will unveil a secret area and hidden bosses. The Five Element Carts guard passages throughout the Flaming Mountains, but you'll need to beat four of them if you want to enter Bishui Cave. Here's everything you need to know to complete this questline, including a detailed walkthrough below.\n1. Defeat the Pale-Axe Stalwart\n2. Defeat the Brown-Iron Cart\n3. Defeat Gray-Bronze Cart\n4. Speak to Pale-Axe Stalwart Again\n5. Defeat Crimson-Silver Cart\n6. Find the Cooling Slope\n7. Defeat Rusty-Gold Cart\n8. Speak to the Pale-Axe Stalwart One More Time",
+        "h2_title": "Defeat Crimson-Silver Cart",
+        "chunk_index": 7
+      },
+      "document": "After the boss fight in The Emerald Hall, follow the path until you reach the Crimson-Silver Cart. You'll find the Pale-Axe Stalwart here fighting the cart if you've exhausted his dialogue at the previous location.\nThe Crimson-Silver Cart has a wider area that it attacks in, so not only will it shoot flames out at the bottom all around it, but it will also roll around and try to mow you down.\nAfter the fight, speak to the Pale-Axe Stalwart again and exhaust his dialogue."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7438110589981078,
+      "bm25_score": 1.0,
+      "dense_score": 0.6340157985687256,
+      "metadata": {
+        "source_file": "142.Rusty-Gold_Cart.md",
+        "h1_title": "Rusty-Gold Cart",
+        "h2_title": "Rusty-Gold Cart Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d2/Chapter_5_Secret_Area_%288%29.png",
+        "alt_text": "Chapter 5 Secret Area \\(8\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a boss from the game \"Black Myth: Wukong\" called the \"Rusty-Gold Cart.\" This boss is described as a \"Yaoguai Chief\" encountered at the end of Chapter 5. Defeating it is necessary to access a secret area. The text sets up a guide for this specific boss fight.\n\nImage Summary:\nThis image displays the \"Rusty-Gold Cart\" boss in a dark, rocky, and volcanic environment. The creature is a large, menacing cart with a fierce, ornate, metallic head. Instead of being entirely wheeled, it is supported by large, muscular, greenish-yellow arms and hands. The image serves as a visual introduction to the formidable enemy that the guide will describe.\n\nFollowing Text Summary:\nThis text provides a strategy guide for defeating the Rusty-Gold Cart. It describes the boss as highly aggressive, combining attacks from previous cart enemies with its own unique moves. The guide offers tips on how to counter its various attacks, which include fire-breathing, spitting fireballs, lunging swipes, and grabs, and suggests using specific abilities and tactics to gain an advantage."
+    },
+    {
+      "fused_score": 0.676838959014189,
+      "bm25_score": 0.7551244919689889,
+      "dense_score": 0.6432880163192749,
+      "metadata": {
+        "source_file": "142.Rusty-Gold_Cart.md",
+        "h1_title": "Rusty-Gold Cart",
+        "h2_title": "Rusty-Gold Cart Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4c/Field_Fire_Walkthrough_%2828%29.png",
+        "alt_text": "Field Fire Walkthrough \\(28\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Rusty-Gold Cart,\" a boss from the game \"Black Myth: Wukong.\" It is described as the final and most aggressive of the \"Five Element Carts\" in Chapter 5. This boss combines the moves of previous cart enemies with its own unique attacks, and defeating it is necessary to access a secret area.\n\nImage Summary:\nThis image visually depicts the \"Rusty-Gold Cart\" boss fight. A player character, seen from a third-person perspective in the foreground, confronts a massive, monstrous enemy. The boss is an ornate, golden cart with large, muscular arms and a fierce, lion-like head, set within a desolate, rocky landscape. The image serves to visually introduce the boss discussed in the guide.\n\nFollowing Text Summary:\nThe text provides a strategy guide for defeating the \"Rusty-Gold Cart.\" It recommends using an \"Immobilize\" ability to create openings for heavy attacks. It also details the boss's various fire and physical attacks—such as a spinning fire-spew, fireballs, lunging swipes, and grabs—and offers specific tactics for dodging or countering each move."
+    },
+    {
+      "fused_score": 0.6701631301122104,
+      "bm25_score": 0.7916038809475616,
+      "dense_score": 0.618117094039917,
+      "metadata": {
+        "source_file": "142.Rusty-Gold_Cart.md",
+        "h1_title": "Rusty-Gold Cart",
+        "h2_title": "Rusty-Gold Cart Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bd/Field_Fire_Walkthrough_%2830%29.png",
+        "alt_text": "Field Fire Walkthrough \\(30\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Rusty-Gold Cart,\" a boss encountered towards the end of Chapter 5 in the game \"Black Myth: Wukong.\" This aggressive boss is the last of the \"Five Element Carts\" and combines the moves of previous cart bosses. The guide advises players to use an \"Immobilize\" ability and heavy attacks to knock it down and create an opening for more damage.\n\nImage Summary:\nThis image displays the \"Rusty-Gold Cart\" boss in a dark, rocky, and cavernous setting. The cart is an ornate, golden, wheeled vehicle designed to resemble a monstrous beast, with a fierce head at the front. It is surrounded by fire and shattered rocks, suggesting a destructive battle is in progress, which aligns with its role as an aggressive boss as described in the text.\n\nFollowing Text Summary:\nThe text provides further strategies for fighting the cart, detailing its specific attacks. It describes fire-based moves, such as spinning while spewing fire and spitting fireballs, and offers advice on how to dodge them or mitigate damage. The guide also explains the cart's physical attacks, which include lunging swipes, ground punches, and a grab move, suggesting players roll toward the cart to evade its swipes."
+    },
+    {
+      "fused_score": 0.636561651554031,
+      "bm25_score": 0.7769070318219493,
+      "dense_score": 0.576413631439209,
+      "metadata": {
+        "source_file": "130.Brown-Iron_Cart.md",
+        "h1_title": "Brown-Iron Cart",
+        "h2_title": "Brown-Iron Cart Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bc/Chapter_5_Secret_Area_.png",
+        "alt_text": "Chapter 5 Secret Area .png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Brown-Iron Cart,\" a boss character from the game \"Black Myth: Wukong.\" It is described as a \"Yaoguai Chief\" that players must fight at the beginning of Chapter 5, where it blocks the path from the Ashen Pass. This cart is one of five similar \"Element Carts\" that will be encountered.\n\nImage Summary:\nThis image displays the \"Brown-Iron Cart\" boss. It is a large, ornate, and intimidating vehicle with a demonic, blue-faced figurehead. The cart stands on what appear to be thick, chained, iron-like legs, blocking a narrow, rocky path in a bleak, foggy landscape with gnarled, leafless trees. The image serves to visually introduce the boss that the accompanying guide is about.\n\nFollowing Text Summary:\nThe text provides a strategy guide for defeating the Brown-Iron Cart. It outlines the boss's limited attack patterns, which include fire attacks and a fist slam. The guide suggests two approaches: a direct confrontation using a \"Fireproof Mantle\" or a more advantageous tactic of attacking from behind, exploiting the cart's inability to turn around on the narrow path to easily avoid its attacks."
+    },
+    {
+      "fused_score": 0.6318660757014876,
+      "bm25_score": 0.7793426980805814,
+      "dense_score": 0.5686618089675903,
+      "metadata": {
+        "source_file": "38.Field_of_Fire_Walkthrough.md",
+        "h1_title": "Field of Fire Walkthrough",
+        "h2_title": "Cooling Slope",
+        "h3_title": "Yaoguai Chief - Rusty-Gold Cart",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d2/Chapter_5_Secret_Area_%288%29.png",
+        "alt_text": "Chapter 5 Secret Area \\(8\\).png"
+      },
+      "document": "**Preceding Text Summary:**\nThe text is from a walkthrough for an area called \"Field of Fire.\" It outlines the bosses found in a sub-section named \"Cooling Slope,\" leading directly to the introduction of a specific boss, the \"Yaoguai Chief - Rusty-Gold Cart.\"\n\n**Image Summary:**\nThis image visually introduces the \"Yaoguai Chief - Rusty-Gold Cart,\" a boss enemy described in the walkthrough. The image shows a large, monstrous creature that is part of an ornate cart, featuring a fierce, golden, lion-like head and large, greenish arms. It is situated in a dark, rocky landscape with patches of glowing lava, fitting the \"Field of Fire\" theme of the document.\n\n**Following Text Summary:**\nThe text provides a strategy guide for defeating the \"Rusty-Gold Cart.\" It describes the boss as highly aggressive, combining moves from previous encounters with new fire-based attacks, lunges, and grabs. The guide offers tips on how to fight it, and details the rewards for its defeat, which include an item and access to a new, secret area."
+    },
+    {
+      "fused_score": 0.6108027795615932,
+      "bm25_score": 0.7261803877562754,
+      "dense_score": 0.5613552331924438,
+      "metadata": {
+        "source_file": "211.How_to_Unlock_the_Chapter_5_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 5 Secret Area",
+        "h2_title": "The Dead Cart in Furnance Valley",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/38/Chapter_5_Secret_Area_%287%29.png",
+        "alt_text": "Chapter 5 Secret Area \\(7\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a guide on how to unlock a secret area in Chapter 5 of a game called \"Black Myth: Wukong.\" It outlines an eight-step quest that involves defeating several entities called \"Five Element Carts\" to gain access to a location named Bishui Cave. The image is presented under the specific section heading, \"The Dead Cart in Furnance Valley.\"\n\nImage Summary:\nBased on the context, this image visually depicts the \"Dead Cart in Furnance Valley\" mentioned in the guide. It shows a player character standing in a dark, cavernous area with what appears to be molten rock in the background. The character is facing a massive, ornate, and seemingly inactive statue-like figure, which represents the \"Dead Cart\" that is part of the questline.\n\nFollowing Text Summary:\nThere is no text following the image to provide additional context."
+    },
+    {
+      "fused_score": 0.6103138274853713,
+      "bm25_score": 0.7483471257505441,
+      "dense_score": 0.5511566996574402,
+      "metadata": {
+        "source_file": "211.How_to_Unlock_the_Chapter_5_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 5 Secret Area",
+        "h2_title": "Defeat the Brown-Iron Cart",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bc/Chapter_5_Secret_Area_.png",
+        "alt_text": "Chapter 5 Secret Area .png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a guide for the game \"Black Myth: Wukong,\" detailing the steps to unlock a secret area in Chapter 5. To do this, a player must defeat a series of \"Five Element Carts.\" The guide has reached the second step in this questline, which is to defeat an enemy called the \"Brown-Iron Cart.\"\n\nImage Summary:\nThis image displays the \"Brown-Iron Cart,\" an enemy the player must defeat. It is a large, ornate, and menacing cart-like creature with legs, set in a gloomy, rocky landscape with bare trees. The image serves as a visual reference for the boss being discussed in this section of the guide.\n\nFollowing Text Summary:\nThe following text provides a strategy for defeating the Brown-Iron Cart. It explains that the player will encounter it after going up a stairway. The guide advises staying near the cart's arms to avoid its fire attacks and dodging when it slams its fists, also recommending the \"Fireproof Mantle Vessel\" item for the fight."
+    },
+    {
+      "fused_score": 0.60890178679534,
+      "bm25_score": 0.6886346141201987,
+      "dense_score": 0.5747305750846863,
+      "metadata": {
+        "source_file": "137.Crimson-Silver_Cart.md",
+        "h1_title": "Crimson-Silver Cart",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d5/Furnace_Valley_Walkthrough_%28107%29.png",
+        "alt_text": "Furnace Valley Walkthrough \\(107\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Crimson-Silver Cart,\" a boss encountered in Chapter 5 of the game \"Black Myth: Wukong.\" This boss is one of five \"Element Carts\" that the player must fight in this chapter and is found blocking a mountain pathway after defeating previous bosses in The Emerald Hall.\n\nImage Summary:\nThis image serves as a visual guide, illustrating the path towards the \"Crimson-Silver Cart\" boss fight. It shows a dark, cavernous environment with a character in the foreground. Red arrows point up a set of stairs and onto a rocky, ashen path leading towards a large structure in the distance, indicating the direction the player should travel.\n\nFollowing Text Summary:\nThe text provides a detailed walkthrough on how to reach the \"Crimson-Silver Cart.\" Starting from The Emerald Hall altar, it directs the player along a specific route that includes an ashen path, a bridge, and an archway. It also points out the location of a treasure chest before describing the final approach into a cave where the boss is located."
+    },
+    {
+      "fused_score": 0.5919907585485695,
+      "bm25_score": 0.6214027059422331,
+      "dense_score": 0.5793856382369995,
+      "metadata": {
+        "source_file": "38.Field_of_Fire_Walkthrough.md",
+        "h1_title": "Field of Fire Walkthrough",
+        "h2_title": "Cooling Slope",
+        "h3_title": "Yaoguai Chief - Rusty-Gold Cart",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bd/Field_Fire_Walkthrough_%2830%29.png",
+        "alt_text": "Field Fire Walkthrough \\(30\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text is from a walkthrough for a game, detailing a boss fight in the \"Cooling Slope\" area. It introduces an enemy named \"Yaoguai Chief - Rusty-Gold Cart,\" described as an aggressive \"coffin cart.\" The guide advises the player on how to begin the fight, suggesting the use of an \"Immobilize\" ability and heavy attacks to make the cart vulnerable.\n\nImage Summary:\nThis image illustrates the boss fight described in the text. It shows the \"Rusty-Gold Cart,\" an ornate, golden, beast-headed vehicle, in a dark, rocky environment. The cart is positioned near a pile of shattered rocks and flames, depicting the confrontational setting of the battle within the \"Cooling Slope\" area.\n\nFollowing Text Summary:\nThe text continues the guide for defeating the cart, detailing its specific fire-based and physical attacks, such as spinning with fire and grabbing the player. After the player defeats the cart, they receive a reward and can speak to another character. The guide then directs the player to a frozen entrance that leads to a secret area containing the next boss."
+    },
+    {
+      "fused_score": 0.5819752656079442,
+      "bm25_score": 0.6721120551748774,
+      "dense_score": 0.5433452129364014,
+      "metadata": {
+        "source_file": "132.Gray-Bronze_Cart.md",
+        "h1_title": "Gray-Bronze Cart",
+        "h2_title": "How to Find Gray-Bronze Cart",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3c/Woods_Ember_Walkthrough_%2892%29.png",
+        "alt_text": "Woods Ember Walkthrough \\(92\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces a boss called the \"Gray-Bronze Cart,\" which players must fight at the beginning of Chapter 5 in the game \"Black Myth: Wukong.\" This section of the document is a guide on how to find this boss, which blocks the player's path.\n\nImage Summary:\nThis image is a visual aid for the guide, showing the player where to go. In a dark, rocky courtyard, a character is shown facing a wall with a large wooden door. A prominent red arrow points directly at this door, indicating it is the correct path to follow.\n\nFollowing Text Summary:\nThe following text provides step-by-step instructions for reaching the boss. It directs the player to go through the door (as indicated in the image), proceed through a cave to a lower level, and then take a narrow path to where the \"Gray-Bronze Cart\" is located."
+    },
+    {
+      "fused_score": 0.574376836061842,
+      "bm25_score": 0.621100653013808,
+      "dense_score": 0.554352343082428,
+      "metadata": {
+        "source_file": "137.Crimson-Silver_Cart.md",
+        "h1_title": "Crimson-Silver Cart",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d6/Furnace_Valley_Walkthrough_%28109%29.png",
+        "alt_text": "Furnace Valley Walkthrough \\(109\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Crimson-Silver Cart,\" a boss fight in Chapter 5 of the game \"Black Myth: Wukong.\" It provides directions on how to reach the boss area, starting from \"The Emerald Hall altar,\" by following an ashen path across a bridge and toward a distant archway.\n\nImage Summary:\nThis image serves as a visual guide for the player. It shows a dark, rocky courtyard with traditional-style buildings. A red circle highlights a treasure chest on the left, while a red arrow points up a set of stairs on the right, past a creature, indicating the path forward toward the \"Crimson-Silver Cart\" boss.\n\nFollowing Text Summary:\nThe text instructs the player on the next steps from the location shown in the image. It directs them to open the highlighted treasure chest on the left, then proceed up the stairs on the right past a \"bull guard.\" It warns that fire will begin to rain down, signaling the proximity of the boss, which is found by continuing up more stairs and into a dark cave."
+    },
+    {
+      "fused_score": 0.5585744758623635,
+      "bm25_score": 0.6236425307650685,
+      "dense_score": 0.5306881666183472,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is the main heading for the document, identifying the subject as \"Black Myth: Wukong\".\n\nImage Summary:\nThis image serves as a title banner for a \"Wiki Guide\" about the game \"Black Myth: Wukong.\" It features a character with monkey-like features wearing ornate, dark armor with gold embellishments. Based on the context, this character is the \"Monkey Warrior\" protagonist of the game.\n\nFollowing Text Summary:\nThe following text introduces the guide for \"Black Myth: Wukong,\" an action RPG releasing on August 20, 2024. It explains that players will control a Monkey Warrior in a world based on the Chinese tale \"Journey to the West,\" fighting creatures called Yaoguai and collecting relics."
+    },
+    {
+      "fused_score": 0.4047264695167541,
+      "bm25_score": 0.0,
+      "dense_score": 0.5781806707382202,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4c/Field_Fire_Walkthrough_%2828%29.png",
+        "h1_title": "Field of Fire Walkthrough",
+        "source_file": "38.Field_of_Fire_Walkthrough.md",
+        "alt_text": "Field Fire Walkthrough \\(28\\).png",
+        "h3_title": "Yaoguai Chief - Rusty-Gold Cart",
+        "h2_title": "Cooling Slope"
+      },
+      "document": "Preceding Text Summary:\nThe text is a walkthrough for the \"Field of Fire\" area in a game. It introduces the \"Cooling Slope\" section, which contains several minibosses. The specific section leading up to the image describes the \"Yaoguai Chief - Rusty-Gold Cart,\" warning the player that it is a very aggressive enemy that combines the attack patterns of previous cart-based foes.\n\nImage Summary:\nThis image depicts the boss battle against the \"Rusty-Gold Cart\" as described in the walkthrough. In a desolate, rocky canyon, a player character in the foreground wields a staff with a glowing red tip, facing a massive, monstrous enemy. The boss is a large, golden-green creature with chained arms and claws, emerging from an ornate, wheeled cart that features a large, fierce, lion-like face.\n\nFollowing Text Summary:\nThe text provides a strategy guide for defeating the \"Rusty-Gold Cart\" shown in the image. It details the boss's specific attacks, such as spinning with fire and grabbing the player, and offers tactics to counter them, like using an \"Immobilize\" ability and dodging. After defeating the cart, the player receives an item and can proceed to a new secret area, the \"Bishui Cave,\" where another boss awaits."
+    },
+    {
+      "fused_score": 0.38115850687026975,
+      "bm25_score": 0.0,
+      "dense_score": 0.544512152671814,
+      "metadata": {
+        "source_file": "211.How_to_Unlock_the_Chapter_5_Secret_Area.md",
+        "alt_text": "Chapter 5 Secret Area \\(8\\).png",
+        "h2_title": "Defeat Rusty-Gold Cart",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d2/Chapter_5_Secret_Area_%288%29.png",
+        "h3_title": "",
+        "h1_title": "How to Unlock the Chapter 5 Secret Area"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide on how to unlock a secret area in Chapter 5 of a game. It lists an eight-step quest, with the seventh step, highlighted by a heading, being to \"Defeat Rusty-Gold Cart.\" This sets the context that the player must find and defeat this specific enemy to progress.\n\nImage Summary:\nThis image visually introduces the \"Rusty-Gold Cart,\" an enemy from the guide. It depicts a large, menacing, beast-like creature with a horned, lion-like head and muscular, greenish-gold arms attached to a wheeled cart. The creature is shown in a dark, rocky, and volcanic environment, establishing it as a formidable opponent.\n\nFollowing Text Summary:\nThe text provides strategy for defeating the \"Rusty-Gold Cart,\" describing it as the most aggressive of its kind. It warns that the enemy uses a combination of moves from previous encounters, in addition to new fire-based, spinning, and grabbing attacks. The guide recommends using specific items to counter its fire damage."
+    },
+    {
+      "fused_score": 0.36987950205802916,
+      "bm25_score": 0.0,
+      "dense_score": 0.5283992886543274,
+      "metadata": {
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4a/Wukong_Sandgate_1.jpg",
+        "h1_title": "Sandgate Village Walkthrough",
+        "alt_text": "Wukong Sandgate 1.jpg",
+        "h2_title": "",
+        "source_file": "14.Sandgate_Village_Walkthrough.md"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a walkthrough for the \"Sandgate Village\" area in a game titled \"Black Myth: Wukong.\" It outlines the beginning of the game's second chapter, which takes place in Yellow Wind Ridge, and lists the various bosses players will encounter in this region.\n\nImage Summary:\nBased on the surrounding text, this image depicts the introductory scene to the Sandgate Village area. In a desolate, sandy landscape, a character lies on the ground, their back pierced by numerous arrows. In the background, a headless figure stands playing a long-necked stringed instrument. This scene illustrates the moment before the headless musician revives the fallen main character, setting the stage for the chapter.\n\nFollowing Text Summary:\nThe following text describes the transition to the game's second chapter, moving from a forest to the \"dry sands of the Yellow Wind Ridge.\" It explains that a headless man playing a Chinese lute (sanxian) introduces this new realm by reviving the main character, who has been turned into a \"pincushion full of arrows.\""
+    },
+    {
+      "fused_score": 0.3674786210060119,
+      "bm25_score": 0.0,
+      "dense_score": 0.5249694585800171,
+      "metadata": {
+        "h1_title": "Mountain-Shaking Claw",
+        "alt_text": "Wukong Turtle 35.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9d/Wukong_Turtle_35.jpg",
+        "source_file": "397.Mountain-Shaking_Claw.md",
+        "h2_title": "",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text describes a unique crafting material in the game \"Black Myth: Wukong\" called the \"Mountain-Shaking Claw.\" To obtain this item, which is used to craft the Golden Loong Staff, the player must defeat a boss named Cyan Loong.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle described in the text. The player character is in the foreground, facing a large, dark, monstrous creature identified by its health bar as \"Cyan Loong.\" The fight takes place in a stormy, desolate landscape, and this encounter is necessary to acquire the \"Mountain-Shaking Claw\" material.\n\nFollowing Text Summary:\nThe text serves as a navigational guide, directing the reader to other resources and guides for \"Black Myth: Wukong,\" covering topics like weapons, armor, and various other in-game items."
+    },
+    {
+      "fused_score": 0.3673102676868438,
+      "bm25_score": 0.0,
+      "dense_score": 0.5247289538383484,
+      "metadata": {
+        "source_file": "5.Walkthrough.md",
+        "h1_title": "Walkthrough",
+        "h2_title": "Chapter 2 - Yellow Sand, Desolate Dusk",
+        "alt_text": "Walkthrough2.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6f/Walkthrough2.jpg",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a walkthrough for the game \"Black Myth: Wukong.\" It explains that the player, as the \"Destined One,\" will travel through various regions, fight creatures and bosses called \"Yaoguai,\" and uncover secrets. The text then introduces the specific section this image belongs to: \"Chapter 2 - Yellow Sand, Desolate Dusk.\"\n\nImage Summary:\nThis image serves as a visual introduction to Chapter 2. It shows a character, likely the player's \"Destined One,\" standing on a rocky outcrop and looking out over a bleak, desolate landscape. The environment is a sandy, rocky desert with gnarled, leafless trees, a small shrine-like building, and a large, dark tornado swirling in the distance, perfectly matching the chapter's title, \"Yellow Sand, Desolate Dusk.\"\n\nFollowing Text Summary:\nThe following text provides more detail about Chapter 2, identifying the setting as the \"parched deserts of the Yellow Wind Ridge,\" which is controlled by a \"Yellow Wind Sage.\" It then lists the key areas the player will explore within this chapter, such as \"Sandgate Village\" and \"Fright Cliff,\" further defining the environment depicted in the image."
+    },
+    {
+      "fused_score": 0.3622965097427368,
+      "bm25_score": 0.0,
+      "dense_score": 0.517566442489624,
+      "metadata": {
+        "h3_title": "",
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "5.Walkthrough.md",
+        "h1_title": "Walkthrough",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Walkthrough1.jpg",
+        "alt_text": "Walkthrough1.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a walkthrough for a game titled \"Black Myth: Wukong.\" It explains that the game is structured into chapters and regions where the player, as the \"Destined One,\" will explore, fight creatures, and defeat bosses. The text then specifically introduces the start of the guide for \"Chapter 1 - Black Cloud, Red Fire.\"\n\nImage Summary:\nThis image serves as a visual header for the \"Chapter 1 - Black Cloud, Red Fire\" section of the walkthrough. It shows a character, presumably the player's character, viewed from behind and holding a staff. The character is standing at the entrance of a dark, cavernous area, looking towards a large, traditional-style building complex illuminated by torches. This scene likely depicts a key location the player will visit at the beginning of their journey.\n\nFollowing Text Summary:\nThis text provides an overview of Chapter 1, stating that it takes place on Black Wind Mountain, which is ruled by the Black Wind King. It then lists the main areas the player will navigate within this chapter: Forest of Wolves, Bamboo Grove, Black Wind Cave, and a secret location called the Ancient Guanyin Temple."
+    },
+    {
+      "fused_score": 0.362161785364151,
+      "bm25_score": 0.0,
+      "dense_score": 0.5173739790916443,
+      "metadata": {
+        "h3_title": "",
+        "alt_text": "Bishui Cave Walkthrough \\(39\\).png",
+        "h1_title": "Bull King's Set",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c0/Bishui_Cave_Walkthrough_%2839%29.png",
+        "source_file": "264.Bull_King's_Set.md",
+        "h2_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Bull King's Set,\" a high-end, four-piece mythical armor set in the game \"Black Myth: Wukong.\" It details the individual stats and resistances of each piece (Mask, Armor, Bracers, Greaves) and the set bonuses granted for wearing multiple pieces. The text states that the set is found in the secret Bishui Cave within Chapter 5 and becomes craftable after defeating the \"Bishui Golden-Eyed Beast.\"\n\nImage Summary:\nBased on the context, this image depicts the player character confronting the \"Bishui Golden-Eyed Beast\" in the Bishui Cave. The scene shows a large, fiery, bull-like monster in a cavernous area characterized by both flowing lava and large ice crystals. This battle is a necessary step for the player to acquire the materials needed to craft the Bull King's Set.\n\nFollowing Text Summary:\nThe text provides the specific crafting recipes for each piece of the Bull King's Set, listing required materials like \"The Bull King's Iron Horn,\" which is presumably obtained from the beast in the image. It confirms the armor is of mythical quality and cannot be upgraded, and also mentions a video guide for finding the secret area where this encounter takes place."
+    },
+    {
+      "fused_score": 0.36073464155197144,
+      "bm25_score": 0.0,
+      "dense_score": 0.515335202217102,
+      "metadata": {
+        "h2_title": "Where To Use The Old Rattle-Drum in Black Myth: Wukong",
+        "alt_text": "Old Rattle-Drum Spot 1.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Old_Rattle-Drum_Spot_1.jpg",
+        "source_file": "180.Old_Rattle-Drum.md",
+        "h1_title": "Old Rattle-Drum",
+        "h3_title": "Windrest Hamlet Old Rattle-Drum Location"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide for the video game \"Black Myth: Wukong,\" explaining how to use a key item called the \"Old Rattle-Drum.\" It details three specific locations where the drum can be used to unlock secrets. The guide then gives step-by-step instructions for one of these locations, Windrest Hamlet, stating that when the player is in the correct spot, the screen will turn black and white and a young boy will begin speaking.\n\nImage Summary:\nThis image serves as a visual aid for the guide, showing the exact moment and location described in the text for using the Old Rattle-Drum in Windrest Hamlet. The scene is depicted in black and white, with a \"Use\" prompt in the center, confirming it is an interactive area. A character, presumably the player, is seen in a desolate courtyard, and subtitles at the bottom read, \"I'm here, little monkey,\" which corresponds to the guide's description of a boy speaking.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.24169221760516968,
+      "bm25_score": 0.8056407253505656,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0a/Black-myth-wukong-chu-bai-spear.jpg",
+        "alt_text": "Black-myth-wukong-chu-bai-spear.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is an introduction to a guide on weapons in the video game \"Black Myth: Wukong\". It explains that players can unlock and craft new weapons by defeating bosses and gathering materials. The text sets up a detailed table that will list all the weapons in the game, starting with those found in \"Chapter 1: Black Cloud, Red Fire Map,\" detailing their stats, effects, and how to obtain them.\n\nImage Summary:\nBased on the context, this image serves as a visual header for the \"Black Myth: Wukong Weapons Locations\" guide. It displays a character in ornate black and gold armor holding a large, intricately designed polearm. The image visually represents the subject of the guide—the powerful and unique weapons that players can acquire in the game—and is placed immediately before a table that will list these items.\n\nFollowing Text Summary:\nThere is no text following the image, which indicates that the image is positioned directly before the start of the weapon list or table mentioned in the preceding text."
+    },
+    {
+      "fused_score": 0.221561259648719,
+      "bm25_score": 0.7385375321623967,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "h1_title": "Yellow Sand Formation Walkthrough",
+        "h2_title": "Windrest Hamlet",
+        "h3_title": "Yaoguai Chief Mini-Boss Fight - Tiger’s Acolyte",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Yellow_35.jpg",
+        "alt_text": "Wukong Yellow 35.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe walkthrough guides the player through the \"Windrest Hamlet\" area after defeating the \"Tiger’s Acolyte\" mini-boss. The player is instructed to find and interact with a character called the \"Drunk Boar,\" giving him a Sobering Stone and then Jade Lotus. In return, the Boar provides a cryptic message about a \"Realm of Gold,\" a \"senior brother,\" and a piece of gold, setting up the next objective.\n\nImage Summary:\nThis image depicts the player character facing the \"Drunk Boar\" character in a stone courtyard. According to the surrounding text, this scene occurs after the player has solved the Boar's riddle and obtained the \"Arhat Gold Piece.\" The Boar's dialogue, \"It's the right time now. I'm taking it to the right place to give it a try,\" signifies his intention to use the gold. This interaction immediately precedes a fight between the player and the Boar.\n\nFollowing Text Summary:\nThe text explains that upon approaching the Boar with the \"Arhat Gold Piece,\" the Boar becomes angry and attacks the player. After being defeated, the Boar helps the player use the gold to open a large doorway, revealing a secret area called the \"Kingdom of Sahali.\" The guide recommends exploring this new area before proceeding to the main chapter boss."
+    },
+    {
+      "fused_score": 0.21888049856359704,
+      "bm25_score": 0.7296016618786568,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "51.Drunken_Boar_Questline.md",
+        "h1_title": "Drunken Boar Questline",
+        "h2_title": "At the Crouching Tiger Temple",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Yellow_35.jpg",
+        "alt_text": "Wukong Yellow 35.jpg"
+      },
+      "document": "Preceding Text Summary:\nIn the \"Drunken Boar Questline,\" the player finds the Drunken Boar character at the Crouching Tiger Temple. Disappointed with the quality of meat he found there, the Boar asks the player to bring him a Jade Lotus instead. The text provides instructions on where to find both the Boar and the Jade Lotus.\n\nImage Summary:\nThis image captures a moment from the \"Drunken Boar Questline\" at the Crouching Tiger Temple. The player character stands before the Drunken Boar, who is seated on the ground. Based on the surrounding text, this scene occurs after the player has given the Boar a Jade Lotus. The Boar's dialogue, \"It's the right time now. I'm taking it to the right place to give it a try,\" indicates he is concluding the conversation and preparing to leave, advancing the quest.\n\nFollowing Text Summary:\nAfter receiving the Jade Lotus, the Boar speaks of a \"Realm of Gold\" and a \"piece of gold\" before departing. The text clarifies that this piece of gold is the \"Arhat Gold Piece,\" an item the player must obtain by defeating a specific rat chief. This item is what the Boar needs for the next stage of his quest."
+    },
+    {
+      "fused_score": 0.21796624136684611,
+      "bm25_score": 0.7265541378894871,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/88/Black-myth-wukong-dark-iron-staff.jpg",
+        "alt_text": "Black-myth-wukong-dark-iron-staff.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for the game \"Black Myth: Wukong,\" detailing the various weapons players can unlock and craft. It explains that new weapons are typically obtained by defeating bosses and gathering crafting materials. The text sets up a comprehensive table that will list each weapon, its stats, unique effects, and how to acquire it, beginning with the game's first chapter.\n\nImage Summary:\nThis image serves as a visual header for the \"Weapons Locations\" guide. It features a character in ornate black and gold armor, holding a large, detailed staff-like weapon. The image's placement and content directly relate to the guide's subject, providing a thematic illustration of the game's protagonist and the types of weapons discussed in the following section.\n\nFollowing Text Summary:\nThere is no text following the image, which suggests that the detailed table of weapons mentioned in the preceding text begins immediately after this visual introduction."
+    },
+    {
+      "fused_score": 0.20485838786635913,
+      "bm25_score": 0.6828612928878638,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Black-myth-wukong-tri-point-double-edged-spear.jpg",
+        "alt_text": "Black-myth-wukong-tri-point-double-edged-spear.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is an introduction to a weapons guide for the game \"Black Myth: Wukong.\" It explains that players can unlock and craft new weapons by defeating bosses. The text sets up a detailed list of all weapons in the game, beginning with a table format for the weapons found in \"Chapter 1: Black Cloud, Red Fire Map.\"\n\nImage Summary:\nBased on the context of the weapons guide, this image serves as a visual introduction to the \"Black Myth: Wukong Weapons Locations\" section. It features a character, who appears to be a monkey-like figure, wearing ornate armor and holding a large, intricately designed weapon. The image showcases the game's aesthetic and the type of equipment the guide will detail.\n\nFollowing Text Summary:\nThere is no following text provided. This indicates the image is immediately followed by the weapon list or table that was described in the preceding text."
+    },
+    {
+      "fused_score": 0.19787247244906864,
+      "bm25_score": 0.6595749081635621,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "283.Gold_Spikeplate.md",
+        "h1_title": "Gold Spikeplate",
+        "h2_title": "Black Myth: Wukong Gold Spikeplate Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b2/Wukong_Longevity_2.jpg",
+        "alt_text": "Wukong Longevity 2.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Gold Spikeplate,\" a non-upgradable Curios item in the game \"Black Myth: Wukong\" that increases defense and damages surrounding enemies when the player is hit. To acquire it, the player must go to the Valley of Ecstasy, Longevity Road Shrine area and defeat an enemy called the \"Dark-faced Overlord.\"\n\nImage Summary:\nThis image from \"Black Myth: Wukong\" illustrates the guide's instructions by showing the player character in combat with the \"Dark-faced Overlord.\" The large, blue-skinned creature is the boss that must be defeated in this snowy forest environment to obtain the Gold Spikeplate item.\n\nFollowing Text Summary:\nThe following text concludes the guide by encouraging readers to explore other available guides for the game, which cover the locations of different items such as Drinks, Soaks, Weapons, and Armor sets."
+    },
+    {
+      "fused_score": 0.18949532758954662,
+      "bm25_score": 0.6316510919651555,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "137.Crimson-Silver_Cart.md",
+        "h1_title": "Crimson-Silver Cart",
+        "h2_title": "Crimson Silver Cart Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b3/Chapter_5_Secret_Area_%284%29.png",
+        "alt_text": "Chapter 5 Secret Area \\(4\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text describes how to reach the \"Crimson-Silver Cart,\" a boss fight in a game. After navigating through an area with stairs, a bridge, and an archway, the player enters a dark cave where the boss is located. It is noted that an ally, the \"Pale-Axe Stalwart,\" may assist in the upcoming fight.\n\nImage Summary:\nThis image captures a moment from the \"Crimson-Silver Cart\" boss fight. In a dark, rocky setting, a large, ornate cart is engulfed in bright flames, illustrating one of its attacks. In the foreground, a character armed with a long staff is in a low, dynamic pose, seemingly engaged in combat with the fiery cart.\n\nFollowing Text Summary:\nThis text provides a guide for defeating the Crimson-Silver Cart. It explains that the cart attacks with a wide area of fire, rolls to run the player over, and uses punching combos. The recommended strategy is to use an \"Immobilize\" ability to hold the cart in place, allowing the player and their ally to attack it more easily."
+    },
+    {
+      "fused_score": 0.18776022031712614,
+      "bm25_score": 0.6258674010570872,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "154.Gold_Armored_Rhino.md",
+        "h1_title": "Gold Armored Rhino",
+        "h2_title": "How to Find Gold Armored Rhino",
+        "h3_title": "Gold Armored Rhino Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/87/Foothills_Walkthrough_%2846%29.png",
+        "alt_text": "Foothills Walkthrough \\(46\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a boss called the \"Gold Armored Rhino\" from the game \"Black Myth: Wukong.\" It explains that the boss is found at Rhino Watch Slope in a field strewn with soldiers and fire. The guide begins by stating that the key to winning the fight is to quickly break the rhino's horn using specific abilities.\n\nImage Summary:\nThis image shows the \"Gold Armored Rhino\" boss in its battle arena. The large, rhino-like creature, which has gold and blue coloring, stands in a field littered with the bodies of fallen soldiers and small fires. The setting, a clearing with rocky cliffs and trees in the background, matches the description of the boss encounter area provided in the text.\n\nFollowing Text Summary:\nThe text continues the guide for fighting the Gold Armored Rhino, detailing its various attacks, which include charging, swiping with its horn, and throwing rocks. It explains that the rhino's horn will regrow, signaled by lightning, and that the fight is a repetitive cycle of breaking the horn. The guide also provides tips on when to attack and how to use the environment for cover."
+    }
+  ]
+}

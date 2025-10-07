@@ -1,0 +1,982 @@
+{
+  "question": "How do you defeat the boss Son of Stones in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "qwen2.5-7b-instruct"
+  },
+  "filename": "158.Son_of_Stones-1.md",
+  "difficulty": "2",
+  "doc_difficulty": "2",
+  "text_results": [
+    {
+      "fused_score": 0.7954591332024117,
+      "bm25_score": 0.9977566395023728,
+      "dense_score": 0.7087602019309998,
+      "metadata": {
+        "source_file": "158.Son_of_Stones.md",
+        "h1_title": "Son of Stones",
+        "h1_content": "Son of Stone is one of the optional Yaoguai Chiefs you can fight in Chapter 6 of Black Myth: Wukong. You can take on this boss as one of the last in the Foothills of Chapter 6 before you head off to the Water Curtain Cave.",
+        "h2_title": "Son of Stones Boss Fight and Guide",
+        "chunk_index": 3
+      },
+      "document": "Land behind the Sone of Stones on the cliff and then attack to start the fight. He won't immediately jump up, so you can get a couple of free hits in.\nWhen he does join in, you'll want to watch out for the standard stone boss attack of swiping at you with one hand. In the Son of Stones's case, he will fall over, but will continue to roll toward you, which will damage you if you're hit by it. At the end of this attack, he has to get himself back up, so quickly Immobilize him when he's down to take advantage of the situation.\nUnlike other stone bosses, the Son of Stones mostly uses an elemental attack. The blue glow coming from him is in fact a charge, and he will throw out projectiles or summon waves of lightning to crash down around him. Have Shock-Quelling Powder equipped to combat any lightning damage he might inflict.\nWhen the lighting attacks begin, get as far away from them as possible. He will start to lift his arms up and the lightning will get more intense, eventually ending in an explosion. As he does this, he will knock himself out and fall to the ground. The recovery from this attack takes a while, so dash at him and attack as much as you can. Here's a good opportunity to use Pluck of Many to maximize the time he's down for.\nWhen he gets back up, use the Plantain Fan to stagger him and remove the lightning attacks and then folow up."
+    },
+    {
+      "fused_score": 0.7272915361239043,
+      "bm25_score": 0.8752843532011005,
+      "dense_score": 0.6638660430908203,
+      "metadata": {
+        "source_file": "465.Father_of_Stones_Spirit.md",
+        "h1_title": "Father of Stones Spirit",
+        "chunk_index": 1
+      },
+      "document": "The **Father of Stones** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Father of Stones offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about the Father of Stones, including where to find him, how to defeat him, and what power his Spirit gives you. \n\n  * Father of Stones Location\n* Father of Stones Fight\n* Father of Stones Spirit"
+    },
+    {
+      "fused_score": 0.6864027123689413,
+      "bm25_score": 0.7095736599762442,
+      "dense_score": 0.6764723062515259,
+      "metadata": {
+        "source_file": "158.Son_of_Stones.md",
+        "h1_title": "Son of Stones",
+        "chunk_index": 1
+      },
+      "document": "Son of Stone is one of the optional Yaoguai Chiefs you can fight in Chapter 6 of Black Myth: Wukong. You can take on this boss as one of the last in the Foothills of Chapter 6 before you head off to the Water Curtain Cave."
+    },
+    {
+      "fused_score": 0.48171554803848265,
+      "bm25_score": 0.0,
+      "dense_score": 0.6881650686264038,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "203.How_to_Defeat_the_Stone_Vanguard_With_Another_Boss.md",
+        "h1_title": "How to Defeat the Stone Vanguard With Another Boss"
+      },
+      "document": "Black Myth Wukong features a staggering amount of tough bosses to defeat, but often hides some secret weakpoints and strategies to defeat them. The Stone Vanguard boss in Chapter 2 in particular has one big weakness - the ability to summon a second boss to defeat him for you! This page contains information on how to summon the Shigandang Yaoguai King boss to defeat the Stone Vanguard for you."
+    },
+    {
+      "fused_score": 0.47456213831901545,
+      "bm25_score": 0.0,
+      "dense_score": 0.6779459118843079,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "The Stone Monkey",
+        "source_file": "160.The_Stone_Monkey.md"
+      },
+      "document": "The Stone Monkey is one of the main and final bosses you'll fight Chapter 6 of Black Myth: Wukong. This multi-phase battle is a challenging fight that brings you toward the conclusion of the game."
+    },
+    {
+      "fused_score": 0.45699372887611384,
+      "bm25_score": 0.0,
+      "dense_score": 0.6528481841087341,
+      "metadata": {
+        "chunk_index": 6,
+        "h1_content": "The Stone Monkey is one of the main and final bosses you'll fight Chapter 6 of Black Myth: Wukong. This multi-phase battle is a challenging fight that brings you toward the conclusion of the game.",
+        "h1_title": "The Stone Monkey",
+        "source_file": "160.The_Stone_Monkey.md",
+        "h2_title": "Stone Monkey Boss Fight and Guide"
+      },
+      "document": "This fight has two phases, so be prepared for a tough battle and think about how you manage your Gourd and Spell usage throughout. You'll want to take in medicines that include Body-Warming and Body-Cooling Powder, as well as those that strengthen your attacks such as Enhanced Tiger Subduing Pellets and Loong Aura Amplification Pellets. You might prefer other medicines depending on the build you're playing with, such as the Mirage or Life-Saving Pill.\nThe first thing to note is that the Stone Monkey, like other Stone enemies, is resistant to elemental attacks, so the best thing you can do here is have a build that focuses on high attack strength and increasing the chances of critical attacks. His resistance to these attacks should also influence the Transformation you take into the fight with you – we'd recommend Ebon Flow or Azure Dust, which can both deliver heavy blows.\n### The Stone Monkey Phase One\nDuring the first phase of the fight, the Stone Monkey will generally try to attack with a combo of punches. These can be avoided but it's best to use dodges to build up your focus quickly. Speed is key for this first phase, to keep as many of your medicines and Gourd uses available for the second phase.\nHe will also leap up and pound his fists down onto the ground, causing a shockwave of rocks immediately around him. As long as you dive out of the way when he goes to land or step back from him slightly, you can avoid this attack.\nWhen his health is down to around 70%, he will start to disappear occasionally and quickly reappear to catch you off guard. You can watch the ripples in the water to see where he'll approach from and quickly evade.\nThis will also be the time when he starts to glow slightly, indicating that his attacks will begin to differ. You'll now see that when he punches down on the ground, shockwaves will be sent out. You can jump or roll over these to dodge them.\nAlong with this move, you'll see that he will sometimes end the combo by keeping his hand in the water after punching down. The ground will start to pulse and he'll pull his first up, causing a shockwave of rocks to go upward.\nTwo other attacks happen less frequently, but go on for longer and can be more dangerous. The first one is that now and then, he'll flash gold and your attacks will repel.\nHe'll freeze at this moment, and it can seem like a time to strike, but he's actually preparing to grab you. If he's able to, a small cutscene plays where you're thrown and slammed on the ground either side of him. The second attack is when he goes berserk and starts slamming his fists down on the ground around him more violently and quicker than his usual attack.\nYour aim during this portion of the fight should be to dodge attacks while building focus, and max out the four Focus Points as soon as possible. With Wukong's armor and staff, these won't deplete, so you can land impressive heavy attacks with the staff.\n### Stone Monkey Phase Two\nWhen you've depleted his health bar, a cutscene will play. The Stone Monkey's arms will start to glow, and suddenly, they'll be ablaze. This is when the second phase of the fight starts, which is far more difficult, and his health bar will be fully replenished.\nThe important thing to remember for this second phase is that the attacks he performs don't really change from the first phase. He just replaces the rocks with fire and ice. But the trickiest part of the fight is how quickly and often he switches between the use of frost of fire.\nThere are multiple things to consider if you're struggling with this portion of the fight, such as taking in the Fire Vessel to help protect against burn damage, and the Body-Cooling and Body-Warming Powders we mentioned earlier.\nThe Plantain Fan is also a good option, to remove the elements from him and knock him back while you follow up with your own attacks. It at least buys you some time to take down a chunk of his health without retaliation.\nIt's still worth focusing on heavy attacks and increasing your Critical Hit chances to finish the fight quickly in this second phase. If you stick with using Wukong's armor and staff, your Critical Hit chance will increase with Spells, so it's worth unleashing them in this second phase – particularly as they'll also receive a reduced cooldown buff.\nAround the halfway mark of this second phase, things get even more complicated. The Stone Monkey will reach for a hair and perform his own version of the Pluck of Many spell. He'll split in two, with two health bars appearing on screen. When this happens, you'll now experience both fire and ice at the same time, with each monkey alternating between the two elements.\nThankfully, the attacks won't vary hugely here so you should be familiar with them at this stage. But you will need to keep shifting your attention between the two enemies as each one takes the lead.\nSome more projectiles are brought into play here, however. Occasionally, one of the monkeys will pull up a large rock from the ground and throw it at you, or you'll see one prepare to throw an orb of ice followed by an orb of fire at you.\nThe final part of this move is typically an even larger orb of fire will be thrown your way. This will mean that you can't spend all your time as close to them as possible, and will need to dip back at times to easily avoid these attacks.\nAt this stage, it's worth throwing out your spells like Pluck of Many to overwhelm the two enemies and using Immobilize to keep one in place, while you target the other.\nWhen the Stone Monkey's health bar has been depleted, he'll face off still against The Destined One. A cutscene will see the Destined One hold his own against the giant monkey, sending our duplicates to put an end to the creature.\nAs it staggers back and breaks down into stone, electricity will form around it and the Great Sage's Broken Shell will appear. Despite going straight into this fight from the Stone Monkey, all your Spells, Gourd uses, and health will be replenished."
+    },
+    {
+      "fused_score": 0.45624817609786983,
+      "bm25_score": 0.0,
+      "dense_score": 0.6517831087112427,
+      "metadata": {
+        "h2_title": "Mad Tiger Fight",
+        "h1_content": "The **Mad Tiger** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Mad Tiger offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about the Mad Tiger, including where to find him, how to defeat him, and what power his Spirit gives you.\n* Mad Tiger Location\n* Mad Tiger Fight\n* Mad Tiger Spirit",
+        "chunk_index": 3,
+        "h1_title": "Mad Tiger Spirit",
+        "source_file": "476.Mad_Tiger_Spirit.md"
+      },
+      "document": "The Mad Tiger is an extremely aggressive fighter with a plethora of moves ranging from punch combos, swipes, and leaps resulting in earth-shattering landings, rock showers, roars strong enough to knock you off your feet, and even a move where the boss picks up a massive boulder to obliterate you with. The Mad Tiger is a large enemy but extremely agile. **The key to this fight is Perfect Dodging.**\nMost swipe and punch moves are delivered in threes, often followed by a leap where the Mad Tiger soars into the air to crash back down on you. You will get a brief moment of reprieve when he lands to cast Immobilize, giving you time to land your own combo before he leaps back into action and you have to get back on the defensive.\nSome bosses in Black Myth: Wukong can be handled with pure aggression, but this is not one of them. Choosing your moments wisely is imperative in this fight, and try not to get greedy. If you've got one hit left in your combo, but the boss is recovering, leave it. Retreat and attack again once the Mad Tiger is done with its next combo.\nStock up on all medicines before heading into the fight to boost your stats, and don't hold back on your spells because the Mad Tiger certainly isn't going to hold back on you!"
+    },
+    {
+      "fused_score": 0.4485110580921173,
+      "bm25_score": 0.0,
+      "dense_score": 0.640730082988739,
+      "metadata": {
+        "source_file": "131.Father_of_Stones.md",
+        "h1_title": "Father of Stones",
+        "h1_content": "Father of Stones is a Yaoguai Chief you'll fight soon after you reach the Heights of Ember in Chapter 5 of Black Myth: Wukong.",
+        "h2_title": "Father of Stones Boss Fight and Guide",
+        "chunk_index": 3
+      },
+      "document": "Just like fights against other stone bosses, it's best to skip elemental damage and go for pure attack power in this fight. You want your attacks to be heavy and hit hard, and for your defense to be up as much as possible.\nFather of Stones will use a variety of attacks in this fight, however, he's limited by the fact that he's holding a skeleton in one arm. This means he'll only ever try to hit you with one arm, giving you more opportunity to evade attacks or dodge them.\nThe first thing to watch out for is him swinging his arms in a combination move. He will lazily swing an arm at you a few times. But these can be dodged or missed entirely if you step back far enough. Alternatively, he will reach out to try and hit you, and often falls down straight away after performing the attack. As it takes a little while for him to recover, you can get your own combo of attacks in here.\nHe will sometimes leap in the air and try to land on you. Again, these can be dodged and ignored by stepping back. This is actually the case for most of his attacks, so bait him out to hit you and then take advantage of the slow recovery. If you stand behind him too long though, he'll sit down and quickly push himself toward you, rolling over and over to try and catch you.\nThe most dangerous of his attacks are the kicks that spark and send out a line of fire in your direction and when he roars. As soon as he opens his mouth, jump or step back to avoid the immediate area around him, where his roars will hit. Otherwise, this will knock you back and damage you.\nThe way to approach this fight is to build up your combos and then land a finishing blow on him as often as you can. When you attack like this, the heavy blow will knock him over and leave him vulnerable to a beat down.\nWhen you've bested him, collect the Father of Stones Spirit he leaves behind."
+    },
+    {
+      "fused_score": 0.44223158359527587,
+      "bm25_score": 0.0,
+      "dense_score": 0.6317594051361084,
+      "metadata": {
+        "source_file": "433.Poisestone_Spirit.md",
+        "chunk_index": 3,
+        "h2_title": "Poisestone Fight",
+        "h1_content": "**Poisestone** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Poisestone offers up her Spirit for you to absorb, allowing you to use some of her powers for a short time. On this page, we will go over everything you need to know about Poisestone, including where to find her, how to defeat her, and what power her Spirit gives you.\n* Poisestone Location\n* Poisestone Fight\n* Poisestone Spirit",
+        "h1_title": "Poisestone Spirit"
+      },
+      "document": "Poisestone fights like all of the other enemies of her type in Black Myth: Wukong. Her main methods of attack are kick-based, and they hit extremely hard. Thankfully, most of her attacks can be avoided with well-timed Perfect Dodges. Be careful when you knock Poisestone down that she is actually dead. Some rock enemies have a habit of passing out for a bit before getting back up to continue fighting."
+    },
+    {
+      "fused_score": 0.4417450487613678,
+      "bm25_score": 0.0,
+      "dense_score": 0.6310643553733826,
+      "metadata": {
+        "h1_content": "Shigandang is a secret optional Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Secretly buried not far from another Yaoguai King, you'll need to seek out six Buddha Statue Eyeballs to unlock this boss.\n* **Rewards:** Heart of Stone, Skhanda of Feeling, Mind Core x1, Yaoguai Core x2, 1652 Experience, 1371 Will",
+        "h1_title": "Shigandang",
+        "h2_title": "Shigandang Boss Fight and Guide",
+        "chunk_index": 3,
+        "source_file": "80.Shigandang.md"
+      },
+      "document": "Though they appear in the same arena, the Shigandang is a much harder challenge compared to the Stone Vanguard. Because of this, it’s recommended that you save challenging this foe until you’re almost complete with Chapter 2 and have a good set of gear and medicines at your disposal to increase damage negation. He’s worth defeating before you fight the final boss of this chapter, as you’ll be able to craft a new weapon upon his defeat.\n### Secret - Defeat the Stone Vanguard with the Shigandang\nIf you find yourself having trouble with the Stone Vanguard, it is possible to get some assistance from the Shigandang in an unexpected way!\nIf you haven't yet defeated the Stone Vanguard on your own but have found all six Buddha Eyeballs, you can actually summon the Shigandang before engaging the Stone Vanguard. When summoned early, he will arise and immediately fight with the Stone Vanguard. The good news is he's a lot tougher than the Stone Vanguard, and will perform a flashy finisher to tear the other rock Guai to pieces, giving you all the rewards!\nOf course, after defeating the Stone Vanguard, the Shigandang will immediately turn on you, and might be too tough to fight early if you were having problems defeating the Vanguard on your own!\nIn some ways, the Shigandang will have some familiar moves to the Stone Vanguard, most notably the ability for certain stone attacks to glow before exploding and damaging anything nearby, so whenever you see a stone pillar shoot up and glow, that’s your cue to get away.\nThe Shigandang will often start the fight by racing toward you on all fours, slamming the ground with each step that can make it hard to avoid if you don’t have a head start on sprinting back or using Cloud Step to give him the slip.\nWhen the boss leaps into the air, he’ll slam down on all fours again to send out a tremor, but will also cause a stone pillar to shoot up by whichever part of his body you're closest to. The pillar will glow (as will his front arms), and after a moment explode and deal damage, so keep strafing away to attack a different part of his body.\nWhen attacking him from the front, be ready to deal with backhanded sweeps along the ground that you can parry with Rock Solid, or dodge and keep your combo going. However, if he stands up and pulls one arm back, you can expect a surprisingly far-reaching and fast lunging punch, followed by a slam into the ground.\nOther times, he’ll lift off the ground a bit to slam one fist down, and detonate both with a small area of effect blast. This is a perfect attack to try retreating using the Thrust Stance and hitting him from a distance with a charged heavy attack while out of range of the blast.\nHowever, if he performs a larger leap into the air, he can summon several rock pillars in front of him when he slams his fists into the ground, making a direct retreat backward inadvisable! The good news is this move will often require him to pull his arms out of the ground after detonating the pillars, giving you plenty of time to hit him with big attacks.\nBe wary when trying to attack him from behind, as he’ll respond by doing a backward elbow drop into the ground, covering a wide area that will also cause spiky rocks to shoot up near the point of impact in a cone away from his body.\nThe Shigandang has a massive attack you’ll need to be on the lookout for. He’ll start by lifting an arm and a leg, before slamming down on all fours to create a massive shockwave covering a large portion of the arena. All four of his limbs will glow, and soon after will cause a massive detonation. It is possible to avoid this with a well timed pillar stance to gain height on your staff, but you’ll need to do it away from his body or the initial blast can still knock you down or damage you regardless.\nAnother deadly attack he can perform will have the Shigandang stand up on two legs and alternate two delayed punches into the ground in front of him. After this, he’ll slam both hands deep into the earth, and after a pause will rip them out, creating a line of exploding pillars in front of him you’ll want to steer clear of and attack his sides or back.\nIt’s not a bad idea to use the Azure Dust Transformation on him too, as your Rock Guai form can take the damage be dishes out and build up Might, and then perform a Rockfall attack to hit him for massive damage and stagger him.\nWith a lot of health and defense, it will take some time to chip away at this massive stone monster, but if you can avoid or deflect his big attacks and conserve your gourd uses, you’ll be able to win this endurance battle.\nDefeating the Shigandang will earn you a Mind Core, 2 Yaoguai Core, 1371 Will, and a Heart of Stone material, allowing you to craft a new weapon, the Cloud-Patterned Stone Staff! You’ll also gain the Skandha of Feeling, which is the second mysterious Skandha Key Item you can find in the game after the Skandha of Form early in Chapter 1."
+    },
+    {
+      "fused_score": 0.4377974450588226,
+      "bm25_score": 0.0,
+      "dense_score": 0.6254249215126038,
+      "metadata": {
+        "h1_title": "The Great Sage's Broken Shell",
+        "source_file": "161.The_Great_Sage's_Broken_Shell.md",
+        "chunk_index": 1
+      },
+      "document": "The Great Sage's Broken Shell is one of the main and final bosses you'll fight in Chapter 6 of Black Myth: Wukong. You'll jump into this fight as soon as you finish against The Stone Monkey, and it's the final one needed to see the ending of the game."
+    },
+    {
+      "fused_score": 0.4359147667884826,
+      "bm25_score": 0.0,
+      "dense_score": 0.6227353811264038,
+      "metadata": {
+        "h1_content": "The Stone Vanguard is a required Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located near the end of the Fright Cliff area, imposing Rock Guai sports a formidable defense and exploding attacks.\n* **Rewards:** Sterness of Stone, Mind Core x1, Yaoguai Core x2, 1652 Experience, 1366 Will",
+        "h2_title": "Stone Vanguard Boss Fight and Guide",
+        "h1_title": "Stone Vanguard",
+        "source_file": "77.Stone_Vanguard.md",
+        "chunk_index": 3
+      },
+      "document": "The Stone Vanguard is one of two bosses you must defeat to advance to the end of Chapter 2, and defeating it is no easy task. As a hulking monster of rock, the Stone Vanguard employs lots of tremor attacks and huge shockwaves whenever it slams its giant front arms down — which is most of the time. Cloud Step can be very useful for getting out of the way of incoming leaps, and then blindsiding it from the side to stagger it off of its current attack.\n### Secret - Get Help from the Shigandang\nIf you find yourself having trouble with the **Stone Vanguard** , it is possible to get some assistance from the most unlikely source: Another Yaoguai King found in the same boss arena.\nIf you've collected all six Buddha Eyeballs, you can actually interact with the large rock to the left before engaging the Stone Vanguard. This will summon the mighty Shigandang boss to arise and immediately fight with the Stone Vanguard. The good news is he's a lot tougher than the Stone Vanguard, and will perform a flashy finisher to tear the other rock Guai to pieces, giving you all the rewards!\nThe bad news is once the Stone Vanguard is gone, the Shigandang will turn on you, and he is an extremely tough boss to fight this early, so only do this if you really don't want to fight the Stone Vanguard yourself! You can also resummon the Shigandang later for a fairer matchup once you've gotten stronger.\nWhen the fight starts you’ll need to watch out for an incoming leaping strike with one of its front arms, which it will usually follow up by rearing up and then slamming down with both arms pulled out around its front.\nIt’s these major slamming attacks you’ll need to be extra careful, and watch closely for when its front arms begin to glow. These types of attacks mean his arms will soon have a delayed detonation, and are designed to bait you into countering early and getting caught in the blast. Instead, hang back and use the Thrust Stance if possible to unleash a charged hit from a safe distance to the side, as the detonation will also trigger rocks to rip upwards in front of him.\nWhile the explosion and rocky spikes can be dodged with good timing — it’s also possible to negate the effect by using your charged Pillar Stance. When done at a reasonable distance, you’ll simply ignore the tremor below you, and can follow up with a charged strike that often staggers the monster. However, if you try to create a pillar too close to his hands, the explosion can send you tumbling, though it usually absorbs the damage.\nIn an alternative attack, he’ll slam down with both arm points straight up, meaning the detonation will cover a larger wide circle on all sides of him, instead of just a frontal cone. Again, you can use the Pillar Stance with enough lead time to heft yourself over the tremor and attack from above.\nIf you watch him raise both arms to the side in a half-swing motion, he’ll begin to stab the ground repeatedly, alternating his arms four times, before raising both arms high for a ground-bursting blast with both of his arms.\nFinally, the Stone Vanguard has a rather unique attack signaled by him tapping the ground repeatedly with one arm. This will summon a horde of Rock Guai to burrow up out of the ground and launch themselves at you in a steady succession, exploding on impact. You’ll need to either backpedal and take evasive action, or use Cloud Step to get the slip on them. Be warned that as the last two make their leap attack, the Stone Vanguard will join in requiring you to time your evasion right.\nYou can also try transforming into the Rock Guai yourself with the Azure Dust. Just remember that you only build Might by getting hit, and the slow pace of his attacks may make that hard unless he’s going for his more rapid arm stamping attack. If you do get a full Might bar, you can unleash a devastating “Rockfall” attack that will take off a good deal of this bosses health bar!\nDefeating the Stone Vanguard will reward you with the Sterness of Stone, one half of the items you need to activate the tallies that unlock the large door to the chapter’s main boss.\nNote - This arena is actually home to more than one boss, and it’s hiding in plain sight. Near the entrance you came in through the large archway, there’s a large stone on the side, and on closer inspection has many heads carved into it. Draw close, and you’ll be able to interact with it, inserting the six Buddha Eyeballs you gained from the statue heads around the Fright Cliff. Doing so will unlock the Shigandang secret boss battle. It’s a much tougher fight than the Stone Vanguard, and we recommend saving it for the tail end of this chapter, either after you’ve cleared it or are close to doing so."
+    },
+    {
+      "fused_score": 0.43540891408920285,
+      "bm25_score": 0.0,
+      "dense_score": 0.622012734413147,
+      "metadata": {
+        "h1_content": "Fright Cliff is one of two possible second main regions of Chapter 2 in the Yellow Wind Ridge of Black Myth: Wukong. Below you'll find a guide for the Fright Cliff Region and its side quests for the Man-in-Stone and Yellow-Robed Squire, as well as how to defeat its many bosses that include the Mother of Stones and Stone Vanguard to get the Sterness of Stone.\n* **Jump to A Section:**\n* **Squall Hideout**\n- Yaoguai Chief - Mother of Stones\n* **Rockrest Flat**\n- Yaoguai King - Stone Vanguard\n* **Rock Crash Platform**\nFright Cliff is one of the two sub-regions you’ll need to explore in Chapter 2 of Black Myth Wukong in order to unlock the large sealed doors that lead to the end of the chapter. You can first reach this area by heading through the Sandgate Village and defeating the King of Flowing Sands and Second Rat Prince, and then crossing the bridge to the right of the sealed door.\nAs you cross the bridge, you can harvest some Licorice on the other side, and look to the left to spot a large archway in the distance, with a whirling black tornado even further left in a canyon separating the Fright Cliffs from the Crouching Tiger Temple.\nHeading toward the archway in the distance, you can find a green Wisp to absorb on the left side of the broken rock pathway, and on the right is a new type of enemy that will try to ambush you. This Pitstone is a mass of rock and skulls on legs, and will try to use its weight to jump down on you, and perform somersaults to use its momentum to slam into you. If they prove to be a problem to evade, consider using the Thrust Stance to charge up attacks from a distance and shatter them.\nAt the foot of the large archway stands another new enemy, the Spearbone. These warriors with horse skull heads adorned with brambles are very durable enemies, and will roar before stabbing and slashing with their hefty spears. Since they are slow to hit, engage in light attack combos and watch their moments to know when to dodge or try a strike through.\nAs you enter the Fright Cliff proper, another Pitstone enemy waits up the path, with a Blazebone enemy on a ledge to the right to try and pepper you with projectiles.\nMake sure not to lock on and face the smaller threat, or you’ll be rammed by the Pitstone. Instead use your Cloud Step to get around and sneak attack.",
+        "h1_title": "Fright Cliff Walkthrough",
+        "chunk_index": 4,
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "h2_title": "Yaoguai King Boss Fight - Stone Vanguard"
+      },
+      "document": "The Stone Vanguard is one of two bosses you must defeat to advance to the end of Chapter 2, and defeating it is no easy task. As a hulking monster of rock, the Stone Vanguard employs lots of tremor attacks and huge shockwaves whenever it slams its giant front arms down — which is most of the time. Cloud Step can be very useful for getting out of the way of incoming leaps, and then blindsiding it from the side to stagger it off of its current attack.\n### Secret - Get Help from the Shigandang\nIf you find yourself having trouble with the Stone Vanguard, it is possible to get some assistance from the most unlikely source: Another Yaoguai King found in the same boss arena.\nIf you've collected all six Buddha Eyeballs, you can actually interact with the large rock to the left before engaging the Stone Vanguard. This will summon the mighty Shigandang boss to arise and immediately fight with the Stone Vanguard. The good news is he's a lot tougher than the Stone Vanguard, and will perform a flashy finisher to tear the other rock Guai to pieces, giving you all the rewards!\nThe bad news is once the Stone Vanguard is gone, the Shigandang will turn on you, and he is an extremely tough boss to fight this early, so only do this if you really don't want to fight the Stone Vanguard yourself! You can also resummon the Shigandang later for a fairer matchup once you've gotten stronger.\nWhen the fight starts you’ll need to watch out for an incoming leaping strike with one of its front arms, which it will usually follow up by rearing up and then slamming down with both arms pulled out around its front.\nIt’s these major slamming attacks you’ll need to be extra careful, and watch closely for when its front arms begin to glow. These types of attacks mean his arms will soon have a delayed detonation, and are designed to bait you into countering early and getting caught in the blast. Instead, hang back and use the Thrust Stance if possible to unleash a charged hit from a safe distance to the side, as the detonation will also trigger rocks to rip upwards in front of him.\nWhile the explosion and rocky spikes can be dodged with good timing — it’s also possible to negate the effect by using your charged Pillar Stance. When done at a reasonable distance, you’ll simply ignore the tremor below you, and can follow up with a charged strike that often staggers the monster. However, if you try to create a pillar too close to his hands, the explosion can send you tumbling, though it usually absorbs the damage.\nIn an alternative attack, he’ll slam down with both arm points straight up, meaning the detonation will cover a larger wide circle on all sides of him, instead of just a frontal cone. Again, you can use the Pillar Stance with enough lead time to heft yourself over the tremor and attack from above.\nIf you watch him raise both arms to the side in a half-swing motion, he’ll begin to stab the ground repeatedly, alternating his arms four times, before raising both arms high for a ground-bursting blast with both of his arms.\nFinally, the Stone Vanguard has a rather unique attack signaled by him tapping the ground repeatedly with one arm. This will summon a horde of Rock Guai to burrow up out of the ground and launch themselves at you in a steady succession, exploding on impact. You’ll need to either backpedal and take evasive action, or use Cloud Step to get the slip on them. Be warned that as the last two make their leap attack, the Stone Vanguard will join in requiring you to time your evasion right.\nYou can also try transforming into the Rock Guai yourself with the Azure Dust. Just remember that you only build Might by getting hit, and the slow pace of his attacks may make that hard unless he’s going for his more rapid arm stamping attack. If you do get a full Might bar, you can unleash a devastating “Rockfall” attack that will take off a good deal of this bosses health bar!\nDefeating the Stone Vanguard will reward you with the Sterness of Stone, one half of the items you need to activate the tallies that unlock the large door to the chapter’s main boss.\nNote - This arena is actually home to more than one boss, and it’s hiding in plain sight. Near the entrance you came in through the large archway, there’s a large stone on the side, and on closer inspection has many heads carved into it. Draw close, and you’ll be able to interact with it, inserting the six Buddha Eyeballs you gained from the statue heads around the Fright Cliff. Doing so will unlock the Shigandang secret boss battle. It’s a much tougher fight than the Stone Vanguard, and we recommend saving it for the tail end of this chapter, either after you’ve cleared it or are close to doing so."
+    },
+    {
+      "fused_score": 0.4327922403812408,
+      "bm25_score": 0.0,
+      "dense_score": 0.6182746291160583,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "131.Father_of_Stones.md",
+        "h1_title": "Father of Stones"
+      },
+      "document": "Father of Stones is a Yaoguai Chief you'll fight soon after you reach the Heights of Ember in Chapter 5 of Black Myth: Wukong."
+    },
+    {
+      "fused_score": 0.4323853969573974,
+      "bm25_score": 0.0,
+      "dense_score": 0.6176934242248535,
+      "metadata": {
+        "h2_title": "The Four Heavenly Kings Boss Fight and Guide",
+        "chunk_index": 3,
+        "source_file": "163.The_Four_Heavenly_Kings_and_Erlang_Shen.md",
+        "h1_content": "The Four Heavenly Kings and Erlang Shen are optional secret bosses you can find by entering Chapter 3's Secret Area of Mount Mei in Black Myth: Wukong. You'll need to complete all chapters' secret areas and an elusive side quest to access the area, then take on the incredibly strong Erlang, The Sacred Divinity. Completing this Kaiju fight will allow you to unlock the game's secret ending.",
+        "h1_title": "The Four Heavenly Kings and Erlang Shen"
+      },
+      "document": "Thankfully after a huge battle against Erlang, The Sacred Divinity, the fight against the Four Heavenly Kings is much more straightforward. They share one health bar between them, and in your Stone Monkey transformation, you can use Primal Punch as your light attack, Earthshatter Slam as your heavy attack (this attack also heals), and Rock Solid to deflect their hits.\nUse Rock Solid when it's available and when one of the four giants will launch themselves at you. Other than that, you'll just want to keep using Primal Punch to build up Focus. When you've built your points, use Earthshatter Slam.\nAbout halfway through the fight, you'll also be able to start using Ice Bath. When you use the Ice Bath Spell, the Stone Monkey's arms will be covered in frost, and when you punch, you'll inflict frost damage.\nWhen the Four Heavenly Kings have been taken down, there's just one more giant to deal with, which is Erlang Shen."
+    },
+    {
+      "fused_score": 0.43220711350440977,
+      "bm25_score": 0.0,
+      "dense_score": 0.6174387335777283,
+      "metadata": {
+        "h1_title": "Man-in-Stone",
+        "source_file": "76.Man-in-Stone.md",
+        "chunk_index": 1
+      },
+      "document": "The Man-in-Stone is a optional Character questline culminating in a boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located in a crevice of the Fright Cliff, you'll have to help the man trapped in stone recover an item, and then beat him up to earn your reward. \n\n  * **Rewards:** Azure Dust Transformation Spell, 758 Experience, 756 Will"
+    },
+    {
+      "fused_score": 0.43098165988922116,
+      "bm25_score": 0.0,
+      "dense_score": 0.6156880855560303,
+      "metadata": {
+        "h1_title": "Prologue",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "h1_content": "Upon beginning your journey, you’ll be thrust into the role of the mythical Sun Wukong as he rebels against the Court of Heaven and its Heavenly Kings. Undaunted by their army, Sun Wukong calls them out, prompting the nephew of the Jade Emperor, Erlang Shen, to meet him in combat.",
+        "h2_title": "Boss Fight - Erlang, the Sacred Divinity",
+        "chunk_index": 4
+      },
+      "document": "The good news is that as a tutorial boss, you may notice there’s no health bar indicator on the UI, meaning you’re essentially invulnerable! Take this time to play around with the controls, locking onto your target and trying out both light and heavy attacks against your foe.\nErlang fights in a very standard fashion with sweeps and thrusts of his spear, often slowing down and allowing you to test out your dodging skills. There’s no real block button to speak of in Wukong, so dodging — especially at the last second — is key to surviving combat encounters.\nOnce you’ve removed a fourth of his health bar, Erlang will vanish before trying to ambush from above. When the fight resumes, he’ll get a little faster, and start blocking attacks, which is when you should try throwing more heavy attacks into the mix.\nWhen Erlang falls to less than half health, another small scene will play out before the final bout, and Erlang will start invoking more of his divinity to blast you with projectiles. Since you can’t really take lasting damage, you can simply try dodging around, or hold the L2 button to deflect them.\nWhen Erlang returns to the ground, it's also a good time to try out your spells early if you want, by holding R2 and then pressing one of the three button icons:\n* The top button is **Rock Solid** , which acts like a parry that turns you into stone to deflect an incoming attack.\n* The left button is **Immobilize** , which temporarily freezes your opponent in place allowing you to score free hits\n* The bottom button is A **Pluck of Many** , which creates illusory copies of you to assist in combat.\nOnce nearly all his health is gone, a final scene will ensue, and as Sun Wukong transforms to fly off toward the forests, the Buddha’s magical circlet that Sun Wukong had been tricked into putting on flares, causing him to reel from an excruciating headache. Erlang seizes this moment to cast down Sun Wukong into the mountain, sealing him within a large stone egg and ending the tale of Sun Wukong.\nCenturies later, an elder monkey recounts the tale of the Monkey King, and decrees that a Destined One may yet be able to follow in Sun Wukong’s footsteps by seeking out the Six Relics of the Monkey King’s Spirit - the Six Senses of the Great Sage. As luck would have it, you are that Destined One!Forest of Wolves"
+    },
+    {
+      "fused_score": 0.4302083611488342,
+      "bm25_score": 0.0,
+      "dense_score": 0.6145833730697632,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Stone Vanguard",
+        "source_file": "77.Stone_Vanguard.md"
+      },
+      "document": "The Stone Vanguard is a required Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located near the end of the Fright Cliff area, imposing Rock Guai sports a formidable defense and exploding attacks. \n\n  * **Rewards:** Sterness of Stone, Mind Core x1, Yaoguai Core x2, 1652 Experience, 1366 Will"
+    },
+    {
+      "fused_score": 0.4260989964008331,
+      "bm25_score": 0.0,
+      "dense_score": 0.6087128520011902,
+      "metadata": {
+        "h1_content": "The Mother of Stones is an optional Yaoguai Chief miniboss that you can encounter in Chapter 2 of Black Myth Wukong. As an optional foe, you can seek out this boss as part of the Man-in-Stone's Quest, and gain the ability to turn into a Rock Guai yourself by defeating her.\n* Rewards: Essence of Stone",
+        "chunk_index": 2,
+        "h2_title": "Where to Find the Mother of Stones",
+        "h1_title": "Mother of Stones",
+        "source_file": "75.Mother_of_Stones.md"
+      },
+      "document": "You can encounter the Mother of Stones boss while exploring the Fright Cliff area, which becomes available after defeating the King of Flowing Sands and his Second Rat Prince, and then heading right to cross a rope bridge.\nOnce inside the Fright Cliff region, head past the Squall Hideout Shrine and keep left to enter a large cave area, and take a left turn to find the unresponsive boss.\n### Mother of Stones Boss Fight\nThis boss battle is an interesting one, simply because the giant crystal-embedded statue known as the Mother of Stones doesn’t actually fight you. It doesn’t really move at all, but it has a lot of health to slowly chip through.\nWhat will fight you, however, is the army of Palestones you can spot embedded in the ground and walls all around you. Make no mistake, this will be an endurance battle, as you’ll need to survive repeated encounters with more and more Palestones.\nAfter taking enough damage, the Mother of Stones will let out a roar, signaling a Palestone will quickly appear to defend her. That’s your cue to immediately break off your attack, regain your stamina, and be ready to dodge the incoming stone monster. Survival will hinge on how well you can deal with each wave while taking minimal damage, and understanding their melee and ranged attacks.\nOnce you’ve defeated two waves of single Palestones each, the third wave will consist of two Palestones at the same time. This can be a huge problem fast if they gang up on you with alternating attacks. Deflecting their ranged quartz missiles isn’t too bad… until you’re also dealing with one trying to body slam you.\nThis is the time to use everything in your arsenal to stay alive. Make sure you’re using your Spirit attacks to focus fire a target, unleash any stored Focus Points, and use Immobilize or Cloud Step to stay out of danger.\nThere’s one last wave of two after this, for a total of six Palestones for the whole fight. Again, don’t hold back, and use your Transformation Spell to power down at least one of the enemies as quickly as possible so you aren’t overwhelmed. Don’t be afraid to back well off and heal to stay out of range of their projectiles.\nOnce all six Palestones are down, there’s nothing left that the Mother of Stones can do, so keep smacking it until the boss breaks apart. You’ll be awarded the **Stone Essence** Key Item, as well as some Stone Spirits and Yaoguai Cores."
+    },
+    {
+      "fused_score": 0.42532891035079956,
+      "bm25_score": 0.0,
+      "dense_score": 0.6076127290725708,
+      "metadata": {
+        "h1_title": "Mother of Stones",
+        "source_file": "75.Mother_of_Stones.md",
+        "chunk_index": 1
+      },
+      "document": "The Mother of Stones is an optional Yaoguai Chief miniboss that you can encounter in Chapter 2 of Black Myth Wukong. As an optional foe, you can seek out this boss as part of the Man-in-Stone's Quest, and gain the ability to turn into a Rock Guai yourself by defeating her. \n\n  * Rewards: Essence of Stone"
+    },
+    {
+      "fused_score": 0.3,
+      "bm25_score": 1.0,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "158.Son_of_Stones.md",
+        "h1_title": "Son of Stones",
+        "h1_content": "Son of Stone is one of the optional Yaoguai Chiefs you can fight in Chapter 6 of Black Myth: Wukong. You can take on this boss as one of the last in the Foothills of Chapter 6 before you head off to the Water Curtain Cave.",
+        "h2_title": "How to Find Son of Stones",
+        "chunk_index": 2
+      },
+      "document": "From the Mantis-Catching Swamp, fly up and back toward the area where you fought the Gold Armored Rhino and Cloudtreading Deer. We now want to stop on the left, to get the Son of Stones, which is the boss sitting at the edge of the cliff on the left with the neon blue glow."
+    },
+    {
+      "fused_score": 0.2705304972917003,
+      "bm25_score": 0.9017683243056677,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "212.How_to_Find_the_Five_Skandhas_and_Unlock_a_Secret_Boss_.md",
+        "h1_title": "How to Find the Five Skandhas and Unlock a Secret Boss",
+        "h1_content": "One of the earliest Key Items you might stumble across in Black Myth: Wukong is the Skandha of Form. However, it's not until the later stages of the game that this item becomes useful. There are 5 Skandhas to collect throughout the chapters, with 4 unlocking a secret boss in Chapter 6. Here's everything you need to know to get your hands on them.\n1. Skandha of Form\n2. Skandha of Feeling\n3. Skandha of Thought\n4. Skandha of Choice\n5. Use the Four Skandhas\n6. Skandha of Consciousness\n7. How to Use the Five Skandhas",
+        "h2_title": "Where to use the Four Skandhas",
+        "chunk_index": 6
+      },
+      "document": "* **Location: Chapter 6 (Mount Huaguo, Foothills, Verdant Path)**\nNow that you have the Skandha of Form, Skandha of Feeling, Skandha of Thought, and Skandha of Choice, you'll need to wait until Chapter 6 and once you acquire the ability to travel on the clouds.\nFly using the clouds and go from the edge of the cliff, almost directly north of where you came. This will be where you can find the Son of Stones optional boss, with the Son sitting at the edge of the cliff.\nBeyond that, however, there's a large open area and a path that goes off to the right.\nYou'll need to ascend quite high up, but where the path reaches a dead end, up above there's an opening in the cliff that you can pass through. Follow this until you enter an area that's slightly covered and pass through this tunnel.\nAs you emerge in the wide open space, a Giant Shigandang will appear.\nUnfortunately, you will need to be on foot during the fight, so head for its fists and attack the blue crystals on it."
+    },
+    {
+      "fused_score": 0.269903802761499,
+      "bm25_score": 0.89967934253833,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "193.Skandha_of_Consciousness.md",
+        "h1_title": "Skandha of Consciousness",
+        "chunk_index": 1
+      },
+      "document": "The Skandha of Consciousness is the final of the Skandha Key Items you will find in the game. It will allow you to unlock the final big reward at the end of the quest. But, the journey to get it is quite long. \n\n_\"Adaptability alone uncovers significance in subtlety. Once hidden inside the Buddha’s head, this treasure has a secret yet to be revealed.\"_  \n\nThe Skandha of Consciousness can be found in Mount Huago in Chapter 6. Upon accessing the Cloud ability in this chapter, you can head towards a massive enemy in the distance - the Son of Stones. Fly past this boss, to find a small path leading to the Giant Shigandang. To activate the Giant Shigandang, you will need the other four Skandha items scattered throughout the game: Skandha of Form, Skandha of Thought, Skandha of Choice, and Skandha of Feeling. \n\nUpon its defeat, you will get this final Skandha item."
+    },
+    {
+      "fused_score": 0.2605690492763331,
+      "bm25_score": 0.8685634975877771,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "190.Skandha_of_Choice.md",
+        "h1_title": "Skandha of Choice",
+        "h1_content": "Skandha of Choice is one of the Key Items found late in Black Myth: Wukong. While you can't use it initially, once you reach Chapter 6, you can unlock a big stat boost for the rest of your run and your New Game Plus playthrough.\n_\"Once hidden inside the Buddha's head, this treasure has a secret yet to be revealed.\"_\nThe Skandha of Choice can be found in the Lower Hollow in The Webbed Hollow by the Purifying Spring Shrine. From the Shrine, head forwards and into the large body of water nearby. To your left you can find the Buddha statue head and the item.",
+        "h2_title": "Where to use the Skandha of Choice in Black Myth: Wukong",
+        "chunk_index": 2
+      },
+      "document": "The Skandha of Choice can be used alongside the Skandha of Form, Skandha of Feeling, and Skandha of Thought <meta />in Mount Huago in Chapter 6. Upon accessing the Cloud ability in this chapter, you can head towards a massive enemy in the distance - the Son of Stones. Fly past this boss, to find a small path leading to the Giant Shigandang.\nDefeating this boss with the four Skandhas in your inventory will give you the Skandha of Consciousness. With all five Skandhas, you can visit Xu Dog in Yellow Wind Ridge and show him the Skandhas. In return, he will give you the Five Skandhas Pill - a big upgrade to your stats."
+    },
+    {
+      "fused_score": 0.2594385708300231,
+      "bm25_score": 0.8647952361000769,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "170.Skandha_of_Form.md",
+        "h1_title": "Skandha of Form",
+        "h1_content": "Skandha of Form is one of the first Key Items in Black Myth: Wukong you will find. But, you won't be able to use it for the majority of the game until you collect the other Skandha Key Items throughout the chapters.\n_\"Man shrinks at odor, but smiles at beauty, which is only natural. Once hidden inside the Buddha's head, this treasure has a secret yet to be revealed\"_.\nThe Skandha of Form can be found within the Forest of Wolves, Front Hills Shrine in Black Wind Mountain. This is the first Shrine in the game. Upon crossing the bridge soon after the Shrine, loop around to the left to find a river and a monkey.\nThe monkey will run off, leaving behind the Skandha of Form on the ground for you to use.",
+        "h2_title": "Where to use the Skandha of Form in Black Myth: Wukong",
+        "chunk_index": 2
+      },
+      "document": "The Skandha of Form can be taken to Mount Huago in Chapter 6, alongside the Skandha of Feeling, Skandha of Thought, Skandha of Choice. Upon accessing the Cloud ability in this chapter, you can head towards a massive enemy in the distance - the Son of Stones. Fly past this boss, to find a small path leading to the Giant Shigandang.\nDefeating this boss with the Four Skandhas in your inventory will give you the Skandha of Consciousness. With all five Skandhas, you can visit Xu Dog in Yellow Wind Ridge and show him the Skandhas. In return, he will give you the Five Skandhas Pill - a big upgrade to your health, mana, and stamina."
+    },
+    {
+      "fused_score": 0.25720714632193753,
+      "bm25_score": 0.8573571544064585,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "178.Skandha_of_Feeling.md",
+        "h1_title": "Skandha of Feeling",
+        "h1_content": "The Skandha of Feeling is one of the rarer Key Items in Black Myth: Wukong, as it is easy to miss, hidden away behind a secret boss in Yellow Wind Ridge. Despite collecting the Skandha of Felling in one of the earliest chapters, you won't actually be able to use the item until the very last area of the game in Chapter 6.\n_\"Emotion is the child of uncertainty, born from the touch of experience. Once hidden inside the Buddha's head, this treasure has a secret yet to be revealed.\"_\nThe Skanda of Feeling can be obtained by defeating Shigandang in Fright Cliff - Rock Clash Platform in Yellow Wind Ridge. This boss is located in the arena where you fought the Stone Vanguard, but you will need to activate it by interacting with the rock in the arena after collecting all 6 of the Buddha's Eyeballs throughout Yellow Wind Ridge.\nDefeating Shigandang isn't an easy task, as it has a lot of powerful moves. But, our guide on the boss fight breaks down everything you need to know.",
+        "h2_title": "Where to use Skandha of Feeling Black Myth: Wukong",
+        "chunk_index": 2
+      },
+      "document": "The Skandha of Feeling can be taken to Mount Huago in Chapter 6, alongside the Skandha of Form, Skandha of Thought, Skandha of Choice. Upon accessing the Cloud ability in this chapter, you can head towards a massive enemy in the distance - the Son of Stones. Fly past this boss, to find a small path leading to the Giant Shigandang.\nDefeating this boss with the four Skandhas in your inventory will give you the Skandha of Consciousness. With all five Skandhas, you can visit Xu Dog in Yellow Wind Ridge and show him the Skandhas. In return, he will give you the Five Skandhas Pill - a big upgrade to your stats, specifically health, mana, and stamina."
+    },
+    {
+      "fused_score": 0.25266203027292383,
+      "bm25_score": 0.8422067675764129,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "184.Skandha_of_Thought.md",
+        "h1_title": "Skandha of Thought",
+        "h1_content": "The Skandha of Thought is one of the rare Key Items in Black Myth: Wukong hiding a secret item and boss. Despite collecting the Skandha of Thought in one of the earliest chapters, you won't actually be able to use the item until the last section of the game in Chapter 6.\n_\"Once hidden inside the Buddha's head, this treasure has a secret yet to be revealed.\"_\nThe Skandha of Thought can be found in the Valley of Ecstasy in Mindfullness Cliff in The New West. From the Shrine, head along the cliff and jump down to the lower cave area beneath you.\nFollow the path all the way along and onto the snowy hillside. You will loop back into another cave and see a Buddha head at the top of a small staircase. Interact with it to get the Skandha of Thought.",
+        "h2_title": "Where to use Skandha of Thought Black Myth: Wukong",
+        "chunk_index": 2
+      },
+      "document": "The Skandha of Thought can be taken to Mount Huago in Chapter 6, alongside the Skandha of Form, Skandha of Feeling, Skandha of Choice. Upon accessing the Cloud ability herer, you can head towards an enemy in the distance - the Son of Stones. Fly past this boss, to find a small path leading to the Giant Shigandang.\nDefeating the Giant Shigandang with the four Skandhas in your inventory will give you the Skandha of Consciousness. With all five Skandhas, you can visit Xu Dog in Yellow Wind Ridge and show him them. In return, he will give you the Five Skandhas Pill - a big upgrade to your stats, health, mana, and stamina"
+    },
+    {
+      "fused_score": 0.2505666773062177,
+      "bm25_score": 0.8352222576873923,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h1_content": "Chapter 6 of Black Myth: Wukong begins in the Foothills of Mount Huago with Zhu Bajie and the Destined One starting their ascent up the mountain after acquiring five of the Great Sage's relics. Below, you'll find a Walkthrough of the first major area of Mount Huaguo as well as information on the bosses you'll encounter along the way and items of interest.\n* **Jump to a Section:**\n* **Verdant Path**\n- Yaoguai Chief - Supreme Inspector\n- Yaoguai Chief - Jiao-Loong of Waves\n- Yaoguai Chief - Poison Chief 1\n- Yaoguai Chief - Feng-Tail General\n* **Rhino Watch Slope**\n- Yaoguai Chief - Poison Chief 2\n- Yaoguai Chief - Gold Armored Rhino\n- Yaoguai Chief - Lang-Baw-Baw\n- Yaoguai Chief - Poison Chief 3\n* **Deer Sight Forest**\n- Yaoguai Chief - Cloudtreading Deer\n- Yaoguai Chief - Poison Chief 4\n- Yaoguai Chief - Water-Wood Beast\n* ** **Mantis-Catching Swamp\n- Yaoguai Chief - Emerald-Armed Mantis\n- Yaoguai Chief - Son of Stones\n- Yaoguai King - Giant Shigandang\nThe beginning of Chapter 6 is a linear path, so proceed down the slope from where you spawn. As you make your way along this road, you'll be intercepted by the last of the Lesser Yoaguais you need to complete your journal.\nThis will include Hound, Jackal, and Eagle Soldiers, as well as the tougher looker variants with shields called Captain of the Court.\nAs you get closer to the first Keeper's Shrine of the area, you'll see a large group of soldiers appear. Clear these out and then you can activate the shrine.\nBe sure to check the Shrine Shop while you're here, and revisit the Zodiac Village to see what new items everyone has to offer.\nMount Huaguo Shrine Shop\n| Mount Huaguo Shrine Shop            | Mount Huaguo Shrine Shop              | Mount Huaguo Shrine Shop            | Mount Huaguo Shrine Shop       |\n| ----------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------ |\n| Body-Cooling Powder (x6) - 180 Will | Shock-Quelling Powder (x6) - 180 Will | Tonifying Decoction (x3) - 360 Will |                                |\n| Mind Core (x6) - 3000 Will          | Find Gold Thread (x2) - 3000 Will     | Celestial Ribbon (x1) - 9000 Will   | Gold Tree Core (x1) - 4500 Wil |",
+        "h2_title": "Mantis-Catching Swamp",
+        "chunk_index": 5
+      },
+      "document": "Now that you've cleaned up the majority of the optional bosses, it's time to find the last of the main bosses. You need to have defeated the Feng-Tail General, Gold Armored Rhino, and Cloudtreading Deer before you can take on the Emerald-Armed Mantis.\nThe golden tree will have a slight fog around it when you're able to fight the Emerald-Armed Mantis. Zoom toward the fog and you'll see that it glistens with green speckles. As you land by it a cutscene will begin.\n### Yaoguai Chief - Emerald-Armed Mantis\nZhu Bajie will be on the floor and pick up a mantis from the ground. It will hop inside Bajie's mouth, and you'll need to do the same to be able to fight the insect. You'll soon be transformed and literally entering the belly of the beast.\nNote! If you die here, you'll be automatically transported back to near Zhu Bajie. There's a nearby Mantis-Catching Swamp that can also be activated, just behind where Bajie stands against the tree. To get back inside him, approach him and talk to him.\nBecause the fight takes place inside Bajie's stomach, the area is limited. You'll find the mantis hacking and slashing away at the lining of Bajie's stomach, and it will soon turn its attention to you.\nThe first thing to take note of is the two blades it has for arms. It will use this to perform a combo of melee attacks, which mainly start with it raising both blades and stabbing them down into the pool of stomach contents you'll be wading through. As the blades land, this is a moment of vulnerability for the mantis, that will allow you to attack.\nIt will then start to use one blade at a time, and start to slash away. Occasionally, this will see the mantis spin around in a circle with the blades doing the same.\nIt's only when the mantis' health bar drops to around 70% that the fight changes drastically. A cutscene will play and the mantis will sharpen its blades, then dip them in the liquid, pulling them out so that they're now red.\nThe mantis will now become quite erratic with its movements, flipping all around the stomach. Immobilize will help out with this, but so will the Plantain Fan, which will push the Mantis back to a part of the stomach and pin it there for you to attack. It will also stop it from being able to fly too much in the air.\nAlong with these attacks, the mantis will sometimes fly up and start to slash its blades, but send out projectiles instead. Its combos will become more agile, and it will often spin around again and again with its blades creating circles around it.\nTransformations are also useful here, and we found that Red Tides proved handy once again. The mantis is susceptible to burn damage, so it will chip away at its health bar while you follow up with attacks.\nWhen the mantis is dead, you'll receive Dian-Cui Loong-Soaring Bracers. With all the main bosses finished, for now, it's time to follow Zhu Bajie up the mountain. On the way though, there are just two more optional bosses to capture to wrap up this portion of the Chapter.\nFrom the Mantis-Catching Swamp, fly up and back toward the area where you fought the Gold Armored Rhino and Cloudtreading Deer. We now want to stop on the left, to get the Son of Stones, which is the boss sitting at the edge of the cliff on the left with the neon blue glow.\n### Yaoguai Chief - Son of Stones\nLand behind the Sone of Stones on the cliff and then attack to start the fight. He won't immediately jump up, so you can get a couple of free hits in.\nWhen he does join in, you'll want to watch out for the standard stone boss attack of swiping at you with one hand. In the Son of Stones's case, he will fall over, but will continue to roll toward you, which will damage you if you're hit by it. At the end of this attack, he has to get himself back up, so quickly Immobilize him when he's down to take advantage of the situation.\nUnlike other stone bosses, the Son of Stones mostly uses an elemental attack. The blue glow coming from him is in fact a charge, and he will throw out projectiles or summon waves of lightning to crash down around him. Have Shock-Quelling Powder equipped to combat any lightning damage he might inflict.\nWhen the lighting attacks begin, get as far away from them as possible. He will start to lift his arms up and the lightning will get more intense, eventually ending in an explosion. As he does this, he will knock himself out and fall to the ground. The recovery from this attack takes a while, so dash at him and attack as much as you can. Here's a good opportunity to use Pluck of Many to maximize the time he's down for.\nWhen he gets back up, use the Plantain Fan to stagger him and remove the lightning attacks and then folow up.\nWhen the Sone of Stones is down, there's just one more boss to take care of, which is a secret Yoaguai King. To be able to summon it, you'll need to have collected the Skandhas through the previous Chapters. If you haven't already got your hands on these Skandhas, follow our guide to collecting them all here.\nGo to the clearing behind where you fought the Son of Stones, just off to the left. You'll see some water, a large rock to the left of it, and two golden trees on either side of the rock.\nYou want to go to the right of the water to find the secret area that will take you to the hidden boss.\nYou'll need to ascend quite high up, but where the path reaches a dead end, up above there's an opening in the cliff that you can pass through. Follow this until you enter an area that's slightly covered and pass through this tunnel.\nAs you emerge in the wide open space, a Giant Shigandang will appear.\n### Yaoguai King - Giant Shigandang\nUnfortunately, despite its size, you will need to be on foot during the fight. The key to defeating this enormous rocky monster is to head for its fits and attack the blue crystals you can on them.\nIts main attack is to punch down with its giant fists, which unsurprisingly, will one-shot you if you're hit by them. The easiest way to avoid them is to just back up as far away from them as possible. Then, once the Giant Shigandang pauses punching, run up to the fists and keep hitting the blue crystals.\nThe other attack that the Shigandang does is to punch both fists down and send out ripples. Again, you want to hang back as much as you can. The rings will come toward you, and you can jump over them to avoid them. There are times when he'll raise both hands in the air, and seem like he's about to perform this attack, but instead, he's actually going to slam his fists down and just lay there for a bit. This is the perfect time to get in close and attack him.\nAfter defeating the boss, climb the arm that touches the ground and you'll meet the monkey again. Let the cutscene play and you'll get the Skandha of Consciousness."
+    },
+    {
+      "fused_score": 0.24709210708949433,
+      "bm25_score": 0.8236403569649812,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "159.Giant_Shigandang.md",
+        "h1_title": "Giant Shigandang",
+        "h1_content": "Giant Shigandangis one of the optional Yaoguai Kings you can fight in Chapter 6 of Black Myth: Wukong. It's the only Yaoguai King that will be recorded in your Journal in Chapter 6. Unlocking it will require collecting Skandhas across the 5 previous chapters.",
+        "h2_title": "How to Find the Giant Shigandang",
+        "chunk_index": 2
+      },
+      "document": "To be able to summon it, you'll need to have collected the Skandhas through the previous Chapters. If you haven't already got your hands on these Skandhas, follow our guide to collecting them all here.\nGo to the clearing behind where you fought the Son of Stones, just off to the left. You'll see some water, a large rock to the left of it, and two golden trees on either side of the rock. You want to go to the right of the water to find the secret area that will take you to the hidden boss.\nYou'll need to ascend quite high up, but where the path reaches a dead end, up above there's an opening in the cliff that you can pass through. Follow this until you enter an area that's slightly covered and pass through this tunnel.\nAs you emerge in the wide open space, a Giant Shigandang will appear."
+    },
+    {
+      "fused_score": 0.2289025981299012,
+      "bm25_score": 0.7630086604330041,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h1_content": "Chapter 6 of Black Myth: Wukong begins in the Foothills of Mount Huago with Zhu Bajie and the Destined One starting their ascent up the mountain after acquiring five of the Great Sage's relics. Below, you'll find a Walkthrough of the first major area of Mount Huaguo as well as information on the bosses you'll encounter along the way and items of interest.\n* **Jump to a Section:**\n* **Verdant Path**\n- Yaoguai Chief - Supreme Inspector\n- Yaoguai Chief - Jiao-Loong of Waves\n- Yaoguai Chief - Poison Chief 1\n- Yaoguai Chief - Feng-Tail General\n* **Rhino Watch Slope**\n- Yaoguai Chief - Poison Chief 2\n- Yaoguai Chief - Gold Armored Rhino\n- Yaoguai Chief - Lang-Baw-Baw\n- Yaoguai Chief - Poison Chief 3\n* **Deer Sight Forest**\n- Yaoguai Chief - Cloudtreading Deer\n- Yaoguai Chief - Poison Chief 4\n- Yaoguai Chief - Water-Wood Beast\n* ** **Mantis-Catching Swamp\n- Yaoguai Chief - Emerald-Armed Mantis\n- Yaoguai Chief - Son of Stones\n- Yaoguai King - Giant Shigandang\nThe beginning of Chapter 6 is a linear path, so proceed down the slope from where you spawn. As you make your way along this road, you'll be intercepted by the last of the Lesser Yoaguais you need to complete your journal.\nThis will include Hound, Jackal, and Eagle Soldiers, as well as the tougher looker variants with shields called Captain of the Court.\nAs you get closer to the first Keeper's Shrine of the area, you'll see a large group of soldiers appear. Clear these out and then you can activate the shrine.\nBe sure to check the Shrine Shop while you're here, and revisit the Zodiac Village to see what new items everyone has to offer.\nMount Huaguo Shrine Shop\n| Mount Huaguo Shrine Shop            | Mount Huaguo Shrine Shop              | Mount Huaguo Shrine Shop            | Mount Huaguo Shrine Shop       |\n| ----------------------------------- | ------------------------------------- | ----------------------------------- | ------------------------------ |\n| Body-Cooling Powder (x6) - 180 Will | Shock-Quelling Powder (x6) - 180 Will | Tonifying Decoction (x3) - 360 Will |                                |\n| Mind Core (x6) - 3000 Will          | Find Gold Thread (x2) - 3000 Will     | Celestial Ribbon (x1) - 9000 Will   | Gold Tree Core (x1) - 4500 Wil |",
+        "h2_title": "How to Use the Five Skandhas",
+        "chunk_index": 6
+      },
+      "document": "With all five in your inventory, go to Xu Dog and deliver the Skandhas. You'll then have the option to tell Xu Dog to make the Five Skandhas Pill. Receiving this will boost your health, mana, and stamina.\nNow it's time to head back to almost where you fought the Son of Stones. We mentioned earlier the clearing with the water and the big rock with golden trees on either side. Instead of going right, where you fought the Giant Shigandang, you now want to go left.\nYou'll see a waterfall in the distance and an archway just before it. Go down to this archway and head inside, where you'll automatically dismount from the cloud. This will take you into Water Curtain Cave, which is the final area of the game."
+    },
+    {
+      "fused_score": 0.21687301006001544,
+      "bm25_score": 0.7229100335333848,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "95.Cyan_Loong.md",
+        "h1_title": "Cyan Loong",
+        "h1_content": "Cyan Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 3 of Black Myth Wukong. Hiding on the far side of Turtle Island this frozen boss can't be activated until you obtain a Key Item in the previous chapter. Cyan Loong is one of four Loong Dragons that can be defeated to earn powerful weapon crafting materials.\n* Rewards: Tridacna Pendant, Thunderbone, Loong Pearl x1, Refined Iron Sand x2, Mind Core x1",
+        "h2_title": "Where to Find Cyan Loong",
+        "chunk_index": 2
+      },
+      "document": "As an optional secret boss, Cyan Loong can be found once you reach Turtle Island on the Bitter Lake. You can find his frozen body apparently fishing off the side of the \"island\" by heading right from the Turtle Island Shrine.\nHowever, in order to activate this secret boss, you'll need to obtain the Loong Scales from the Yellow Wind Ridge in Chapter 2.\nHead through the Sandgate Village and defeat the King of Flowing Sand and his Second Rat Prince son. After defeating the pair (or only the son), head left from the boss arena and into the Valley of Despair.\nOnce you arrive in the large covered valley area, keep to the left to find a large lower platform by a slightly rounded red wall lined with small statues. At this point, if you did not kill the King of Flowing Sand, he’ll summon his other son, the First Rat Prince — otherwise you can use the Pungent Flesh Chunk to summon him yourself.\nWhile fighting the First Rat Prince, you can lure him into performing one of his large slam attacks when facing the rounded wall, and it will cause a crack to appear in the wall. If you are unable to lure the boss into forming a crack in the wall, you can even do so yourself by hitting it with a very strong attack - we recommend the Wandering Wight’s Spirit Attack, or the Azure Dust Transformation Spell’s final attack.\nYou can enter the crack in the wall, and on the other side you’ll find a chest containing the Loong Scales. With this item, you’ll be able to unlock the boss."
+    },
+    {
+      "fused_score": 0.21332127491999278,
+      "bm25_score": 0.711070916399976,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "148.Chapter_6_Boss_List.md",
+        "h1_title": "Chapter 6 Boss List",
+        "chunk_index": 1
+      },
+      "document": "Chapter 6 of Black Myth: Wukong features a total of 19 Bosses in Mount Huaguo. There are 12 Yaoguai Chiefs, 1 Yaoguai King, and 6 Character Bosses that you'll be able to encounter, including 4 Secret Bosses. \n\nBelow you will find a list of all known Bosses in Chapter 6 of Black Myth Wukong, in the order they are listed in the journal. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them. \n\nName | Location | Reward | Checkbox   \n---|---|---|---  \nYaoguai Chief Boss List   |Yaoguai Chief Boss List|Yaoguai Chief Boss List|Yaoguai Chief Boss List\nSon of Stones |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Son of Stones**\nPoison Chief 1 (marked in journal just once) |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Poison Chief 1**\nPoison Chief 2 (marked in journal just once) |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Poison Chief 2**\nPoison Chief 3 (marked in journal just once) |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Poison Chief 3**\nPoison Chief 4 (marked in journal just once) |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Poison Chief 4**\nWater-Wood Beast |Foothills|Mind Core Refined Iron Sand|**Water-Wood Beast**\nJiao-Loong of Waves |Foothills|Mind Core Waterward Orb Fine Gold Thread Cold Iron Leaves|**Jiao-Loong of Waves**\nLang-Baw-Baw |Foothills|Celestial Birthstone Fragment Fine Gold Thread Cold Iron Leaves Tadpole|**Lang-Baw-Baw**\nGold Armored Rhino |Foothills|Gold Suozi Armor Mind Core Fine Gold Thread Cold Iron Leaves|**Gold Armored Rhino**\nCloudtreading Deer |Foothills|Lotus Silk Cloudtreaders Mind Core|**Cloudtreading Deer**\nFeng-Tail General |Foothills|Golden Feng-Tail Crown|**Feng-Tail General**\nEmerald-Armed Mantis |Foothills|Dian-Cui Loong-Soaring Bracers Refined Iron Sand Mind Core|**Emerald-Armed Mantis**\nYaoguai King List |Yaoguai King List|Yaoguai King List|Yaoguai King List\nGiant Shigandang |Foothills|Skandha of Consciousness|**Giant Shigandang**\nCharacter Boss List |Character Boss List|Character Boss List|Character Boss List\nSupreme Celestial Inspector |Foothills|Somersault Cloud Spell Celestial Ribbon Ascension Powder Formula Fine Gold Thread x 2 Gold Tree Core x 2 Mind Core|**Supreme Celestial Inspector**\nThe Stone Monkey (not tracked in the journal) |Water Curtain Cave|TBA|**The Stone Monkey**\nThe Great Sage's Broken Shell (doesn't appear in journal until NG+) |Water Curtain Cave|TBA|**The Great Sage's Broken Shell**\nErlang, The Sacred Divinity |Mount Mei|N/A|**Erlang, The Sacred Divinity**\nThe Four Heavenly Kings (not tracked in journal) |Mount Mei|N/A|**The Four Heavenly Kings**\nErlang Shen (not tracked in journal) |Mount Mei|Azure Dome Celestial Ribbon x 2 Kun Steel Tri-Point Double-Edged Spear|**Erlang Shen**"
+    },
+    {
+      "fused_score": 0.2128110820724948,
+      "bm25_score": 0.7093702735749827,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "41.Chapter_6_-_Unfinished.md",
+        "h1_title": "Chapter 6 - Unfinished",
+        "h1_content": "Unfinished is the sixth and final Chapter of Black Myth: Wukong, taking place in Mount Huago. With Zhu Bajie and the Destined One climbing the peak of the mountain, the chapter features an onslaught of bosses. This Walkthrough is divided up by the major regions in this chapter marked by Shrines, and includes guides to help you through each area, and how to defeat the many required and optional bosses you'll find along the way.",
+        "h2_title": "List of Chapter 6 Bosses",
+        "chunk_index": 3
+      },
+      "document": "Below you will find a list of all known Bosses in Chapter 6 of Black Myth Wukong, in the order they are listed in the journal. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them.\nName | Location | Reward | Checkbox\n---|---|---|---\nYaoguai Chief Boss List   |Yaoguai Chief Boss List|Yaoguai Chief Boss List|Yaoguai Chief Boss List\nSon of Stones |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Son of Stones**\nPoison Chief 1 (marked in journal just once) |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Poison Chief 1**\nPoison Chief 2 (marked in journal just once) |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Poison Chief 2**\nPoison Chief 3 (marked in journal just once) |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Poison Chief 3**\nPoison Chief 4 (marked in journal just once) |Foothills|Mind Core Cold Iron Leaves Fine Gold Thread|**Poison Chief 4**\nWater-Wood Beast |Foothills|Mind Core Refined Iron Sand|**Water-Wood Beast**\nJiao-Loong of Waves |Foothills|Mind Core Waterward Orb Fine Gold Thread Cold Iron Leaves|**Jiao-Loong of Waves**\nLang-Baw-Baw |Foothills|Celestial Birthstone Fragment Fine Gold Thread Cold Iron Leaves Tadpole|**Lang-Baw-Baw**\nGold Armored Rhino |Foothills|Gold Suozi Armor Mind Core Fine Gold Thread Cold Iron Leaves|**Gold Armored Rhino**\nCloudtreading Deer |Foothills|Lotus Silk Cloudtreaders Mind Core|**Cloudtreading Deer**\nFeng-Tail General |Foothills|Golden Feng-Tail Crown|**Feng-Tail General**\nEmerald-Armed Mantis |Foothills|Dian-Cui Loong-Soaring Bracers Refined Iron Sand Mind Core|**Emerald-Armed Mantis**\nYaoguai King List |Yaoguai King List|Yaoguai King List|Yaoguai King List\nGiant Shigandang |Foothills|TBA|**Giant Shigandang**\nCharacter Boss List |Character Boss List|Character Boss List|Character Boss List\nSupreme Celestial Inspector |Foothills|Somersault Cloud Spell Celestial Ribbon Ascension Powder Formula Fine Gold Thread x 2 Gold Tree Core x 2 Mind Core|**Supreme Celestial Inspector**\nThe Stone Monkey (not tracked in the journal) |Water Curtain Cave|TBA|**The Stone Monkey**\nThe Great Sage's Broken Shell (doesn't appear in journal until NG+) |Water Curtain Cave|TBA|**The Great Sage's Broken Shell**\nErlang, The Sacred Divinity |Mount Mei|N/A|**Erlang, The Sacred Divinity**\nThe Four Heavenly Kings (not tracked in journal) |Mount Mei|N/A|**The Four Heavenly Kings**\nErlang Shen (not tracked in journal) |Mount Mei|Azure Dome Celestial Ribbon x 2 Kun Steel Tri-Point Double-Edged Spear|**Erlang Shen**"
+    },
+    {
+      "fused_score": 0.20797287984288787,
+      "bm25_score": 0.6932429328096262,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "116.Yellow_Loong.md",
+        "h1_title": "Yellow Loong",
+        "h1_content": "Yellow Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 4 of Black Myth Wukong. Hiding across several rope bridges outside the middle of the Webbed Hollow, this boss can't be activated until you obtain a Key Item in the previous chapter. Yellow Loong is the final of four Loong Dragons that can be defeated to earn powerful weapon crafting materials.\n* Rewards: Golden Lining Transformation Spell, Sea-Supporting Tendon, Golden Carp Curio, Kun Steel, Loong Pearl, Mind Core, 6998 Experience, 5049 Will",
+        "h2_title": "Where to Find Yellow Loong",
+        "chunk_index": 2
+      },
+      "document": "As an optional secret boss, Yellow Loong can be found once you reach the end of the Middle of the Webbed Hollow, shortly after defeating the Right Hand of Buddha, and crossing its corpse.\nYou can find a rope bridge to the left after dropping down, leading to a second rope bridge full of Clawed Cocoons (we recommend using Cloud Step to bypass them) leading outside the hollow.\nFollow the path up, and you'll reach a Shrine at the Relief of the Fallen Loong, and above will be a pavilion where the boss waits.\nHowever, in order to activate this secret boss, you'll need to obtain the Loong Scales from the Yellow Wind Ridge in Chapter 2.\nHead through the Sandgate Village and defeat the King of Flowing Sand and his Second Rat Prince son. After defeating the pair (or only the son), head left from the boss arena and into the Valley of Despair.\nOnce you arrive in the large covered valley area, keep to the left to find a large lower platform by a slightly rounded red wall lined with small statues. At this point, if you did not kill the King of Flowing Sand, he’ll summon his other son, the First Rat Prince — otherwise you can use the Pungent Flesh Chunk to summon him yourself.\nWhile fighting the First Rat Prince, you can lure him into performing one of his large slam attacks when facing the rounded wall, and it will cause a crack to appear in the wall. If you are unable to lure the boss into forming a crack in the wall, you can even do so yourself by hitting it with a very strong attack - we recommend the Wandering Wight’s Spirit Attack, or the Azure Dust Transformation Spell’s final attack.\nYou can enter the crack in the wall, and on the other side you’ll find a chest containing the Loong Scales. With this item, you’ll be able to unlock the boss."
+    },
+    {
+      "fused_score": 0.20627918237176088,
+      "bm25_score": 0.6875972745725363,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "h1_title": "Black Loong",
+        "h1_content": "Black Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Hidden beyond a waterfall of sand in the Fright Cliff, you won't be able to encounter this boss until you obtain a Key Item elswhere in this chapter, Black Loong is one of four Loong Dragons that can be defeated to earn powerful weapon crafting materials.\n* **Rewards:** Tridacna Pendant, Thunderbone, Loong Pearl x1, Refined Iron Sand x2, Mind Core x1",
+        "h2_title": "Where to Find Black Loong",
+        "chunk_index": 2
+      },
+      "document": "Much like the Red Loong Boss FIght, you will not be able to access and challenge this secret boss until obtaining a special item elswhere in Chapter 2.\nHead through the Sandgate Village and defeat the King of Flowing Sand and his Second Rat Prince son. After defeating the pair (or only the son), head left from the boss arena and into the Valley of Despair.\nOnce you arrive in the large covered valley area, keep to the left to find a large lower platform by a slightly rounded red wall lined with small statues. At this point, if you did not kill the King of Flowing Sand, he’ll summon his other son, the First Rat Prince — otherwise you can use the Pungent Flesh Chunk to summon him yourself.\nWhile fighting the First Rat Prince, you can lure him into performing one of his large slam attacks when facing the rounded wall, and it will cause a crack to appear in the wall. If you are unable to lure the boss into forming a crack in the wall, you can even do so yourself by hitting it with a very strong attack - we recommend the Wandering Wight’s Spirit Attack, or the Azure Dust Transformation Spell’s final attack.\nYou can enter the crack in the wall, and on the other side you’ll find a chest containing the Loong Scales. With this item, you’ll be able to uncover the lair of the Loong Dragons.\nHead to the Fright Cliff on the opposite side of the Yellow Wind Ridge from the Valley of Despair, and travel through it to reach an area with the Rockrest Flat Shrine.\nDirectly to the right of this shrine, you can spot a stairway leading up to a large waterfall of sand that's otherwise impassible, and guarded by a tough Spearbone enemy that drops a Spirit.\nWith the Loong Scales, you'll be able to interact with the sandfall and remove it as a barrier, revealing a door behind it to take you into the Black Loong's lair."
+    },
+    {
+      "fused_score": 0.20358490618740016,
+      "bm25_score": 0.6786163539580006,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "68.Red_Loong.md",
+        "h1_title": "Red Loong",
+        "h1_content": "Red Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Hidden away in the Forest of Wolves, you won't be able to encounter this boss until you obtain a Key Item later in the game, and this boss is and appropriate challenging fight far stronger than anything else in Black Wind Mountain. Red Loong is one of four Loong Dragons that can be defeated to earn powerful weapon crafting materials.\n* **Rewards:** Boshan Censer, Thunder Tail, Loong Pearl x1, Mind Core x1, Silk x3, 1652 Experience, 1376 Will",
+        "h2_title": "Where to Find Red Loong",
+        "chunk_index": 2
+      },
+      "document": "While the Red Loong Dragon can be found in Chapter 1’s Black Wind Mountain, you will not be able to access and challenge this secret boss until at least Chapter 2, when you begin to explore the Yellow Wind Ridge.\nHead through the Sandgate Village and defeat the King of Flowing Sand and his Second Rat Prince son. After defeating the pair (or only the son), head left from the boss arena and into the Valley of Despair.\nOnce you arrive in the large covered valley area, keep to the left to find a large lower platform by a slightly rounded red wall lined with small statues. At this point, if you did not kill the King of Flowing Sand, he’ll summon his other son, the First Rat Prince — otherwise you can use the Pungent Flesh Chunk to summon him yourself.\nWhile fighting the First Rat Prince, you can lure him into performing one of his large slam attacks when facing the rounded wall, and it will cause a crack to appear in the wall. If you are unable to lure the boss into forming a crack in the wall, you can even do so yourself by hitting it with a very strong attack - we recommend the Wandering Wight’s Spirit Attack, or the Azure Dust Transformation Spell’s final attack.\nYou can enter the crack in the wall, and on the other side you’ll find a chest containing the Loong Scales. With this item, you’ll be able to uncover the lair of the Loong Dragons.\nReturn to the Forest of Wolves and head to the Outside the Forest Shrine.\nFrom here you’ll want to stay along the paths to the left to head up and then over to an area with a large waterfall and four statues. With the Loong Scales, you’ll hear a voice speak to you, which means you’re in the right spot.\nYou can now find a spot to interact with in front of the large waterfall, using the power of Loong Scales to evaporate the waterfall, and reveal a path to the Red Loong Dragon."
+    },
+    {
+      "fused_score": 0.20027102978836786,
+      "bm25_score": 0.6675700992945596,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "160.The_Stone_Monkey.md",
+        "h1_title": "The Stone Monkey",
+        "h1_content": "The Stone Monkey is one of the main and final bosses you'll fight Chapter 6 of Black Myth: Wukong. This multi-phase battle is a challenging fight that brings you toward the conclusion of the game.",
+        "h2_title": "How to Find the Stone Monkey",
+        "chunk_index": 2
+      },
+      "document": "Beyond the clearing where you fought the Son of Stones, you'll find a giant rock with golden trees on either side. Go left here.\nYou'll see a waterfall in the distance and an archway just before it. Go down to this archway and head inside, where you'll automatically dismount from the cloud. This will take you into Water Curtain Cave, which is the final area of the game.\nAt the start of Water Curtain Cave, go up the slope and to the cliff's edge. Run and jump across the gap to reach the path slightly below and be able to get behind the waterfall.\nHead toward the path on the other side of the cave, where the lamp is glowing. Follow this until you reach the next section with a taller waterfall, then turn left.\nImmediately, you'll see a giant staff in the center of the room. Make your way over to it and let the cutscene play out.\nAfter another story from Zhu Bajie, the giant staff will shrink and you'll be able to get it from the body of water in front of you. Now that you've acquired the Jingubang and look exactly like Wukong, head to the back of the cave directly ahead.\nFollow the path to the peak, where you'll come to the Return Path Keeper's Shrine."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6948244904002538,
+      "bm25_score": 0.8644290283391847,
+      "dense_score": 0.6221368312835693,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h2_title": "Mantis-Catching Swamp",
+        "h3_title": "Yaoguai Chief - Son of Stones",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/47/Foothills_Walkthrough_%2872%29.png",
+        "alt_text": "Foothills Walkthrough \\(72\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is from a walkthrough for a game, specifically for the \"Mantis-Catching Swamp\" area. It introduces a boss named \"Yaoguai Chief - Son of Stones\" and instructs the player on how to initiate the fight by landing behind the creature on a cliff and attacking it to get some free hits in.\n\nImage Summary:\nThis image illustrates the boss encounter with the \"Yaoguai Chief - Son of Stones\" as described in the walkthrough. It shows a player character facing a large, golem-like creature made of rock, which has trees growing on its back and is glowing with bright blue energy. The confrontation takes place in a grassy, mountainous area, visually representing the fight described in the text.\n\nFollowing Text Summary:\nThe following text provides a detailed strategy for defeating the \"Son of Stones.\" It describes the boss's attacks, which include physical rolling and elemental lightning-based moves. The guide explains the boss's vulnerabilities, such as when it falls over or exhausts itself, and suggests specific items and abilities to use. After defeating this boss, the text explains how to find a subsequent secret boss."
+    },
+    {
+      "fused_score": 0.6611212560521855,
+      "bm25_score": 0.6329013337649555,
+      "dense_score": 0.6732155084609985,
+      "metadata": {
+        "source_file": "131.Father_of_Stones.md",
+        "h1_title": "Father of Stones",
+        "h2_title": "Father of Stones Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/cf/Woods_Ember_Walkthrough_%2855%29.png",
+        "alt_text": "Woods Ember Walkthrough \\(55\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces a boss character named \"Father of Stones\" from the game \"Black Myth: Wukong.\" It specifies that this character is a \"Yaoguai Chief\" encountered in Chapter 5 and that the section is a guide for the boss fight.\n\nImage Summary:\nThis image visually introduces the \"Father of Stones\" boss. It shows a large, muscular, stone-like creature standing in a desolate, foggy courtyard. As described in the text, the creature is holding a skeleton in one of its arms, setting the scene for the boss encounter detailed in the guide.\n\nFollowing Text Summary:\nThe following text provides a detailed strategy guide for defeating the \"Father of Stones.\" It advises using pure attack power and exploiting the boss's slow, one-armed attacks. The guide describes his specific moves, such as leaps, fiery kicks, and a damaging roar, and recommends baiting these attacks to create openings for heavy combos that can knock him down."
+    },
+    {
+      "fused_score": 0.6537762531087377,
+      "bm25_score": 0.5900562830916967,
+      "dense_score": 0.6810848116874695,
+      "metadata": {
+        "source_file": "131.Father_of_Stones.md",
+        "h1_title": "Father of Stones",
+        "h2_title": "Father of Stones Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/36/Woods_Ember_Walkthrough_%2856%29.png",
+        "alt_text": "Woods Ember Walkthrough \\(56\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a boss character named \"Father of Stones\" from the game \"Black Myth: Wukong.\" It explains that this boss is encountered in Chapter 5 and provides initial strategic advice for the fight, recommending players use pure, heavy attack power rather than elemental damage.\n\nImage Summary:\nThis image visually depicts the boss fight described in the text. A player character, wearing a wide-brimmed hat and holding a weapon, stands in a combat-ready pose facing a large, hulking, stone-like creature, the \"Father of Stones.\" The confrontation takes place in a desolate, rocky courtyard, setting the scene for the battle detailed in the guide.\n\nFollowing Text Summary:\nThe text provides a detailed guide on the \"Father of Stones'\" attack patterns, noting that he is limited to one-armed attacks. It describes his moves, such as arm swings, leaps, a rolling attack, fiery kicks, and a damaging roar. The recommended strategy is to bait these slow attacks, exploit the recovery time to land combos, and knock him over for additional damage."
+    },
+    {
+      "fused_score": 0.4800633072853088,
+      "bm25_score": 0.0,
+      "dense_score": 0.6858047246932983,
+      "metadata": {
+        "alt_text": "Woods Ember Walkthrough \\(51\\).png",
+        "source_file": "131.Father_of_Stones.md",
+        "h3_title": "",
+        "h1_title": "Father of Stones",
+        "h2_title": "Father of Stones Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/27/Woods_Ember_Walkthrough_%2851%29.png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a boss named \"Father of Stones\" from the game \"Black Myth: Wukong.\" It advises players to use pure attack power rather than elemental damage. A key strategic point is that the boss holds a skeleton in one arm, limiting its attacks to its free arm and creating opportunities for the player to dodge.\n\nImage Summary:\nThis image depicts a confrontation in a bleak, foggy landscape with barren trees. A player character, wearing a mask and holding a weapon, faces the \"Father of Stones\" boss. The large, stone-like creature is shown fallen on the ground, a moment which the accompanying text describes as a key vulnerability after it performs an attack. This illustrates a strategic opening for the player to strike the boss while it recovers.\n\nFollowing Text Summary:\nThis text provides a detailed guide to the boss's attack patterns, which include arm swings, leaps, and a rolling attack. It highlights his most dangerous moves: fiery kicks and a damaging roar. The recommended strategy is to bait these attacks, take advantage of the boss's slow recovery, and use heavy combos to knock him over, leaving him vulnerable to further damage."
+    },
+    {
+      "fused_score": 0.4725223302841186,
+      "bm25_score": 0.0,
+      "dense_score": 0.6750319004058838,
+      "metadata": {
+        "h1_title": "The Stone Monkey",
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "alt_text": "Water Curtain Cave Walkthrough \\(26\\).png",
+        "h3_title": "The Stone Monkey Phase One",
+        "source_file": "160.The_Stone_Monkey.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a6/Water_Curtain_Cave_Walkthrough_%2826%29.png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Stone Monkey, a final boss in \"Black Myth: Wukong.\" It advises players on preparing for the two-phase fight, recommending a build focused on high physical attack strength as the boss is resistant to elemental damage. The guide describes the first phase, where the Stone Monkey attacks with punch combos and a ground-pound that creates a localized shockwave of rocks, which players should dodge to build focus.\n\nImage Summary:\nThis image illustrates the first phase of the boss fight against the Stone Monkey. A smaller, armored character, presumably the player, stands in shallow water facing the much larger, rock-like Stone Monkey boss. The boss is captured mid-attack, with its arm extended and pieces of rock flying through the air, visually representing the \"shockwave of rocks\" attack described in the guide.\n\nFollowing Text Summary:\nThis text details the progression of the fight once the Stone Monkey's health is below 70%. The boss gains new abilities, including disappearing and reappearing, sending out shockwaves along the ground, and pulling up rocks from the water. It also introduces two more dangerous attacks: a grab move and a berserk phase with rapid fist slams. The player's objective is to dodge these attacks to build focus for powerful counter-attacks."
+    },
+    {
+      "fused_score": 0.4666524112224579,
+      "bm25_score": 0.0,
+      "dense_score": 0.6666463017463684,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/92/Water_Curtain_Cave_Walkthrough_%2825%29.png",
+        "alt_text": "Water Curtain Cave Walkthrough \\(25\\).png",
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "source_file": "160.The_Stone_Monkey.md",
+        "h1_title": "The Stone Monkey",
+        "h3_title": "The Stone Monkey Phase One"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide for the first phase of the \"Stone Monkey\" boss fight in the game \"Black Myth: Wukong.\" It advises players to use builds focused on high physical attack strength, as the boss is resistant to elemental damage. The guide describes the boss's initial attacks, which include punch combos, a ground pound that creates a rock shockwave, and a move where he disappears and reappears. To counter this, players are told to watch for ripples in the water to predict his location.\n\nImage Summary:\nThis image depicts a scene from the described boss fight, set on a shoreline at sunset. The player character, holding a staff, stands in the foreground, facing the \"Stone Monkey\" boss who is partially submerged in the water further ahead. The ripples emanating from the boss visually represent the attack described in the text, where he reappears from the water, and the player must watch these disturbances to anticipate his move.\n\nFollowing Text Summary:\nThis text describes the evolution of the boss's attacks as the fight progresses. The Stone Monkey begins to glow, signaling new moves like sending shockwaves across the ground and pulling rocks up from the water. It also details two more dangerous, infrequent attacks: a grab move initiated after flashing gold, and a berserk phase with rapid ground slams. The player's objective is to dodge these attacks to build up \"Focus Points\" for powerful heavy attacks."
+    },
+    {
+      "fused_score": 0.46639869213104246,
+      "bm25_score": 0.0,
+      "dense_score": 0.6662838459014893,
+      "metadata": {
+        "source_file": "160.The_Stone_Monkey.md",
+        "alt_text": "Water Curtain Cave Walkthrough \\(18\\).png",
+        "h3_title": "The Stone Monkey Phase One",
+        "h1_title": "The Stone Monkey",
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/01/Water_Curtain_Cave_Walkthrough_%2818%29.png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Stone Monkey\" as a final, two-phase boss in Chapter 6 of the game \"Black Myth: Wukong.\" It advises players on how to prepare for the fight, recommending items that boost attack strength and noting that the boss is resistant to elemental damage. The guide suggests a build focused on high physical and critical attack strength.\n\nImage Summary:\nThis image visually depicts the \"Stone Monkey Phase One\" boss fight. It shows the player character, an armored monkey-like figure with a staff, confronting the larger, rock-textured Stone Monkey boss in a shallow body of water. The boss is in an aggressive, lunging pose, splashing water and initiating combat in a fantastical, rocky landscape.\n\nFollowing Text Summary:\nThis text details the Stone Monkey's attack patterns during the first phase of the battle. The boss uses punch combos and a ground-pound attack that creates a shockwave. As its health lowers, it gains new abilities, such as disappearing and reappearing, sending out shockwaves with its punches, and performing a dangerous grab attack. The player's objective is to dodge these moves to build up \"Focus\" for powerful staff attacks."
+    },
+    {
+      "fused_score": 0.4602318704128265,
+      "bm25_score": 0.0,
+      "dense_score": 0.6574741005897522,
+      "metadata": {
+        "h3_title": "The Stone Monkey Phase One",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d7/Water_Curtain_Cave_Walkthrough_%2829%29.png",
+        "alt_text": "Water Curtain Cave Walkthrough \\(29\\).png",
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "source_file": "160.The_Stone_Monkey.md",
+        "h1_title": "The Stone Monkey"
+      },
+      "document": "Preceding Text Summary:\nThe provided text is a guide for the first phase of the \"Stone Monkey\" boss fight in the game \"Black Myth: Wukong.\" It advises players to use builds focused on high physical attack strength, as the boss is resistant to elemental damage. The guide details the boss's attacks, which include punch combos, a ground pound that creates a shockwave, and a move where he disappears and reappears. It notes that when the boss's health drops to 70%, his attacks change, and he begins to glow, adding shockwaves to his punches. A less common attack is also mentioned where the boss flashes gold, repelling the player's attacks.\n\nImage Summary:\nThis image is a screenshot from the described boss fight, showing the \"Stone Monkey\" enemy. The large, stone-like creature is captured mid-action in an aggressive pose with its arms raised. Its health bar is nearly full, indicating the fight is in its early stages, consistent with the \"Phase One\" context. Parts of the boss's body are glowing, which the preceding text explains is a visual cue for a change in its attack patterns or a specific move where it \"flashes gold.\" The game's user interface is visible, showing the player's resources and equipped items.\n\nFollowing Text Summary:\nThe following text continues the description of the boss's attacks. It clarifies that when the Stone Monkey flashes gold and freezes, he is preparing a powerful grab attack. It also describes another dangerous move where the boss goes \"berserk,\" slamming his fists on the ground rapidly. The guide's recommended strategy is for the player to dodge these attacks to build up \"Focus Points,\" which can then be used to unleash heavy attacks with the staff."
+    },
+    {
+      "fused_score": 0.4591968834400177,
+      "bm25_score": 0.0,
+      "dense_score": 0.6559955477714539,
+      "metadata": {
+        "source_file": "76.Man-in-Stone.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/32/Wukong_Fright_35.jpg",
+        "alt_text": "Wukong Fright 35.jpg",
+        "h1_title": "Man-in-Stone",
+        "h2_title": "Man-in-Stone Boss Fight and Guide",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional quest and boss fight in the game \"Black Myth Wukong\" featuring a character named \"Man-in-Stone.\" It explains that players will encounter this character in a location called Fright Cliff, and after helping him, they must defeat him in a fight to earn rewards, including a transformation spell.\n\nImage Summary:\nThis image is a screenshot from the \"Man-in-Stone Boss Fight,\" visually illustrating the encounter described in the guide. It depicts a player character in combat with a large, rocky enemy, identified by a health bar as the \"Man-in-Stone.\" The scene is set in a dark, rocky crevice, and an explosion of light and debris suggests an attack is in progress.\n\nFollowing Text Summary:\nThe text provides a strategy for defeating the Man-in-Stone, describing him as a relatively easy boss. It recommends immobilizing him and using a charged strike. After being defeated, the character surrenders, allowing the player to obtain the \"Azure Dust Transformation Spell\" as a reward."
+    },
+    {
+      "fused_score": 0.4589157938957214,
+      "bm25_score": 0.0,
+      "dense_score": 0.655593991279602,
+      "metadata": {
+        "alt_text": "Water Curtain Cave Walkthrough \\(15\\).png",
+        "source_file": "160.The_Stone_Monkey.md",
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Water_Curtain_Cave_Walkthrough_%2815%29.png",
+        "h1_title": "The Stone Monkey"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Stone Monkey\" as a challenging, multi-phase final boss in Chapter 6 of the game \"Black Myth: Wukong.\" It sets the stage for a guide on how to defeat this boss.\n\nImage Summary:\nThis image visually depicts the \"Stone Monkey Boss Fight\" mentioned in the text. It shows a player character in ornate armor facing a large, monstrous, ape-like creature, the Stone Monkey, across a body of water. The scene is set at sunset in a surreal landscape, illustrating the confrontation that the guide will detail.\n\nFollowing Text Summary:\nThe text provides strategic advice for the two-phase boss fight. It recommends specific medicines and suggests players use a build focused on high physical attack strength, as the Stone Monkey is resistant to elemental attacks."
+    },
+    {
+      "fused_score": 0.45879333615303036,
+      "bm25_score": 0.0,
+      "dense_score": 0.6554190516471863,
+      "metadata": {
+        "source_file": "77.Stone_Vanguard.md",
+        "alt_text": "Wukong Fright 45.jpg",
+        "h2_title": "Stone Vanguard Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a8/Wukong_Fright_45.jpg",
+        "h3_title": "Secret - Get Help from the Shigandang",
+        "h1_title": "Stone Vanguard"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Stone Vanguard,\" a mandatory boss in \"Black Myth Wukong\" found at Fright Cliff. It is described as a large rock monster with strong defenses and explosive attacks. A secret is revealed: players can summon another boss, the \"Shigandang,\" to fight and defeat the Stone Vanguard for them, though the Shigandang will then turn on the player. The text begins to describe the Stone Vanguard's initial leaping and slamming attacks.\n\nImage Summary:\nThis image captures the beginning of the \"Stone Vanguard\" boss fight. A player character is shown in a combat stance, facing a large, formidable creature made of rock in a barren, canyon-like environment. The creature, identified by its health bar at the bottom of the screen as the \"Stone Vanguard,\" has large, glowing front limbs, visually representing the boss described in the guide.\n\nFollowing Text Summary:\nThe text provides a detailed strategy guide for defeating the Stone Vanguard. It warns players to watch for its glowing arms, which signal delayed explosive attacks. The guide suggests using specific abilities like the \"Thrust Stance\" and \"Pillar Stance\" to safely attack and counter the boss's tremors. It also describes other attack patterns, including one where the boss summons smaller exploding rock creatures to assist it."
+    },
+    {
+      "fused_score": 0.44893563389778135,
+      "bm25_score": 0.0,
+      "dense_score": 0.6413366198539734,
+      "metadata": {
+        "source_file": "160.The_Stone_Monkey.md",
+        "h1_title": "The Stone Monkey",
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9a/Water_Curtain_Cave_Walkthrough_%2819%29.png",
+        "h3_title": "Stone Monkey Phase Two",
+        "alt_text": "Water Curtain Cave Walkthrough \\(19\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Stone Monkey, a final boss in \"Black Myth: Wukong.\" It describes the fight as a challenging, multi-phase battle. For the first phase, it recommends focusing on high physical attack strength as the boss is resistant to elemental damage. The text sets the stage for the second phase, explaining that after the boss's health is depleted, a cutscene plays where its arms begin to glow and become ablaze, signaling the start of a more difficult fight with a fully replenished health bar.\n\nImage Summary:\nThis image captures a moment from the second phase of the Stone Monkey boss fight. From a rear perspective, the player character, clad in ornate armor and holding a staff, stands in shallow water facing the boss. The Stone Monkey is depicted with its arms glowing, simultaneously emitting fiery orange and icy blue energy, visually representing the elemental powers it wields in this phase of the battle. The scene is set in a surreal, rocky landscape under a dim sky.\n\nFollowing Text Summary:\nThis text details the mechanics of the Stone Monkey's second phase. The boss's attacks are similar to the first phase but are now infused with fire and ice, and it switches between them frequently. A key challenge arises midway through this phase when the Stone Monkey splits into two, with each clone using either fire or ice attacks, forcing the player to manage two threats at once. The text suggests strategies like using specific items to counter elemental damage and spells to control the two enemies."
+    },
+    {
+      "fused_score": 0.4439003050327301,
+      "bm25_score": 0.0,
+      "dense_score": 0.6341432929039001,
+      "metadata": {
+        "source_file": "77.Stone_Vanguard.md",
+        "h3_title": "Secret - Get Help from the Shigandang",
+        "h1_title": "Stone Vanguard",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Fright_43.jpg",
+        "h2_title": "Stone Vanguard Boss Fight and Guide",
+        "alt_text": "Wukong Fright 43.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Stone Vanguard, a mandatory boss fight in Chapter 2 of \"Black Myth Wukong.\" It describes the boss as a large rock monster that uses powerful tremor and shockwave attacks. The text also reveals a secret: players can summon another boss, the Shigandang, to fight and defeat the Stone Vanguard on their behalf, though the Shigandang will then attack the player.\n\nImage Summary:\nThis image is a gameplay screenshot from the \"Stone Vanguard Boss Fight.\" It captures a dynamic moment where the large, rock-like Stone Vanguard is slamming its massive arm down. The motion blur emphasizes the force of the attack, which appears to be striking the player character, who is engulfed in a fiery, red impact. The boss's name and health bar are displayed at the bottom of the screen, confirming the identity of the creature being fought.\n\nFollowing Text Summary:\nThis text provides a detailed guide on the Stone Vanguard's attack patterns and how to counter them. It warns of attacks with delayed explosions, which are signaled by the boss's glowing arms, and an attack where it summons smaller exploding rock monsters. The text suggests specific strategies and abilities to use against these moves and reiterates the secret method for summoning the much more difficult Shigandang boss in the same arena."
+    },
+    {
+      "fused_score": 0.44357632398605346,
+      "bm25_score": 0.0,
+      "dense_score": 0.6336804628372192,
+      "metadata": {
+        "h3_title": "Secret - Defeat the Stone Vanguard with the Shigandang",
+        "alt_text": "Wukong Shigandang 3.jpg",
+        "h1_title": "Shigandang",
+        "h2_title": "Shigandang Boss Fight and Guide",
+        "source_file": "80.Shigandang.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/62/Wukong_Shigandang_3.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Shigandang, a secret optional boss in the game \"Black Myth Wukong.\" It explains that Shigandang is a difficult stone monster and provides a guide for the fight. A secret is revealed: players can summon Shigandang to defeat another boss, the Stone Vanguard, after which Shigandang will immediately attack the player. The text also notes that some of Shigandang's attacks involve glowing stones that explode.\n\nImage Summary:\nThis in-game screenshot depicts a battle against the boss named \"Shigandang,\" as indicated by the health bar at the bottom of the screen. A massive, rock-like creature is shown in mid-motion, slamming into the ground and kicking up a large cloud of dust. A smaller, humanoid player character is seen on the ground, seemingly knocked down or evading the powerful attack. The image illustrates the scale and intensity of the boss fight described in the guide.\n\nFollowing Text Summary:\nThe text provides a detailed breakdown of Shigandang's attack patterns and strategies to defeat it. It describes various moves, including racing on all fours, leaping slams that create exploding pillars, powerful punches, and a massive shockwave attack. The guide offers advice on how to dodge or counter each move and suggests specific abilities to use. Finally, it lists the rewards earned for defeating the boss, which include materials for crafting a new weapon."
+    },
+    {
+      "fused_score": 0.4382294476032257,
+      "bm25_score": 0.0,
+      "dense_score": 0.6260420680046082,
+      "metadata": {
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "h1_title": "The Stone Monkey",
+        "h3_title": "Stone Monkey Phase Two",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/54/Water_Curtain_Cave_Walkthrough_%2827%29.png",
+        "alt_text": "Water Curtain Cave Walkthrough \\(27\\).png",
+        "source_file": "160.The_Stone_Monkey.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Stone Monkey\" boss fight from the game *Black Myth: Wukong*. It explains that after defeating the boss's first form, a cutscene initiates the second phase. In this phase, the Stone Monkey's health is fully restored, its arms become ablaze, and its attacks, while similar in pattern to the first phase, now use fire and ice, with the main difficulty being how quickly it switches between these elements.\n\nImage Summary:\nThis image illustrates the second phase of the \"Stone Monkey\" boss fight. It shows a smaller, armored character confronting the much larger, hulking Stone Monkey in a watery, rocky environment. A large plume of smoke or steam erupts between them, capturing a moment of intense combat as described in the guide.\n\nFollowing Text Summary:\nThe text continues the guide for the second phase, suggesting items and strategies to counter the boss's elemental attacks. It reveals that halfway through this phase, the Stone Monkey splits into two, forcing the player to fight both a fire and an ice version simultaneously. The guide describes new projectile attacks and recommends spells to manage the two enemies before detailing the fight's conclusion and the transition to the next boss."
+    },
+    {
+      "fused_score": 0.43788197636604304,
+      "bm25_score": 0.0,
+      "dense_score": 0.6255456805229187,
+      "metadata": {
+        "h2_title": "Wandering Wight Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3d/Wukong_Wight_1.jpg",
+        "alt_text": "Wukong Wight 1.jpg",
+        "h3_title": "",
+        "source_file": "60.Wandering_Wight.md",
+        "h1_title": "Wandering Wight"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Wandering Wight,\" a very challenging optional boss found early in the game \"Black Myth Wukong.\" It is recommended that players level up and acquire better abilities before attempting this fight. The text warns that the boss will disappear permanently if the player progresses too far in the main story without defeating it.\n\nImage Summary:\nThis in-game screenshot shows the \"Wandering Wight\" boss, a hunched, blue-skinned creature with a large, spiky head, standing in a forest clearing. The on-screen health bar at the bottom explicitly identifies the creature. The presence of player interface elements, such as health and ability icons, indicates that this is a depiction of the boss fight encounter described in the text.\n\nFollowing Text Summary:\nThis text provides a detailed strategy guide for defeating the Wandering Wight. It describes the boss's various attacks, such as foot stomps, spinning sweeps, a leaping stomp, and a powerful multi-stage earthquake attack. The guide offers tactical advice on how to dodge these moves, when to attack, and how to use specific abilities like \"Immobilize\" and the \"Red Tides Transformation\" to gain an advantage during the difficult fight."
+    },
+    {
+      "fused_score": 0.4374485552310943,
+      "bm25_score": 0.0,
+      "dense_score": 0.6249265074729919,
+      "metadata": {
+        "h1_title": "Giant Shigandang",
+        "alt_text": "Five Skandhas \\(22\\).png",
+        "h2_title": "Giant Shigandang Boss Fight and Guide",
+        "source_file": "159.Giant_Shigandang.md",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e8/Five_Skandhas_%2822%29.png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional boss in the game \"Black Myth: Wukong\" called the Giant Shigandang. It explains that to defeat this enormous rocky monster, the player must fight on foot and specifically target and attack the blue crystals located on its fists.\n\nImage Summary:\nThis image shows the player's character standing on a rocky surface, facing a massive, dark rock formation. Embedded within this formation are several glowing blue crystals. Based on the context, this image illustrates the boss fight arena, with the rock formation representing one of the Giant Shigandang's fists and the blue crystals being the weak points the player must attack.\n\nFollowing Text Summary:\nThe text provides a strategy for the boss fight, detailing the Giant Shigandang's attacks, such as powerful punches and ground ripples, which the player must avoid. It advises attacking the blue crystals on the boss's fists when it pauses. After defeating the boss, the player can climb its arm to progress and receive a reward."
+    },
+    {
+      "fused_score": 0.43645216226577754,
+      "bm25_score": 0.0,
+      "dense_score": 0.6235030889511108,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/49/Wukong_Shigan_Secret1.jpg",
+        "h3_title": "Secret - Get Help from the Shigandang",
+        "h1_title": "Stone Vanguard",
+        "alt_text": "Wukong Shigan Secret1.jpg",
+        "h2_title": "Stone Vanguard Boss Fight and Guide",
+        "source_file": "77.Stone_Vanguard.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Stone Vanguard, a mandatory boss fight in Chapter 2 of \"Black Myth Wukong.\" This large rock monster is difficult to defeat due to its strong defense and explosive attacks. The guide then reveals a secret: players struggling with the Stone Vanguard can get help from another monster, the Shigandang, found within the same boss arena.\n\nImage Summary:\nThis image illustrates the secret encounter described in the text. From the player character's perspective, we see two large, rock-like monsters in a desolate, grassy arena with ruins in the background. The massive creature on the left is the summoned Shigandang, and the creature in the distance on the right is the Stone Vanguard boss. The scene captures the moment before the two monsters begin to fight each other, with the player observing.\n\nFollowing Text Summary:\nThe text explains how to summon the Shigandang by using six \"Buddha Eyeballs\" on a specific rock. The Shigandang will defeat the Stone Vanguard for the player but will then become hostile, presenting an even greater challenge. The guide then provides a detailed breakdown of the Stone Vanguard's various attacks—such as slams, detonations, and summoning smaller monsters—and offers strategies for players who choose to fight it directly."
+    },
+    {
+      "fused_score": 0.43630191683769226,
+      "bm25_score": 0.0,
+      "dense_score": 0.6232884526252747,
+      "metadata": {
+        "source_file": "129.Pale-Axe_Stalwart.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fc/Woods_Ember_Walkthrough_%2823%29.png",
+        "h2_title": "Pale-Axe Stalwart Boss Fight and Guide",
+        "alt_text": "Woods Ember Walkthrough \\(23\\).png",
+        "h1_title": "Pale-Axe Stalwart",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Pale-Axe Stalwart,\" a character boss encountered at the beginning of Chapter 5 in \"Black Myth: Wukong.\" It advises that during this miniboss fight, the player should ignore other surrounding enemies and focus on the Stalwart. The primary strategy is to dodge his slow, heavy axe swings and counter-attack while he recovers.\n\nImage Summary:\nThis image illustrates the boss fight with the Pale-Axe Stalwart in a bleak, rocky environment. The large, imposing boss is shown holding a massive axe, with parts of his body and weapon glowing with embers. The scene is chaotic, with fires burning on the ground and fiery projectiles in the air, which the text explains are environmental attacks that can be used against the boss.\n\nFollowing Text Summary:\nThe text continues the guide by describing more of the boss's attacks, such as a kick and a jumping slam. It highlights a key strategy: baiting the Stalwart into the path of \"fire from above.\" These fire attacks damage and can stagger the boss, leaving him vulnerable. Once defeated, the Stalwart kneels and becomes a friendly character who offers a side quest."
+    },
+    {
+      "fused_score": 0.43470103740692134,
+      "bm25_score": 0.0,
+      "dense_score": 0.6210014820098877,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5a/Field_Fire_Walkthrough_%2821%29.png",
+        "h2_title": "Flint Vanguard Boss Fight and Guide",
+        "h1_title": "Flint Vanguard",
+        "h3_title": "",
+        "alt_text": "Field Fire Walkthrough \\(21\\).png",
+        "source_file": "139.Flint_Vanguard.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional boss fight from a game, \"Black Myth: Wukong,\" against a stone creature named the Flint Vanguard. It specifies that this boss is found in Chapter 5 and that the following content will be a guide on how to defeat it.\n\nImage Summary:\nThis image depicts the start of the boss encounter described in the guide. A player character, a small anthropomorphic figure with a staff, stands in a desolate, rocky landscape, facing the large Flint Vanguard boss. The boss is a humanoid golem made of dark rock with glowing orange-red eyes and fists. Smaller, fiery enemies, also mentioned in the text, are visible in the background, illustrating that the fight is not a one-on-one encounter.\n\nFollowing Text Summary:\nThe text provides a detailed strategy for defeating the Flint Vanguard. It recommends first eliminating the smaller \"Searing and Scorching-Fire\" enemies. The guide then explains the boss's attack patterns, which include close-range punches that create lava pools and ranged fireball attacks. The suggested tactic is to stay close, dodge its attacks, and use heavy attacks to knock it down, creating an opportunity to deal damage while it is vulnerable. Finally, it mentions the rewards for defeating the boss."
+    },
+    {
+      "fused_score": 0.3,
+      "bm25_score": 1.0,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "158.Son_of_Stones.md",
+        "h1_title": "Son of Stones",
+        "h2_title": "Son of Stones Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/47/Foothills_Walkthrough_%2872%29.png",
+        "alt_text": "Foothills Walkthrough \\(72\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional boss fight against the \"Son of Stones\" in Chapter 6 of a game. It provides a guide on how to initiate the encounter, advising the player to land behind the boss on a cliff and attack it to gain an initial advantage.\n\nImage Summary:\nThis image, from a guide about the \"Son of Stones\" boss fight, shows a player character confronting the boss. The \"Son of Stones\" is a massive creature made of rock and trees, with a bright blue, lightning-like energy glowing from its chest and head. The scene is set in a grassy, mountainous area under a dark sky, visually representing the start of the encounter described in the guide.\n\nFollowing Text Summary:\nThe text describes the boss's attack patterns and provides strategies to defeat it. The \"Son of Stones\" uses physical swipes and rolls, but its primary attacks are elemental, using the blue glow seen in the image to charge and unleash lightning projectiles and waves. The guide advises players to use specific items to counter lightning damage and to attack the boss when it falls down and is vulnerable after performing its powerful moves."
+    },
+    {
+      "fused_score": 0.2761883554266349,
+      "bm25_score": 0.9206278514221163,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "158.Son_of_Stones.md",
+        "h1_title": "Son of Stones",
+        "h2_title": "How to Find Son of Stones",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c8/Foothills_Walkthrough_%28142%29.png",
+        "alt_text": "Foothills Walkthrough \\(142\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces an optional boss named \"Son of Stones\" from a game. It specifies that this boss can be found in Chapter 6 and that the following section will explain how to locate it.\n\nImage Summary:\nThis image serves as a visual guide, showing a wide, dark, and mountainous landscape with a body of water. A large red arrow points to a specific location on a cliffside to the left, highlighting a small figure with a distinct neon blue glow, which is the \"Son of Stones\" boss.\n\nFollowing Text Summary:\nThe following text provides explicit directions for finding the boss. It instructs the reader to travel from a specific swamp to a cliff on the left, confirming that the \"Son of Stones\" is the boss sitting at the edge of this cliff, identifiable by its \"neon blue glow\" as indicated in the image."
+    },
+    {
+      "fused_score": 0.2710293294400836,
+      "bm25_score": 0.9034310981336121,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h2_title": "Mantis-Catching Swamp",
+        "h3_title": "Yaoguai Chief - Son of Stones",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6c/Foothills_Walkthrough_%2873%29.png",
+        "alt_text": "Foothills Walkthrough \\(73\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a walkthrough for the \"Mantis-Catching Swamp\" area in a game. It provides a detailed strategy guide for defeating a boss named \"Yaoguai Chief - Son of Stones.\" The guide explains how to start the fight, describes the boss's physical rolling attacks and its primary elemental lightning attacks, and suggests tactics such as using \"Shock-Quelling Powder\" for defense and attacking the boss when it falls down or knocks itself out after a powerful move.\n\nImage Summary:\nThis image illustrates the \"Yaoguai Chief - Son of Stones\" boss encounter described in the walkthrough. It shows a large, hunched-over creature made of dark stone with glowing blue-green cracks, indicating its elemental power. The creature is depicted in a fallen or downed state in a rocky, forested clearing, which, according to the text, is a moment of vulnerability when the player can attack. A smaller, armored player character can be seen standing near the boss.\n\nFollowing Text Summary:\nThe following text explains what to do after defeating the \"Son of Stones.\" It provides instructions for finding and summoning a secret boss, the \"Giant Shigandang.\" To do this, the player must navigate to a hidden area behind the \"Son of Stones\" boss arena, following a path up a cliff to a wide-open space where the new boss will appear."
+    },
+    {
+      "fused_score": 0.26673417591919546,
+      "bm25_score": 0.8891139197306516,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "158.Son_of_Stones.md",
+        "h1_title": "Son of Stones",
+        "h2_title": "Son of Stones Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d7/Foothills_Walkthrough_%2871%29.png",
+        "alt_text": "Foothills Walkthrough \\(71\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide for an optional boss fight against the \"Son of Stones\" in a game. It details the boss's attacks, which include a rolling move and, more significantly, elemental lightning attacks indicated by a blue glow. The guide advises players on how to counter these moves and exploit the boss's recovery periods to deal damage.\n\nImage Summary:\nThis image illustrates the \"Son of Stones\" boss fight described in the text. It depicts a massive, rocky creature, the Son of Stones, wreathed in smoke and debris. Glowing turquoise lightning courses through its body, visually representing the elemental lightning attack mentioned in the guide. A smaller, armored character, presumably the player, stands in the foreground, facing the boss.\n\nFollowing Text Summary:\nThe text provides a subsequent strategy for the fight, advising the player to use an item called the \"Plantain Fan\" to stagger the boss and neutralize its lightning attacks after it gets back up."
+    },
+    {
+      "fused_score": 0.2601951240586695,
+      "bm25_score": 0.8673170801955651,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h2_title": "Mantis-Catching Swamp",
+        "h3_title": "Yaoguai Chief - Son of Stones",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b1/Foothills_Walkthrough_%2875%29.png",
+        "alt_text": "Foothills Walkthrough \\(75\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text is a walkthrough for a game, guiding the player through the \"Mantis-Catching Swamp\" area. It introduces a boss fight against the \"Yaoguai Chief - Son of Stones,\" explaining how to initiate the encounter by attacking the creature from behind and describing its initial physical attacks, which involve swiping and rolling.\n\nImage Summary:\nThis image illustrates the boss battle against the \"Son of Stones\" as described in the walkthrough. A player character is shown facing a large, quadrupedal creature made of rock. The creature is glowing with blue energy, and a bolt of lightning strikes down from the sky, visually representing the elemental attacks mentioned in the surrounding text.\n\nFollowing Text Summary:\nThe text provides a detailed strategy for defeating the \"Son of Stones.\" It explains that the blue glow signifies a charge for lightning attacks, such as projectiles and waves of lightning. The guide advises players on how to avoid these attacks and capitalize on the moment the boss exhausts itself. After this fight, the text directs the player to the location of a secret boss."
+    },
+    {
+      "fused_score": 0.2581352515406629,
+      "bm25_score": 0.8604508384688764,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h2_title": "Mantis-Catching Swamp",
+        "h3_title": "Yaoguai Chief - Son of Stones",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d7/Foothills_Walkthrough_%2871%29.png",
+        "alt_text": "Foothills Walkthrough \\(71\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a walkthrough for a video game, guiding the player through the \"Mantis-Catching Swamp\" area. It provides a detailed strategy for a boss fight against the \"Yaoguai Chief - Son of Stones.\" The guide explains the boss's attacks, which include a rolling move and various lightning-based abilities, and advises on how to counter them and when to attack.\n\nImage Summary:\nThis image illustrates the boss battle described in the text against the \"Yaoguai Chief - Son of Stones.\" It depicts a massive, humanoid creature made of rock, glowing with blue lightning energy and surrounded by a cloud of smoke and debris, suggesting a powerful attack. In the foreground, a smaller armored character, presumably the player, faces the giant foe in a dark, forested environment.\n\nFollowing Text Summary:\nThe following text concludes the strategy for defeating the \"Son of Stones\" and then provides instructions for finding a secret boss. After the fight, the player must navigate to a specific clearing behind the boss arena to find a hidden path that leads to an encounter with another boss, the \"Giant Shigandang.\""
+    },
+    {
+      "fused_score": 0.2573921444218405,
+      "bm25_score": 0.8579738147394684,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h2_title": "Mantis-Catching Swamp",
+        "h3_title": "Yaoguai Chief - Son of Stones",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/36/Foothills_Walkthrough_%2874%29.png",
+        "alt_text": "Foothills Walkthrough \\(74\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text is a walkthrough for a section called \"Mantis-Catching Swamp.\" It introduces a boss fight against the \"Yaoguai Chief - Son of Stones.\" The guide explains how to initiate the fight and describes the boss's attacks, which include a rolling swipe and elemental lightning abilities indicated by a blue glow. It advises the player to use \"Shock-Quelling Powder\" to mitigate lightning damage.\n\nImage Summary:\nThis image illustrates the boss fight against the \"Son of Stones\" described in the text. It depicts a large, humanoid creature made of rock and trees, crackling with blue lightning energy. A smaller character is at its feet, surrounded by sparks, showcasing the boss's elemental lightning attack in a forested, swamp-like environment.\n\nFollowing Text Summary:\nThe text continues the strategy for defeating the \"Son of Stones,\" detailing a powerful lightning attack that ends in an explosion, leaving the boss vulnerable. It suggests specific abilities to use during this opening. After defeating the boss, the guide provides instructions on how to find a secret area and summon the next boss, a \"Giant Shigandang.\""
+    },
+    {
+      "fused_score": 0.2266427690967892,
+      "bm25_score": 0.7554758969892974,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "158.Son_of_Stones.md",
+        "h1_title": "Son of Stones",
+        "h2_title": "Son of Stones Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/36/Foothills_Walkthrough_%2874%29.png",
+        "alt_text": "Foothills Walkthrough \\(74\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for an optional boss fight against the \"Son of Stones\" in a game. It advises on how to start the fight and describes the boss's attacks, which include a physical rolling move and, more prominently, elemental lightning attacks indicated by a blue glow. The guide recommends using specific items to counter the lightning damage.\n\nImage Summary:\nThis image illustrates the \"Son of Stones\" boss fight described in the text. A massive, humanoid creature made of rock and trees, glowing with blue-green energy, stands in a forested clearing. Arcs of lightning emanate from the creature and strike the ground near a much smaller, player-like figure, visually representing the boss's elemental lightning attacks mentioned in the guide.\n\nFollowing Text Summary:\nThe text continues the guide, detailing a specific, powerful lightning attack that culminates in an explosion. This attack leaves the boss temporarily knocked out and vulnerable. The guide recommends that the player should use this opportunity to dash in and attack, suggesting specific abilities to maximize damage and stagger the boss."
+    },
+    {
+      "fused_score": 0.20577312743332182,
+      "bm25_score": 0.6859104247777394,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h2_title": "Mantis-Catching Swamp",
+        "h3_title": "Yaoguai Chief - Son of Stones",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Five_Skandhas_%2824%29.png",
+        "alt_text": "Five Skandhas \\(24\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text is a walkthrough for the \"Mantis-Catching Swamp\" area. It provides instructions on how to defeat the \"Son of Stones\" boss. After this fight, it guides the player to a secret area to find the next boss, a \"Giant Shigandang.\" The player must ascend a cliff and follow a path through a tunnel.\n\nImage Summary:\nThis image shows the \"slightly covered\" tunnel the player must pass through, as described in the preceding text. It depicts a dark, rocky path with silhouetted, leafless trees, leading towards a brightly lit opening in the distance, which is the entrance to the secret boss area.\n\nFollowing Text Summary:\nThe text confirms that after emerging from the tunnel shown in the image into a \"wide open space,\" the player will encounter the secret boss, a \"Giant Shigandang.\""
+    },
+    {
+      "fused_score": 0.19999711064611986,
+      "bm25_score": 0.6666570354870662,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "131.Father_of_Stones.md",
+        "h1_title": "Father of Stones",
+        "h2_title": "Father of Stones Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ab/Woods_Ember_Walkthrough_%2876%29.png",
+        "alt_text": "Woods Ember Walkthrough \\(76\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a guide for a boss fight against a character named \"Father of Stones\" in the game \"Black Myth: Wukong\". It describes the boss's attacks, which include arm swings, leaps, and a damaging roar, and offers strategies for defeating him, such as using heavy physical attacks and exploiting his slow recovery after his moves.\n\nImage Summary:\nBased on the surrounding text, this image depicts the scene immediately after the \"Father of Stones\" boss fight has concluded. The player's character is shown standing in the desolate and foggy arena. In front of the character, on the stone path, is a glowing blue item, which the context implies is the \"Father of Stones Spirit\" left behind by the defeated boss.\n\nFollowing Text Summary:\nThe following text provides the final instruction for this encounter, telling the player to collect the \"Father of Stones Spirit\" that is left behind after defeating the boss."
+    },
+    {
+      "fused_score": 0.18896324465824108,
+      "bm25_score": 0.629877482194137,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "h2_title": "Mantis-Catching Swamp",
+        "h3_title": "Yaoguai Chief - Son of Stones",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fc/Five_Skandhas_%2821%29.png",
+        "alt_text": "Five Skandhas \\(21\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text is a walkthrough for the \"Mantis-Catching Swamp\" area. It describes how to defeat the boss \"Yaoguai Chief - Son of Stones.\" After this fight, it explains that to find a secret boss, the \"Giant Shigandang,\" the player must go to a clearing behind the previous boss arena, near some water and a large rock, and find a secret area to the right of the water.\n\nImage Summary:\nThis image provides a visual guide for the player. It shows the player character, who is standing on a cloud, looking across a dark, mountainous valley. A large red arrow points to a specific, hard-to-see spot on a cliff face, indicating the location of a secret entrance the player needs to find to progress.\n\nFollowing Text Summary:\nThe text gives explicit directions for what to do after finding the location shown in the image. The player must ascend high up a path until it ends, then find an opening in the cliff above. Following this path through a tunnel will lead to a large open area where the \"Giant Shigandang\" boss will appear."
+    },
+    {
+      "fused_score": 0.1874889904519673,
+      "bm25_score": 0.6249633015065577,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "176.Stone_Essence.md",
+        "h1_title": "Stone Essence",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Stone_Essence_2.jpg",
+        "alt_text": "Stone Essence 2.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Stone Essence\" as a hidden Key Item from the game \"Black Myth: Wukong.\" It is obtained by defeating a secret boss in an area called Fright Cliff and is required to assist a character known as the Man-In-Stone.\n\nImage Summary:\nThis image displays the \"Stone Essence\" item within a video game's inventory screen. The item is a glowing, blueish cluster of crystals. The on-screen text describes it as a \"Rare Key Item\" and confirms it is an \"azure gravel obtained from the shattered remains of the Mother of Stones,\" visually representing the item discussed in the surrounding text.\n\nFollowing Text Summary:\nThis text provides a guide on how to acquire the Stone Essence. It specifies that the player must go to a cave in the Fright Cliff area and defeat a boss named the \"Mother of Stones,\" who will then drop the item."
+    },
+    {
+      "fused_score": 0.1793067312472176,
+      "bm25_score": 0.5976891041573921,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "131.Father_of_Stones.md",
+        "h1_title": "Father of Stones",
+        "h2_title": "How to Find Father of Stones",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c4/Woods_Ember_Walkthrough_%2854%29.png",
+        "alt_text": "Woods Ember Walkthrough \\(54\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a boss character named \"Father of Stones\" from the game \"Black Myth: Wukong.\" It states that the following section will provide instructions on how to find this character, who is located in the Heights of Ember area in Chapter 5.\n\nImage Summary:\nThis image serves as a visual guide, showing the starting location for finding the \"Father of Stones.\" It depicts a character in a dark, rocky, and forested environment near a small, lit structure identified in the text as the \"Keeper's Shrine.\" The scene illustrates the point from which the player must proceed to trigger the boss encounter.\n\nFollowing Text Summary:\nThe text provides specific directions, instructing the player to start from the \"Keeper's Shrine\" and head towards the open space on the left. Following this path will cause the \"Father of Stones\" miniboss to appear by jumping over a wall."
+    },
+    {
+      "fused_score": 0.17414749928103823,
+      "bm25_score": 0.5804916642701274,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "131.Father_of_Stones.md",
+        "h1_title": "Father of Stones",
+        "h2_title": "Father of Stones Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e8/Woods_Ember_Walkthrough_%2857%29.png",
+        "alt_text": "Woods Ember Walkthrough \\(57\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces a guide for a boss fight against a character named \"Father of Stones.\" It advises using pure, heavy attack power rather than elemental damage. The guide describes the boss's attacks, such as one-armed swings (as he holds a skeleton in the other arm), leaps, and rolls, noting that his slow recovery after these moves creates opportunities for the player to counter-attack.\n\nImage Summary:\nThis image illustrates the \"Father of Stones\" boss fight described in the guide. It shows a smaller, armed character confronting a giant, dark, humanoid boss in a bleak, foggy environment. Consistent with the text, the massive boss is depicted holding a skeleton in one arm, setting the stage for the encounter detailed in the surrounding guide.\n\nFollowing Text Summary:\nThe following text continues the boss fight guide by detailing the \"Father of Stones'\" most dangerous attacks, including fiery kicks and a damaging roar. It outlines the primary strategy for victory: using combos and heavy finishing blows to knock the boss down and leave him vulnerable. Upon defeat, the boss drops a \"Father of Stones Spirit.\""
+    },
+    {
+      "fused_score": 0.17334911286948965,
+      "bm25_score": 0.5778303762316321,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "75.Mother_of_Stones.md",
+        "h1_title": "Mother of Stones",
+        "h2_title": "Where to Find the Mother of Stones",
+        "h3_title": "Mother of Stones Boss Fight",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/ff/Wukong_Fright_29.jpg",
+        "alt_text": "Wukong Fright 29.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Mother of Stones,\" an optional boss found in a cave within the Fright Cliff area. The boss itself is a stationary, crystal-embedded statue with a large amount of health. The actual challenge of the fight comes from surviving waves of smaller \"Palestone\" enemies that the boss summons to defend itself.\n\nImage Summary:\nThis image is a screenshot from a video game, depicting the \"Mother of Stones Boss Fight.\" It shows a large, hunched-over, rock-like creature covered in spikes and glowing blue crystals inside a dark cave. A health bar at the bottom identifies the creature as the \"Mother of Stones.\" The image captures a moment where the player is attacking the boss, as described in the text, chipping away at its health between waves of summoned enemies.\n\nFollowing Text Summary:\nThe text details the mechanics of the boss fight. Attacking the Mother of Stones causes her to summon waves of \"Palestone\" enemies. The fight consists of four waves, starting with single enemies and escalating to pairs. The player must defeat a total of six Palestones. The text advises using all available abilities to survive these waves. Once all the summoned enemies are defeated, the Mother of Stones becomes defenseless and can be destroyed to claim the \"Stone Essence\" reward."
+    },
+    {
+      "fused_score": 0.1687815615291381,
+      "bm25_score": 0.562605205097127,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "h1_title": "Woods of Ember Walkthrough",
+        "h2_title": "Height of Ember",
+        "h3_title": "Yoaguai Chief - Father of Stones",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e8/Woods_Ember_Walkthrough_%2857%29.png",
+        "alt_text": "Woods Ember Walkthrough \\(57\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a walkthrough for a section of a game called \"Height of Ember.\" It introduces a miniboss named \"Yoaguai Chief - Father of Stones,\" describing how the player will encounter it. The text provides initial strategies for the fight, advising the use of heavy, non-elemental attacks and explaining the boss's attack patterns, which are limited because it holds a skeleton in one arm.\n\nImage Summary:\nThis image visually depicts the boss fight described in the text. A small, player-like character in the foreground faces a massive, dark, stone-like creature identified as the \"Father of Stones.\" The confrontation takes place in a desolate, foggy environment with bare trees. The large boss, holding a skeleton as mentioned in the guide, looms over the player, illustrating the encounter detailed in the walkthrough.\n\nFollowing Text Summary:\nThe following text continues the guide for the \"Father of Stones\" boss fight, detailing its most dangerous attacks and the strategy to defeat it. After the boss is beaten, the text provides step-by-step instructions for navigating the area, detailing where to find various items, defeat other enemies, and which paths to take to proceed to the next section of the level."
+    },
+    {
+      "fused_score": 0.16737053709677016,
+      "bm25_score": 0.5579017903225673,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "201.How_to_Unlock_the_Chapter_2_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 2 Secret Area",
+        "h2_title": "How to Get the Sobering Stone for the Yellow-Robed Squire - Method 2",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/28/Chapter_2_Secret_Area_%2812%29.png",
+        "alt_text": "Chapter 2 Secret Area \\(12\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text describes an alternative method for obtaining a \"Sobering Stone\" in the game. This method requires the player to complete a side quest for a \"Man-in-Stone\" character. To do this, the player must first find and defeat a boss named the \"Mother of Stones\" to acquire a key item called \"Stone Essence\".\n\nImage Summary:\nThis image from the game guide shows the player character facing the \"Mother of Stones\" boss, identified by the health bar at the bottom of the screen. The boss is a large, rocky entity with glowing blue crystals, situated in a dark, cavernous environment. The image serves to visually identify the boss that the player needs to defeat as instructed by the text.\n\nFollowing Text Summary:\nThe text explains that after defeating the boss and giving the \"Stone Essence\" to the Man-in-Stone, the player must fight him. Upon defeat, the Man-in-Stone transforms into a merchant from whom the player can purchase the Sobering Stone."
+    }
+  ]
+}

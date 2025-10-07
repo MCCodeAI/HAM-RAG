@@ -1,0 +1,515 @@
+{
+  "question": "Can you give me an introduction to the Fiery Gourd in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "330.Fiery_Gourd-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8155133843421936,
+      "bm25_score": 1.0,
+      "dense_score": 0.7364476919174194,
+      "metadata": {
+        "source_file": "330.Fiery_Gourd.md",
+        "h1_title": "Fiery Gourd",
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location",
+        "chunk_index": 3
+      },
+      "document": "The Fiery Gourd in Black Myth: Wukong can be found in Mindfulness Cliff in the Valley of Ecstasy in The New West. From the Shrine, drop down into the area below and continue through the caves and cliffs."
+    },
+    {
+      "fused_score": 0.7962721232121506,
+      "bm25_score": 0.979531408530248,
+      "dense_score": 0.7177324295043945,
+      "metadata": {
+        "source_file": "330.Fiery_Gourd.md",
+        "h1_title": "Fiery Gourd",
+        "chunk_index": 1
+      },
+      "document": "The Fiery Gourd is one of the Epic Gourds within Black Myth: Wukong. It has a high number of uses and is incredibly useful against ice-damage bosses and in The New West."
+    },
+    {
+      "fused_score": 0.6561217623528426,
+      "bm25_score": 0.7330977577555793,
+      "dense_score": 0.623132050037384,
+      "metadata": {
+        "source_file": "326.Old_Gourd.md",
+        "h1_title": "Old Gourd",
+        "chunk_index": 1
+      },
+      "document": "The Old Gourd is the starting Gourd on offer in Black Myth: Wukong. It is by far the simplest Gourd in the game, focusing entirely on refilling your health. Unlike some of the other Gourds, the Old Gourd doesn't have any special effects or alterations."
+    },
+    {
+      "fused_score": 0.6534513654693688,
+      "bm25_score": 0.6952487039515459,
+      "dense_score": 0.6355382204055786,
+      "metadata": {
+        "source_file": "336.Qing-Tian_Gourd.md",
+        "h1_title": "Qing-Tian Gourd",
+        "chunk_index": 1
+      },
+      "document": "The Qian-Tian Gourd is the most unique Gourd in Black Myth: Wukong, with an ability unlike any of the other Gourds. It's strength and one-of-a-kind nature mean it can't be upgraded at all at the Shen Monkey Vendor."
+    },
+    {
+      "fused_score": 0.6513650777324761,
+      "bm25_score": 0.6952487039515459,
+      "dense_score": 0.6325578093528748,
+      "metadata": {
+        "source_file": "328.Jade_Lotus_Gourd.md",
+        "h1_title": "Jade Lotus Gourd",
+        "chunk_index": 1
+      },
+      "document": "The Jade Lotus Gourd will likely be the first high-level Gourd you find in Black Myth: Wukong. It is of an Epic variety, and it comes with one of the more unique effects when compared with other Gourds."
+    },
+    {
+      "fused_score": 0.6501915534381214,
+      "bm25_score": 0.7886932955994022,
+      "dense_score": 0.5908336639404297,
+      "metadata": {
+        "source_file": "349.Soaks.md",
+        "h1_title": "Soaks",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong has a selection of Gourd Soaks you can equip that offers an additional buff to your Gourd. This buff can change how you use it, offering a boost to your attack, elemental resistance, as well as providing boosts to your overall health. Additionally, some of the Soaks have the ability to give your spells extra damage."
+    },
+    {
+      "fused_score": 0.6463938093775101,
+      "bm25_score": 0.769914460378749,
+      "dense_score": 0.5934563875198364,
+      "metadata": {
+        "source_file": "415.Luojia_Fragrant_Vine_Locations.md",
+        "h1_title": "Luojia Fragrant Vine Locations",
+        "chunk_index": 1
+      },
+      "document": "**Luojia Fragrant Vines** are an item in Black Myth: Wukong that you can collect to increase the number of times you can use your Gourd before needing to refill it. More Gourd uses means more health in Black Myth: Wukong, so you will want to get your hands on each and every one of these vines."
+    },
+    {
+      "fused_score": 0.622526348752533,
+      "bm25_score": 0.6980526683156842,
+      "dense_score": 0.5901579260826111,
+      "metadata": {
+        "source_file": "334.Supreme_Gourd.md",
+        "h1_title": "Supreme Gourd",
+        "chunk_index": 1
+      },
+      "document": "The Supreme Gourd is the final, upgraded form of the Old Gourd in Black Myth: Wukong. It is the most powerful Gourd in the game and only available upon levelling the Old Gourd to its previous maximum of 9 uses at the Shen Monkey Vendor. This upgrade gives the Gourd a tenth use."
+    },
+    {
+      "fused_score": 0.6158622109708372,
+      "bm25_score": 0.6832632501314688,
+      "dense_score": 0.5869760513305664,
+      "metadata": {
+        "source_file": "335.Multi-Glazed_Gourd.md",
+        "h1_title": "Multi-Glazed Gourd",
+        "chunk_index": 1
+      },
+      "document": "The Multi-Glazed Gourd is one of the final Gourds you can obtain in Black Myth: Wukong during a first playthrough. It comes with 6 uses and can't be upgraded, making it the Mythical Gourd with the lowest amount of uses."
+    },
+    {
+      "fused_score": 0.6139433973919075,
+      "bm25_score": 0.6605223993098478,
+      "dense_score": 0.5939809679985046,
+      "metadata": {
+        "source_file": "333.Immortal_Blessing_Gourd.md",
+        "h1_title": "Immortal Blessing Gourd",
+        "chunk_index": 1
+      },
+      "document": "The Immortal Blessing Gourd is one of the strongest Gourds in Black Myth: Wukong, with one of the most unique abilities out of the entire range of them. Due to its strength, and the fact it has 8 uses by default, the Immortal Blessing Gourd can't be upgraded."
+    },
+    {
+      "fused_score": 0.4412203788757324,
+      "bm25_score": 0.0,
+      "dense_score": 0.630314826965332,
+      "metadata": {
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md",
+        "chunk_index": 1,
+        "h1_title": "How to Increase Gourd Uses and Healing Amount"
+      },
+      "document": "In Black Myth: Wukong the Gourd serves as a multi-purpose item. Not only does it enable you to absorb Spirits and gain larger amounts of Will, but it also acts as your health potion. As you progress through the story, you’ll be able to increase the Gourd’s uses and the healing amount with the help of an NPC. Here’s our guide on how to improve your Gourd and replenish your health faster and more effectively in no time."
+    },
+    {
+      "fused_score": 0.438220477104187,
+      "bm25_score": 0.0,
+      "dense_score": 0.6260292530059814,
+      "metadata": {
+        "h1_title": "Xiang River Goddess Gourd",
+        "chunk_index": 1,
+        "source_file": "331.Xiang_River_Goddess_Gourd.md"
+      },
+      "document": "The Xiang River Goddess Gourd is a Legendary Gourd in Black Myth: Wukong, located in The Webbed Hollow. It is one of the Gourds in the game that has the most uses by default: 8 to be exact. Unfortunately, it can't be upgraded beyond this at the Shen Monkey Vendor, but it is still incredibly strong late in the game."
+    },
+    {
+      "fused_score": 0.42530834078788754,
+      "bm25_score": 0.0,
+      "dense_score": 0.6075833439826965,
+      "metadata": {
+        "h1_title": "Supreme Gourd",
+        "h2_title": "Black Myth: Wukong Supreme Gourd Location",
+        "source_file": "334.Supreme_Gourd.md",
+        "chunk_index": 3
+      },
+      "document": "The Supreme Gourd can be obtained from Rakshasa Palace within the Flaming Mountains. Upon talking with the NPC here, you can interact with the fire to upgrade your Gourd (it will replace your Old Gourd in your inventory). As mentioned, you will need to have upgraded that Gourd at the Shen Monkey Vendor to its previous maximum of 9 uses using Luojia Fragrant Vines to be able to do this."
+    },
+    {
+      "fused_score": 0.4187790691852569,
+      "bm25_score": 0.0,
+      "dense_score": 0.5982558131217957,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "332.Stained_Jade_Gourd.md",
+        "h1_title": "Stained Jade Gourd"
+      },
+      "document": "The Stained Jade Gourd is one of the Epic Gourds within Black Myth: Wukong. It has a different style of perk compared to the other Gourds in the game, built for those who enjoy fast-movement-based builds. Unfortunately, with only 7 uses, it can't be upgraded at the Shen Monkey Vendor."
+    },
+    {
+      "fused_score": 0.4173772931098938,
+      "bm25_score": 0.0,
+      "dense_score": 0.5962532758712769,
+      "metadata": {
+        "source_file": "325.Gourds.md",
+        "chunk_index": 1,
+        "h1_title": "Gourds"
+      },
+      "document": "Gourds are your main source of health regeneration in Black Myth: Wukong. They can be used several times each life to restore a chunk of your health, alongside some other buffs for a brief period, as you upgrade each Gourd."
+    },
+    {
+      "fused_score": 0.41199691295623775,
+      "bm25_score": 0.0,
+      "dense_score": 0.5885670185089111,
+      "metadata": {
+        "source_file": "330.Fiery_Gourd.md",
+        "h1_title": "Fiery Gourd",
+        "chunk_index": 2
+      },
+      "document": "With 7 uses, using the Gourd grants Chill immunity, ensuring you can't be slowed by ice damage. Additionally, when using it, your maximum stamina is increased for a short duration, adding a nice boon to your overall stats in the middle of a fight. Unfortunately, the Fiery Gourd can't be upgraded at the Shen Monkey Vendor in Bamboo Grove in Black Wind Mountain."
+    },
+    {
+      "fused_score": 0.4041792273521423,
+      "bm25_score": 0.0,
+      "dense_score": 0.5773988962173462,
+      "metadata": {
+        "source_file": "363.Goji_Shoots.md",
+        "chunk_index": 1,
+        "h1_title": "Goji Shoots"
+      },
+      "document": "The Goji Shoots is one of the Epic Soaks for your Gourds in Black Myth: Wukong."
+    },
+    {
+      "fused_score": 0.403065550327301,
+      "bm25_score": 0.0,
+      "dense_score": 0.5758079290390015,
+      "metadata": {
+        "h1_title": "Qing-Tian Gourd",
+        "h2_title": "Black Myth: Wukong Qing-Tian Gourd Location",
+        "source_file": "336.Qing-Tian_Gourd.md",
+        "chunk_index": 3
+      },
+      "document": "The Qing-Tian Gourd can be found at the Shen Monkey Vendor in Black Wind Mountain. However, it will only become available after you kill every type of enemy in the game to obtain all the portrait data. This covers the 90 Lesser Yaoguai enemies, the 55 Yaoguai Chiefs, and the 26 Yaoguai Kings. You will also need to meet every character (all 32 of them)."
+    },
+    {
+      "fused_score": 0.40153297185897824,
+      "bm25_score": 0.0,
+      "dense_score": 0.5736185312271118,
+      "metadata": {
+        "h1_title": "Sandgate Village Walkthrough",
+        "chunk_index": 3,
+        "source_file": "14.Sandgate_Village_Walkthrough.md"
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.40133357644081114,
+      "bm25_score": 0.0,
+      "dense_score": 0.5733336806297302,
+      "metadata": {
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "h1_title": "Forest of Wolves Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7406998813152312,
+      "bm25_score": 1.0,
+      "dense_score": 0.629571259021759,
+      "metadata": {
+        "source_file": "330.Fiery_Gourd.md",
+        "h1_title": "Fiery Gourd",
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/Wukong_Mindcliff_9.jpg",
+        "alt_text": "Wukong Mindcliff 9.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Fiery Gourd,\" an item in the game \"Black Myth: Wukong.\" It details the gourd's abilities, which include granting immunity to chill effects and temporarily increasing stamina. The text then begins a guide on how to find it, stating its location is in Mindfulness Cliff and instructing the player to drop down from a shrine and navigate through caves and cliffs.\n\nImage Summary:\nThis image serves as a visual aid for the \"Black Myth: Wukong\" guide. It shows a player character in a snowy, rocky environment, illustrating the path described in the text. A red circle highlights a glowing green object on a ledge, indicating the location of an important item. A red arrow points to the game's user interface, likely showing where the Fiery Gourd will appear once collected or an associated ability.\n\nFollowing Text Summary:\nThe text confirms that the path shown in the image leads to a chest containing the Fiery Gourd. It also notes that another key item, the \"Skandha of Thought,\" is located nearby. The section concludes by promoting other guides for finding similar customization items within the game."
+    },
+    {
+      "fused_score": 0.7063150568200757,
+      "bm25_score": 0.958020900154647,
+      "dense_score": 0.5984411239624023,
+      "metadata": {
+        "source_file": "330.Fiery_Gourd.md",
+        "h1_title": "Fiery Gourd",
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/dc/Wukong_Mindcliff_13.jpg",
+        "alt_text": "Wukong Mindcliff 13.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes an item called the \"Fiery Gourd\" from the game \"Black Myth: Wukong.\" It details the item's benefits, such as providing immunity to cold-related effects and a temporary stamina boost. The text provides instructions on how to find it, stating it is located in a chest found along a path through caves and cliffs in an area called Mindfulness Cliff.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" illustrating the guide's instructions. It shows the player's character inside a dark, rocky cave. Following the path described in the text, a chest is visible on the right side of the screen, highlighted by a red dashed circle to indicate that it contains the \"Fiery Gourd\" mentioned in the guide.\n\nFollowing Text Summary:\nThe text that follows the image serves as a conclusion to the guide, directing readers to other guides for finding more Gourd customization items and other collectibles within the game."
+    },
+    {
+      "fused_score": 0.607471217420512,
+      "bm25_score": 0.6925037361079244,
+      "dense_score": 0.5710287094116211,
+      "metadata": {
+        "source_file": "425.Baw-Li-Guhh-Lang_Spirit.md",
+        "h1_title": "Baw-Li-Guhh-Lang Spirit",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/df/Baw-Li-Guhh-Lang.jpg",
+        "alt_text": "Baw-Li-Guhh-Lang.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a guide for the video game \"Black Myth: Wukong\". It describes a character named Baw-Li-Guhh-Lang, a large frog Spirit that players will encounter. The guide promises to detail the spirit's location, how to defeat it in a fight, and the powers it grants upon defeat.\n\nImage Summary:\nThis image is a screenshot from the video game, illustrating the fight against the \"Baw-Li-Guhh-Lang\" spirit mentioned in the text. It shows the large, green, frog-like creature in a dark, fiery environment. On-screen text displays player combat options, such as a \"Light Attack 'Moon Dance'\" and a \"Heavy Attack 'Moon Chase'\", while a health bar at the bottom identifies the creature by name.\n\nFollowing Text Summary:\nThere is no following text to provide additional context."
+    },
+    {
+      "fused_score": 0.6040460796681781,
+      "bm25_score": 0.6914723619910544,
+      "dense_score": 0.566577672958374,
+      "metadata": {
+        "source_file": "331.Xiang_River_Goddess_Gourd.md",
+        "h1_title": "Xiang River Goddess Gourd",
+        "h2_title": "Black Myth: Wukong Xiang River Goddess Gourd Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5b/Wukong_MiddleHollow_6.jpg",
+        "alt_text": "Wukong MiddleHollow 6.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes an in-game item called the \"Xiang River Goddess Gourd\" from the game \"Black Myth: Wukong.\" It explains that this item provides resistance to fire and lava. The text gives specific instructions on how to find the gourd in a location called \"The Webbed Hollow\" by opening one of the chests in the area.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" visually guiding the player to the location of the \"Xiang River Goddess Gourd.\" It shows a player character in a dark, cave-like area covered in spiderwebs, which corresponds to the \"Webbed Hollow\" mentioned in the text. Red arrows point to several chests, highlighting where the player should look to find the item.\n\nFollowing Text Summary:\nThe following text encourages the reader to explore other guides for the game. It specifically mentions guides for finding other items related to \"Gourd customisation,\" indicating that the current article is part of a larger collection of game-related tutorials."
+    },
+    {
+      "fused_score": 0.6015928705762448,
+      "bm25_score": 0.6702756750022778,
+      "dense_score": 0.5721573829650879,
+      "metadata": {
+        "source_file": "334.Supreme_Gourd.md",
+        "h1_title": "Supreme Gourd",
+        "h2_title": "Black Myth: Wukong Supreme Gourd Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fe/Furnace_Valley_Walkthrough_%28101%29.png",
+        "alt_text": "Furnace Valley Walkthrough \\(101\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Supreme Gourd,\" the final and most powerful healing gourd upgrade in the game \"Black Myth: Wukong.\" It explains that to obtain this item, the player must first fully upgrade their existing \"Old Gourd\" to 9 uses. The final upgrade to the Supreme Gourd can then be performed at Rakshasa Palace in the Flaming Mountains by interacting with a fire after speaking to a character there.\n\nImage Summary:\nThis image serves as a visual guide, showing the player's character at the entrance of what is described as Rakshasa Palace. It highlights two key points of interest in the dark hall ahead: a fire in a brazier and a seated character (NPC). Based on the context, this is the location where the player interacts with the fire and the character to upgrade their gourd to the \"Supreme Gourd.\"\n\nFollowing Text Summary:\nThe following text acts as a directory, pointing the reader to other available guides for the game. It suggests checking out articles that detail the locations of other gourd customization items and upgrade materials, such as Drinks, Soaks, and Vines."
+    },
+    {
+      "fused_score": 0.5931744981431519,
+      "bm25_score": 0.6608651441413678,
+      "dense_score": 0.5641642212867737,
+      "metadata": {
+        "source_file": "333.Immortal_Blessing_Gourd.md",
+        "h1_title": "Immortal Blessing Gourd",
+        "h2_title": "Black Myth: Wukong Immortal Blessing Gourd location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1d/Wukong_LowerHollow_27.jpg",
+        "alt_text": "Wukong LowerHollow 27.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Immortal Blessing Gourd\" in the game \"Black Myth: Wukong,\" an item that halves health recovery but boosts attack power after use. To acquire it, players must defeat two bosses to obtain specific materials. One of these is an optional boss named \"Baw-Li-Guhh-Baw,\" found in a location called the Lower Hollow.\n\nImage Summary:\nThis in-game screenshot from \"Black Myth: Wukong\" visually depicts the boss fight mentioned in the text. It shows a player character in combat with a large, green and blue, fish-like creature in a watery cave. A health bar at the bottom of the screen identifies the boss as \"Baw-Li-Guhh-Baw,\" illustrating a key step in obtaining the Immortal Blessing Gourd.\n\nFollowing Text Summary:\nThe text confirms that after defeating both required bosses, including the one shown in the image, the player can purchase the Immortal Blessing Gourd. It concludes by directing the reader to other guides for finding different in-game items."
+    },
+    {
+      "fused_score": 0.43687936663627625,
+      "bm25_score": 0.0,
+      "dense_score": 0.6241133809089661,
+      "metadata": {
+        "h1_title": "How to Increase Gourd Uses and Healing Amount",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c9/20240815101010_1.jpg",
+        "alt_text": "20240815101010 1.jpg",
+        "h3_title": "",
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md",
+        "h2_title": "How to Gain Guidance to Absorb Spirits"
+      },
+      "document": "Preceding Text Summary:\nThe text explains that in the game *Black Myth: Wukong*, the Gourd is a key item used for healing and absorbing Spirits. Early in the game, players will be unable to absorb spirits and will receive a notification stating they \"Cannot absorb Spirits without guidance,\" indicating the need to find a way to unlock this ability.\n\nImage Summary:\nSet within a bamboo forest, the image depicts a monkey-like character observing an elderly man. The man, who has white hair and a beard, is standing at a wooden table, holding a large brush over a scroll. Based on the context, this image likely shows the player character meeting the non-player character (NPC) who will provide the \"guidance\" needed to upgrade the Gourd for Spirit Absorption.\n\nFollowing Text Summary:\nThis text provides the solution, explaining that players must find a \"strange man with a giant gourd on his back\" in the Bamboo Grove. Speaking to this man will upgrade the player's Gourd, enabling them to absorb spirits from defeated enemies. The text also notes that any previously encountered spirits can be retrieved at a Shrine after receiving this upgrade."
+    },
+    {
+      "fused_score": 0.414931184053421,
+      "bm25_score": 0.0,
+      "dense_score": 0.59275883436203,
+      "metadata": {
+        "h3_title": "",
+        "source_file": "329.Plaguebane_Gourd.md",
+        "h1_title": "Plaguebane Gourd",
+        "h2_title": "Black Myth: Wukong Plaguebane Gourd Location",
+        "alt_text": "Old Rattle-Drum Spot 2.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1c/Old_Rattle-Drum_Spot_2.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Plaguebane Gourd,\" a unique item in the game \"Black Myth: Wukong\" that boosts attack power but reduces health recovery. It then begins a guide on how to find this item, explaining that the player must first acquire the \"Old Rattle-Drum\" and use it at two specific locations in the Yellow Sand Formation area to follow the voice of a boy.\n\nImage Summary:\nThis in-game screenshot shows the player character standing in a dimly lit, dusty, and rocky environment with wooden structures to the left. Based on the accompanying guide, this image serves as a visual aid, likely depicting one of the specific locations, such as the yard near the Valley of Despair, that the player must visit to use the Old Rattle-Drum and progress the quest to find the Plaguebane Gourd.\n\nFollowing Text Summary:\nThe text provides the final steps for the quest. The player must travel to a third location, a well in Sandgate Village, and use the drum again. This summons the boy, who leads the player down the well to fight the \"Mad Tiger\" boss. Upon defeating the boss, the player can open a chest to receive the Plaguebane Gourd."
+    },
+    {
+      "fused_score": 0.4123631179332733,
+      "bm25_score": 0.0,
+      "dense_score": 0.5890901684761047,
+      "metadata": {
+        "h1_title": "Plaguebane Gourd",
+        "source_file": "329.Plaguebane_Gourd.md",
+        "alt_text": "Old Rattle-Drum Spot 3.jpg",
+        "h2_title": "Black Myth: Wukong Plaguebane Gourd Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/91/Old_Rattle-Drum_Spot_3.jpg",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Plaguebane Gourd,\" a high-risk item in \"Black Myth: Wukong\" that halves health recovery in exchange for an attack boost. To find it, the player must complete a quest to obtain the \"Old Rattle-Drum\" and use it at three specific locations. The final location is a well in Sandgate Village, where using the drum summons a boy who leads the player down into it.\n\nImage Summary:\nThis in-game screenshot shows a player character in a desolate, rocky landscape with dry grass and gnarled trees. The character is on a path leading towards a structure built into a cliffside. Based on the context, this image likely illustrates the area near the well in Sandgate Village, which is the final location the player must visit to find the Plaguebane Gourd.\n\nFollowing Text Summary:\nThe text confirms that after going down the well, the player must defeat a boss called the \"Mad Tiger.\" Upon its defeat, a chest containing the Plaguebane Gourd will become accessible. The text concludes by mentioning other available guides for similar in-game items."
+    },
+    {
+      "fused_score": 0.4110976099967956,
+      "bm25_score": 0.0,
+      "dense_score": 0.5872822999954224,
+      "metadata": {
+        "h3_title": "",
+        "h2_title": "How to Gain Guidance to Absorb Spirits",
+        "alt_text": "8 ForestofWolves 7.mp4.00 04 31 28.Still005.jpg",
+        "h1_title": "How to Increase Gourd Uses and Healing Amount",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/50/8_ForestofWolves_7.mp4.00_04_31_28.Still005.jpg",
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for the game \"Black Myth: Wukong,\" explaining how to upgrade an item called the Gourd. The Gourd is used for both healing and absorbing \"Spirits\" to gain \"Will.\" This section of the guide specifically addresses how to get the \"guidance\" required to begin absorbing these spirits.\n\nImage Summary:\nThis image serves as a visual example of the game's spirit absorption mechanic. A character in a forest is shown interacting with a glowing purple spirit, which has been left behind by a defeated enemy. As a result, the player is shown receiving rewards on the right side of the screen, including \"Will\" and a \"Stone Spirit,\" demonstrating the successful use of the Gourd after gaining the necessary guidance.\n\nFollowing Text Summary:\nThe text provides a step-by-step solution for the player. To absorb spirits, the player must find a specific character with a large gourd on his back, located near the Snake Trail Shrine. Speaking to this character will upgrade the player's Gourd, enabling them to absorb spirits from defeated enemies to gain \"Will\" and harness special \"Spirit Attacks.\""
+    },
+    {
+      "fused_score": 0.40610166788101193,
+      "bm25_score": 0.0,
+      "dense_score": 0.5801452398300171,
+      "metadata": {
+        "alt_text": "Old Rattle-Drum Spot 1.jpg",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Old_Rattle-Drum_Spot_1.jpg",
+        "h1_title": "Plaguebane Gourd",
+        "source_file": "329.Plaguebane_Gourd.md",
+        "h2_title": "Black Myth: Wukong Plaguebane Gourd Location"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Plaguebane Gourd,\" a unique item in *Black Myth: Wukong* that halves health recovery in exchange for a temporary attack boost. To obtain it, the player must first find the \"Old Rattle-Drum\" key item by following a boy's voice to three locations. The text provides directions to the first of these locations, a small square area in Windrest Hamlet where the player can use the drum.\n\nImage Summary:\nThis image depicts a gameplay scene from *Black Myth: Wukong*, showing the player character in a desolate, black-and-white courtyard. A \"Use\" prompt is visible, indicating an interaction point. Subtitles at the bottom read, \"I'm here, little monkey.\" According to the surrounding text, this is the first location where the player uses the Old Rattle-Drum, with the monochrome visual style and the boy's voice confirming they are in the correct place to advance the quest for the Plaguebane Gourd.\n\nFollowing Text Summary:\nThe text confirms that the black-and-white screen and the boy's voice shown in the image are the correct cues for the player. It then gives instructions for the second and third locations where the drum must be used. After using the drum at the final location, the player can enter a well, defeat a boss called the Mad Tiger, and open a chest to receive the Plaguebane Gourd."
+    },
+    {
+      "fused_score": 0.40066879987716675,
+      "bm25_score": 0.0,
+      "dense_score": 0.5723839998245239,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0f/Wukong_Shen1.jpg",
+        "h3_title": "",
+        "h1_title": "How to Increase Gourd Uses and Healing Amount",
+        "h2_title": "How to Increase Gourd Uses and Healing Amount",
+        "alt_text": "Wukong Shen1.jpg",
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide on how to upgrade the \"Gourd,\" a healing item in the game \"Black Myth: Wukong.\" To do this, the player must first find a \"Luojia Fragrant Vine\" in the Bamboo Grove area. Afterward, they will encounter a character called the \"Shen Monkey\" on a bridge, who asks for help, triggering a cutscene.\n\nImage Summary:\nBased on the context, this image shows the \"Shen Monkey\" after he has led the player to his location. The monkey-like creature is seen resting in a dimly lit, cave-like area, sitting on a bamboo mat surrounded by large jars and rocks. This is the setting where the player will interact with him to upgrade their Gourd.\n\nFollowing Text Summary:\nThe text instructs the player to follow the Shen Monkey into the cave shown in the image. Speaking with him will unlock the ability to \"Upgrade Gourds,\" \"Upgrade Drinks,\" and \"Brew.\" This character will be the one the player must return to for all future Gourd-related upgrades."
+    },
+    {
+      "fused_score": 0.39596967697143554,
+      "bm25_score": 0.0,
+      "dense_score": 0.5656709671020508,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2c/Windseal_Gate_Luojia_Fragrant_Vine.jpg",
+        "source_file": "415.Luojia_Fragrant_Vine_Locations.md",
+        "h1_title": "Luojia Fragrant Vine Locations",
+        "alt_text": "Windseal Gate Luojia Fragrant Vine.jpg",
+        "h3_title": "Windseal Gate Luojia Fragrant Vine",
+        "h2_title": "Yellow Wind Ridge Luojia Fragrant Vines"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" explaining that \"Luojia Fragrant Vines\" are collectible items that increase the player's health Gourd uses. The guide is currently detailing the location of the \"Windseal Gate Luojia Fragrant Vine\" within the \"Yellow Wind Ridge\" area.\n\nImage Summary:\nThis image visually depicts the location of the Windseal Gate Luojia Fragrant Vine. It shows a player character in a dimly lit, cave-like area, standing before a large statue carved into the rock face. To the left, the collectible vine, identifiable by its glowing golden berries, is draped over a large tree trunk.\n\nFollowing Text Summary:\nThe text provides instructions on how to reach the location shown in the image. To find the Windseal Gate Luojia Fragrant Vine, the player must first defeat two bosses, open a large stone door, and proceed to this cave with the statue. The text also warns that the vine is guarded by an enemy called the \"Gore-Eye Daoist Spirit.\""
+    },
+    {
+      "fused_score": 0.39586524367332454,
+      "bm25_score": 0.0,
+      "dense_score": 0.565521776676178,
+      "metadata": {
+        "h3_title": "",
+        "h1_title": "Old Ginseng Guai Spirit",
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/00/Old_Ginseng_Guai.jpg",
+        "alt_text": "Old Ginseng Guai.jpg",
+        "h2_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a foe named \"Old Ginseng Guai\" from the game \"Black Myth: Wukong.\" It explains that this guide will cover the foe's location, how to defeat it, and the powers its spirit grants to the player upon defeat.\n\nImage Summary:\nThis image is a screenshot from the game, depicting the player's confrontation with the foe, \"Old Ginseng Guai,\" whose name is displayed above a health bar. The scene is set in a snowy, wooded area in front of a stone pagoda, visually representing the \"Old Ginseng Guai Fight\" mentioned in the preceding text.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.3956722736358642,
+      "bm25_score": 0.0,
+      "dense_score": 0.5652461051940918,
+      "metadata": {
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "5.Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Walkthrough1.jpg",
+        "h1_title": "Walkthrough",
+        "alt_text": "Walkthrough1.jpg",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a walkthrough for a game titled \"Black Myth: Wukong.\" It explains that the game is structured into chapters and regions where the player, as the \"Destined One,\" will explore, fight creatures, and defeat bosses. The text then specifically introduces the start of the guide for \"Chapter 1 - Black Cloud, Red Fire.\"\n\nImage Summary:\nThis image serves as a visual header for the \"Chapter 1 - Black Cloud, Red Fire\" section of the walkthrough. It shows a character, presumably the player's character, viewed from behind and holding a staff. The character is standing at the entrance of a dark, cavernous area, looking towards a large, traditional-style building complex illuminated by torches. This scene likely depicts a key location the player will visit at the beginning of their journey.\n\nFollowing Text Summary:\nThis text provides an overview of Chapter 1, stating that it takes place on Black Wind Mountain, which is ruled by the Black Wind King. It then lists the main areas the player will navigate within this chapter: Forest of Wolves, Bamboo Grove, Black Wind Cave, and a secret location called the Ancient Guanyin Temple."
+    },
+    {
+      "fused_score": 0.39560505747795105,
+      "bm25_score": 0.0,
+      "dense_score": 0.5651500821113586,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2a/Wukong_Karma_11.jpg",
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "alt_text": "Wukong Karma 11.jpg",
+        "h3_title": "Old Ginseng Guai Miniboss Fight and Guide",
+        "h2_title": "Where to Find The Old Ginseng Guai",
+        "h1_title": "Old Ginseng Guai"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Old Ginseng Guai,\" an optional miniboss found in the Valley of Ecstasy in *Black Myth Wukong*. To initiate the fight, the player must pluck a specific plant in a muddy field. The guide begins by explaining that the boss is a slow, hulking brute that uses powerful, poisonous root attacks, making hit-and-run tactics a good strategy.\n\nImage Summary:\nThis image depicts the \"Old Ginseng Guai Miniboss Fight\" described in the text. A player character, wielding a staff with a glowing red tip, is shown in mid-air attacking the large, plant-like boss. The boss, identified by a health bar as the \"Old Ginseng Guai,\" is a hulking creature made of roots and is recoiling from the hit. The fight takes place in a muddy, partially snow-covered clearing, consistent with the location described in the guide.\n\nFollowing Text Summary:\nThe text continues the guide, detailing the Old Ginseng Guai's specific attacks, which include stomps, root binds, lunges, and a powerful move that creates a large poison area and summons smaller \"Ginsengling\" enemies. It offers strategies to counter these attacks, such as using different stances and prioritizing the smaller foes. After defeating the boss, the player is rewarded with items like the Old Ginseng Guai Spirit and the Ginseng Cape."
+    },
+    {
+      "fused_score": 0.39488433003425594,
+      "bm25_score": 0.0,
+      "dense_score": 0.5641204714775085,
+      "metadata": {
+        "source_file": "59.Guangzhi.md",
+        "h1_title": "Guangzhi",
+        "h2_title": "Where to Find Guangzhi",
+        "alt_text": "Wukong Wolves 37.jpg",
+        "h3_title": "Guangzhi Mini-Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2f/Wukong_Wolves_37.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Guangzhi, an optional mini-boss in a game called \"Black Myth Wukong.\" It explains where to find his lair and begins a detailed guide on how to fight him. The guide describes Guangzhi's intimidating appearance, his fiery twinblade, and several of his attack patterns, such as a charging combo, a spinning blade move, and a pogo jump attack, advising the player on when to dodge.\n\nImage Summary:\nThis image captures a moment from the mini-boss fight against Guangzhi, as described in the guide. In a dark, forested clearing, the boss Guangzhi stands in the background holding his signature fiery weapon. The player's character is in the foreground, mid-motion on the ground, seemingly dodging or recovering from an attack. A health bar at the bottom of the screen explicitly labels the boss as \"Guangzhi,\" illustrating the combat encounter detailed in the text.\n\nFollowing Text Summary:\nThe text continues the fight guide, detailing more of Guangzhi's attacks, including a high-speed dash and a powerful leaping slam. It offers further strategies for defeating him, emphasizing the use of an \"Immobilize\" spell. Upon victory, the player can pick up Guangzhi's weapon to learn the \"Red Tides\" Transformation Spell, which allows the player to transform into Guangzhi and use his abilities in future combat."
+    },
+    {
+      "fused_score": 0.39446330070495605,
+      "bm25_score": 0.0,
+      "dense_score": 0.5635190010070801,
+      "metadata": {
+        "h2_title": "Where to Find the Gore-Eye Daoist",
+        "alt_text": "Wukong Yellow 47.jpg",
+        "h3_title": "Gore-Eye Daoist Mini-Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d8/Wukong_Yellow_47.jpg",
+        "h1_title": "Gore-Eye Daoist",
+        "source_file": "436.Gore-Eye_Daoist.md"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for an optional mini-boss in the game \"Black Myth Wukong\" called the Gore-Eye Daoist. It explains where to find him and provides a detailed strategy for the fight, describing his dangerous blood-based attacks, his ability to heal by reabsorbing blood pools, and tactics to counter him, such as interrupting his healing and using staggering attacks.\n\nImage Summary:\nBased on the context, this image likely illustrates the location of a reward after defeating the Gore-Eye Daoist. It shows the player character in the boss's dark, rocky arena. A red arrow points to a collectible item, the \"Luojia Fragrant Vine\" mentioned in the following text, which is hanging from a tree on the left side of the area.\n\nFollowing Text Summary:\nThis text outlines the rewards for defeating the boss. The player will earn the \"Gore-Eye Daoist Spirit\" and can also collect a \"Luojia Fragrant Vine\" to upgrade an item referred to as the gourd."
+    },
+    {
+      "fused_score": 0.39406680464744565,
+      "bm25_score": 0.0,
+      "dense_score": 0.5629525780677795,
+      "metadata": {
+        "alt_text": "Verdant Glow pic.jpg",
+        "h3_title": "",
+        "h1_title": "Verdant Glow Spirit",
+        "h2_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/06/Verdant_Glow_pic.jpg",
+        "source_file": "459.Verdant_Glow_Spirit.md"
+      },
+      "document": "Preceding Text Summary:\nThe text is an introduction to a guide for the video game \"Black Myth: Wukong.\" It describes a foe named \"Verdant Glow,\" which, upon defeat, allows the player to absorb its \"Spirit\" and temporarily use its powers. The guide will cover the foe's location, how to defeat it, and the abilities its spirit provides.\n\nImage Summary:\nThis image is a screenshot from the game, visually depicting the \"Verdant Glow\" foe mentioned in the text. It shows a player character in a forest clearing, facing a large, humanoid creature that appears to be made of wood and has glowing blue energy. The image likely serves to illustrate the appearance of the foe and the setting for the fight.\n\nFollowing Text Summary:\nThere is no following text to provide additional context."
+    },
+    {
+      "fused_score": 0.3931385040283203,
+      "bm25_score": 0.0,
+      "dense_score": 0.5616264343261719,
+      "metadata": {
+        "alt_text": "Nine-Capped .jpg",
+        "h2_title": "",
+        "source_file": "470.Nine-Capped_Lingzhi_Guai_Spirit.md",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7c/Nine-Capped_.jpg",
+        "h1_title": "Nine-Capped Lingzhi Guai Spirit"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a foe from the game \"Black Myth: Wukong\" called the \"Nine-Capped Lingzhi Guai.\" It explains that after defeating this enemy, the player can absorb its Spirit to gain temporary powers. The text serves as a guide, outlining sections on the foe's location, the fight itself, and the abilities its Spirit provides.\n\nImage Summary:\nThis image is a screenshot from the video game, visually depicting the \"Nine-Capped Lingzhi Guai\" foe mentioned in the text. The scene shows a combat encounter in a dark, rocky environment with what appears to be lava in the background. The foe is a tall, slender creature with large red mushroom-like caps on its head, holding a mace. A second, red-glowing figure, likely the player character, is also present. A health bar at the bottom explicitly labels the foe as \"Nine-Capped Lingzhi Guai,\" confirming its identity.\n\nFollowing Text Summary:\nThere is no following text provided."
+    }
+  ]
+}

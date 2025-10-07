@@ -1,0 +1,771 @@
+{
+  "question": "Can you give a introduction to The Second Sister in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "llama-3.1-8b-instruct"
+  },
+  "filename": "112.The_Second_Sister-3.md",
+  "difficulty": "2",
+  "doc_difficulty": "2",
+  "text_results": [
+    {
+      "fused_score": 0.7822284936904906,
+      "bm25_score": 1.0,
+      "dense_score": 0.6888978481292725,
+      "metadata": {
+        "source_file": "112.The_Second_Sister.md",
+        "h1_title": "The Second Sister",
+        "chunk_index": 1
+      },
+      "document": "The Second Sister is a main Yaoguai Chief boss fight that you can encounter at the start of Chapter 4 of Black Myth Wukong. Located in the Village of Lanxi, the Second Sister is a large spider that guards the entrance to the Webbed Hollow."
+    },
+    {
+      "fused_score": 0.6197614719166173,
+      "bm25_score": 0.7492249772594418,
+      "dense_score": 0.5642771124839783,
+      "metadata": {
+        "source_file": "28.Village_of_Lanxi_Walkthrough.md",
+        "h1_title": "Village of Lanxi Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong's Chapter 4 begins in the darkened outskirts of the Village of Lanxi where the mysterious Webbed Hollow is rumored to be. Below you'll find a guide for the first major area of The Webbed Hollow: the Village of Lanxi, as well as how to navigate the town and defeat the Second Sister."
+    },
+    {
+      "fused_score": 0.5819966484476291,
+      "bm25_score": 0.6526535118186353,
+      "dense_score": 0.5517151355743408,
+      "metadata": {
+        "source_file": "28.Village_of_Lanxi_Walkthrough.md",
+        "h1_title": "Village of Lanxi Walkthrough",
+        "chunk_index": 2
+      },
+      "document": "* **Jump to a Section**\n* **Estate of the Zhu**\n  - Yaoguai Chief - The Second Sister"
+    },
+    {
+      "fused_score": 0.5510446278764904,
+      "bm25_score": 0.5505850806879009,
+      "dense_score": 0.5512415766716003,
+      "metadata": {
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.5485092549909564,
+      "bm25_score": 0.5765073992773598,
+      "dense_score": 0.5365100502967834,
+      "metadata": {
+        "source_file": "112.The_Second_Sister.md",
+        "h1_title": "The Second Sister",
+        "h2_title": "Where to Find The Second Sister",
+        "chunk_index": 4
+      },
+      "document": "Nearby, there's a door you can interact with, and your friend Zhu Bajie will disguise the two of you to gain access, and then encounter the Second Sister."
+    },
+    {
+      "fused_score": 0.4260408341884613,
+      "bm25_score": 0.0,
+      "dense_score": 0.6086297631263733,
+      "metadata": {
+        "h2_title": "Where to Find The Second Sister",
+        "source_file": "112.The_Second_Sister.md",
+        "h1_title": "The Second Sister",
+        "chunk_index": 3
+      },
+      "document": "The Second Sister is a required boss that you'll encounter very early in the start of Chapter 4. Once you arrive at the Village of Lanxi, you'll need to proceed through the town and across a narrow bridge to find a Shrine for the Zhu Estate."
+    },
+    {
+      "fused_score": 0.4189990758895874,
+      "bm25_score": 0.0,
+      "dense_score": 0.5985701084136963,
+      "metadata": {
+        "h2_title": "Second Sister Boss Fight and Guide",
+        "h1_title": "The Second Sister",
+        "chunk_index": 5,
+        "source_file": "112.The_Second_Sister.md"
+      },
+      "document": "Taking the form of a giant venomous spider, The Second Sister isn't the toughest boss you'll have faced thus far, but her many legs can sometimes make her movements and attacks hard to read. Luckily, with Zhu Bajie on your side, you'll be able to team up and keep her on the defensive. Make use of the Shrine's store to stock up on Antimiasma Powder."
+    },
+    {
+      "fused_score": 0.393751585483551,
+      "bm25_score": 0.0,
+      "dense_score": 0.5625022649765015,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "h1_title": "Forest of Wolves Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.3870164930820465,
+      "bm25_score": 0.0,
+      "dense_score": 0.5528807044029236,
+      "metadata": {
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "chunk_index": 3,
+        "h1_title": "Snowhill Path Walkthrough"
+      },
+      "document": "In Black Myth Wukong's third chapter, the Destined One will travel far from the arid deserts to the snowy mountaintops of The New West, where you'll spy an odd character masquerading as a statue."
+    },
+    {
+      "fused_score": 0.38389747142791747,
+      "bm25_score": 0.0,
+      "dense_score": 0.5484249591827393,
+      "metadata": {
+        "source_file": "112.The_Second_Sister.md",
+        "chunk_index": 16,
+        "h2_title": "Second Sister Boss Fight and Guide",
+        "h1_title": "The Second Sister"
+      },
+      "document": "With Zhu Bajie backing you up (and you can always fall back to let him heal you), The Second Sister won't be able to stand against the two of you for long. After she's been defeated, she'll make a mad dash to flee, but not before flinging something at Zhu Bajie, who shrugs it off, and then runs ahead to chase her down."
+    },
+    {
+      "fused_score": 0.3832291483879089,
+      "bm25_score": 0.0,
+      "dense_score": 0.547470211982727,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "source_file": "1.black-myth-wukong.md",
+        "chunk_index": 8,
+        "h2_title": "Walkthrough"
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.3813142597675323,
+      "bm25_score": 0.0,
+      "dense_score": 0.5447346568107605,
+      "metadata": {
+        "chunk_index": 3,
+        "h1_title": "Sandgate Village Walkthrough",
+        "source_file": "14.Sandgate_Village_Walkthrough.md"
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.3752558350563049,
+      "bm25_score": 0.0,
+      "dense_score": 0.5360797643661499,
+      "metadata": {
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md",
+        "chunk_index": 2,
+        "h1_title": "Chapter 2 Walkthrough Sections"
+      },
+      "document": "Chapter 2 of Black Myth: Wukong takes place in the arid badlands of the Yellow Wind Ridge, where a mysterious Rat Sage has taken control of the region with his Yaoguai army."
+    },
+    {
+      "fused_score": 0.37436404228210446,
+      "bm25_score": 0.0,
+      "dense_score": 0.5348057746887207,
+      "metadata": {
+        "chunk_index": 26,
+        "h1_title": "Webbed Hollow - Lower Hollow Walkthrough",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "h2_title": "Lower Hollow"
+      },
+      "document": "Once you reach the bottom, you'll find a passageway to a wooden ledge overlooking a home set around a large purple-flowering tree. You're just in time to see the Second Sister return with a very docile Zhu Bajie, completely under a spell thanks to the Sage's Relic. It seems he's all set to be married to the mother of spiders, which doesn't really sound good."
+    },
+    {
+      "fused_score": 0.37430742383003235,
+      "bm25_score": 0.0,
+      "dense_score": 0.5347248911857605,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "chunk_index": 1,
+        "h1_title": "Snow Fox Questline"
+      },
+      "document": "The Snow Fox is a character you can encounter in Chapter 3 of Black Myth: Wukong. Completing her side quest will unlock a secret boss for you to take on and a unique Curio."
+    },
+    {
+      "fused_score": 0.3709126114845276,
+      "bm25_score": 0.0,
+      "dense_score": 0.5298751592636108,
+      "metadata": {
+        "h1_title": "Walkthrough",
+        "chunk_index": 6,
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "5.Walkthrough.md"
+      },
+      "document": "Chapter 1 of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.36712831258773804,
+      "bm25_score": 0.0,
+      "dense_score": 0.5244690179824829,
+      "metadata": {
+        "h1_title": "Chapter 3 - White Snow, Ice Cold",
+        "h2_title": "Chapter 3 Walkthrough Sections",
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md",
+        "chunk_index": 2
+      },
+      "document": "Chapter 3 of Black Myth: Wukong takes place in the frigid mountains of The New West, where the devious Yellowbrow has taken control of one of the Great Sage's six senses for his own ends."
+    },
+    {
+      "fused_score": 0.3670411944389343,
+      "bm25_score": 0.0,
+      "dense_score": 0.5243445634841919,
+      "metadata": {
+        "h1_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "7.Chapter_1_-_Black_Cloud,_Red_Fire.md",
+        "h2_title": "Chapter 1 Walkthrough Sections",
+        "chunk_index": 2
+      },
+      "document": "**Chapter 1** of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.3655553460121155,
+      "bm25_score": 0.0,
+      "dense_score": 0.5222219228744507,
+      "metadata": {
+        "h1_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "h3_title": "How to Upgrade Health, Mana, and Stamina with Xu Dog",
+        "source_file": "198.How_to_Upgrade_Your_Health,_Magic,_and_Stamina.md",
+        "chunk_index": 12,
+        "h2_title": "How to Upgrade Your Health, Magic, and Stamina"
+      },
+      "document": "In Chapter 2 of Black Myth: Wukong, you can explore the Crouching Tiger Temple. You can even enter the Crouching Tiger Temple Cellar if you use the Sterness of Stone and Keeness of Tiger Key Items to unlock it."
+    },
+    {
+      "fused_score": 0.3643539667129516,
+      "bm25_score": 0.0,
+      "dense_score": 0.5205056667327881,
+      "metadata": {
+        "source_file": "27.Chapter_4_-_Rosy_Cheeks,_Gray_Hair.md",
+        "chunk_index": 2,
+        "h2_title": "Chapter 4 Walkthrough Sections",
+        "h1_title": "Chapter 4 - Rosy Cheeks, Gray Hair"
+      },
+      "document": "Chapter 4 of Black Myth: Wukong takes place in the darkened caves of The Webbed Hollow, where insect guai run rampant under the control of a mysterious lady that holds one of the Great Sage's Senses that the Destined One seeks."
+    },
+    {
+      "fused_score": 0.20862727313265625,
+      "bm25_score": 0.6954242437755208,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "h1_title": "Things Black Myth Wukong Doesn't Tell You",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong comes with an in-game journal with some hints and tips but even if you read the know-how and wisdom sections, there’s plenty that the game lets you figure out on your own. To give you a helping hand, here are some things that Black Myth: Wukong doesn’t tell you."
+    },
+    {
+      "fused_score": 0.19360296038400568,
+      "bm25_score": 0.645343201280019,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "416.Awaken_Wine_Worm_Locations.md",
+        "h1_title": "Awaken Wine Worm Locations",
+        "h2_title": "The Estate of the Zhu Awaken Wine Worm",
+        "chunk_index": 10
+      },
+      "document": "Upon starting Chapter 4, you will find yourself in a small town called the Estate of the Zhu, where you will fight the Second Sister. Explore one of the shacks to the right of the Second Sister fight arena to find the next Awaken Wine Worm."
+    },
+    {
+      "fused_score": 0.19258867248170622,
+      "bm25_score": 0.6419622416056874,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "321.Wind_Tamer.md",
+        "h1_title": "Wind Tamer",
+        "chunk_index": 1
+      },
+      "document": "The Wind Tamer is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.19258867248170622,
+      "bm25_score": 0.6419622416056874,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "322.Weaver's_Needle.md",
+        "h1_title": "Weaver's Needle",
+        "chunk_index": 1
+      },
+      "document": "Weaver's Needle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.19258867248170622,
+      "bm25_score": 0.6419622416056874,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "323.Plantain_Fan.md",
+        "h1_title": "Plantain Fan",
+        "chunk_index": 1
+      },
+      "document": "Plantain Fan is one of the Vessels you can find in Black Myth: Wukong. Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.1786926619043237,
+      "bm25_score": 0.5956422063477457,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "344.Worryfree_Brew.md",
+        "h1_title": "Worryfree Brew",
+        "chunk_index": 1
+      },
+      "document": "Worryfree Brew is one of the nine total Drinks in Black Myth: Wukong. It is found in the second half of the game, specifically within The Webbed Hollow."
+    },
+    {
+      "fused_score": 0.1774407118810559,
+      "bm25_score": 0.5914690396035197,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "320.Fireproof_Mantle.md",
+        "h1_title": "Fireproof Mantle",
+        "chunk_index": 1
+      },
+      "document": "The Fireproof Mantle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you powerful, active abilities that completely change combat for a brief moment, enhancing your power, defense, and more."
+    },
+    {
+      "fused_score": 0.17708436203530933,
+      "bm25_score": 0.5902812067843645,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "227.Chitin_Staff.md",
+        "h1_title": "Chitin Staff",
+        "h2_title": "Black Myth: Wukong Chitin Staff Location",
+        "chunk_index": 4
+      },
+      "document": "The Chitin Staff can be found in Chapter 4 - The Webbed Hollow, upon defeating [ The Second Sister] in the Village of Lanxi."
+    },
+    {
+      "fused_score": 0.17215620056251454,
+      "bm25_score": 0.5738540018750485,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "chunk_index": 4
+      },
+      "document": "| Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Black Wind Mountain | Yellow Wind Ridge | The New West |\n| The Webbed Hollow | Flaming Mountains |                                                              |"
+    },
+    {
+      "fused_score": 0.16517552420637027,
+      "bm25_score": 0.5505850806879009,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "414.Collectibles.md",
+        "h1_title": "Collectibles",
+        "chunk_index": 3
+      },
+      "document": "Black Myth Wukong Collectibles"
+    },
+    {
+      "fused_score": 0.1646376846968291,
+      "bm25_score": 0.5487922823227637,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "139.Flint_Vanguard.md",
+        "h1_title": "Flint Vanguard",
+        "chunk_index": 1
+      },
+      "document": "Flint Vanguard is one of the optional Yaoguai Chief boss fights Chapter 5 in Black Myth: Wukong. This is the second of the stone bosses in Chapter 5, and another that will drop a Samadhi Fire Crystal."
+    },
+    {
+      "fused_score": 0.16243233177712535,
+      "bm25_score": 0.5414411059237512,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "List of Achievements and Trophies in Black Myth: Wukong",
+        "chunk_index": 7
+      },
+      "document": "| All PS5 Exclusive Trophies and Achievements in Black Myth: Wukong | All PS5 Exclusive Trophies and Achievements in Black Myth: Wukong | All PS5 Exclusive Trophies and Achievements in Black Myth: Wukong |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| A Spark of Thought (Bronze) | The Sire and Sons (Bronze) | Fickle Forms (Silver) |"
+    },
+    {
+      "fused_score": 0.1621958752794963,
+      "bm25_score": 0.540652917598321,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "119.Violet_Spider.md",
+        "h1_title": "Violet Spider",
+        "h2_title": "Violet Spider Boss Fight and Guide",
+        "chunk_index": 5
+      },
+      "document": "Much like The Second Sister, this boss will take the form of a gigantic and fearsome spider, and uses attacks in a few similar ways. She can lash out with her appendages, which will subtly shift into long blades but also give you a clue as to where her main attacks will come from. As you might expect, you'll also have to deal with dodging both poison and webbing, making mobility key to your survival."
+    },
+    {
+      "fused_score": 0.16163714378761107,
+      "bm25_score": 0.5387904792920369,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "209.How_to_Unlock_the_Chapter_4_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 4 Secret Area",
+        "h2_title": "How to Find the Venom Daoist",
+        "chunk_index": 3
+      },
+      "document": "After the fight with the Second Sister in Estate of the Zhu, you’ll drop down into a hole that will take you to the Upper Hollow. From here, go up the slope toward the Upper Hollow Shrine."
+    },
+    {
+      "fused_score": 0.16155675958621618,
+      "bm25_score": 0.538522531954054,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "h1_title": "Medicine Ingredients",
+        "chunk_index": 1
+      },
+      "document": "Medicine Ingredients are one of the most plentiful resources in Black Myth: Wukong. The game is filled with them across the different areas and chapters They are vital for crafting new Consumable Items or stockpiling them to give you an edge in boss battles and tough fights."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6344324707984924,
+      "bm25_score": 1.0,
+      "dense_score": 0.4777606725692749,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.5011784016188898,
+      "bm25_score": 0.45969857742287024,
+      "dense_score": 0.5189554691314697,
+      "metadata": {
+        "source_file": "112.The_Second_Sister.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/77/Wukong_Lanxi_28.jpg",
+        "alt_text": "Wukong Lanxi 28.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss fight in a dark, gloomy setting. A large, grotesque, spider-like monster looms over another character in a muddy courtyard at night. In the background, there is a traditional East Asian-style building and gnarled, leafless trees. A health bar at the bottom of the screen identifies the monster as \"The Second Sister.\""
+    },
+    {
+      "fused_score": 0.4780799242858169,
+      "bm25_score": 0.4839675138407543,
+      "dense_score": 0.4755566716194153,
+      "metadata": {
+        "source_file": "112.The_Second_Sister.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a8/Wukong_Lanxi_21.jpg",
+        "alt_text": "Wukong Lanxi 21.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a nighttime boss battle in a gloomy, spiderweb-covered courtyard. A player character is confronting a large, monstrous spider-like creature, which is identified by an on-screen health bar as \"The Second Sister.\" In the background is a traditional East Asian-style building with glowing red lanterns."
+    },
+    {
+      "fused_score": 0.47351451345037093,
+      "bm25_score": 0.44303627238507653,
+      "dense_score": 0.4865766167640686,
+      "metadata": {
+        "source_file": "112.The_Second_Sister.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Wukong_Lanxi_25.jpg",
+        "alt_text": "Wukong Lanxi 25.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle in a dark, overgrown courtyard at night. A giant, green, spider-like monster, identified by a health bar as \"The Second Sister,\" looms over a character who is on the ground, seemingly being struck by one of the creature's legs. The scene is framed by traditional East Asian architecture and dimly lit by a red lantern."
+    },
+    {
+      "fused_score": 0.46357321129684737,
+      "bm25_score": 0.40398822183228517,
+      "dense_score": 0.4891096353530884,
+      "metadata": {
+        "source_file": "112.The_Second_Sister.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4f/Wukong_Lanxi_24.jpg",
+        "alt_text": "Wukong Lanxi 24.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle at night. A player character, seen from behind and wielding a polearm with a glowing red blade, confronts a large, skeletal, spider-like monster named \"The Second Sister.\" The fight takes place in a dark, grassy courtyard with traditional East Asian-style buildings and leafless trees in the background. The monster is covered in a dark, mossy substance and appears to be emitting a green aura."
+    },
+    {
+      "fused_score": 0.4464584746699912,
+      "bm25_score": 0.3995859155195894,
+      "dense_score": 0.4665467143058777,
+      "metadata": {
+        "source_file": "112.The_Second_Sister.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/07/Wukong_Lanxi_26.jpg",
+        "alt_text": "Wukong Lanxi 26.jpg"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, capturing a nighttime combat scene in an overgrown courtyard. A character, identified by a health bar as \"The Second Sister,\" is battling a large, monstrous creature that resembles a spider made of tangled vines. The setting features traditional East Asian-style buildings, red lanterns, and gnarled, leafless trees under a dark sky. The monster is mid-attack, creating sparks on the ground as the character appears to be dodging."
+    },
+    {
+      "fused_score": 0.43653430551944516,
+      "bm25_score": 0.43774738611970826,
+      "dense_score": 0.43601441383361816,
+      "metadata": {
+        "source_file": "112.The_Second_Sister.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/12/Wukong_Lanxi_29.jpg",
+        "alt_text": "Wukong Lanxi 29.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a boss battle. In a dark, forested area at night, a character confronts a giant, monstrous spider identified by a health bar as \"The Second Sister.\" The spider looms over the player near a traditional-style building covered in cobwebs. The screen displays a user interface with health bars and ability icons, typical of an action game."
+    },
+    {
+      "fused_score": 0.4154303727369244,
+      "bm25_score": 0.4084886106586242,
+      "dense_score": 0.4184054136276245,
+      "metadata": {
+        "source_file": "112.The_Second_Sister.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/01/Wukong_Lanxi_27.jpg",
+        "alt_text": "Wukong Lanxi 27.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a nighttime combat scene in a dark, wooded area with a traditional building in the background. A player character is engaged in a fight with a large, spider-like monster that is emitting golden sparks from its back. A health bar at the bottom of the screen identifies the creature as \"The Second Sister.\" The game's user interface, including health meters and ability icons, is visible around the edges of the screen."
+    },
+    {
+      "fused_score": 0.31296085119247435,
+      "bm25_score": 0.0,
+      "dense_score": 0.4470869302749634,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg",
+        "alt_text": "Wukong LowerHollow 46.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3093890070915222,
+      "bm25_score": 0.0,
+      "dense_score": 0.44198429584503174,
+      "metadata": {
+        "alt_text": "Wukong Bamboo 25.jpg",
+        "source_file": "63.Guangmou.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/29/Wukong_Bamboo_25.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a lush bamboo forest. The player character, a monkey-like figure with a tail and a staff on their back, is in a combat stance facing an enemy named \"Guangmou\" and a shadowy creature. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.303499436378479,
+      "bm25_score": 0.0,
+      "dense_score": 0.43357062339782715,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4c/Zodiac_Village_%289%29.png",
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "alt_text": "Zodiac Village \\(9\\).png"
+      },
+      "document": "A character with monkey-like features, dressed in ornate armor and a red and blue robe, stands on a snowy beach next to a turbulent sea. They are holding and looking at a large, unrolled scroll. The scene is viewed from over the shoulder of another character. Subtitles at the bottom read: \"The Painted Realm. A peaceful haven I built with my fellow deities.\""
+    },
+    {
+      "fused_score": 0.3030522048473358,
+      "bm25_score": 0.0,
+      "dense_score": 0.43293172121047974,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_LowerHollow_63.jpg",
+        "alt_text": "Wukong LowerHollow 63.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a curved sword, is facing a large, black, boar-like creature with glowing eyes named \"Zhu Bajie\" in a dark, rocky, and wet environment. The user interface displays a tutorial for light and heavy attacks, along with the boss's health bar at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.29464588761329646,
+      "bm25_score": 0.0,
+      "dense_score": 0.4209226965904236,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e0/Wukong_LowerHollow_40.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 40.jpg"
+      },
+      "document": "This is a screenshot from a video game showing an intense combat scene in a courtyard with cherry blossom trees. A monkey-like warrior, presumably the player character, is in a low stance facing a large, pig-like enemy named Zhu Bajie. The enemy is surrounded by a cloud of blue energy and flying debris, suggesting a powerful attack or impact. Subtitles at the bottom of the screen show Zhu Bajie saying, \"Darn it! Did you see all of that? You think I'm a bad joke, don't you?\". The image includes various user interface elements, such as health bars and ability icons."
+    },
+    {
+      "fused_score": 0.29320397377014157,
+      "bm25_score": 0.0,
+      "dense_score": 0.41886281967163086,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 59.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/76/Wukong_LowerHollow_59.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, capturing a boss battle in a gloomy, cavernous setting. A large, black, amorphous monster named \"Zhu Bajie\" hovers menacingly over the player character. The game's user interface, showing health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.2927239894866943,
+      "bm25_score": 0.0,
+      "dense_score": 0.41817712783813477,
+      "metadata": {
+        "alt_text": "Furnace Valley Walkthrough \\(50\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/27/Furnace_Valley_Walkthrough_%2850%29.png",
+        "source_file": "135.Cloudy_Mist,_Misty_Cloud.md"
+      },
+      "document": "This is a screenshot from a video game, depicting a boss encounter in a dark and misty environment. A robed, ghoulish figure holding an ornate staff confronts the viewer, with traditional East Asian architecture visible in the background. At the bottom of the screen, two boss health bars are labeled \"Cloudy Mist\" and \"Misty Cloud,\" above the dialogue, \"Halt! Intruders...to the Princess' palace face death.\""
+    },
+    {
+      "fused_score": 0.2917979001998901,
+      "bm25_score": 0.0,
+      "dense_score": 0.4168541431427002,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/69/Wukong_Yellow_50.jpg",
+        "alt_text": "Wukong Yellow 50.jpg",
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game, set in a rocky, cavernous area with large, weathered statues carved into the cliffside. An elderly man with white hair and a yellow robe, carrying gourds on his back, is speaking to a warrior in ornate armor who is seen from behind. Subtitles at the bottom of the screen indicate they are discussing a hidden treasure: \"a scale shed by the Old Loong King of Jing River upon his beheading.\""
+    },
+    {
+      "fused_score": 0.2914401650428772,
+      "bm25_score": 0.0,
+      "dense_score": 0.416343092918396,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9e/Wukong_LowerHollow_54.jpg",
+        "alt_text": "Wukong LowerHollow 54.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person perspective video game set in a dark, rocky cavern. The player's character, wearing ornate armor, stands on ground covered in a thick, black, viscous liquid. In the distance, a large, shiny, monstrous creature named \"Zhu Bajie\" emerges from the liquid, appearing to be a boss enemy. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.2908886671066284,
+      "bm25_score": 0.0,
+      "dense_score": 0.4155552387237549,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "alt_text": "Secrets Wukong \\(2\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/89/Secrets_Wukong_%282%29.png"
+      },
+      "document": "This is a screenshot from a video game, showing a warrior character confronting a large, monstrous boss named \"Black Loong.\" The battle takes place in a desolate, rocky landscape with a stone lantern in the background. The boss is a crouched, reptilian creature holding a large, spiked mace, while the player character is seen from behind, ready for combat."
+    },
+    {
+      "fused_score": 0.29071013331413265,
+      "bm25_score": 0.0,
+      "dense_score": 0.415300190448761,
+      "metadata": {
+        "alt_text": "Wukong PurpleCloud 48.jpg",
+        "source_file": "124.Daoist_Mi.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/33/Wukong_PurpleCloud_48.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a character in dark robes with a large, black, wing-like appendage on their back. This character is standing over a defeated opponent in green attire, identified by a health bar as \"Daoist Mi,\" who is lying on a cobblestone path scattered with autumn leaves. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.2896884560585022,
+      "bm25_score": 0.0,
+      "dense_score": 0.413840651512146,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/10/Wukong_Bamboo_27.jpg",
+        "source_file": "63.Guangmou.md",
+        "alt_text": "Wukong Bamboo 27.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game set in a dark, misty forest. The player's character, named Guangmou, is in the foreground facing an enemy in light-colored robes further up a path. Green, smoky trails emanate across the ground, and the game's user interface, showing health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.11987577465587682,
+      "bm25_score": 0.3995859155195894,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "112.The_Second_Sister.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/16/Wukong_Lanxi_23.jpg",
+        "alt_text": "Wukong Lanxi 23.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a nighttime boss battle. A player character, wielding a glowing sword, is fighting a giant, monstrous spider-like creature in a dark, grassy clearing. A bright green beam of energy with sparks emanates from the creature towards the player, who appears to be blocking it. The game's interface is visible, including a health bar for the boss, identified as \"The Second Sister.\" In the background, there is a traditional East Asian-style building."
+    },
+    {
+      "fused_score": 0.11736223437579245,
+      "bm25_score": 0.39120744791930817,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/43/Black-myth-wukong-Cuo-Jin-Yin-Belt-Hook.jpg",
+        "alt_text": "Black-myth-wukong-Cuo-Jin-Yin-Belt-Hook.jpg"
+      },
+      "document": "A close-up photograph displays an ornate, double-headed, serpent-like object against a plain black background. The creature's curved body is decorated with intricate, scale-like patterns in shades of turquoise and blue, accented with metallic gold or bronze designs. One head features large, protruding black eyes and swirling patterns, while a second, more stylized head is depicted on the side of its body."
+    },
+    {
+      "fused_score": 0.08674405711197342,
+      "bm25_score": 0.2891468570399114,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/62/Wukong_Bamboo_35.jpg",
+        "alt_text": "Wukong Bamboo 35.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a dark, forested environment. The player's character, armed with a staff, is on a rickety wooden bridge and is confronting a hostile, beast-like creature further ahead. The game's user interface, including health bars and ability icons, is visible, along with subtitles at the bottom that read, \"Come, come! Help a big brother and give them a drubbing!\""
+    },
+    {
+      "fused_score": 0.08219695003611664,
+      "bm25_score": 0.27398983345372213,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/43/Wukong_Sandgate_49.jpg",
+        "alt_text": "Wukong Sandgate 49.jpg"
+      },
+      "document": "This is a screenshot from a video game showing an intense boss battle in a sandy, arid environment. A large, monstrous enemy, identified by a health bar as \"King of Flowing Sands,\" is mid-swing with a massive mace, kicking up dust. A smaller, player-controlled character is dodging the attack. A second health bar indicates another boss is present, the \"Second Rat Prince.\""
+    },
+    {
+      "fused_score": 0.07942136568258167,
+      "bm25_score": 0.26473788560860556,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Yellow_35.jpg",
+        "alt_text": "Wukong Yellow 35.jpg"
+      },
+      "document": "This is a screenshot from a video game, set within the weathered stone courtyard of a temple or ruin. In the center, a warrior with monkey-like features, clad in ornate armor and holding a staff, stands ready. To the right, a large, anthropomorphic pig-like creature sits on the ground. The background is dominated by a massive, carved statue and walls filled with smaller figures in niches. Subtitles at the bottom read, \"It's the right time now. I'm taking it to the right place to give it a try.\""
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.0698473169537351,
+      "bm25_score": 0.23282438984578369,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "135.Cloudy_Mist,_Misty_Cloud.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b0/Furnace_Valley_Walkthrough_%2852%29.png",
+        "alt_text": "Furnace Valley Walkthrough \\(52\\).png"
+      },
+      "document": "In a dark and rocky landscape, a character wearing a wide-brimmed hat is seen from behind, facing a larger, cloaked figure. This second figure wields a brightly glowing, star-shaped staff that emits a swirling trail of white, ethereal energy."
+    },
+    {
+      "fused_score": 0.06702394420116595,
+      "bm25_score": 0.22341314733721981,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Black-myth-wukong-celestial-nonary-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-nonary-pill.jpg"
+      },
+      "document": "A decorative object is shown against a solid black background. It features a textured, golden sphere that appears to be floating above a bowl shaped like a lotus flower. The lotus bowl has layered petals with a rustic, multi-toned finish in shades of dark blue, black, and bronze."
+    },
+    {
+      "fused_score": 0.06692757986912094,
+      "bm25_score": 0.2230919328970698,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "37.Furnace_Valley_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/65/Furnace_Valley_Walkthrough_%2816%29.png",
+        "alt_text": "Furnace Valley Walkthrough \\(16\\).png"
+      },
+      "document": "A figure wearing a conical hat and carrying a staff stands on a high, ashen path overlooking a dark, volcanic cavern. The desolate landscape is illuminated by glowing streams of molten lava and dotted with stone lanterns. Further down the path, a second, muscular figure is hunched over."
+    },
+    {
+      "fused_score": 0.06424214839865952,
+      "bm25_score": 0.21414049466219842,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "145.Top_Takes_Bottom,_Bottom_Takes_Top.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c9/Bishui_Cave_Walkthrough_%2819%29.png",
+        "alt_text": "Bishui Cave Walkthrough \\(19\\).png"
+      },
+      "document": "A high-angle shot shows a dark, rocky landscape. In the foreground, a figure lies on their back inside a large, ornate, golden basin with their feet in the air. A weapon with a glowing, fiery head rests on the ground nearby. In the background, a second figure stands holding a similar golden object."
+    },
+    {
+      "fused_score": 0.06411708281500741,
+      "bm25_score": 0.21372360938335805,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "377.Crafting_Materials.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/31/Black-myth-wukong-celestial-ribbon.jpg",
+        "alt_text": "Black-myth-wukong-celestial-ribbon.jpg"
+      },
+      "document": "This is a digital illustration of a mat with a blue and purple gradient, partially rolled up against a solid black background."
+    },
+    {
+      "fused_score": 0.06256846542725082,
+      "bm25_score": 0.20856155142416943,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "136.Keeper_of_the_Flaming_Mountains_and_Yin-Yang_Fish.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/cb/Furnace_Valley_Walkthrough_%2889%29.png",
+        "alt_text": "Furnace Valley Walkthrough \\(89\\).png"
+      },
+      "document": "In a stark, monochromatic landscape under an overcast sky, two figures face each other across a vast, reflective, watery surface. The figure in the foreground is crouched low, holding a bow, while a second figure stands in a similar ready pose in the distance. Looming in the background are large, dark, and ornate structures rising into the sky."
+    }
+  ]
+}

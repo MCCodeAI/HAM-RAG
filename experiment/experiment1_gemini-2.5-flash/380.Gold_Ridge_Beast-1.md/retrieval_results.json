@@ -1,0 +1,516 @@
+{
+  "question": "Can you give me an introduction to the Gold Ridge Beast in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "380.Gold_Ridge_Beast-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.7723775506019592,
+      "bm25_score": 1.0,
+      "dense_score": 0.6748250722885132,
+      "metadata": {
+        "source_file": "380.Gold_Ridge_Beast.md",
+        "h1_title": "Gold Ridge Beast",
+        "chunk_index": 1
+      },
+      "document": "The Gold Ridge Beast is one of the Treasures in Black Myth: Wukong. Unlike other Crafting Materials, this can be sold as soon as you get it."
+    },
+    {
+      "fused_score": 0.6185716423632023,
+      "bm25_score": 0.5583480309252334,
+      "dense_score": 0.6443817615509033,
+      "metadata": {
+        "source_file": "146.Bishui_Golden-Eyed_Beast.md",
+        "h1_title": "Bishui Golden-Eyed Beast",
+        "chunk_index": 1
+      },
+      "document": "Bishui Golden-Eyed Beast is a secret Yaoguai King boss hidden in Chapter 5 of Chapter 5 in Black Myth: Wukong. You can find this ferocious beast at the end of the hidden area, with its two types of elemental attacks making it a difficult fight."
+    },
+    {
+      "fused_score": 0.44651259779930114,
+      "bm25_score": 0.0,
+      "dense_score": 0.6378751397132874,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Forest of Wolves Walkthrough",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.4399803221225738,
+      "bm25_score": 0.0,
+      "dense_score": 0.6285433173179626,
+      "metadata": {
+        "chunk_index": 3,
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong Guide"
+      },
+      "document": "Welcome to IGN's Guide to Black Myth: Wukong, an Action RPG by developer Game Science set in the ancient realm of the classic Chinese tale, Journey to the West. As a Monkey Warrior destined to follow in the footsteps of the legendary Sun Wukong, you'll journey across ancient China and face off against countless fearsome Yaoguai creatures."
+    },
+    {
+      "fused_score": 0.43595986962318417,
+      "bm25_score": 0.0,
+      "dense_score": 0.622799813747406,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "source_file": "1.black-myth-wukong.md",
+        "h2_title": "Walkthrough",
+        "chunk_index": 8
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.42846399545669556,
+      "bm25_score": 0.0,
+      "dense_score": 0.6120914220809937,
+      "metadata": {
+        "chunk_index": 2,
+        "h1_title": "Chapter 2 Walkthrough Sections",
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md"
+      },
+      "document": "Chapter 2 of Black Myth: Wukong takes place in the arid badlands of the Yellow Wind Ridge, where a mysterious Rat Sage has taken control of the region with his Yaoguai army."
+    },
+    {
+      "fused_score": 0.4282448649406433,
+      "bm25_score": 0.0,
+      "dense_score": 0.6117783784866333,
+      "metadata": {
+        "source_file": "5.Walkthrough.md",
+        "h1_title": "Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "IGN's Walkthrough for Black Myth: Wukong will guide you through the legendary adventure of the Destined One, following in the footsteps of Sun Wukong and his Journey to the West, and features and in-depth walkthrough for every main chapter and region within, where to find treasure and gear, and how to seek out and defeat the many Yaoguai Bosses."
+    },
+    {
+      "fused_score": 0.4225072085857391,
+      "bm25_score": 0.0,
+      "dense_score": 0.6035817265510559,
+      "metadata": {
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3,
+        "source_file": "423.Spirit_Locations.md"
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.4200217127799988,
+      "bm25_score": 0.0,
+      "dense_score": 0.6000310182571411,
+      "metadata": {
+        "h1_title": "Walkthrough",
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "5.Walkthrough.md",
+        "chunk_index": 6
+      },
+      "document": "Chapter 1 of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.41773310899734495,
+      "bm25_score": 0.0,
+      "dense_score": 0.5967615842819214,
+      "metadata": {
+        "source_file": "35.Chapter_5_-_Golden_Child,_Crimson_Blood.md",
+        "h2_title": "Chapter 5 Walkthrough Sections",
+        "chunk_index": 2,
+        "h1_title": "Chapter 5 - Golden Child, Crimson Blood"
+      },
+      "document": "Chapter 5 of Black Myth: Wukong takes place in The Flaming Mountains, where lava flows and the paths are covered in ash. With the help of familiar faces, the Destined One treads the treacherous path to come face to face with the Bull King."
+    },
+    {
+      "fused_score": 0.4175337553024292,
+      "bm25_score": 0.0,
+      "dense_score": 0.5964767932891846,
+      "metadata": {
+        "source_file": "58.Bullguard.md",
+        "chunk_index": 1,
+        "h1_title": "Bullguard"
+      },
+      "document": "The Bullguard is an required Yaoguai Chief, and the first miniboss fight that you can encounter in Chapter 1 of Black Myth Wukong. As a tutorial boss, the Bullguard is designed to test your abilities in dealing with a strong foe, but you'll be helped along the way learning an important spell from the Keeper of Black Mountain."
+    },
+    {
+      "fused_score": 0.4135059595108032,
+      "bm25_score": 0.0,
+      "dense_score": 0.5907227993011475,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Foothills Walkthrough",
+        "source_file": "42.Foothills_Walkthrough.md"
+      },
+      "document": "Chapter 6 of Black Myth: Wukong begins in the Foothills of Mount Huago with Zhu Bajie and the Destined One starting their ascent up the mountain after acquiring five of the Great Sage's relics. Below, you'll find a Walkthrough of the first major area of Mount Huaguo as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.41195944547653196,
+      "bm25_score": 0.0,
+      "dense_score": 0.5885134935379028,
+      "metadata": {
+        "h1_title": "Walkthrough",
+        "chunk_index": 2,
+        "source_file": "5.Walkthrough.md"
+      },
+      "document": "In Black Myth: Wukong, you'll need to trek across deadly regions divided up by chapters that you can freely travel between once unlocking Shrines to rest at. Between these shrines you'll have to fight against deadly Yaoguai creatures, and uncover both optional and required Yaoguai Chief \"minibosses\" and Yaoguai King bosses at the end of each region. Every area is also home to many secrets, including treasures, characters and hidden questlines, and even secret bosses."
+    },
+    {
+      "fused_score": 0.4112544059753418,
+      "bm25_score": 0.0,
+      "dense_score": 0.5875062942504883,
+      "metadata": {
+        "chunk_index": 3,
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "h1_title": "Sandgate Village Walkthrough"
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.4105131506919861,
+      "bm25_score": 0.0,
+      "dense_score": 0.5864473581314087,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Gold Armored Rhino",
+        "source_file": "154.Gold_Armored_Rhino.md"
+      },
+      "document": "Gold Armored Rhino is one of the main Yaoguai Chiefs you'll need to find in Chapter 6 of Black Myth: Wukong. You can find it at the Rhino Watch Slope, which the Feng-Tail General will conveniently take you to."
+    },
+    {
+      "fused_score": 0.4082552134990692,
+      "bm25_score": 0.0,
+      "dense_score": 0.5832217335700989,
+      "metadata": {
+        "h1_title": "Chapter 1 - Black Cloud, Red Fire",
+        "chunk_index": 2,
+        "source_file": "7.Chapter_1_-_Black_Cloud,_Red_Fire.md",
+        "h2_title": "Chapter 1 Walkthrough Sections"
+      },
+      "document": "**Chapter 1** of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.40641959905624386,
+      "bm25_score": 0.0,
+      "dense_score": 0.5805994272232056,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "h1_title": "Sandgate Village Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 2 begins at the outskirts of a Village in the Yellow Wind Ridge, which spreads out to reach multiple areas. Below you'll find a guide for the first major area of Yellow Wind Ridge: Sandgate Village, as well as how to defeat its many bosses that include Lang-Li-Guhh-Baw, the Earth Wolf, the King of Flowing Sands and his First and Second Rat Princes."
+    },
+    {
+      "fused_score": 0.40577255487442015,
+      "bm25_score": 0.0,
+      "dense_score": 0.5796750783920288,
+      "metadata": {
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Woods of Ember Walkthrough"
+      },
+      "document": "Chapter 5 of Black Myth: Wukong begins in the Woods of Ember, with The Destined One and Zhu Bajie jumping straight into a fight. Below, you'll find a Walkthrough for the first major area of The Flaming Mountains called Woods of Ember, as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.4052450895309448,
+      "bm25_score": 0.0,
+      "dense_score": 0.5789215564727783,
+      "metadata": {
+        "h1_title": "Snowhill Path Walkthrough",
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong's Chapter 3 begins in the freezing mountain trail toward The New West. Below you'll find a guide for the first major area of The New West: Snowhill Path, as well as how to win your first encounter with Macaque Chief, and defeat the mighty Kang-Jin Loong."
+    },
+    {
+      "fused_score": 0.40510761141777035,
+      "bm25_score": 0.0,
+      "dense_score": 0.5787251591682434,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "87.Black_Loong.md",
+        "h1_title": "Black Loong"
+      },
+      "document": "Black Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Hidden beyond a waterfall of sand in the Fright Cliff, you won't be able to encounter this boss until you obtain a Key Item elswhere in this chapter, Black Loong is one of four Loong Dragons that can be defeated to earn powerful weapon crafting materials."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7121261494677997,
+      "bm25_score": 0.9853481111664697,
+      "dense_score": 0.5950310230255127,
+      "metadata": {
+        "source_file": "146.Bishui_Golden-Eyed_Beast.md",
+        "h1_title": "Bishui Golden-Eyed Beast",
+        "h2_title": "Bishui Golden-Eyed Beast Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c0/Bishui_Cave_Walkthrough_%2839%29.png",
+        "alt_text": "Bishui Cave Walkthrough \\(39\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a secret boss from \"Black Myth: Wukong\" called the Bishui Golden-Eyed Beast. It describes the beginning of the boss fight, noting that the beast is extremely agile and uses punching attacks that create exploding pools of lava. The guide advises players to dodge these attacks or maintain a safe distance.\n\nImage Summary:\nThis image illustrates the boss fight against the Bishui Golden-Eyed Beast. It shows the large, fiery creature in a dark, icy cavern, having created trails of fire and a large pool of lava with its attacks, as described in the text. A smaller player character can be seen in the foreground, navigating the hazardous arena and confronting the beast.\n\nFollowing Text Summary:\nThe text continues the guide by detailing the beast's other attacks, such as flinging arcs of fire and charging. It outlines a multi-stage fight where the player can bait the beast into breaking a frozen archway to access a new area. The beast then switches to ice-based attacks in a subsequent room before returning to more powerful fire attacks in a final arena."
+    },
+    {
+      "fused_score": 0.6967715966958774,
+      "bm25_score": 0.9616068165365105,
+      "dense_score": 0.583270788192749,
+      "metadata": {
+        "source_file": "156.Water-Wood_Beast.md",
+        "h1_title": "Water-Wood Beast",
+        "h2_title": "Water-Wood Beast Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8f/Foothills_Walkthrough_%2868%29.png",
+        "alt_text": "Foothills Walkthrough \\(68\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Water-Wood Beast,\" an optional boss from the game \"Black Myth: Wukong.\" This hidden beast is found in water and is known for its surprise attacks. The document section is a guide on how to defeat this boss.\n\nImage Summary:\nThis image visually introduces the \"Water-Wood Beast\" in its natural environment. A massive creature, whose body appears to be made of wood and covered in moss, stands partially submerged in water within a dark, forested area. Next to it, a much smaller armored character, likely the player, is also in the water, establishing the scale of the boss and the setting for the fight.\n\nFollowing Text Summary:\nThis text provides a strategy for fighting the Water-Wood Beast. It advises players to stay behind the beast, use abilities to immobilize it, and exploit its weakness to fire by using a \"Red Tides\" transformation. The guide also warns that when its health is low, the beast will dive and attack from underwater, with its path indicated by ripples on the water's surface."
+    },
+    {
+      "fused_score": 0.6966171580900545,
+      "bm25_score": 0.9539636036918546,
+      "dense_score": 0.5863258242607117,
+      "metadata": {
+        "source_file": "146.Bishui_Golden-Eyed_Beast.md",
+        "h1_title": "Bishui Golden-Eyed Beast",
+        "h2_title": "Bishui Golden-Eyed Beast Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5f/Bishui_Cave_Walkthrough_%2836%29.png",
+        "alt_text": "Bishui Cave Walkthrough \\(36\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a secret boss from the game \"Black Myth: Wukong\" called the Bishui Golden-Eyed Beast. It is described as a ferocious and agile creature found in a hidden area, which uses two types of elemental attacks and initiates combat immediately upon being encountered.\n\nImage Summary:\nThis image, from a guide for the \"Bishui Golden-Eyed Beast Boss Fight,\" depicts a combat encounter in a dark, cavernous setting. A player character, armed with a staff-like weapon, faces the large, monstrous Bishui Golden-Eyed Beast. The beast is wreathed in flames and has created a line of fire on the ground, visually representing one of the fire-based elemental attacks mentioned in the guide.\n\nFollowing Text Summary:\nThe text provides a detailed strategy guide for defeating the Bishui Golden-Eyed Beast. It outlines the boss's specific fire attacks, such as punching combos that create lava pools and flinging arcs of fire. The guide explains that the fight has multiple phases, with the beast later using ice attacks in a different area. It advises players on how to dodge, use specific items for protection, and bait the beast into altering the environment to progress through the fight."
+    },
+    {
+      "fused_score": 0.6943292254835292,
+      "bm25_score": 0.95209135434029,
+      "dense_score": 0.5838597416877747,
+      "metadata": {
+        "source_file": "146.Bishui_Golden-Eyed_Beast.md",
+        "h1_title": "Bishui Golden-Eyed Beast",
+        "h2_title": "Bishui Golden-Eyed Beast Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bd/Bishui_Cave_Walkthrough_%2845%29.png",
+        "alt_text": "Bishui Cave Walkthrough \\(45\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a secret boss, the Bishui Golden-Eyed Beast, found in \"Black Myth: Wukong.\" It details the first phase of the fight, where the agile beast uses fire-based attacks like creating lava pools, flinging arcs of fire, and charging. The guide suggests strategies, including baiting the beast to break a frozen archway to progress through the area, which leads to a frozen room with a fire-blocked doorway.\n\nImage Summary:\nBased on the surrounding text, this image depicts the Bishui Golden-Eyed Beast during the second phase of the boss fight. The creature is shown in a dark, frozen environment, with ice shattering around its limbs and on the ground. This illustrates the moment it reappears in the \"frozen room\" and begins using the \"freezing variations\" of its attacks mentioned in the guide.\n\nFollowing Text Summary:\nThe text describes the next stages of the encounter. The beast uses freezing attacks, prompting the player to use different protective items. The player must bait the beast into using a freeze attack to clear a fire-blocked door. After proceeding, the player enters a final arena where the beast returns to using significantly more powerful fire attacks."
+    },
+    {
+      "fused_score": 0.6903253188021448,
+      "bm25_score": 0.9596405593181538,
+      "dense_score": 0.5749045014381409,
+      "metadata": {
+        "source_file": "146.Bishui_Golden-Eyed_Beast.md",
+        "h1_title": "Bishui Golden-Eyed Beast",
+        "h2_title": "Bishui Golden-Eyed Beast Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Bishui_Cave_Walkthrough_%2844%29.png",
+        "alt_text": "Bishui Cave Walkthrough \\(44\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces a secret boss from the game \"Black Myth: Wukong\" named the \"Bishui Golden-Eyed Beast.\" It states that this ferocious beast is found in a hidden area and is a difficult opponent due to its two types of elemental attacks, setting the stage for a boss fight guide.\n\nImage Summary:\nThis image visually depicts the start of the boss fight against the \"Bishui Golden-Eyed Beast.\" In a dark, icy cavern, the large, monstrous beast is shown lunging aggressively towards a smaller, warrior-like character. The image serves to introduce the formidable appearance of the boss and the setting of the encounter described in the guide.\n\nFollowing Text Summary:\nThe following text provides a detailed guide on how to defeat the Bishui Golden-Eyed Beast. It describes the beast's agile attack patterns, which include fire-based moves like punching to create lava pools and flinging arcs of fire. The guide explains that the fight has multiple phases, including a section where the beast uses freezing attacks, and advises on strategies such as dodging, using the environment, and equipping specific items to counter the elemental damage."
+    },
+    {
+      "fused_score": 0.6325791614510692,
+      "bm25_score": 0.7670434969193662,
+      "dense_score": 0.5749515891075134,
+      "metadata": {
+        "source_file": "264.Bull_King's_Set.md",
+        "h1_title": "Bull King's Set",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c0/Bishui_Cave_Walkthrough_%2839%29.png",
+        "alt_text": "Bishui Cave Walkthrough \\(39\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Bull King's Set,\" a high-end, four-piece mythical armor set in the game \"Black Myth: Wukong.\" It details the individual stats and resistances of each piece (Mask, Armor, Bracers, Greaves) and the set bonuses granted for wearing multiple pieces. The text states that the set is found in the secret Bishui Cave within Chapter 5 and becomes craftable after defeating the \"Bishui Golden-Eyed Beast.\"\n\nImage Summary:\nBased on the context, this image depicts the player character confronting the \"Bishui Golden-Eyed Beast\" in the Bishui Cave. The scene shows a large, fiery, bull-like monster in a cavernous area characterized by both flowing lava and large ice crystals. This battle is a necessary step for the player to acquire the materials needed to craft the Bull King's Set.\n\nFollowing Text Summary:\nThe text provides the specific crafting recipes for each piece of the Bull King's Set, listing required materials like \"The Bull King's Iron Horn,\" which is presumably obtained from the beast in the image. It confirms the armor is of mythical quality and cannot be upgraded, and also mentions a video guide for finding the secret area where this encounter takes place."
+    },
+    {
+      "fused_score": 0.42828971743583677,
+      "bm25_score": 0.0,
+      "dense_score": 0.6118424534797668,
+      "metadata": {
+        "h1_title": "Gold Armored Rhino",
+        "h2_title": "How to Find Gold Armored Rhino",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0b/Foothills_Walkthrough_%2826%29.png",
+        "h3_title": "Gold Armored Rhino Boss Fight and Guide",
+        "alt_text": "Foothills Walkthrough \\(26\\).png",
+        "source_file": "154.Gold_Armored_Rhino.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a character named Gold Armored Rhino, a \"Yaoguai Chief\" found at Rhino Watch Slope in a game called \"Black Myth: Wukong.\" It explains that after a preliminary test, the player will find a field strewn with soldiers and fire, which is the location of the boss fight.\n\nImage Summary:\nThis image depicts the \"Gold Armored Rhino Boss Fight\" mentioned in the text. A warrior-like figure stands opposite a massive rhino with gold-colored plating on its back. The confrontation takes place in a dark, grassy field dotted with fires, under a stormy sky with a prominent lightning strike, setting a dramatic scene for the battle.\n\nFollowing Text Summary:\nThe text provides a guide for defeating the Gold Armored Rhino. The key strategy is to repeatedly break the rhino's horn. The guide details the rhino's attacks, which include charging, swiping with its horn, throwing rocks, and summoning lightning when its horn is about to regrow. It also recommends specific abilities to use to immobilize the rhino and destroy the horn efficiently."
+    },
+    {
+      "fused_score": 0.4248088717460632,
+      "bm25_score": 0.0,
+      "dense_score": 0.6068698167800903,
+      "metadata": {
+        "alt_text": "Wukong Turtle 35.jpg",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9d/Wukong_Turtle_35.jpg",
+        "source_file": "397.Mountain-Shaking_Claw.md",
+        "h2_title": "",
+        "h1_title": "Mountain-Shaking Claw"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a unique crafting material in the game \"Black Myth: Wukong\" called the \"Mountain-Shaking Claw.\" To obtain this item, which is used to craft the Golden Loong Staff, the player must defeat a boss named Cyan Loong.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle described in the text. The player character is in the foreground, facing a large, dark, monstrous creature identified by its health bar as \"Cyan Loong.\" The fight takes place in a stormy, desolate landscape, and this encounter is necessary to acquire the \"Mountain-Shaking Claw\" material.\n\nFollowing Text Summary:\nThe text serves as a navigational guide, directing the reader to other resources and guides for \"Black Myth: Wukong,\" covering topics like weapons, armor, and various other in-game items."
+    },
+    {
+      "fused_score": 0.41651904582977295,
+      "bm25_score": 0.0,
+      "dense_score": 0.5950272083282471,
+      "metadata": {
+        "alt_text": "Wukong Sandgate 63.jpg",
+        "h2_title": "Where to Find Red Loong",
+        "h3_title": "",
+        "source_file": "68.Red_Loong.md",
+        "h1_title": "Red Loong",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/55/Wukong_Sandgate_63.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Red Loong, a secret optional boss in the game \"Black Myth Wukong.\" Although located in a Chapter 1 area called Black Wind Mountain, the player cannot access this challenging fight until they have progressed to at least Chapter 2. Defeating Red Loong yields several rewards, including crafting materials and experience.\n\nImage Summary:\nThis image from a video game guide shows a player character running through a dry, rocky landscape with sparse vegetation. In the distance, there is a small shrine emitting a wisp of energy. Based on the context, this image serves as a visual guide, illustrating the path the player must take towards the \"Outside the Forest Shrine,\" a key landmark on the way to finding the secret boss, Red Loong.\n\nFollowing Text Summary:\nThe text provides a detailed walkthrough for accessing the Red Loong's lair. The player must first obtain a key item called the \"Loong Scales\" by luring an enemy to break a specific wall in the Valley of Despair. After acquiring the scales, the player must return to the Forest of Wolves, find a large waterfall near four statues, and use the item's power to evaporate the water, revealing the hidden path to the Red Loong."
+    },
+    {
+      "fused_score": 0.41571353673934935,
+      "bm25_score": 0.0,
+      "dense_score": 0.5938764810562134,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/81/Wukong_Wolves_46.jpg",
+        "h1_title": "Lingxuzi",
+        "h2_title": "Lingxuzi Boss Fight and Guide",
+        "alt_text": "Wukong Wolves 46.jpg",
+        "source_file": "61.Lingxuzi.md",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Lingxuzi, a mandatory boss fight in the game \"Black Myth Wukong\". Described as a \"towering Wolf Guai\" and a \"Yaoguai King,\" he is the player's first significant challenge against a large, powerful enemy. Despite his strength, the text notes that his attacks are clearly telegraphed, and it lists the rewards for defeating him.\n\nImage Summary:\nThis image depicts a dynamic moment from the described boss fight. A player character is in the foreground, facing off against the massive, white-furred, wolf-like creature, Lingxuzi, who looms over them with glowing red eyes. The on-screen interface, including a health bar labeled \"Lingxuzi,\" confirms the identity of the boss. The motion blur and dramatic scale difference visually reinforce the text's description of a challenging battle against a \"large hulking beast.\"\n\nFollowing Text Summary:\nThis text provides a detailed strategy guide for defeating Lingxuzi. It breaks down his specific attack patterns, such as leaping strikes, a damaging howl, and a powerful bellyflop from a rooftop. The guide advises players on when to attack, how to dodge specific moves, and suggests using spells like \"Red Waves\" and \"Immobilize\" to gain an advantage. The core strategy emphasized is patience, waiting for openings to punish the boss's slow but powerful attacks."
+    },
+    {
+      "fused_score": 0.41361585855484007,
+      "bm25_score": 0.0,
+      "dense_score": 0.5908797979354858,
+      "metadata": {
+        "alt_text": "WukongHeader.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "h3_title": "",
+        "h1_title": "Black Myth: Wukong",
+        "h2_title": "",
+        "source_file": "1.black-myth-wukong.md"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is the main heading for the document, identifying the subject as \"Black Myth: Wukong\".\n\nImage Summary:\nThis image serves as a title banner for a \"Wiki Guide\" about the game \"Black Myth: Wukong.\" It features a character with monkey-like features wearing ornate, dark armor with gold embellishments. Based on the context, this character is the \"Monkey Warrior\" protagonist of the game.\n\nFollowing Text Summary:\nThe following text introduces the guide for \"Black Myth: Wukong,\" an action RPG releasing on August 20, 2024. It explains that players will control a Monkey Warrior in a world based on the Chinese tale \"Journey to the West,\" fighting creatures called Yaoguai and collecting relics."
+    },
+    {
+      "fused_score": 0.41060081124305725,
+      "bm25_score": 0.0,
+      "dense_score": 0.5865725874900818,
+      "metadata": {
+        "h1_title": "Gold Armored Rhino",
+        "source_file": "154.Gold_Armored_Rhino.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b2/Foothills_Walkthrough_%2827%29.png",
+        "h2_title": "How to Find Gold Armored Rhino",
+        "alt_text": "Foothills Walkthrough \\(27\\).png",
+        "h3_title": "Gold Armored Rhino Boss Fight and Guide"
+      },
+      "document": "**Preceding Text Summary:**\nThe text introduces a boss character named Gold Armored Rhino from the game \"Black Myth: Wukong.\" It explains that the player can find this boss at Rhino Watch Slope in a field scattered with soldiers and fire. The guide begins by stating that the key strategy for the fight is to break the rhino's horn as quickly as possible.\n\n**Image Summary:**\nThis image depicts the boss fight described in the text. From a player's perspective, we see a character facing the large Gold Armored Rhino in a clearing dotted with small fires. The rhino's horn is visibly glowing, aligning with the guide's focus on it as a primary target. A smaller, secondary character, likely a spirit or companion mentioned in the guide, is also present near the rhino, illustrating the setup for the encounter.\n\n**Following Text Summary:**\nThe text provides a detailed guide for the boss fight against the Gold Armored Rhino. The strategy revolves around repeatedly breaking the rhino's horn using specific abilities like \"Wandering Wight\" and \"Immobilize.\" The guide also describes the rhino's various attacks—including charges, horn swipes, and projectile rocks—and explains how to dodge them. It notes that the horn will regrow, signaled by lightning, requiring the player to repeat the process to win the fight."
+    },
+    {
+      "fused_score": 0.4070275902748108,
+      "bm25_score": 0.0,
+      "dense_score": 0.5814679861068726,
+      "metadata": {
+        "h2_title": "Black Bear Guai Boss Fight and Guide",
+        "h1_title": "Black Bear Guai",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Wukong_BlackWind_35.jpg",
+        "alt_text": "Wukong BlackWind 35.jpg",
+        "source_file": "67.Black_Bear_Guai.md",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Black Bear Guai,\" a mandatory boss in the game \"Black Myth Wukong.\" This giant bear is the second form of the Black Wind King and utilizes powerful physical attacks and fire magic. The guide details its attack patterns, such as wide swipes, foot slams, and teleporting charges. It advises players to attack during the boss's recovery periods and warns that at half health, the bear will engulf itself and the arena in flames, making the fight more dangerous.\n\nImage Summary:\nThis image is a screenshot from the \"Black Bear Guai\" boss fight. It depicts a player character engaged in close-quarters combat with the massive, dark-furred bear. The player is unleashing a bright, magical attack on the boss's leg. The setting is a rocky, outdoor arena littered with fires, and a large tree in the background is also burning, visually confirming the hazardous, fiery environment described in the guide. The health bar at the bottom explicitly identifies the boss as the \"Black Bear Guai.\"\n\nFollowing Text Summary:\nThe text continues the boss fight guide, providing advanced strategies for the bear's enraged, fiery phase. It suggests using specific abilities like \"Cloud Step\" to evade explosive attacks and \"Immobilize\" to interrupt combos. The guide also mentions that the player can use fire-based abilities against the boss. It emphasizes careful stamina management and positioning to avoid fire hazards. The text concludes by describing the boss's defeat and the acquisition of the \"Craving Eyes Relic.\""
+    },
+    {
+      "fused_score": 0.4066719830036163,
+      "bm25_score": 0.0,
+      "dense_score": 0.5809599757194519,
+      "metadata": {
+        "source_file": "61.Lingxuzi.md",
+        "alt_text": "Wukong Wolves 49.jpg",
+        "h1_title": "Lingxuzi",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/19/Wukong_Wolves_49.jpg",
+        "h3_title": "",
+        "h2_title": "Lingxuzi Boss Fight and Guide"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a mandatory boss fight against Lingxuzi, a large wolf-like creature, in a game titled \"Black Myth Wukong.\" It serves as a guide, detailing Lingxuzi's attack patterns, such as a leaping two-slash combo, a damaging howl, and various swipes. The guide advises players on how to recognize and dodge these moves, highlighting specific moments when it is safe to counter-attack.\n\nImage Summary:\nThis gameplay screenshot, taken from the \"Lingxuzi Boss Fight,\" depicts a dramatic moment in the battle. From a player's perspective, the large, muscular wolf boss Lingxuzi is shown leaping through the air with glowing red eyes, poised to strike from above. The image illustrates one of the key attacks described in the accompanying guide, set within a dark, forested environment.\n\nFollowing Text Summary:\nThe text continues the guide by describing Lingxuzi's most dangerous attacks, including a high leap from a rooftop that ends in a damaging \"bellyflop\" with a large shockwave, an action consistent with the image. It also mentions a hard-to-dodge grab attack. The guide suggests using specific spells like \"Red Waves\" and \"Immobilize\" to gain an advantage and concludes by listing the rewards for defeating the boss."
+    },
+    {
+      "fused_score": 0.4066004693508148,
+      "bm25_score": 0.0,
+      "dense_score": 0.5808578133583069,
+      "metadata": {
+        "source_file": "155.Cloudtreading_Deer.md",
+        "h2_title": "Cloudtreading Deer Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1f/Foothills_Walkthrough_%2852%29.png",
+        "h1_title": "Cloudtreading Deer",
+        "alt_text": "Foothills Walkthrough \\(52\\).png",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Cloudtreading Deer,\" a boss character from Chapter 6 of \"Black Myth: Wukong.\" It states that this is a guide for a two-phase boss fight where the player will face frost and poison attacks to acquire a piece of armor.\n\nImage Summary:\nThis image visually introduces the \"Cloudtreading Deer\" boss. The creature is shown in a dark, forested setting with red-leafed trees in the background. It has large antlers, light-colored fur, dark feather-like features on its back, and a beak-like snout, matching the description of a unique \"Yaoguai Chief.\"\n\nFollowing Text Summary:\nThe text provides a detailed guide for the two-phase boss fight. The first phase involves the deer using frost attacks, horn sweeps, and tornadoes, which can be countered with specific items and strategies. The second phase begins when the deer bleeds, creating pools of poison and launching blood projectiles, at which point an ally joins the fight to assist the player."
+    },
+    {
+      "fused_score": 0.40616596341133115,
+      "bm25_score": 0.0,
+      "dense_score": 0.580237090587616,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d5/Wukong_BlackWind_34.jpg",
+        "h1_title": "Black Bear Guai",
+        "h2_title": "Black Bear Guai Boss Fight and Guide",
+        "alt_text": "Wukong BlackWind 34.jpg",
+        "h3_title": "",
+        "source_file": "67.Black_Bear_Guai.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Black Bear Guai, a mandatory boss in the game \"Black Myth Wukong.\" This giant, fire-wielding bear is the second form of the Black Wind King. The guide begins by describing the boss's large size, powerful swings, and its ability to teleport. It details several of its close-range attacks, such as swipes, foot slams, and belly flops, warning the player that the fiery arena and the boss's size make the fight challenging.\n\nImage Summary:\nThis image captures a moment from the \"Black Bear Guai\" boss fight described in the text. A player character is seen facing the large, dark bear-like creature, which is in the middle of a powerful, sweeping attack, visualized by a large, arcing trail of orange fire and motion blur. The setting is a rocky, outdoor area with fires burning on the ground, consistent with the guide's description of the arena. The user interface at the bottom confirms the identity of the boss as \"Black Bear Guai.\"\n\nFollowing Text Summary:\nThe text continues the boss fight guide, offering strategies for defeating the Black Bear Guai. It advises on when to attack and describes a second phase where the boss engulfs itself in flames, making its attacks more dangerous and adding fire explosions to its slams. The guide suggests using specific items and abilities to counter the fire damage and evade attacks. It concludes by describing the boss's defeat and the reward the player receives."
+    },
+    {
+      "fused_score": 0.40600503683090206,
+      "bm25_score": 0.0,
+      "dense_score": 0.5800071954727173,
+      "metadata": {
+        "h3_title": "Gold Armored Rhino Boss Fight and Guide",
+        "h2_title": "How to Find Gold Armored Rhino",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/87/Foothills_Walkthrough_%2846%29.png",
+        "source_file": "154.Gold_Armored_Rhino.md",
+        "h1_title": "Gold Armored Rhino",
+        "alt_text": "Foothills Walkthrough \\(46\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a boss called the \"Gold Armored Rhino\" from the game \"Black Myth: Wukong.\" It explains that the boss is found at Rhino Watch Slope in a field strewn with soldiers and fire. The guide begins by stating that the key to winning the fight is to quickly break the rhino's horn using specific abilities.\n\nImage Summary:\nThis image shows the \"Gold Armored Rhino\" boss in its battle arena. The large, rhino-like creature, which has gold and blue coloring, stands in a field littered with the bodies of fallen soldiers and small fires. The setting, a clearing with rocky cliffs and trees in the background, matches the description of the boss encounter area provided in the text.\n\nFollowing Text Summary:\nThe text continues the guide for fighting the Gold Armored Rhino, detailing its various attacks, which include charging, swiping with its horn, and throwing rocks. It explains that the rhino's horn will regrow, signaled by lightning, and that the fight is a repetitive cycle of breaking the horn. The guide also provides tips on when to attack and how to use the environment for cover."
+    },
+    {
+      "fused_score": 0.40474737286567686,
+      "bm25_score": 0.0,
+      "dense_score": 0.5782105326652527,
+      "metadata": {
+        "source_file": "160.The_Stone_Monkey.md",
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d7/Water_Curtain_Cave_Walkthrough_%2829%29.png",
+        "alt_text": "Water Curtain Cave Walkthrough \\(29\\).png",
+        "h1_title": "The Stone Monkey",
+        "h3_title": "The Stone Monkey Phase One"
+      },
+      "document": "Preceding Text Summary:\nThe provided text is a guide for the first phase of the \"Stone Monkey\" boss fight in the game \"Black Myth: Wukong.\" It advises players to use builds focused on high physical attack strength, as the boss is resistant to elemental damage. The guide details the boss's attacks, which include punch combos, a ground pound that creates a shockwave, and a move where he disappears and reappears. It notes that when the boss's health drops to 70%, his attacks change, and he begins to glow, adding shockwaves to his punches. A less common attack is also mentioned where the boss flashes gold, repelling the player's attacks.\n\nImage Summary:\nThis image is a screenshot from the described boss fight, showing the \"Stone Monkey\" enemy. The large, stone-like creature is captured mid-action in an aggressive pose with its arms raised. Its health bar is nearly full, indicating the fight is in its early stages, consistent with the \"Phase One\" context. Parts of the boss's body are glowing, which the preceding text explains is a visual cue for a change in its attack patterns or a specific move where it \"flashes gold.\" The game's user interface is visible, showing the player's resources and equipped items.\n\nFollowing Text Summary:\nThe following text continues the description of the boss's attacks. It clarifies that when the Stone Monkey flashes gold and freezes, he is preparing a powerful grab attack. It also describes another dangerous move where the boss goes \"berserk,\" slamming his fists on the ground rapidly. The guide's recommended strategy is for the player to dodge these attacks to build up \"Focus Points,\" which can then be used to unleash heavy attacks with the staff."
+    },
+    {
+      "fused_score": 0.4043155789375305,
+      "bm25_score": 0.0,
+      "dense_score": 0.5775936841964722,
+      "metadata": {
+        "h2_title": "Black Bear Guai Boss Fight and Guide",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/ef/Wukong_BlackWind_39.jpg",
+        "h1_title": "Black Bear Guai",
+        "alt_text": "Wukong BlackWind 39.jpg",
+        "source_file": "67.Black_Bear_Guai.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Black Bear Guai, a mandatory boss from the game \"Black Myth Wukong.\" It is described as a giant, fire-wielding bear that uses its size and power to attack. The guide details its initial moves, which include large swings, teleportation charges, swipes, foot slams, and belly flops, all within a partially burning arena.\n\nImage Summary:\nThis image is a screenshot from the \"Black Bear Guai Boss Fight and Guide,\" visually depicting the described combat. It shows a player character facing the large, dark Black Bear Guai boss, which is in the middle of a powerful, downward attack. The setting is a rocky, outdoor area with fires scattered on the ground, illustrating the dangerous environment of the fight. The on-screen interface confirms the boss's identity and health status.\n\nFollowing Text Summary:\nThe text continues the guide by describing the second phase of the fight, which begins when the boss has less than half its health. The Black Bear Guai engulfs itself in flames, enhancing all its attacks with fire and creating explosions. The guide provides strategies for this phase, recommending specific items and abilities to mitigate fire damage, evade attacks, and ultimately defeat the boss to obtain the Craving Eyes Relic."
+    },
+    {
+      "fused_score": 0.40337901711463925,
+      "bm25_score": 0.0,
+      "dense_score": 0.576255738735199,
+      "metadata": {
+        "source_file": "68.Red_Loong.md",
+        "h2_title": "Yaoguai King Boss Battle - Red Loong",
+        "h3_title": "",
+        "alt_text": "Wukong RedLoong 8.jpg",
+        "h1_title": "Red Loong",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/51/Wukong_RedLoong_8.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"Red Loong,\" a challenging, optional secret boss described as a fearsome red dragon with electrical powers. Found in the \"Forest of Wolves,\" this boss is part of the \"Black Myth Wukong\" game and drops valuable rewards and crafting materials upon defeat. The text advises players to be well-prepared with specific items to resist shock damage due to the fight's high difficulty.\n\nImage Summary:\nThis image is a screenshot from the \"Yaoguai King Boss Battle - Red Loong.\" It depicts a player character, armed with a staff, facing the large, monstrous Red Loong boss in a dark, misty, and rocky environment. The boss is shown airborne and in motion, seemingly in the middle of an attack. The user interface at the bottom of the screen includes a health bar identifying the enemy as \"Red Loong,\" confirming the ongoing battle.\n\nFollowing Text Summary:\nThis text provides a detailed strategy guide for defeating the Red Loong. It describes the boss's various attacks, which include melee strikes, claw slams that create delayed lightning explosions, and slashes with its electrified tail. The primary strategy involves staggering the boss to expose four \"electric pots\" on its back, which are its main weak points. Hitting these pots with heavy attacks deals massive damage, and the text recommends specific stances and items to maximize this damage output."
+    }
+  ]
+}

@@ -1,0 +1,919 @@
+{
+  "question": "How do you defeat the boss Elder Jinchi in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "qwen2.5-7b-instruct"
+  },
+  "filename": "65.Elder_Jinchi-1.md",
+  "difficulty": "2",
+  "doc_difficulty": "2",
+  "text_results": [
+    {
+      "fused_score": 0.7873070061206817,
+      "bm25_score": 1.0,
+      "dense_score": 0.6961528658866882,
+      "metadata": {
+        "source_file": "65.Elder_Jinchi.md",
+        "h1_title": "Elder Jinchi",
+        "chunk_index": 1
+      },
+      "document": "Elder Jinchi is an optional secret Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located in a secret realm locked away in the past, you'll need to activate three bells in order to locate and defeat him. \n\n  * **Rewards:** Fireproof Mantle, 2,000 Will"
+    },
+    {
+      "fused_score": 0.7224507824988811,
+      "bm25_score": 0.7995535189614194,
+      "dense_score": 0.6894067525863647,
+      "metadata": {
+        "source_file": "65.Elder_Jinchi.md",
+        "h1_title": "Elder Jinchi",
+        "h1_content": "Elder Jinchi is an optional secret Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located in a secret realm locked away in the past, you'll need to activate three bells in order to locate and defeat him.\n* **Rewards:** Fireproof Mantle, 2,000 Will",
+        "h2_title": "Elder Jinchi Fight and Guide",
+        "chunk_index": 3
+      },
+      "document": "If you fought the Wandering Wight then the good news is you’ll have a good idea of what to expect in this fight, as he shares many of the same moves. That said, he does hit harder and can empower certain moves, so don’t assume this will be a cakewalk. You’ll want to have upgraded your staff after defeating the Whiteclad Noble to dish out more damage, and using the Wandering Wight’s Spirit on this guy can help tremendously.\nThe big twist on this fight that you’ll notice immediately is all the wandering bronze-colored corpses milling about the arena. The good news is they actually aren’t a threat — at least at first. This means you can focus on attacking the boss without worrying about one of them randomly clawing at you, but there’s more to it than that.\nThough you can’t directly target them, you can kill them with a single swipe of your staff. Doing so will actually cause their spirit to be directly absorbed, and heal you for a small amount. It’s not enough that you should be turning your back to the boss to seek them out exactly, but there are situations where you’ll need to distance yourself from Jinchi’s tremor and earthquake attacks that provide a pause in combat where you might as well hit one nearby to get a bit of your health restored. That’s not all these corpses do, but we’ll get to the rest in a bit.\nAs previously mentioned, Jinchi shares a lot of moves with the Wandering Wight. He can perform one or several spinning attacks that can be hard to judge the range of their attack, and can combo them into other moves like one or two stomp attacks, or a frighteningly fast jumping stomp attack.\nHe can also perform the palm blast wave after charging up, only Jinchi will also summon all of the wandering spirits to increase the power of his blast and delay its attack, which you’ll really want to be careful to dodge at the right time.\nThe Wandering Wight’s most annoying attack to deal with also returns, as Jinchi can raise his fist high and then slam it down, creating a single shockwave blast, or keeping his hand in the ground to erupt the ground at farther distances up to three times (which is a good time to run away and hit any wandering corpses). Seeing him raise up his hand for this attack is one of the best times to try **Immobilizing him** and dealing enough damage to stagger him out of the attack before he can truly start it.\nSimilarly, you can use the Wandering Wight’s Spirit Attack to quickly stagger Jinchi, which is great for breaking him out of otherwise dangerous moves - provided you do so before the attack lands since it can still hurt your health bar.\nAfter losing a bit of his health, the Elder Jinchi will get mad, often proclaiming you’ve stolen some treasure from him, and command his followers to attack. Now, finally, the shambling bodies will finally become a threat, and begin to glow as they chase you.\nThe good news is they don’t move all that fast, and must stop for a moment before finally exploding. All you need to do is lead them on a merry chase, and zigzag around to cause them to begin to explode before dashing away. Once no more glowing zombies are near you, resume your fight against Jinchi.\nOnce Elder Jinchi reaches around half of his health, he’ll suddenly teleport away, reappearing in the middle of the arena and adopting a praying pose hovering too far up to reliably reach. All of the shambling bodies in the arena will be removed, but it’s when they start to reappear that you’ll need to be ready.\nIn this segment, the bodies will slowly walk toward Jinchi in the middle of the arena, appearing slowly at first, but soon swarming from all sides. If any of them reach a spot close to the center, they’ll be absorbed by Jinchi giving him part of his health bar back.\nThe only thing you can do is beat Jinchi to the punch. Start sprinting around the arena the moment you spot a body, and use a single attack to defeat them and steal their health instead. You’ll have to race back and forth, so conserve your stamina by only using quick attacks before getting back to sprinting.\nOnce enough have been absorbed by either you or him, he’ll return to the ground and the fight will resume.\nSo long as you deny him opportunities to restore his health, and watch out for when his followers are activated, you only need to keep up the assault and shut down his ground slams or stay far away when they happen. Save your Red Tides transformation spell for right after his healing segment so you don’t waste any time in that form killing walking corpses.\nOnce Elder Jinchi is defeated, you’ll automatically be returned back to the third bell in the Marsh of the White Mist. You can now interact with the Wolf Guai hanging from the tree, causing it to turn to dust, and rewarding you with the Fireproof Mantle Vessel, and 2,000 Will."
+    },
+    {
+      "fused_score": 0.7085900551799791,
+      "bm25_score": 0.7972830357564348,
+      "dense_score": 0.6705787777900696,
+      "metadata": {
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "h1_title": "Chapter 1 Secret - Ancient Guanyin Temple Walkthrough",
+        "h1_content": "The Ancient Guanyin Temple is a Secret Area found in Chapter 1's Black Wind Mountain of Black Myth Wukong. Below you'll find a guide to accessing the temple with all three bell locations, and how to defeat the secret Yaoguai King boss, Elder Jinchi.\nThis Chapter 1 Secret can only be accessed by ringing three large bells found around Black Wind Mountain, and will transport you to a different location to fight the secret boss that possess a magical item that is instrumental in defeating the Black Wind King.",
+        "h2_title": "Yaoguai King Boss Battle - Elder Jinchi",
+        "chunk_index": 4
+      },
+      "document": "If you fought the Wandering Wight then the good news is you’ll have a good idea of what to expect in this fight, as he shares many of the same moves. That said, he does hit harder and can empower certain moves, so don’t assume this will be a cakewalk. You’ll want to have upgraded your staff after defeating the Whiteclad Noble to dish out more damage, and using the Wandering Wight’s Spirit on this guy can help tremendously.\nThe big twist on this fight that you’ll notice immediately is all the wandering bronze-colored corpses milling about the arena. The good news is they actually aren’t a threat — at least at first. This means you can focus on attacking the boss without worrying about one of them randomly clawing at you, but there’s more to it than that.\nThough you can’t directly target them, you can kill them with a single swipe of your staff. Doing so will actually cause their spirit to be directly absorbed, and heal you for a small amount. It’s not enough that you should be turning your back to the boss to seek them out exactly, but there are situations where you’ll need to distance yourself from Jinchi’s tremor and earthquake attacks that provide a pause in combat where you might as well hit one nearby to get a bit of your health restored. That’s not all these corpses do, but we’ll get to the rest in a bit.\nAs previously mentioned, Jinchi shares a lot of moves with the Wandering Wight. He can perform one or several spinning attacks that can be hard to judge the range of their attack, and can combo them into other moves like one or two stomp attacks, or a frighteningly fast jumping stomp attack.\nHe can also perform the palm blast wave after charging up, only Jinchi will also summon all of the wandering spirits to increase the power of his blast and delay its attack, which you’ll really want to be careful to dodge at the right time.\nThe Wandering Wight’s most annoying attack to deal with also returns, as Jinchi can raise his fist high and then slam it down, creating a single shockwave blast, or keeping his hand in the ground to erupt the ground at farther distances up to three times (which is a good time to run away and hit any wandering corpses). Seeing him raise up his hand for this attack is one of the best times to try **Immobilizing him** and dealing enough damage to stagger him out of the attack before he can truly start it.\nSimilarly, you can use the Wandering Wight’s Spirit Attack to quickly stagger Jinchi, which is great for breaking him out of otherwise dangerous moves - provided you do so before the attack lands since it can still hurt your health bar.\nAfter losing a bit of his health, the Elder Jinchi will get mad, often proclaiming you’ve stolen some treasure from him, and command his followers to attack. Now, finally, the shambling bodies will finally become a threat, and begin to glow as they chase you.\nThe good news is they don’t move all that fast, and must stop for a moment before finally exploding. All you need to do is lead them on a merry chase, and zigzag around to cause them to begin to explode before dashing away. Once no more glowing zombies are near you, resume your fight against Jinchi.\nOnce Elder Jinchi reaches around half of his health, he’ll suddenly teleport away, reappearing in the middle of the arena and adopting a praying pose hovering too far up to reliably reach. All of the shambling bodies in the arena will be removed, but it’s when they start to reappear that you’ll need to be ready.\nIn this segment, the bodies will slowly walk toward Jinchi in the middle of the arena, appearing slowly at first, but soon swarming from all sides. If any of them reach a spot close to the center, they’ll be absorbed by Jinchi giving him part of his health bar back.\nThe only thing you can do is beat Jinchi to the punch. Start sprinting around the arena the moment you spot a body, and use a single attack to defeat them and steal their health instead. You’ll have to race back and forth, so conserve your stamina by only using quick attacks before getting back to sprinting.\nOnce enough have been absorbed by either you or him, he’ll return to the ground and the fight will resume.\nSo long as you deny him opportunities to restore his health, and watch out for when his followers are activated, you only need to keep up the assault and shut down his ground slams or stay far away when they happen. Save your Red Tides transformation spell for right after his healing segment so you don’t waste any time in that form killing walking corpses.\nOnce Elder Jinchi is defeated, you’ll automatically be returned back to the third bell in the Marsh of the White Mist. You can now interact with the Wolf Guai hanging from the tree, causing it to turn to dust, and rewarding you with the Fireproof Mantle Vessel, and 2,000 Will.\nVessels are extremely rare and special items that not only provide a passive bonus, but can be activated when you’ve built up Ki from attacking enemies. Most Vessels are gained from completing a Secret Area’s boss fight, and will give you a huge situational advantage on the boss of that same chapter. The Fireproof Mantle allows you to negate fire damage attacks, which is what the final boss of this chapter will try to use against you!"
+    },
+    {
+      "fused_score": 0.4617454648017883,
+      "bm25_score": 0.0,
+      "dense_score": 0.659636378288269,
+      "metadata": {
+        "source_file": "476.Mad_Tiger_Spirit.md",
+        "h2_title": "Mad Tiger Fight",
+        "h1_content": "The **Mad Tiger** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Mad Tiger offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about the Mad Tiger, including where to find him, how to defeat him, and what power his Spirit gives you.\n* Mad Tiger Location\n* Mad Tiger Fight\n* Mad Tiger Spirit",
+        "chunk_index": 3,
+        "h1_title": "Mad Tiger Spirit"
+      },
+      "document": "The Mad Tiger is an extremely aggressive fighter with a plethora of moves ranging from punch combos, swipes, and leaps resulting in earth-shattering landings, rock showers, roars strong enough to knock you off your feet, and even a move where the boss picks up a massive boulder to obliterate you with. The Mad Tiger is a large enemy but extremely agile. **The key to this fight is Perfect Dodging.**\nMost swipe and punch moves are delivered in threes, often followed by a leap where the Mad Tiger soars into the air to crash back down on you. You will get a brief moment of reprieve when he lands to cast Immobilize, giving you time to land your own combo before he leaps back into action and you have to get back on the defensive.\nSome bosses in Black Myth: Wukong can be handled with pure aggression, but this is not one of them. Choosing your moments wisely is imperative in this fight, and try not to get greedy. If you've got one hit left in your combo, but the boss is recovering, leave it. Retreat and attack again once the Mad Tiger is done with its next combo.\nStock up on all medicines before heading into the fight to boost your stats, and don't hold back on your spells because the Mad Tiger certainly isn't going to hold back on you!"
+    },
+    {
+      "fused_score": 0.44727375507354733,
+      "bm25_score": 0.0,
+      "dense_score": 0.6389625072479248,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "203.How_to_Defeat_the_Stone_Vanguard_With_Another_Boss.md",
+        "h1_title": "How to Defeat the Stone Vanguard With Another Boss"
+      },
+      "document": "Black Myth Wukong features a staggering amount of tough bosses to defeat, but often hides some secret weakpoints and strategies to defeat them. The Stone Vanguard boss in Chapter 2 in particular has one big weakness - the ability to summon a second boss to defeat him for you! This page contains information on how to summon the Shigandang Yaoguai King boss to defeat the Stone Vanguard for you."
+    },
+    {
+      "fused_score": 0.44217012524604793,
+      "bm25_score": 0.0,
+      "dense_score": 0.6316716074943542,
+      "metadata": {
+        "source_file": "144.Yaksha_King.md",
+        "h2_title": "Yaksha King Boss Fight and Guide",
+        "chunk_index": 3,
+        "h1_title": "Yaksha King",
+        "h1_content": "Yaksha King is one of the Yaoguai Kings you'll need to fight at the end of Chapter 5 in Black Myth: Wukong. He's the final boss of the Chapter, so expect a challenging fight."
+      },
+      "document": "The Yaksha King will draw two blades from his elbows, which will be angled behind him for the fight. These will glow brightly, and he'll use them traditionally as blades, but also be able to throw our circular projectiles from them.\nZhu Bajie will be helping you out at the start of this fight, so you can use him as a distraction while you get some hits in. It's also wise to try and hold off on healing as much as you can and allow Zhu Bajie to do this for you instead.\nWhen the Yaksha King begins to throw out those circular projectiles, you'll find that these often are around 4-5 at a time. It's best to dodge them by rolling forward, toward the Yaksha King, so you can immediately attack as the last one is dashed.\nThe move that feels like his signature for the fight is one where small blades emerge from the floor (almost grass-like). They are incredibly visible, but they'll only stick out slightly from the ground when he starts to perform the attack. When you see them, you'll have a few seconds to get away from the ring of blades, because they'll shoot up as full-blown spikes in no time.\nWhile it's easy to avoid this move at first, he has another variation that will cover a larger amount of the arena. This will begin with one circle of blades appearing, and then a second one forming as an extension. In this case, you can jump or dodge to avoid the attacks, but the timing of this can be difficult, so running from the area is the most straightforward way to not get caught in this.\nYou'll also find that he performs acrobatics around the arena, and will run up the wall occasionally. When he does this, he'll flip off of the rocks and try to land on you. As he lands, he will also send the blades up from the ground, along with rocks.\nAfter knocking down a chunk of his health, there will be times when he starts to switch to using just one blade. You'll know when this is about to happen, as only one blade will glow brightly, while the other will be dimmed. When he does this, this will mean that the blade will be able to reach much further, and he'll create huge extended arcs with it. He often does this in chains of three and will start to say a word like \"Merciless\" or \"Sheathless\" before each attack. You'll want to learn the timings of this attack, so you can dodge and roll right underneath it each time.\nIn the second part of the fight, he'll become much more aggressive. This will also be when Zhu Bajie leaves the fight. He won't only swing the blade around himself like he did in the first portion of the fight, but he'll also swing the sword overhead and land it down in front of him. When he does this, he'll send out a trail of the grass-like blades. You can dodge the long arcs in the same way you did for the first part of the fight, and dodge side to side to avoid the trail of blades.\nThere's one particular attack in this second half of the fight where he'll charge at you. You'll need to dodge this, otherwise, he'll grab you and a short cutscene will begin. The Yaksha King will pummel The Destined One, and when you restart the fight, you'll see a significant chunk of your health gone.\nYou can approach this fight in a similar way to the Red Boy, in that it's best to save your spells until the second portion. Immobilize works on him, so when he's darting around more in the second half, you can trap him and make it easier to attack. Ebon Flow is also a good spell to use in this fight, as you can block his attacks with the defense option and build up focus to unleash heavy attacks to stagger him."
+    },
+    {
+      "fused_score": 0.43907467722892757,
+      "bm25_score": 0.0,
+      "dense_score": 0.627249538898468,
+      "metadata": {
+        "h1_content": "The Bitter Lake is the third main region of Chapter 3 in The New West in Black Myth: Wukong. Below you'll find a guide for the Bitter Lake Region, including how to defeat Kang-Jin Star and the Cyan Loong on Turtle Island, and how to navigate the North Shore to unlock the Zodiac Village and defeat the Apramana Bat -- plus where to find the four Buddha Statues.\n* Yaoguai King - Kang-Jin Star\n* **Turtle Island**\n- Yaoguai King - Cyan Loong\n* **North Shore of the Bitter Lake**\n- Boss Fight - Chen Loong\n- Yaoguai Chief - Apramana Bat\n* **Precept Corridor**\nLeaving the Warding Temple where you learned the Ring of Fire Spell from the Ancient Master, you'll have to slide down a long slope to reach a mountaintop where a giant pair of cymbals have been wedged into a mountain peak.\nAs you draw close, you'll hear a voice coming from the cymbals, who is arguing with a woman refusing to let the trapped person out. With a loud gong, the trapped \"Admiral\" will use the cymbal to awaken a giant turtle whose mountainous shell you're actually standing on.\nAs the turtle begins to swim through the Bitter Seal, the woman will become aware of your presence, starting this new region off with a bang of a boss fight.",
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "h1_title": "Bitter Lake Walkthrough",
+        "chunk_index": 2,
+        "h2_title": "Yoaguai King Boss Fight - Kang-Jin Star"
+      },
+      "document": "Like the other Kang-Jin, expect this fight to involve a heaping helping of electricity, and stock up accordingly on Shock-Quelling medicine, or you'll be taking a lot of damage. Though all of her attacks involve lightning, some can come at close range while others come at a distance, meaning there are benefits to either Rock Solid or Cloud Step. Similarly, the new Ring of Fire Spell can help you retreat to a spot to heal, but won't protect against her projectiles, so it may be better to use Immobilize instead.\nWhen the battle starts, Kang-Jin Star will often summon small serpent-like electric projectiles to swim around her in the air before sending them your way. Watch her movement to see when she directs them so you'll know when to dodge their quick movement.\nThis boss doesn't move all that much, though she can teleport, meaning you'll be able to close the distance quite fast, but Kang-Jin Star will use a lot of spells to keep you at arms length.\nOften after proclaiming \"Tremors forge thunder\" she can create electrical spots on the ground to erupt with lightning after a moment. The problem is these rings will follow you for a moment before she enacts the strike, so again you'll need to watch when she crackles with light to know the strike is coming and dodge it. At the start of the fight you'll only have to dodge one, but over time she'll do more and more of these for the first part of her attack.\nShe'll often follow up these strikes by finishing her sentence with \"clashes form bolts\" and then toss a projectile straight at you from her hand, requiring a second dodge before can get close and retaliate.\nEven when you get in close range to fight, she has a few close-range lightning attacks to deal with. One starts with another mantra \"Spin...\" causing her to slash at you with lightning sweeps in two quick attacks, before performing a third attack while yelling \"and flush!\" This third attack can take the form of a floating downward slash, or creating a cross slash in front of her that moves outward. Whichever it is, a Cloud Step can let you bypass her attack by dodging to the side and then hit her from the flank.\nOther times, watch her hand movements when attacking up close -- if she waves them around with electric energy before holding them at her side, be ready for an extremely quick lightning burst she'll slam down in front of her to block your advance.\nAfter taking a bit of damage, she can teleport away to appear high up in the air. Often times, this will start by turning into a larger electrical dragon resembling Kang-Jin Loong.\nWhen she's far away, she'll roar to create a lightning storm of sorts, causing large spear-like projectiles to hit the ground with an electric explosion, and only a moment's warning for where they'll strike.\nLater on, Kang-Jin Star will appear much closer above you in her dragon form, and use a familiar tail slam to explode the ground around you. Luckily, not only can you dodge or deflect this, but you can then strafe to the right to attack the dragon's head before she transforms back.\nAnother terrifying attack she can commence when you're at close range comes when she proclaims \"Yield... to your true self!\". Floating in the air, she'll create a large electric dome around her that continues to expand, meaning you'll want to break off the attack and retreat to a safe distance.\nNote that the field will also generate an electric ring along the ground to reach even farther that you'll need to jump or pillar stance over - but it also only moves along a flat horizontal axis, and standing on rocks or slope can often cause it to go under you.\nWhen appearing to float up above you, watch carefully if she summons an electrical imbued spike in her hand. She'll fly down close to throw it at the ground, and even if you dodge you'll need to watch for when it creates a tremor to explode the ground around it.\nAt around half health, she'll start to get madder, and teleport high up to summon several groups of electrical bolts that will fly out in small clusters to track you down. You can't deflect them with your staff, so either use Cloud Step or stick to dodging.\nAfter this, she'll trigger a thunderstorm that darkens the arena, filling you the area with static electricity and most likely giving you the Shocked status effect. Take a moment to use a Shock-Quelling medicine.\nRight after she inflicts you with Shock, she'll trigger an even bigger lightning storm to try and maximize her damage against you, which is another good time to make yourself scarce with Cloud Step, and otherwise keep running around to avoid the attacks.\nExpect her to get more aggressive in this second half, expelling more lightning at the end of some of her close-combat attacks that require more dodging and less room for counters. You can still use Immobilize to keep her from floating away, however.\nAnother move she can now perform in her enhanced state is to expel a bunch of those serpent-like electric projectiles straight up from her body, which will twist in the air before coming back down to track you, and will require you taking some evasive action.\nFinally (and possibly most terrifyingly), she can hover high into the air and create a giant group of her electrified spears all around her, sending volleys of them outward in several directions to track you down. Try not to panic, and use Cloud Step to give her the slip, or keep strafing and dodging as much as you can.\nAfter the spears have been thrown out from around her, she'll summon one last giant spear in her hand, and leap down towards you to pierce you with it.\nQuickly dodge to the side, and keep your distance as the embedded spear will explode after a short moment, sending rocks up all around it.\nThe good news is this attack is so powerful it will leave her incredibly drained, and give you plenty of time to retaliate with all your saved up focus points, a Spirit Attack, and anything else you can throw at her!\nAs long as your patient to wait for the right moments to get in close and attack, and make sure you're using shock-quelling medicine, you'll be able to come out on top. Even as Kang-Jin Star tries to flee in her dragon form, the Destined One will see to it that she crashes into the large cymbals, freeing the prisoner inside!\nThis imprisoned Pig Guai is none other than Zhu Bajie, who traveled with Sun Wukong during his adventures in Journey to the West!"
+    },
+    {
+      "fused_score": 0.4365610599517822,
+      "bm25_score": 0.0,
+      "dense_score": 0.6236586570739746,
+      "metadata": {
+        "chunk_index": 4,
+        "h1_title": "Prologue",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "h1_content": "Upon beginning your journey, you’ll be thrust into the role of the mythical Sun Wukong as he rebels against the Court of Heaven and its Heavenly Kings. Undaunted by their army, Sun Wukong calls them out, prompting the nephew of the Jade Emperor, Erlang Shen, to meet him in combat.",
+        "h2_title": "Boss Fight - Erlang, the Sacred Divinity"
+      },
+      "document": "The good news is that as a tutorial boss, you may notice there’s no health bar indicator on the UI, meaning you’re essentially invulnerable! Take this time to play around with the controls, locking onto your target and trying out both light and heavy attacks against your foe.\nErlang fights in a very standard fashion with sweeps and thrusts of his spear, often slowing down and allowing you to test out your dodging skills. There’s no real block button to speak of in Wukong, so dodging — especially at the last second — is key to surviving combat encounters.\nOnce you’ve removed a fourth of his health bar, Erlang will vanish before trying to ambush from above. When the fight resumes, he’ll get a little faster, and start blocking attacks, which is when you should try throwing more heavy attacks into the mix.\nWhen Erlang falls to less than half health, another small scene will play out before the final bout, and Erlang will start invoking more of his divinity to blast you with projectiles. Since you can’t really take lasting damage, you can simply try dodging around, or hold the L2 button to deflect them.\nWhen Erlang returns to the ground, it's also a good time to try out your spells early if you want, by holding R2 and then pressing one of the three button icons:\n* The top button is **Rock Solid** , which acts like a parry that turns you into stone to deflect an incoming attack.\n* The left button is **Immobilize** , which temporarily freezes your opponent in place allowing you to score free hits\n* The bottom button is A **Pluck of Many** , which creates illusory copies of you to assist in combat.\nOnce nearly all his health is gone, a final scene will ensue, and as Sun Wukong transforms to fly off toward the forests, the Buddha’s magical circlet that Sun Wukong had been tricked into putting on flares, causing him to reel from an excruciating headache. Erlang seizes this moment to cast down Sun Wukong into the mountain, sealing him within a large stone egg and ending the tale of Sun Wukong.\nCenturies later, an elder monkey recounts the tale of the Monkey King, and decrees that a Destined One may yet be able to follow in Sun Wukong’s footsteps by seeking out the Six Relics of the Monkey King’s Spirit - the Six Senses of the Great Sage. As luck would have it, you are that Destined One!Forest of Wolves"
+    },
+    {
+      "fused_score": 0.4356665134429931,
+      "bm25_score": 0.0,
+      "dense_score": 0.6223807334899902,
+      "metadata": {
+        "source_file": "163.The_Four_Heavenly_Kings_and_Erlang_Shen.md",
+        "chunk_index": 3,
+        "h1_title": "The Four Heavenly Kings and Erlang Shen",
+        "h1_content": "The Four Heavenly Kings and Erlang Shen are optional secret bosses you can find by entering Chapter 3's Secret Area of Mount Mei in Black Myth: Wukong. You'll need to complete all chapters' secret areas and an elusive side quest to access the area, then take on the incredibly strong Erlang, The Sacred Divinity. Completing this Kaiju fight will allow you to unlock the game's secret ending.",
+        "h2_title": "The Four Heavenly Kings Boss Fight and Guide"
+      },
+      "document": "Thankfully after a huge battle against Erlang, The Sacred Divinity, the fight against the Four Heavenly Kings is much more straightforward. They share one health bar between them, and in your Stone Monkey transformation, you can use Primal Punch as your light attack, Earthshatter Slam as your heavy attack (this attack also heals), and Rock Solid to deflect their hits.\nUse Rock Solid when it's available and when one of the four giants will launch themselves at you. Other than that, you'll just want to keep using Primal Punch to build up Focus. When you've built your points, use Earthshatter Slam.\nAbout halfway through the fight, you'll also be able to start using Ice Bath. When you use the Ice Bath Spell, the Stone Monkey's arms will be covered in frost, and when you punch, you'll inflict frost damage.\nWhen the Four Heavenly Kings have been taken down, there's just one more giant to deal with, which is Erlang Shen."
+    },
+    {
+      "fused_score": 0.433448714017868,
+      "bm25_score": 0.0,
+      "dense_score": 0.6192124485969543,
+      "metadata": {
+        "source_file": "67.Black_Bear_Guai.md",
+        "h2_title": "Black Bear Guai Boss Fight and Guide",
+        "h1_content": "The Black Bear Guai is a required Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located at the very end of Chapter 1 at the top of Black Wind Mountain, this is the second of two forms you'll fight the self-imposed King. Now in the form of a giant bear, he'll harness the power of fire to try and burn you alive.\n* **Rewards:** Craving Eyes Relic, Flame Ebongold, Yarn x5, Silk x2, Spirit Stone x1, Yaoguai Core x1, Mind Core x1, 1641 Experience, 990 Will",
+        "chunk_index": 3,
+        "h1_title": "Black Bear Guai"
+      },
+      "document": "Instead of a spear, the Black Wind King is now going for overwhelming size and power, and similar to the main boss of the Forest of Wolves, you’ll be up against a very large opponent with huge attack swings. To make matters worse, several parts of the arena are on fire and will absolutely start burning you if you roll into them for too long.\nTo make matters worse, Black Bear Guai can and will utilize his black wind magic to teleport around the arena, and pop out of thin air in the middle of a two-hit charge attack you’ll need to evade with little warning.\nEven without the wind form, it can be hard to tell which moves the black bear is using when you’re right underneath him, so be sure not to get too far into your attacks that you can’t tell when he’s preparing a new attack.\nThere’s more than a few attack combos he can launch at close range, including two-hit swipes, which are sometimes followed by a raised foot slam afterward. Later in the fight, he can extend this combo with more slashes before finally slamming his foot down.\nHe can also simply belly flop down, requiring you to dodge to the side rather than backwards.This move can come from the front, as well as from the sides if he collapses on his side, meaning even if you aren’t attacking from the front you won’t automatically be safe.\nOne of the more easy attacks to punish will have him gallop around to your side before leaping into the air for a big diving attack. It will take him a few moments to get up off the ground and back into his neutral stance, which is a great time to use the Wight’s Spirit Attack to headbutt him for massive damage.\nFor most of this fight, your key strategy should involve picking your moments to attack wisely, waiting for his bigger slams that take him a while to get back up and unleash your combo attacks.\nHowever, once he’s at a bit less than half of his health, he’ll retreat away and let loose a roar as he slams the ground, engulfing himself in flames as several eruptions take over the arena. Dodge away from them, and if you find yourself burning, either roll repeatedly or use a cooling powder.\nThis is also a key moment to use the Fireproof Mantle from defeating the secret boss. It will not only negate a lot of fire damage, but slowly build your focus up over time to unleash more heavy attacks in your combos.\nOnce engulfed in flames, the Black Bear Guai will revert to his old tricks of turning into the black wind wisp and charging at you after a small explosion — only this time it will also deal fire damage. Be ready for him to zip back and forth quickly to catch you off guard.\nHe can also pull his familiar trick of turning into mist and then reappearing with a diving bodyslam (now on fire). If you see his black wind fly up, be ready for the attack and either dodge past him or Cloud Step away and retaliate as he struggles to rise.\nWhen he comes at you in his bear form, all of his attacks will now deal fire damage, and all of his slams will cause explosions in front of him when his attacks hit the ground. Dodging is now more important than ever, especially to the side of his attacks to escape their explosion range.\nRemember that you can also quickly evade his explosive slams by using the Cloud Step to teleport a short distance away, then race back into him for a Revealing Strike to deal a good amount of damage. Combo these with well-timed Immobilize to disrupt his combo attacks, and you can often knock him off balance with sustained heavy hits.\nEven with his fire damage buff, he’s not exactly immune to taking fire damage himself. If you’re in danger of being engulfed in flames and don’t have any more cooling powder, you can also use the Red Waves spell to transform, resetting your fire meter and building might to hit him with pogo jumps after dodging his attacks.\nThis fight will last awhile, so be sure to be mindful of your stamina and back off when you need to recover, or reposition yourself if you find yourself too close to any fire pits he’s created. It’s much better to wait and find a better avenue of attack than getting too reckless and being burned as a result.\nWhen he’s finally defeated, the Black Bear Guai will try and flee with the sense of the Great Sage, only for it to reject his escape attempt. As he realizes your true purpose, he’ll plead for mercy, blaming the Celestial Palace. It matters little, as the true object of your quest in the Black Wind Mountain is now yours - The Craving Eyes Relic."
+    },
+    {
+      "fused_score": 0.4301816165447235,
+      "bm25_score": 0.0,
+      "dense_score": 0.6145451664924622,
+      "metadata": {
+        "h1_content": "Kang-Jin Star is a required Yaoguai King boss fight, and the first enemy you'll face upon reaching Turtle Island on the Bitter Lake in Chapter 3. You must defeat this boss in order to free a friend from two giant cymbals embedded in the peak above Turtle Rock\n* **Rewards:** Loong Pearl, Mind Core",
+        "chunk_index": 2,
+        "source_file": "94.Kang-Jin_Star.md",
+        "h2_title": "Where to Find Kang-Jin Star",
+        "h1_title": "Kang-Jin Star"
+      },
+      "document": "Kang-Jin Star is a formidable and umissable boss you'll need to defeat to free Zhu Bajie from being imprisoned in a giant pair of cymbls. You can reach this boss by making your way through the Pagoda Realm and through the Temple of Warding and out the back to a large slope you can slide down onto Turtle Island.\n### Kang-Jin Star Boss Fight and Guide\nLike the other Kang-Jin, expect this fight to involve a heaping helping of electricity, and stock up accordingly on Shock-Quelling medicine, or you'll be taking a lot of damage. Though all of her attacks involve lightning, some can come at close range while others come at a distance, meaning there are benefits to either Rock Solid or Cloud Step. Similarly, the new Ring of Fire Spell can help you retreat to a spot to heal, but won't protect against her projectiles, so it may be better to use Immobilize instead.\nWhen the battle starts, Kang-Jin Star will often summon small serpent-like electric projectiles to swim around her in the air before sending them your way. Watch her movement to see when she directs them so you'll know when to dodge their quick movement.\nThis boss doesn't move all that much, though she can teleport, meaning you'll be able to close the distance quite fast, but Kang-Jin Star will use a lot of spells to keep you at arms length.\nOften after proclaiming \"Tremors forge thunder\" she can create electrical spots on the ground to erupt with lightning after a moment. The problem is these rings will follow you for a moment before she enacts the strike, so again you'll need to watch when she crackles with light to know the strike is coming and dodge it. At the start of the fight you'll only have to dodge one, but over time she'll do more and more of these for the first part of her attack.\nShe'll often follow up these strikes by finishing her sentence with \"clashes form bolts\" and then toss a projectile straight at you from her hand, requiring a second dodge before can get close and retaliate.\nEven when you get in close range to fight, she has a few close-range lightning attacks to deal with. One starts with another mantra \"Spin...\" causing her to slash at you with lightning sweeps in two quick attacks, before performing a third attack while yelling \"and flush!\" This third attack can take the form of a floating downward slash, or creating a cross slash in front of her that moves outward. Whichever it is, a Cloud Step can let you bypass her attack by dodging to the side and then hit her from the flank.\nOther times, watch her hand movements when attacking up close -- if she waves them around with electric energy before holding them at her side, be ready for an extremely quick lightning burst she'll slam down in front of her to block your advance.\nAfter taking a bit of damage, she can teleport away to appear high up in the air. Often times, this will start by turning into a larger electrical dragon resembling Kang-Jin Loong.\nWhen she's far away, she'll roar to create a lightning storm of sorts, causing large spear-like projectiles to hit the ground with an electric explosion, and only a moment's warning for where they'll strike.\nLater on, Kang-Jin Star will appear much closer above you in her dragon form, and use a familiar tail slam to explode the ground around you. Luckily, not only can you dodge or deflect this, but you can then strafe to the right to attack the dragon's head before she transforms back.\nAnother terrifying attack she can commence when you're at close range comes when she proclaims \"Yield... to your true self!\". Floating in the air, she'll create a large electric dome around her that continues to expand, meaning you'll want to break off the attack and retreat to a safe distance.\nNote that the field will also generate an electric ring along the ground to reach even farther that you'll need to jump or pillar stance over - but it also only moves along a flat horizontal axis, and standing on rocks or slope can often cause it to go under you.\nWhen appearing to float up above you, watch carefully if she summons an electrical imbued spike in her hand. She'll fly down close to throw it at the ground, and even if you dodge you'll need to watch for when it creates a tremor to explode the ground around it.\nAt around half health, she'll start to get madder, and teleport high up to summon several groups of electrical bolts that will fly out in small clusters to track you down. You can't deflect them with your staff, so either use Cloud Step or stick to dodging.\nAfter this, she'll trigger a thunderstorm that darkens the arena, filling you the area with static electricity and most likely giving you the Shocked status effect. Take a moment to use a Shock-Quelling medicine.\nRight after she inflicts you with Shock, she'll trigger an even bigger lightning storm to try and maximize her damage against you, which is another good time to make yourself scarce with Cloud Step, and otherwise keep running around to avoid the attacks.\nExpect her to get more aggressive in this second half, expelling more lightning at the end of some of her close-combat attacks that require more dodging and less room for counters. You can still use Immobilize to keep her from floating away, however.\nAnother move she can now perform in her enhanced state is to expel a bunch of those serpent-like electric projectiles straight up from her body, which will twist in the air before coming back down to track you, and will require you taking some evasive action.\nFinally (and possibly most terrifyingly), she can hover high into the air and create a giant group of her electrified spears all around her, sending volleys of them outward in several directions to track you down. Try not to panic, and use Cloud Step to give her the slip, or keep strafing and dodging as much as you can.\nAfter the spears have been thrown out from around her, she'll summon one last giant spear in her hand, and leap down towards you to pierce you with it.\nQuickly dodge to the side, and keep your distance as the embedded spear will explode after a short moment, sending rocks up all around it.\nThe good news is this attack is so powerful it will leave her incredibly drained, and give you plenty of time to retaliate with all your saved up focus points, a Spirit Attack, and anything else you can throw at her!\nAs long as your patient to wait for the right moments to get in close and attack, and make sure you're using shock-quelling medicine, you'll be able to come out on top. Even as Kang-Jin Star tries to flee in her dragon form, the Destined One will see to it that she crashes into the large cymbals, freeing the prisoner inside!"
+    },
+    {
+      "fused_score": 0.42609252929687497,
+      "bm25_score": 0.0,
+      "dense_score": 0.60870361328125,
+      "metadata": {
+        "h1_content": "The Black Wind Cave is the final region of Chapter 2's Black Wind Mountain in Black Myth: Wukong. Though it is a short area, it will prove to be a challenging one as you go up against the greedy King of the Mountain. Below you'll find a guide to the progressing through the cave to the mountaintop, as well as how to defeat the boss of this area in his two forms, the Black Wind King and the Black Bear Guai.\n* **Jump to A Section:**\n* **Cave Interior**\n- Black Wind King\n* **Outside the Cave**\n* **Bodhi Peak**\n- Black Bear Guai",
+        "h1_title": "Black Wind Cave Walkthrough",
+        "h2_title": "Yaoguai King Boss Fight - Black Wind King",
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "chunk_index": 4
+      },
+      "document": "The self-imposed King of the Black Wind Mountain has been waiting for you, and though he’s only facing you now in his human form, he’s got a lot of powerful attacks to watch out for.\nThe Black Wind King will start the fight with a jumping spear thrust, pausing in mid-air briefly before lunging forward, and powering his spear with the Black Wind to throw it into the ground in front of him as he lands.\nHe’ll often follow this jumping attack with two spins of his spear until it lands behind him, and give you a big opportunity to commence an attack of your own as he recovers from the move.\nAny time he empowers his spear with the black wind effect, you can bet he’ll move close to perform up to three big slash attacks in short succession. Always wait until the third attack lands before trying to counter, and use your Spirit Attack when you know you have room to land the hit.\nBe on your guard whenever you try to attack him head on, as his favorite attack at close range is taking a quick swig of his own gourd before breathing flames in front of him. A quick dodge can put you behind him, allowing you to continue your light attack combo as he finishes spraying the area in front of him.\nIf you see him raise one foot up, quickly Immobilize or dash to the side, as he’ll try to stagger you with a quick kick, and then race forward with his spear to keep charging into you for multiple hits that’s nearly impossible to get out of once he starts.\nHis most frustrating attack will come when he transforms into the Black Wind itself, becoming a wisp-like thing that floats around the arena. You’ll need to look carefully for the small “bursts” emanating from the wisp that denote its charge attack straight at you, and can happen in two quick dashes back and forth.\nOnce you see the wisp fly up, retreat away from the center of the arena where the Black Wind King will reappear in a large explosion. Take this time to heal up or use any consumable medicines you think might give you an edge.\nAfter losing about half his health, the Black Wind King will get even more aggressive with his titular wind, and start disappearing entirely in a gust without forming into a wisp. When this happens, retreat and regain your stamina, and be ready for the moment he appears, as he’ll likely do so in mid-combo attack.\nThese can include a length combo that he’ll usually start with a shove before stabbing his spear into the ground in front of him, then grabbing onto it to launch himself off feet first before quickly slicing downward at you, and then slamming his fist down for a massive explosion you’ll want to steer clear of.\nAfter his next Black Wind assault, be ready to transform using the Red Tides Spell, and charge up a dash attack the moment he lands in the center of the arena, and use it and the transformation spell’s pogo attack to perform a massive hit once you catch him after a teleport.\nCounter each of his teleports when his attacks complete, and you’ll soon defeat the Yaoguai King, forcing him to retreat as he yells for you to face his true form at the top of the mountain. However, in his retreat, he’ll leave behind some of his Black Wind, which the Keeper of the Mountain will harness and pass onto you, giving you a brand new spell: **Cloud Step**.\nThis spell will allow you to vanish while dashing forward, creating a copy of yourself that enemies will target. While in this mist-like form, you’ll be invisible for a short duration, and attacking will execute an Unveiling Strike for increased damage while catching foes off guard!\nBe sure to thoroughly explore this cavern temple after the boss retreats, as there’s plenty of loot to find. Start by checking the far corners to the right when looking back at the entrance you came in through. Look for a group of large pots for one with a golden glow, and break it open to find an **Awaken Wine Worm**. These upgrades can be given to the Shen Monkey back at the Marsh of the White Mist to increase the amount of healing each charge of your Medicine Gourd’s drink will recover!\nYou should also look to the right of where the Black Wind King was standing next to the holder for his spear at the start of the battle, where you can find a small wooden table next to two bells with a box. Open it to find an **Agate Jar** — a Curio you can equip.\nCheck the sides of the cave to find some Jade Lotus and Aged Ginseng, then head to the far end to sidle through an exit. This disguised loading screen will turn the day into dusk as you find yourself closer to the top of the mountain."
+    },
+    {
+      "fused_score": 0.4246750235557556,
+      "bm25_score": 0.0,
+      "dense_score": 0.6066786050796509,
+      "metadata": {
+        "h1_title": "The Stone Monkey",
+        "chunk_index": 1,
+        "source_file": "160.The_Stone_Monkey.md"
+      },
+      "document": "The Stone Monkey is one of the main and final bosses you'll fight Chapter 6 of Black Myth: Wukong. This multi-phase battle is a challenging fight that brings you toward the conclusion of the game."
+    },
+    {
+      "fused_score": 0.42412853240966797,
+      "bm25_score": 0.0,
+      "dense_score": 0.6058979034423828,
+      "metadata": {
+        "h2_title": "How to Find Gold Armored Rhino",
+        "h1_content": "Gold Armored Rhino is one of the main Yaoguai Chiefs you'll need to find in Chapter 6 of Black Myth: Wukong. You can find it at the Rhino Watch Slope, which the Feng-Tail General will conveniently take you to.",
+        "chunk_index": 2,
+        "source_file": "154.Gold_Armored_Rhino.md",
+        "h1_title": "Gold Armored Rhino"
+      },
+      "document": "Once you've completed the stamina and health test from the Feng-Tail General, drop down from it and activate the nearby Keeper's Shrine. You'll see a field straight in front of you that's strewn with soldiers and fire.\n### Gold Armored Rhino Boss Fight and Guide\nThe key to making this fight as easy as possible is to break the Rhino's horn. You want to do this as quickly as possible, so we'd recommend going in with the Wandering Wight Spirit equipped. Speed is essential here, as you'll need to hit the Rhino head-on to break the horn.\nOnce its horn is broken, it’ll try to get away from you. Use Immobilize if needed to keep the Rhino in place, then quickly use Wandering Wight to smash the horn. Follow this up with Pluck of Many and the Plantain Fan to knock the Rhino over repeatedly and overwhelm it with your duplicates.\nWhen you can't use the Wandering Wight, you need to build focus quickly. Alternatively, just keep holding charge until you’ve built your focus up. If you’re building your focus up naturally, then it’s worth using Immobilize when it's ready again to get the Rhino to stand still so you'll have more chance of hitting your target. You don't want to waste your attacks in this, otherwise, you could be in for a lengthy fit.\nThough you can do damage by hitting the Rhino in other areas, there’s little point in doing so unless you want the fight to last a long time. If you miss hitting the horn, you can still attack it. Avoid hitting its face and instead focus on hitting it from behind. This will annoy it, and it will buck to try and kick you with its back legs.\nBut if you’re holding charge to build it up, wait until the Rhino is coming toward you or pauses for a moment, and then unleash the attack. One of the best times to hit is when it's moving slowly, with sparks appearing around its horn.\nUnfortunately, it won't be very long until lots of lightning starts to appear around the Rhino. When this happens, it will rear up and more lightning will start to strike the ground all around the field. This means that the horn is about to regrow, and you'll need to prepare to break it again.\nBeyond this, expect attacks where it will charge at you. There are rocks you can use in the arena to hide behind for a little while. However, once these are destroyed, you'll need to dodge out of the way. When it's close to you, it will also try to swipe at you by pulling its head back, then swinging it to the side to catch you with its horn. These are great moves to dodge and build up focus if you've unlocked the ability to do so in the skills tab.\nLastly, you can expect a few projectile attacks from the Rhino as well. When it puts its horn down to the ground and drags along it, it will flick rocks up at you. Usually, these are five rocks at a time and you can move out of the way of them easily if you're not too close to the Rhino.\nThe fight is very much a rinse-and-repeat situation, where you'll just want to try and hit the horn as much as you can to try and break it."
+    },
+    {
+      "fused_score": 0.4241001605987549,
+      "bm25_score": 0.0,
+      "dense_score": 0.6058573722839355,
+      "metadata": {
+        "h1_title": "The Great Sage's Broken Shell",
+        "chunk_index": 1,
+        "source_file": "161.The_Great_Sage's_Broken_Shell.md"
+      },
+      "document": "The Great Sage's Broken Shell is one of the main and final bosses you'll fight in Chapter 6 of Black Myth: Wukong. You'll jump into this fight as soon as you finish against The Stone Monkey, and it's the final one needed to see the ending of the game."
+    },
+    {
+      "fused_score": 0.4216246366500854,
+      "bm25_score": 0.0,
+      "dense_score": 0.6023209095001221,
+      "metadata": {
+        "h2_title": "Boss Fight - Zhu Bajie",
+        "h1_content": "The Webbed Hollow is the second main area of Black Myth: Wukong's Chapter 4, concluding with the lower portion of the large underground cave system. Below you'll find a guide for the third and final lower area of The Webbed Hollow, including where to find the secret Yellow Loong and frog boss, and rescue Zhu Bajie from the clutches of the Violet Spider.\n* **Jump to a Section**\n* **Relief of the Fallen Loong**\n* **Lower Hollow**\n- Yaoguai Chief - Baw-Li-Guhh-Baw\n* **Hut of Immortality**\n- Boss Fight - Zhu Bajie\n* **The Purifying Spring**\n* **The Gathering Cave**\n- Yaoguai Queen - Violet Spider\nDue to the length, complexity, and number of bosses scattered throughout the Webbed Hollow section of Chapter 4, this particular region walkthrough will be split up into three parts with each section largely covering a major floor level of the hollow.",
+        "h1_title": "Webbed Hollow - Lower Hollow Walkthrough",
+        "chunk_index": 7,
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "Your old friend Zhu Bajie is not exactly himself, and now that he's been bewitched, you'll have to beat some sense into him. This is no easy task, as the scrappy little pig once journeyed with Wukong himself. This makes him a wily fighter, if a bit unorthodox.\nZhu Bajie prefers to attack with his special 9-pointed rake, and while it may look silly, it's absolutely dangerous. He can swing it in wide arcs in a few different ways, but he usually has a slow wind-up at first that you can dodge away from.\nWhen his rake glows red, he'll charge up his rake attacks with explosive force. These will usually send you reeling back if you try to deflect them (or at the very least not stagger the boss), and if they hit the swings cleave into the ground, they'll cause waves of force to explode outward from his swings.\nHe can also perform a tricky move to counter where he jumps into the air, and pauses for a moment before slamming down with his rake. He'll immediately slide past you, pivoting to slam down again when you think you've evaded the attack.\nHe can also steal a trick from Guangzhi and use his rake like a pogo stick, slamming down with it before hopping up and spin into another downward slash attack.\nWhen he starts spinning his rake in a low, wide arc, he can continue to spin until turning into a literal tornado. It can be hard to dodge at first, but once you do he'll have a hard time course-correcting, and you can follow his path until he spins himself dizzy.\nQuickly move in to make use of his stunned state, but you should probably try and attack from the sides, as he can sometimes react to the spinning by throwing up all over you... which isn't great.\nThanks to his clumsiness, and that he's prone to stumbling back and falling when staggered by big hits, you'll have a lot of opportunities to unleash your charged up hits and Spirit Attacks on him, but you'll still want to be ready to go on the defensive any time you see him flare up with energy.\nOnce you've dealt enough damage to clear his health bar, Zhu Bajie will flee the Hut of Immortality. The battle isn't exactly over, but you will get some experience and will for surviving the encounter.\nThere actually isn't anything more you can do in the Hut of Immortality, as all the doors are sealed. However, when you return to the Shrine outside, you'll find a new cave path has been carved out that leads outside to a large muddy hole.\nYour battle with Zhu Bajie isn't over. In fact -- it's about to get a whole lot harder."
+    },
+    {
+      "fused_score": 0.42134150266647336,
+      "bm25_score": 0.0,
+      "dense_score": 0.6019164323806763,
+      "metadata": {
+        "source_file": "90.Macaque_Chief.md",
+        "h1_title": "Macaque Chief",
+        "chunk_index": 2,
+        "h1_content": "The Macaque Chief is a required and recurring Yaoguai Chief miniboss fight that you can encounter multiple times in Chapter 3 of Black Myth Wukong. Located in both the Snowhill Path, Pagoda Realm and Thunderclap Temple, this tricky opponent is hard to pin down.\n* **Rewards:** Will, Ring of Fire Spell (Second Encounter), Refined Iron Sand, Random Materials, 1847 Experience (Final Encounter)",
+        "h2_title": "Where to Find the Macaque Chief"
+      },
+      "document": "As a required boss fight, you'll encounter the Macaque Chief in multiple points when exploring The New West and progressing to reach the Sage's Will held by Goldenbrow.\nThe first time you'll encounter this enemy is early in the Snowhill Path as you reach a plateau along the Snowclad Path after you spot the monkey awakening the Frozen Corpses.\nOnce defeated, the Macaque Chief will flee, only to appear later on in the Pagoda Realm after you have escaped the prison. You'll find him just inside the Warding Temple, harassing the Wise Master until you intervene.\nAfter a second defeat, you'll face him one last time near the end of the chapter, in-between two bouts that you'll have with the end boss, Yellowbrow.\n* First Encounter\n* Second Encounter\n* Final Encounter\n### Macaque Chief Mini-Boss Fight and Guide\nMany of his attacks inflict Frost, and if your bar fills, you'll have extremely reduced mobility and be unable to dodge many of his attacks. Plan ahead by crafting or buying Body-Warming Pills to offset this.\nThe Macaque Chief is fairly proficient with the giant curved blade he wields, and begins the fight by slamming it down to send a vacuum slice projectile right at you.\nHe can also heave his blade around that will send his body spinning, attacking with two quick spinning slice attacks. Often times he'll end up holding the blade with his foot, and perform a final upward slash as he backflips, sending out another projectile slash.\nHis one major attack will have him jump into the air and slam his blade into the ground, and then perform series of quick claw swipes in front of him with surprising reach, all while keeping close to the blade behind him -- meaning he can't really pivot if you dodge and attack from the sides.\nHe'll step back to grab the sword with his foot and jump onto its hilt, before preforming a quick roll along the ground to drag the sword in a whirlwind slice with a large reach to it, followed by a final downward slam, so don't press your attack too hard during this combo, or Immobilize him before the second part of his combo.\nA longer deadly combo attack he can employ comes with three quick slashes ending in a jumping upward slash. After a brief pause in the air, he'll use his foot to send the blade slamming down vertically, and then yank it back up in an arc for a final two-hand diagonal slice attack. Your Rock Solid won't always stagger him mid-combo, so it's better to wait and parry the final slice so you can retaliate faster.\nIf he begins to hold the blade in both hands, prepare for an extended attack with three alternating slices ending in an upward swing with a long delay. When he finally brings the blade down, he'll do so in a spinning multi-hit slash, followed by a final slam to emit a projectile slash.\nOnce you get him to around half his health, he'll suddenly jump backwards in retreat, and start putting his hands together to signal mercy and defeat.\nDo not be lured in by this gesture, as it's all an act -- as he'll eventually look up and use his tail to bring the blade up in an upward slash with a projectile slice at you!\nFinally, if you spend to much time dishing out damage to his face, he'll eventually counter with an unexpected move: puking on you. This will deal an immense amount of poison buildup, so be ready to Immobilize or dodge around behind him.\nWith his small frame, the Macaque Chief is fairly susceptible to being staggered with charged up heavy strikes. Build up your focus from light attack combos when dodging him, and then knock him down with big hits or after deflecting his moves.\n### Second Encounter - Warding Temple\nWhen you fight him a second time, he'll largely have the same moves, but as an added bonus for this fight, you can actually use the Ancient Master's circle of fire to your own advantage, as the Macaque Chief can't move through it. If you ever see him preparing for a big series of slashes or need to get away and heal simply move to the opposite side of the circle, and his attacks won't reach you.\n### Final Encounter - Mahavira Hall\nFor this last bout with the Macaque Chief, your friend Zhu Bajie will be here to help, but will warn you that the sack's magic draws out evil to empower this foe beyond his normal limits.\nEven though you'll have the help of a friend, don't expect this to be an easy fight, as the Macaque Chief hits harder than ever with his evil sword. On the plus side, your health, mana, and gourd will be fully replenished after the Yellowbrow fight, and if you are defeated here, you can re-enter the temple to skip the first fight and pick up where you left off.\nA lot of the Macaque Chief's attacks should look familiar, which is a good thing as you'll be able to accurately react and avoid his most common attacks.\nExpect him to employ his reliable sword stab where the claws out in front of him before grabbing the sword back with his legs to swing at you with, but the range will be greatly increased.\nHe also employs a lot of usual blade swipes, and his multi-hit spinning two-handed swings, which now create large projectiles slashes in front of him.\nLuckily, the Macaque Chief is just as prone to staggering as he was before, even more-so now thanks to the combined efforts of you and your ally, you can repeatedly knock him out of certain moves with well-times heavy hits that sends him toppling to the ground. A single focus point is you need to poke him off his sword when he stands on it!\nUnfortunately, it won't be long before the Macaque Chief makes an effort to rectify this, and takes to the air. He'll then send out two shadow versions of himself to fly down and strike you, but they actually stick around to fight!\nWhile it's tempting to leave the shadows to Zhu Bajie to fight on his own, you're much better off repositioning yourself to take on the clones (and you may even want to summon your own clones if you can find some breathing room.\nThe clones don't have a whole lot of health (but they can replicate most of his moves - including poison spewing!), so go all in and blitz them quickly with a combination of Spirits attacks and Transformation Spells like Ashen Slumber, getting in enough hits to detonate yourself and deal massive damage to everyone if possible.\nThe sooner you remove the clones from the fight, the sooner you'll be able to tag team the Macaque Chief again -- but be prepared for him to pull the similar trick later on if the fight is drawn out long enough.\nInstead of permanent clones, he can also fly up and create kamikaze versions of his shadow clones to fly at you for a single slash, while he prepares a mighty slash of his own as a third and final shadow comes your way.\nEven without clones, he can still fly up to charge his sword, and then charge you with a fast-diving slash attack that you can deflect head on to stop him in his tracks.\nIf you dodge instead, be ready for him to pivot into a jumping slash attack after landing, which will expel a cyclone of blade slashes around him after a short delay.\nAnother new move he can perform when jumping on his blade will be to launch himself into the air instead of slashing with it, which will expel a handful of projectiles feathers from his wings that will fly down at you quickly after hanging in the air for a moment. If you have the time, you can spin your staff, or just simply dodge as they will all reach you at the same moment.\nAfter you've defeated his clones and beaten the Macaque Chief one final time, you'll be able to leave the enchanted seed sack and continue your pursuit of Yellowbrow, but not in the way you might expect."
+    },
+    {
+      "fused_score": 0.42005496621131894,
+      "bm25_score": 0.0,
+      "dense_score": 0.6000785231590271,
+      "metadata": {
+        "h1_title": "Snowhill Path Walkthrough",
+        "h1_content": "Black Myth: Wukong's Chapter 3 begins in the freezing mountain trail toward The New West. Below you'll find a guide for the first major area of The New West: Snowhill Path, as well as how to win your first encounter with Macaque Chief, and defeat the mighty Kang-Jin Loong.\n* **Jump to a Section:**\n* **Frost-Clad Pat**\n- Yaoguai Chief - Macaque Chief\n* **Mirrormere**\n- Yaoguai Queen - Kang-Jin Loong\nIn Black Myth Wukong's third chapter, the Destined One will travel far from the arid deserts to the snowy mountaintops of The New West, where you'll spy an odd character masquerading as a statue.\nOnce you've taken off your own disguise, you'll find yourself in a frozen cave full of giant statues with only one way forward. That way is blocked by a tough looking new enemy, the Monk Supporter.\nThese foes are fairly slow but durable, and will use the large stones they carry to try pummeling you with. Thankfully, they are fairly susceptible to being deflected with Rock Solid.\nHead up the stairs at the end of the path to reach a high ledge in the cave, and on the way down you'll meet another new enemy. These Cyan Bats like to cling to ceiling and drop down to ambush you. While they are way less durable than the Swift Bats of the Yellow Wind Ridge, they can dive at you with their spears, or send ice attack projectiles your way that will try to inflict you with frostbite. If they try to dart out of reach, use the Thrust Stance to chase them down.\nBe sure to look to the left as you head down from the ledge, and you'll find a small pool of water with some Jade Lotus, and another Monk Supporter guarding a**Small Chest** , likely containing some Cold Iron Leaves and other materials.\nHead upwards to a break in the cave as the snowy wind billows down, and prepare for the low visibility to mask another Cyan Bat hiding around the corner.",
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "h2_title": "Yaoguai Queen Boss Fight - Kang-Jin Loong",
+        "chunk_index": 4
+      },
+      "document": "A majestic and terrifying Loong Dragon, Kang-Jin Loong will fly about the arena, making her a tricky foe to pin down. Even when she returns to a \"resting\" state, she'll usually be off the ground, and will regularly pull back her head out of reach. Expect her to deal a lot of shock damage, so stock up on shock-quelling medicine or you'll be taking double damage for a lot of this fight.\nKang-Jin Loong will often begin the fight by racing right at you headfirst, so be ready to dodge to the side. If you can time things right, Immobilize can pin her in place long enough to get some hits in.\nGet your hits in on her face when she returns to float in front of you, and be ready for the boss to whip around and prepare new attacks.\nIf she starts to rapidly fly in circles, dodge back and you'll avoid a whirlwind attack that has a fairly large range outside of her actual body.\nShe can also lunge toward you while clawing the ground on both sides of her body as she passes. Each spot she hits will erupt with a bolt of lightning, so you'll need to avoid her charging body without rolling into these spots on accident, and be ready for a secondary charge from above as she does it again.\nCertain times, her slamming attacks to create lightning strikes can end with her making a quick spin to emit a blast of lightning from her mouth. She'll pivot slowly to spread the breath in front of her, but this can be avoided by gaining height using the Pillar Stance.\nIf she slams a claw into the ground without flying around, it means she'll drag that claw towards you, building up energy to send an electric shockwave in your direction, but it can be easily dodged to the side.\nHowever, this is just part one of her attack, as after a delay she will slam down with her tail for a massive attack -- but it can be deflected with Rock Solid.\nAfter her tail slam, you'll have the opportunity to retaliate and hit her tail before the boss can re-orient her body, so make the most of these moments to use Spirit Attacks while its on the ground.\nAnother wild tail slam attack will come when the boss rapidly spins in a front circle while facing you, building up momentum from several rotations to finally slam their tail down from above.\nBe wary when Kang-Jin Loong begins to roar and emit lightning all around, as they can perform an attack to summon a series of lightning strikes along the ground. They'll track your position, so keep strafing and dodging to outpace them, and don't worry about fighting while in this evasive mode.\nOther times, with a particularly loud roar, the boss will summon a giant circle of lightning strikes all around them. They only hit a few times in different spots, and usually at a fair distance from the boss, so pursuing it and keeping close is often the way to go.\nMuch of this fight is about patience and waiting for the right time to strike back, as you don't want to waste time swinging wildly when there's no hope of reaching the boss. Let them come to you, and look for the right moments with stationary claw swipes or tail slams to deflect with Rock Solid for a better chance to stagger them.\nUsing the Pillar Stance is a great bet for this fight since you'll have both increased height and range on your strikes even if your lock-on isn't on the exact right spot that might cause your Thrust Stance to miss. Hit them hard enough with a few Focus Points banked, and you can often send her staggering to the ground.\nAny time you manage to knock the dragon to the ground, quickly capitalize on the moment with Spirit Attacks and as many hits as you can unleash, using Immobilize to keep her grounded for a long as possible.\nWhen you finally deplete the bosses health, you'll send her into the icy depths below the lake.\nUnfortunately, you'll also be sent deep down, and after a cutscene, you'll find yourself in a terrifying jail known as **The Pagoda Realm**."
+    },
+    {
+      "fused_score": 0.4196591377258301,
+      "bm25_score": 0.0,
+      "dense_score": 0.599513053894043,
+      "metadata": {
+        "h1_title": "The Stone Monkey",
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "h1_content": "The Stone Monkey is one of the main and final bosses you'll fight Chapter 6 of Black Myth: Wukong. This multi-phase battle is a challenging fight that brings you toward the conclusion of the game.",
+        "source_file": "160.The_Stone_Monkey.md",
+        "chunk_index": 6
+      },
+      "document": "This fight has two phases, so be prepared for a tough battle and think about how you manage your Gourd and Spell usage throughout. You'll want to take in medicines that include Body-Warming and Body-Cooling Powder, as well as those that strengthen your attacks such as Enhanced Tiger Subduing Pellets and Loong Aura Amplification Pellets. You might prefer other medicines depending on the build you're playing with, such as the Mirage or Life-Saving Pill.\nThe first thing to note is that the Stone Monkey, like other Stone enemies, is resistant to elemental attacks, so the best thing you can do here is have a build that focuses on high attack strength and increasing the chances of critical attacks. His resistance to these attacks should also influence the Transformation you take into the fight with you – we'd recommend Ebon Flow or Azure Dust, which can both deliver heavy blows.\n### The Stone Monkey Phase One\nDuring the first phase of the fight, the Stone Monkey will generally try to attack with a combo of punches. These can be avoided but it's best to use dodges to build up your focus quickly. Speed is key for this first phase, to keep as many of your medicines and Gourd uses available for the second phase.\nHe will also leap up and pound his fists down onto the ground, causing a shockwave of rocks immediately around him. As long as you dive out of the way when he goes to land or step back from him slightly, you can avoid this attack.\nWhen his health is down to around 70%, he will start to disappear occasionally and quickly reappear to catch you off guard. You can watch the ripples in the water to see where he'll approach from and quickly evade.\nThis will also be the time when he starts to glow slightly, indicating that his attacks will begin to differ. You'll now see that when he punches down on the ground, shockwaves will be sent out. You can jump or roll over these to dodge them.\nAlong with this move, you'll see that he will sometimes end the combo by keeping his hand in the water after punching down. The ground will start to pulse and he'll pull his first up, causing a shockwave of rocks to go upward.\nTwo other attacks happen less frequently, but go on for longer and can be more dangerous. The first one is that now and then, he'll flash gold and your attacks will repel.\nHe'll freeze at this moment, and it can seem like a time to strike, but he's actually preparing to grab you. If he's able to, a small cutscene plays where you're thrown and slammed on the ground either side of him. The second attack is when he goes berserk and starts slamming his fists down on the ground around him more violently and quicker than his usual attack.\nYour aim during this portion of the fight should be to dodge attacks while building focus, and max out the four Focus Points as soon as possible. With Wukong's armor and staff, these won't deplete, so you can land impressive heavy attacks with the staff.\n### Stone Monkey Phase Two\nWhen you've depleted his health bar, a cutscene will play. The Stone Monkey's arms will start to glow, and suddenly, they'll be ablaze. This is when the second phase of the fight starts, which is far more difficult, and his health bar will be fully replenished.\nThe important thing to remember for this second phase is that the attacks he performs don't really change from the first phase. He just replaces the rocks with fire and ice. But the trickiest part of the fight is how quickly and often he switches between the use of frost of fire.\nThere are multiple things to consider if you're struggling with this portion of the fight, such as taking in the Fire Vessel to help protect against burn damage, and the Body-Cooling and Body-Warming Powders we mentioned earlier.\nThe Plantain Fan is also a good option, to remove the elements from him and knock him back while you follow up with your own attacks. It at least buys you some time to take down a chunk of his health without retaliation.\nIt's still worth focusing on heavy attacks and increasing your Critical Hit chances to finish the fight quickly in this second phase. If you stick with using Wukong's armor and staff, your Critical Hit chance will increase with Spells, so it's worth unleashing them in this second phase – particularly as they'll also receive a reduced cooldown buff.\nAround the halfway mark of this second phase, things get even more complicated. The Stone Monkey will reach for a hair and perform his own version of the Pluck of Many spell. He'll split in two, with two health bars appearing on screen. When this happens, you'll now experience both fire and ice at the same time, with each monkey alternating between the two elements.\nThankfully, the attacks won't vary hugely here so you should be familiar with them at this stage. But you will need to keep shifting your attention between the two enemies as each one takes the lead.\nSome more projectiles are brought into play here, however. Occasionally, one of the monkeys will pull up a large rock from the ground and throw it at you, or you'll see one prepare to throw an orb of ice followed by an orb of fire at you.\nThe final part of this move is typically an even larger orb of fire will be thrown your way. This will mean that you can't spend all your time as close to them as possible, and will need to dip back at times to easily avoid these attacks.\nAt this stage, it's worth throwing out your spells like Pluck of Many to overwhelm the two enemies and using Immobilize to keep one in place, while you target the other.\nWhen the Stone Monkey's health bar has been depleted, he'll face off still against The Destined One. A cutscene will see the Destined One hold his own against the giant monkey, sending our duplicates to put an end to the creature.\nAs it staggers back and breaks down into stone, electricity will form around it and the Great Sage's Broken Shell will appear. Despite going straight into this fight from the Stone Monkey, all your Spells, Gourd uses, and health will be replenished."
+    },
+    {
+      "fused_score": 0.4195723533630371,
+      "bm25_score": 0.0,
+      "dense_score": 0.5993890762329102,
+      "metadata": {
+        "h1_title": "Boss List and Guides",
+        "chunk_index": 1,
+        "source_file": "55.Boss_List_and_Guides.md"
+      },
+      "document": "Black Myth: Wukong will have you retracing the journey of Sun Wukong, and along the way you'll face an overwhelming amount of deadly Yaoguai Bosses that are as dangerous as they are formidable. This page lists all known Yaoguai Chief and Yaoguai King Bosses found in Black Myth: Wukong, including where to find secret bosses and strategies to defeat them."
+    },
+    {
+      "fused_score": 0.2743058739493082,
+      "bm25_score": 0.9143529131643608,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "h1_title": "Chapter 1 Secret - Ancient Guanyin Temple Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "The Ancient Guanyin Temple is a Secret Area found in Chapter 1's Black Wind Mountain of Black Myth Wukong. Below you'll find a guide to accessing the temple with all three bell locations, and how to defeat the secret Yaoguai King boss, Elder Jinchi. \n\nThis Chapter 1 Secret can only be accessed by ringing three large bells found around Black Wind Mountain, and will transport you to a different location to fight the secret boss that possess a magical item that is instrumental in defeating the Black Wind King."
+    },
+    {
+      "fused_score": 0.27331818081077297,
+      "bm25_score": 0.9110606027025766,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 1 Secrets",
+        "h1_content": "The secrets start from the very first chapter of the game, and there's not one but two hidden bosses to uncover as you explore. The first is Elder Jinchi and the second is Red Loong. There are also Transformation Spells and missable Spirits that you'll want to bag before you wrap up the chapter.",
+        "h2_title": "Secret: Ancient Guanyin Temple - Elder Jinchi and the Fireproof Mantle",
+        "chunk_index": 12
+      },
+      "document": "If you find and**ring the 3 bells in Chapter 1** you'll automatically be transported to a secret version of the Ancient Guanyin Temple. When you get there, you can fight the Yaogui King Elder Jinchi, who resembles the Wandering Wight Spirit. Defeating him earns you the Fireproof Mantle Vessel, which can be a huge help in this Chapter.\n### Relevant Guide Pages\n* How to Unlock the Chapter 1 Secret Area\n* How to Ring the Three Bells in Chapter 1\n* Chapter 1 Secret - Ancient Guanyin Temple Walkthrough\n* Elder Jinchi Boss Guide"
+    },
+    {
+      "fused_score": 0.2703950207050803,
+      "bm25_score": 0.901316735683601,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "270.Cat_Eye_Beads.md",
+        "h1_title": "Cat Eye Beads",
+        "h1_content": "The Cat Eye Beads iare one of the Curios items you can find in Black Myth: Wukong. Given its location in the game, it will likely be one of the first ones you find.\nWith the Cat Eye Beads equipped, you will get a slightly increased critical hit chance, which can provide a decent attack boost when you need it.\nCurios items in Black Myth: Wukong can't be upgraded, so you can't increase their strength. Therefore, if you want to increase their power or find a better item for your build, you will need to search them out and switch your Curios item from the Equipment menu.",
+        "h2_title": "Black Myth: Wukong Cat Eye Beads Location",
+        "chunk_index": 2
+      },
+      "document": "The Cat Eye Beads can be found by killing the Wandering Wight in the Forest of Wolves \\- Outside the Forest Shrine area in Black Wind Mountain. The Wight is located along the main path towards Guanyin Temple.\nYou need to defeat the Wandering Wight before ringing all three bells in Black Wind Mountain and killing Elder Jinchi. This secret boss in the Ancient Guanyin Temple will despawn the Wandering Wight, making the Beads unobtainable. You can also grab the Wandering Wight Spirit here too upon defeating him.\nThe Wandering Wight acts as a skill check boss early in the game, so don't be afraid to come back after you have levelled up, just don't kill Elder Jinchi.\nOur guide on how to ring all three bells in Black Wind Mountain will take you through how to find the secret area if you haven't already.\nFor even more guides and tips on finding all the items, be sure to check out our other guides. These include a breakdown of the Drinks locations, Soaks locations, where to find new Weapons, and all the Armor and Gear sets in the game."
+    },
+    {
+      "fused_score": 0.2655405624417224,
+      "bm25_score": 0.8851352081390748,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "9.Bamboo_Grove_Walkthrough.md",
+        "h1_title": "Bamboo Grove Walkthrough",
+        "h1_content": "The Bamboo Grove is the second main region of Chapter 1's Black Wind Mountain in Black Myth: Wukong. Below you'll find a guide to the progressing through the grove and learning how to cultivate Spirits, accessing a secret realm, as well as how to defeat the many bosses of this area that include Baw-Li-Guhh-Lang, Guangmou, and the Whiteclad Noble.\n* **Jump to A Section:**\n* **Back Hills**\n* **Snake Trail**\n- Yaoguai Chief - Baw-Li-Guhh-Lang\n- Yaoguai Chief - Guangmo\n* **Marsh of the White Mist**\n- Boss FIght - Whiteclad Noble",
+        "h2_title": "Black Wind Mountain’s Secret - Ringing the Final Bell",
+        "chunk_index": 6
+      },
+      "document": "Defeat the Wolves that guard this area, and you can find and ring the last bell in Black Wind Mountain. Doing so will allow you to be taken to a secret area with its own boss: **The Ancient Guanyin Temple**.\nIf you’re ready for a tough secret boss fight, you can enter the burned temple to face off against Elder Jinchi, and you can view strategies to defeat this boss here.\nOtherwise, return to the marsh and head through the structure the Whiteclad Noble was guarding to leave the Bamboo Grove behind and enter the final area of the Black Wind Mountain - **Black Wind Cave**."
+    },
+    {
+      "fused_score": 0.24769329012708294,
+      "bm25_score": 0.8256443004236098,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "199.How_to_Ring_the_Three_Bells_in_Chapter_1.md",
+        "h1_title": "How to Ring the Three Bells in Chapter 1",
+        "h1_content": "Black Myth: Wukong has plenty of secrets to uncover throughout the game, starting from the very first chapter. In Chapter 1, you’ll be asked if you’ve seen the three bells, but if you haven’t rung them yet and you’re stuck on how to find them all, here’s our guide on how to find and ring the three bells.\n* How to Find the First Bell\n* How to Find the Second Bell\n* How to Find the Third Bell\n* What Happens When You Ring the Three Bells?",
+        "h2_title": "What Happens When You Ring the Three Bells?",
+        "chunk_index": 6
+      },
+      "document": "Once you’ve rung them all, you’ll be transported to the Secret: Ancient Guanyin Temple, where you can fight Elder Jinchi."
+    },
+    {
+      "fused_score": 0.22922470540114925,
+      "bm25_score": 0.7640823513371642,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "63.Guangmou.md",
+        "h1_title": "Guangmou",
+        "h1_content": "Guangmou is a required Yaoguai Chief miniboss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located along the main path through the Bamboo Grove, this boss is a ranged fighter who moves quickly to evade you while filling you with poison strikes.\n* **Rewards:** Guangmou Spirit, Materials, 700 Experience, 520 Will",
+        "h2_title": "Black Wind Mountain’s Secret - Ringing the Second Bell",
+        "chunk_index": 3
+      },
+      "document": "As the boss falls, the Keeper will comment on the two fallen Yaoguai Guangmou and Guangzhi. Both monks apparently aided an Elder named Jinchi to burn down the temple and the monk within alive — but that’s not all they share: Just up the sloping stairway path to the left of the way forward, you can find a second large bell that you can ring. Something ominous seems to be responding to the sound of these bells."
+    },
+    {
+      "fused_score": 0.22807171732476278,
+      "bm25_score": 0.7602390577492093,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "200.How_to_Unlock_the_Chapter_1_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 1 Secret Area",
+        "h1_content": "Black Myth: Wukong is full of secrets, including hidden areas that can only be unlocked through solving a puzzle or finding a key item. One such secret area is in Chapter 1 and requires ringing three bells to access it. On this page, you'll find information on how to find each of the three bells and what awaits you in the hidden temple.",
+        "h2_title": "How to Enter the Secret Area in Chapter 1",
+        "chunk_index": 6
+      },
+      "document": "Once you've rung the three bells, you'll be automatically transported to the Secret: Ancient Guanyin Temple. Go up the stairs and there will be a Keeper's Shrine for you to interact with. You can then proceed, where you can take on Elder Jinchi the secret boss of the area.\nWhen the fight is over, you'll be taken back to the bell that was near the Whiteclad Noble in the Marsh of the White Mist.\nYou can now interact with the wolf that hangs from the nearby tree, to pick up the Fireproof Mantle."
+    },
+    {
+      "fused_score": 0.22503141660717882,
+      "bm25_score": 0.7501047220239294,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 1 Secrets",
+        "chunk_index": 2
+      },
+      "document": "The secrets start from the very first chapter of the game, and there's not one but two hidden bosses to uncover as you explore. The first is Elder Jinchi and the second is Red Loong. There are also Transformation Spells and missable Spirits that you'll want to bag before you wrap up the chapter."
+    },
+    {
+      "fused_score": 0.2226350340486753,
+      "bm25_score": 0.742116780162251,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "167.Secret_Bosses_in_Black_Myth_Wukong.md",
+        "h1_title": "Secret Bosses in Chapter 1",
+        "h1_content": "Chapter 1 has two secret bosses for you to take on. The first can be found in the chapter's secret area Secret: Ancient Guanyin Temple; the second, you'll find behind a waterfall, but only after collecting the Loong Scales from Chapter 2.",
+        "h2_title": "Elder Jinchi",
+        "chunk_index": 8
+      },
+      "document": "To access the secret version of the Ancient Guanyin Temple, you'll need to ring 3 bells that are guarded by 3 other bosses you'll encounter in Chapter 1. When you do this, you'll be automatically transported to the secret location, where you can fight Elder Jinchi. Defeating him grants you the Fireproof Mantle Vessel, which can be a huge help in this Chapter."
+    },
+    {
+      "fused_score": 0.21782679469910982,
+      "bm25_score": 0.7260893156636994,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "383.Silk.md",
+        "h1_title": "Silk",
+        "h1_content": "Silk is one of the rare Crafting Materials in Black Myth: Wukong, used to upgrade your armor and unlock entirely new armor sets. Despite the abundance of Armor and Gear sets in the game, Silk is a lot rarer and you will have to get through a decent chunk of the game to find more of it, or consistent supplies of it in the open world.\nBelow, you can find a breakdown of all the locations where Silk can be found throughout Black Myth: Wukong, the majority of which are in Chapter 2 - Yellow Wind Ridge and onwards.",
+        "h2_title": "Black Myth: Wukong Silk Locations",
+        "chunk_index": 2
+      },
+      "document": "Silk in Black Myth: Wukong can be found and obtained in the following ways:\n* Defeating Elder Jinchi in the Secret: Ancient Guanyin Temple in Black Wind Mountain ( requires all three bells to be rung in Black Wind Mountain)\n* Purchased from the Shrine Store within the Secret: Ancient Guanyin Temple area in Black Wind Mountain ( requires all three bells to be rung in Black Wind Mountain)\n* Randomly dropped from Yaoguai Kings, Chiefs, and enemies\n* Defeat Rat enemies and Spearbones in Yellow Wind Ridge and onwards\nThese are the most common and easiest ways to get Silk throughout the game. The material can also be farmed from Rat enemies and Spearbones easily. However, you will naturally get more Silk as you progress through the game's chapters, particularly once you reach Chapter 3 - The New West. At this point, you will likely have more Silk than you need."
+    },
+    {
+      "fused_score": 0.20302331385238975,
+      "bm25_score": 0.6767443795079658,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "462.Elder_Armourworm_Spirit.md",
+        "h1_title": "Elder Armourworm Spirit",
+        "chunk_index": 1
+      },
+      "document": "The **Elder Armourworm** is a foe that you will face off against in Black Myth: Wukong. Once you complete the tasks necessary to cultivate the Spirit, the Elder Armourworm will allow you to use some of its powers for a short time. On this page, we will go over everything you need to know about the Elder Armourworm, including where to find it, how to defeat it, and what power its Spirit gives you. \n\n  * Elder Armourworm Location\n* Elder Armourworm Fight\n* How to Get the Elder Armourworm Spirit"
+    },
+    {
+      "fused_score": 0.19835480943616096,
+      "bm25_score": 0.6611826981205365,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "7.Chapter_1_-_Black_Cloud,_Red_Fire.md",
+        "h1_title": "Chapter 1 - Black Cloud, Red Fire",
+        "h1_content": "Black Cloud, Red Fire is the first Chapter of Black Myth Wukong, taking place on Black Wind Mountain where the Destined One starts his adventure. This Walkthrough is divided up by the major regions in this chapter within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way.",
+        "h2_title": "List of Chapter 1 Bosses",
+        "chunk_index": 3
+      },
+      "document": "Below you will find a list of all known Bosses in Chapter 1 of Black Myth Wukong, in the order they are listed in the journal. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them.\nName | Location | Reward | Checkbox\n---|---|---|---\n**Yaoguai Chief Boss List** | **Yaoguai Chief Boss List** | **Yaoguai Chief Boss List** | **Yaoguai Chief Boss List**\nBullguard | Forest of Wolves (Front Hills) | Immobilize Spell Yarn x2 | **Bullguard**\nGuangzhi | Forest of Wolves (Outside the Forest) | Red Tide Spell Stone Spirit x1 | **Guangzhi**\nWandering Wight (Not Tracked in Journal) | Forest of Wolves (Outside the Forest) | Wandering Wight Spirit Cat's Eye Beads Stone Spirit x1 | **Wandering Wight**\nGuangmou | Bamboo Grove (Snake Trail) | Guangmou Spirit Blood of the Iron Bull Stone Spirit x1 | **Guangmou**\nBaw-Li-Guhh-Lang | Bamboo Grove (Snake Trail) | Baw-Li-Guhh-Lang Spirit Stone Spirit x1 | **Baw-Li-Guhh-Lang**\nYaoguai King Boss List | Yaoguai King Boss List | Yaoguai King Boss List | Yaoguai King Boss List\nLingxuzi | Forest of Wolves (Guanyin Temple) | Grey Wolf Mask Yarn x3 | **Lingxuzi**\nBlack Wind King | Black Wind Cave (Cave Interior) | Cloud Step Spell Yarn x3 | **Black Wind King**\nBlack Bear Guai | Black Wind Cave (Bodhi Peak) | Craving Eyes Relic Flame Ebongold Yarn x5 Silk x2 Stone Spirit x1 Yaoguai Core x1 Mind Core x1 | **Black Bear Guai**\nElder Jinchi | Ancient Guanyin Temple | Fireproof Mantle | **Elder Jinchi**\nRed Loong* | Forest of Wolves (Loong Claw Grove) | Boshan Censer Thunder Tail Loong Pearl x1 Mind Core x1 Silk x3 | **Red Loong**\nCharacter Boss List | Character Boss List | Character Boss List | Character Boss List\nWhiteclad Noble | Bamboo Grove (Marsh of the White Mist) | Jade Fang Yarn x3 | **Whiteclad Noble**\n*Despite appearing in Chapter 1, Red Loong cannot be unlocked until you have obtained a Key Item in Chapter 2."
+    },
+    {
+      "fused_score": 0.1918001449013207,
+      "bm25_score": 0.6393338163377357,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "320.Fireproof_Mantle.md",
+        "h1_title": "Fireproof Mantle",
+        "h1_content": "The Fireproof Mantle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you powerful, active abilities that completely change combat for a brief moment, enhancing your power, defense, and more.\nThe Fireproof Mantle has two effects. Having it equipped significantly increases Burn resistance, and grants immunity to Scorch damage from lava-covered terrain in the game. While, activating the Vessel in combat will, for a short duration after activation, grants Burn immunity and gradually increases Focus. There are specific lava-filled environments where this will be extremely effective.\nVessels come as they are, and as they are extremely strong already you should be more than able to feel the effect of the powerful abilities during fights and bosses. There are only a handful of them in the game, however, so you will need to seek them out by finding Black Myth: Wukong's many secrets and killing some of the Black Myth: Wukong secret bosses.",
+        "h2_title": "Black Myth: Wukong Fireproof Mantle Location",
+        "chunk_index": 2
+      },
+      "document": "The Fireproof Mantle can be found upon ringing all three bells in Black Wind Mountain and defeating Elder Jinchi in the Secret: Ancient Guanyin Temple area (secret boss) in Black Wind Mountain.\nThis will require you to search around for all of the bells which can be found in the Forest of Wolves and Bamboo Grove. Our guide has a full step-by-step walkthrough of where to find these bells and gain access to the secret Ancient Guanyin Temple area. Additionally, you can find our video guide below:\nVessels are one of the many items you can find scattered around the game across its chapters. For even more guides on some of the rarer materials, be sure to check out our guides on the Blood of the Iron Bull Locations, Mind Core Locations, Awaken Wine Worm Locations and Luojia Fragrant Vine Locations."
+    },
+    {
+      "fused_score": 0.1787688728245137,
+      "bm25_score": 0.595896242748379,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "319.Vessels.md",
+        "h1_title": "Vessels",
+        "h1_content": "Vessels in Black Myth: Wukong are a unique piece of equipment that offers both a passive and active ability when equipped. They are exceptionally strong and should be used when facing off against bosses or when you are in a spot of trouble during a fight. These Vessels are rare, and you will have to go out of your way to find them.\nThe passive ability usually provides a general stat boost in an area, while the active ability can be activated to provide a much stronger buff that can change the tide of a fight.",
+        "h2_title": "Black Myth: Wukong Vessels Locations",
+        "chunk_index": 2
+      },
+      "document": "Alongside our walkthrough, below, you can find a list of all the Black Myth: Wukong Vessels scattered throughout the game’s chapters, their passive and active abilities, and where you can find them. You can also check each one off as you collect them and, find a more detailed breakdown of each one and where to find them by clicking the individual links.\nImage | Vessel | Rarity | Qi Cost | Unlock Requirement | Activation Effect | Equipped Effect | Collected\n---|---|---|---|---|---|---|---\n| Fireproof Mantle | Legendary | High | Ring all three bells in Black Wind Mountain and defeat Elder Jinchi in the Secret: Ancient Guanyin Temple area (secret boss) in Black Wind Mountain | For a short duration after activation, grants Burn immunity and gradually increases FocusHighly effective in specific environments and against specific enemies | Significantly increases Burn resistance, and grants immunity to Scorch damage from lava-covered terrain | **Fireproof Mantle**\n| Wind Tamer | Legendary | High | Defeat Fuban in Secret: Kingdom of Sahali area (secret boss) in Yellow Wind Ridge. Requires the Sobering Stone from Yellow Sand Formation - Windrest Bridge area in Yellow Wind Ridge, a Jade Lotus, and the Arhat Gold Piece to complete the Boar-Man questline | Upon activation, massively increases damage reduction for a short duration and grants immunity to strong winds | Significantly increases damage reduction | **Wind Tamer**\n| Weaver's Needle | Legendary | High | In the Pool of Shaded Jade in The Webbed Hollow, defeat the Venom Daoist and then again later in the levelAfter defeating him to enter the Purple Cloud Mountain and kill The Duskveil boss to get the Vessel | Upon activation, conjure a needle that will track the enemies' movement | Significantly increases critical hit chance and critical hit damage | **Weaver's Needle**\n| Plantain Fan | Legendary | High | In the Flaming Mountains, complete the chapter and the Vessel will be given to you by Princess Iron Fan | Upon activation, conjure a tornado that can track and immobilize enemies | Moderately increases stamina recovery rate | **Plantain Fan**"
+    },
+    {
+      "fused_score": 0.15826454104374035,
+      "bm25_score": 0.5275484701458012,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "245.Bronze_Set.md",
+        "h1_title": "Bronze Set",
+        "chunk_index": 1
+      },
+      "document": "The Bronze Set of Armor and Gear in Black Myth: Wukong consists of four Rare pieces. It is advanced, with two special stats, and a Unique Effect too. The Bronze Set of Armor and Gear comes with: \n\n  * Bronze Monkey Mask (headgear) - 16 Defense, 3% Burn Resistance\n  * Bronze Brocade Battlerobe (body) - 29 Defense\n  * Bronze armguard (arms) - 12 Defense, 4% Burn Resistance, Performing light attack folling Evanescene directly triggers the finisher of light attack combo\n  * Bronze Buskins (legs) - 17 Defense\n\nThe Set Bonus for the Ebongold Set is: \n\n  * Evil Crasher - Deals addition damage to the enemy upon crashing their immobilization (2 pieces equipped)\n  * Upon crashing the immobilization of the enemy, massively reduces the cooldown for Immobilize spell (4 pieces equipped)\n\nThe full Bronze Set of Armor and Gear is located within the secret area of Chapter 1 - Black Wind Mountain. You can craft the pieces once you defeat Elder Jinchi in the Secret: Ancient Guanyin Temple area. To access this area, you will need to ring all three bells in Black Wind Mountain \n\nOur video guide below has a full breakdown of how to access this secret area: \n\nThe Bronze Set of Armor and Gear can be crafted, as it is the only way to get it. To craft it you need the following: \n\n  * 4 Yarn, 1 Silk, 810 Will - headgear\n  * 5 Yarn, 2 Silk, 2,100 Will - body\n  * 1 Yarn, 1 Silk, 810 Will - arms\n  * 2 Yarn, 1 Silk, 1,080 Will - legs\n\nThe armor can also be upgraded, with Silk and Cold Iron Leaves once you reach Chen Loong and open the Zodiac Realm in The New West in Chapter 3. \n\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Weapons locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.1394126892786257,
+      "bm25_score": 0.46470896426208574,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "113.Elder_Amourworm.md",
+        "h1_title": "Elder Amourworm",
+        "chunk_index": 1
+      },
+      "document": "The Elder Amourworm is an optional Yaoguai Chief boss fight that you can find during Chapter 4 of Black Myth Wukong. Located in the middle section of The Webbed Hollow, this creepy worm hides on an outer cliff past a trove of treasure. \n\n  * Rewards: Proto-Amourworm, Cold Iron Leaves, Silk, 1562 Experience, 1465 Will"
+    },
+    {
+      "fused_score": 0.13854400064376188,
+      "bm25_score": 0.4618133354792063,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "187.Proto-Amourworm.md",
+        "h1_title": "Proto-Amourworm",
+        "chunk_index": 1
+      },
+      "document": "The Proto-Amourworm is one of the many Key Items you can find in the latter half of Black Myth: Wukong, specifically within The Webbed Hollow. The item is incredibly important to Chen Loong's questline in The New West. \n\n_\"Every boon has its bane, every loss leads to gain.\"_  \n\nYou can find the Proto-Amourworm In The Webbed Hollow at The Verdure Bridge Shrine. Head towards the lanterns that are nearby and go down the pathway to the right. Behind here you can find some chests and another area further back. In this back area you will find the Elder Amourworm and upon its defeat, it will drop the item."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7806554019451141,
+      "bm25_score": 1.0,
+      "dense_score": 0.6866505742073059,
+      "metadata": {
+        "source_file": "65.Elder_Jinchi.md",
+        "h1_title": "Elder Jinchi",
+        "h2_title": "Elder Jinchi Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fb/Wukong_Guanyin_11.jpg",
+        "alt_text": "Wukong Guanyin 11.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for an optional boss fight against a character named Elder Jinchi in the game \"Black Myth Wukong.\" It explains that Jinchi shares moves with a previous boss but is more powerful. A key feature of the fight is the presence of wandering bronze-colored corpses in the arena, which are initially passive and can be killed by the player to regain a small amount of health. The guide details some of Jinchi's attacks, including spins, stomps, and an empowered palm blast.\n\nImage Summary:\nThis image captures a moment from the boss fight against Elder Jinchi. A player character, wielding a staff, confronts the large, golden, monstrous boss in a dark, ruinous courtyard. Elder Jinchi is depicted mid-attack, causing the ground beneath him to crack and glow while rocks levitate around him, visually representing the powerful stomp or tremor attacks described in the guide. The image serves as a visual aid, showing the player what to expect from the boss's appearance and the intensity of the combat.\n\nFollowing Text Summary:\nThe text continues the fight guide by describing Elder Jinchi's other attacks, such as a ground slam that creates shockwaves. It outlines two critical phases of the fight: one where Jinchi commands the corpses to chase and explode near the player, and another where he attempts to heal by absorbing the corpses, forcing the player to defeat them first. The guide concludes with final strategies for victory and lists the rewards for defeating the boss."
+    },
+    {
+      "fused_score": 0.7493276322235848,
+      "bm25_score": 0.9258889636563544,
+      "dense_score": 0.6736584901809692,
+      "metadata": {
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "h1_title": "Chapter 1 Secret - Ancient Guanyin Temple Walkthrough",
+        "h2_title": "Yaoguai King Boss Battle - Elder Jinchi",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/19/Wukong_Guanyin_4.jpg",
+        "alt_text": "Wukong Guanyin 4.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a secret boss battle from a walkthrough for \"Black Myth Wukong.\" To access this fight, the player must ring three bells in Black Wind Mountain, which transports them to the Ancient Guanyin Temple. The boss is a \"Yaoguai King\" named Elder Jinchi, who is described as a more powerful version of a previous enemy, the Wandering Wight.\n\nImage Summary:\nThis image depicts the beginning of the boss battle against Elder Jinchi. From a third-person perspective, the player character is shown facing the large, golden-skinned boss in a dark, stone courtyard. The arena is filled with numerous smaller, pale, zombie-like figures, referred to in the text as \"wandering bronze-colored corpses,\" which are a key mechanic in the fight.\n\nFollowing Text Summary:\nThe text provides a detailed strategy for defeating Elder Jinchi. It explains that the wandering corpses are initially harmless and can be killed to restore the player's health. However, at different phases of the fight, Jinchi will command them to chase and explode near the player, or he will attempt to absorb them to regain his own health. The guide details Jinchi's attacks and advises on how to counter them to win the fight and obtain the \"Fireproof Mantle Vessel\" reward."
+    },
+    {
+      "fused_score": 0.7387645039020385,
+      "bm25_score": 0.9487367183163454,
+      "dense_score": 0.6487764120101929,
+      "metadata": {
+        "source_file": "200.How_to_Unlock_the_Chapter_1_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 1 Secret Area",
+        "h2_title": "How to Enter the Secret Area in Chapter 1",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9f/Chapter_One_Secret_Area_%289%29.png",
+        "alt_text": "Chapter One Secret Area \\(9\\).png"
+      },
+      "document": "Preceding Text Summary:\nThis section of a guide for the game \"Black Myth: Wukong\" explains that after ringing three bells in Chapter 1, the player is transported to a secret area, the Ancient Guanyin Temple. Inside, they will find a shrine and can proceed to face the area's secret boss, Elder Jinchi.\n\nImage Summary:\nThis image serves as an introduction to the secret boss, \"Elder Jinchi.\" The character is a large, bald figure with spikes on his head, standing in a dark, temple-like setting. The text on screen identifies him by name in both English and Chinese characters, indicating the beginning of a boss fight.\n\nFollowing Text Summary:\nAfter the fight with Elder Jinchi is over, the player is transported back to a previous location. As a reward for defeating the boss, the player can then collect an item called the \"Fireproof Mantle\" from a nearby wolf."
+    },
+    {
+      "fused_score": 0.7080235029291955,
+      "bm25_score": 0.8524712407032145,
+      "dense_score": 0.6461173295974731,
+      "metadata": {
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "h1_title": "Chapter 1 Secret - Ancient Guanyin Temple Walkthrough",
+        "h2_title": "Yaoguai King Boss Battle - Elder Jinchi",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fb/Wukong_Guanyin_11.jpg",
+        "alt_text": "Wukong Guanyin 11.jpg"
+      },
+      "document": "Preceding Text Summary:\nThis text is a walkthrough for a secret boss battle in the \"Ancient Guanyin Temple\" against a \"Yaoguai King\" named Elder Jinchi. It explains that Jinchi shares moves with a previous enemy but is more powerful. The guide highlights a unique mechanic involving wandering bronze corpses in the arena, which can be killed to heal the player. It details some of Jinchi's initial attacks, including spins, stomps, and an empowered palm blast.\n\nImage Summary:\nThis image depicts the described boss battle against Elder Jinchi. The player character, armed with a staff, faces the large, golden, monstrous boss within the temple grounds. Elder Jinchi is shown in the middle of an attack, causing the ground to crack and rocks to levitate, which corresponds to the \"tremor and earthquake attacks\" or \"stomp attacks\" mentioned in the guide.\n\nFollowing Text Summary:\nThe text continues the boss fight strategy, describing more of Elder Jinchi's attacks, such as a ground slam that creates shockwaves. It explains that as the fight progresses, the previously passive corpses will become hostile, chasing the player and exploding. At half health, Jinchi enters a healing phase where he absorbs these corpses, and the player must kill them first to prevent this. Defeating the boss rewards the player with a special item, the \"Fireproof Mantle Vessel,\" which is advantageous for the chapter's final boss."
+    },
+    {
+      "fused_score": 0.6801653837574397,
+      "bm25_score": 0.7865281818353053,
+      "dense_score": 0.6345813274383545,
+      "metadata": {
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "h1_title": "Chapter 1 Secret - Ancient Guanyin Temple Walkthrough",
+        "h2_title": "Yaoguai King Boss Battle - Elder Jinchi",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e8/Wukong_Guanyin_6.jpg",
+        "alt_text": "Wukong Guanyin 6.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a secret boss battle against a \"Yaoguai King\" named Elder Jinchi, located in the Ancient Guanyin Temple. The guide explains that the fight takes place in an arena filled with wandering, bronze-colored corpses. Initially, these corpses are not hostile and can be killed by the player to regain a small amount of health, which is useful when avoiding the boss's tremor and earthquake attacks.\n\nImage Summary:\nThis image captures a dynamic moment from the boss fight against Elder Jinchi. The boss, a large creature with a pale, spiky head, is shown on the left, seemingly in the middle of a powerful attack that has kicked up a massive cloud of dust and debris. The motion blur across the screen emphasizes the speed and impact of the action. In the background, the shambling corpses mentioned in the text are visible amidst the chaos. The boss's name and health bar are displayed at the bottom of the screen.\n\nFollowing Text Summary:\nThe text details Elder Jinchi's various attacks, including spinning moves, stomps, and a ground slam that creates shockwaves. It describes how the fight evolves: at one point, the previously passive corpses become hostile and chase the player to explode. Later, the boss teleports away and attempts to heal by absorbing these corpses, forcing the player to race around the arena and kill them first. Defeating Elder Jinchi rewards the player with a special item called the Fireproof Mantle Vessel."
+    },
+    {
+      "fused_score": 0.6773136190864595,
+      "bm25_score": 0.7709298704376328,
+      "dense_score": 0.6371923685073853,
+      "metadata": {
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "h1_title": "Chapter 1 Secret - Ancient Guanyin Temple Walkthrough",
+        "h2_title": "Yaoguai King Boss Battle - Elder Jinchi",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/17/Wukong_Guanyin_7.jpg",
+        "alt_text": "Wukong Guanyin 7.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a walkthrough for a secret boss battle against \"Elder Jinchi\" in the Ancient Guanyin Temple. It describes the boss's attack patterns, which are similar to a previous enemy's. A key mechanic involves numerous wandering corpses in the arena, which are initially passive and can be killed by the player for a small health restoration. The guide advises on how to counter specific attacks, such as using an immobilizing ability to stagger the boss during his ground slam move.\n\nImage Summary:\nThis image depicts a moment from the boss battle against Elder Jinchi, whose name and health bar are visible at the bottom of the screen. The player character is on the ground, seemingly knocked down by a large, explosive attack originating from the boss. The arena, set in a dark temple courtyard, is filled with numerous glowing, shambling figures, identified in the text as wandering corpses that are central to the fight's mechanics.\n\nFollowing Text Summary:\nThe text describes the later phases of the fight against Elder Jinchi. After taking some damage, the boss will command the wandering corpses to attack the player by glowing and exploding. At half health, Jinchi will attempt to heal by absorbing these corpses as they walk toward him, forcing the player to intercept them. The guide concludes by mentioning the reward for defeating the boss: a special item called the Fireproof Mantle Vessel, which provides a significant advantage against the chapter's final boss."
+    },
+    {
+      "fused_score": 0.6596344857998978,
+      "bm25_score": 0.7323144772278903,
+      "dense_score": 0.628485918045044,
+      "metadata": {
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "h1_title": "Chapter 1 Secret - Ancient Guanyin Temple Walkthrough",
+        "h2_title": "Yaoguai King Boss Battle - Elder Jinchi",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2c/Wukong_Guanyin_9.jpg",
+        "alt_text": "Wukong Guanyin 9.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a walkthrough for the first phase of a secret boss battle against Elder Jinchi. It describes his attacks, which include spins, stomps, and a powerful jumping stomp. The guide also explains the role of the wandering corpses in the arena: initially, they are a source of healing for the player, but later, the boss can command them to glow and explode, turning them into a threat.\n\nImage Summary:\nThis image from the walkthrough shows the player character facing the boss, Elder Jinchi, in the \"Ancient Guanyin Temple\" arena. The boss, a large, bald, monstrous figure in robes, is captured mid-air with its hands together, seemingly performing the \"frighteningly fast jumping stomp attack\" described in the text. The setting is a dark courtyard in front of a traditional building, and the on-screen interface, including the boss's health bar, confirms this is a gameplay screenshot of the encounter.\n\nFollowing Text Summary:\nThe text describes the second phase of the fight, which triggers when Elder Jinchi's health is at half. He teleports, hovers in a praying pose, and tries to regain health by absorbing corpses that walk toward him. The player must kill these corpses first to prevent him from healing. Upon defeating the boss, the player is rewarded with the \"Fireproof Mantle Vessel,\" a special item that negates fire damage and is crucial for the chapter's final boss."
+    },
+    {
+      "fused_score": 0.45009332895278925,
+      "bm25_score": 0.0,
+      "dense_score": 0.6429904699325562,
+      "metadata": {
+        "alt_text": "Wukong Wolves 46.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/81/Wukong_Wolves_46.jpg",
+        "h1_title": "Lingxuzi",
+        "h2_title": "Lingxuzi Boss Fight and Guide",
+        "h3_title": "",
+        "source_file": "61.Lingxuzi.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Lingxuzi, a mandatory boss fight in the game \"Black Myth Wukong\". Described as a \"towering Wolf Guai\" and a \"Yaoguai King,\" he is the player's first significant challenge against a large, powerful enemy. Despite his strength, the text notes that his attacks are clearly telegraphed, and it lists the rewards for defeating him.\n\nImage Summary:\nThis image depicts a dynamic moment from the described boss fight. A player character is in the foreground, facing off against the massive, white-furred, wolf-like creature, Lingxuzi, who looms over them with glowing red eyes. The on-screen interface, including a health bar labeled \"Lingxuzi,\" confirms the identity of the boss. The motion blur and dramatic scale difference visually reinforce the text's description of a challenging battle against a \"large hulking beast.\"\n\nFollowing Text Summary:\nThis text provides a detailed strategy guide for defeating Lingxuzi. It breaks down his specific attack patterns, such as leaping strikes, a damaging howl, and a powerful bellyflop from a rooftop. The guide advises players on when to attack, how to dodge specific moves, and suggests using spells like \"Red Waves\" and \"Immobilize\" to gain an advantage. The core strategy emphasized is patience, waiting for openings to punish the boss's slow but powerful attacks."
+    },
+    {
+      "fused_score": 0.44472897052764887,
+      "bm25_score": 0.0,
+      "dense_score": 0.6353271007537842,
+      "metadata": {
+        "source_file": "144.Yaksha_King.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/53/Field_Fire_Walkthrough_%2865%29.png",
+        "h3_title": "",
+        "h2_title": "Yaksha King Boss Fight and Guide",
+        "alt_text": "Field Fire Walkthrough \\(65\\).png",
+        "h1_title": "Yaksha King"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a detailed guide for the Yaksha King boss fight in the game \"Black Myth: Wukong.\" It describes the boss's attacks, which include using two blades, throwing projectiles, and summoning spikes from the ground. The guide explains that the fight has two phases and that an ally named Zhu Bajie will assist the player during the initial part of the battle.\n\nImage Summary:\nThis image illustrates the \"Yaksha King Boss Fight\" described in the text. It shows two figures in a dark, rocky arena. In the background stands the Yaksha King, a red-skinned humanoid with blades angled behind him. In the foreground, another character, likely the player's ally Zhu Bajie, is seen from behind, preparing for the confrontation.\n\nFollowing Text Summary:\nThis text offers further strategic advice for defeating the Yaksha King. It recommends saving spells like \"Immobilize\" and \"Ebon Flow\" for the second, more aggressive phase of the fight to trap the boss and counter his attacks effectively."
+    },
+    {
+      "fused_score": 0.44441291689872736,
+      "bm25_score": 0.0,
+      "dense_score": 0.6348755955696106,
+      "metadata": {
+        "h1_title": "The Stone Monkey",
+        "source_file": "160.The_Stone_Monkey.md",
+        "alt_text": "Water Curtain Cave Walkthrough \\(25\\).png",
+        "h3_title": "The Stone Monkey Phase One",
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/92/Water_Curtain_Cave_Walkthrough_%2825%29.png"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide for the first phase of the \"Stone Monkey\" boss fight in the game \"Black Myth: Wukong.\" It advises players to use builds focused on high physical attack strength, as the boss is resistant to elemental damage. The guide describes the boss's initial attacks, which include punch combos, a ground pound that creates a rock shockwave, and a move where he disappears and reappears. To counter this, players are told to watch for ripples in the water to predict his location.\n\nImage Summary:\nThis image depicts a scene from the described boss fight, set on a shoreline at sunset. The player character, holding a staff, stands in the foreground, facing the \"Stone Monkey\" boss who is partially submerged in the water further ahead. The ripples emanating from the boss visually represent the attack described in the text, where he reappears from the water, and the player must watch these disturbances to anticipate his move.\n\nFollowing Text Summary:\nThis text describes the evolution of the boss's attacks as the fight progresses. The Stone Monkey begins to glow, signaling new moves like sending shockwaves across the ground and pulling rocks up from the water. It also details two more dangerous, infrequent attacks: a grab move initiated after flashing gold, and a berserk phase with rapid ground slams. The player's objective is to dodge these attacks to build up \"Focus Points\" for powerful heavy attacks."
+    },
+    {
+      "fused_score": 0.44060963392257685,
+      "bm25_score": 0.0,
+      "dense_score": 0.6294423341751099,
+      "metadata": {
+        "h3_title": "The Stone Monkey Phase One",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a6/Water_Curtain_Cave_Walkthrough_%2826%29.png",
+        "alt_text": "Water Curtain Cave Walkthrough \\(26\\).png",
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "source_file": "160.The_Stone_Monkey.md",
+        "h1_title": "The Stone Monkey"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Stone Monkey, a final boss in \"Black Myth: Wukong.\" It advises players on preparing for the two-phase fight, recommending a build focused on high physical attack strength as the boss is resistant to elemental damage. The guide describes the first phase, where the Stone Monkey attacks with punch combos and a ground-pound that creates a localized shockwave of rocks, which players should dodge to build focus.\n\nImage Summary:\nThis image illustrates the first phase of the boss fight against the Stone Monkey. A smaller, armored character, presumably the player, stands in shallow water facing the much larger, rock-like Stone Monkey boss. The boss is captured mid-attack, with its arm extended and pieces of rock flying through the air, visually representing the \"shockwave of rocks\" attack described in the guide.\n\nFollowing Text Summary:\nThis text details the progression of the fight once the Stone Monkey's health is below 70%. The boss gains new abilities, including disappearing and reappearing, sending out shockwaves along the ground, and pulling up rocks from the water. It also introduces two more dangerous attacks: a grab move and a berserk phase with rapid fist slams. The player's objective is to dodge these attacks to build focus for powerful counter-attacks."
+    },
+    {
+      "fused_score": 0.43970077633857724,
+      "bm25_score": 0.0,
+      "dense_score": 0.6281439661979675,
+      "metadata": {
+        "h1_title": "The Stone Monkey",
+        "h3_title": "The Stone Monkey Phase One",
+        "alt_text": "Water Curtain Cave Walkthrough \\(29\\).png",
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d7/Water_Curtain_Cave_Walkthrough_%2829%29.png",
+        "source_file": "160.The_Stone_Monkey.md"
+      },
+      "document": "Preceding Text Summary:\nThe provided text is a guide for the first phase of the \"Stone Monkey\" boss fight in the game \"Black Myth: Wukong.\" It advises players to use builds focused on high physical attack strength, as the boss is resistant to elemental damage. The guide details the boss's attacks, which include punch combos, a ground pound that creates a shockwave, and a move where he disappears and reappears. It notes that when the boss's health drops to 70%, his attacks change, and he begins to glow, adding shockwaves to his punches. A less common attack is also mentioned where the boss flashes gold, repelling the player's attacks.\n\nImage Summary:\nThis image is a screenshot from the described boss fight, showing the \"Stone Monkey\" enemy. The large, stone-like creature is captured mid-action in an aggressive pose with its arms raised. Its health bar is nearly full, indicating the fight is in its early stages, consistent with the \"Phase One\" context. Parts of the boss's body are glowing, which the preceding text explains is a visual cue for a change in its attack patterns or a specific move where it \"flashes gold.\" The game's user interface is visible, showing the player's resources and equipped items.\n\nFollowing Text Summary:\nThe following text continues the description of the boss's attacks. It clarifies that when the Stone Monkey flashes gold and freezes, he is preparing a powerful grab attack. It also describes another dangerous move where the boss goes \"berserk,\" slamming his fists on the ground rapidly. The guide's recommended strategy is for the player to dodge these attacks to build up \"Focus Points,\" which can then be used to unleash heavy attacks with the staff."
+    },
+    {
+      "fused_score": 0.43504108190536495,
+      "bm25_score": 0.0,
+      "dense_score": 0.6214872598648071,
+      "metadata": {
+        "h2_title": "Yaoguai King Boss Battle - Elder Jinchi",
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/42/Wukong_Guanyin_10.jpg",
+        "alt_text": "Wukong Guanyin 10.jpg",
+        "h1_title": "Chapter 1 Secret - Ancient Guanyin Temple Walkthrough"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a walkthrough for a secret boss battle against Elder Jinchi in the Ancient Guanyin Temple. It details the boss's attacks, which are similar to a previous enemy's. A key mechanic involves numerous wandering corpses in the arena. Initially, these corpses can be killed by the player for a small amount of health. However, at different stages of the fight, the boss can command them to become explosive threats or, upon reaching half health, will attempt to absorb them to restore his own health.\n\nImage Summary:\nThis gameplay screenshot illustrates a dynamic moment from the boss battle against Elder Jinchi. The player character is shown in motion, wielding a staff amidst several shambling, corpse-like figures on a cracked stone floor. The motion blur suggests fast-paced action, likely the player sprinting or dodging as described in the guide. Glowing particles surround the figures, corresponding to the text's description of absorbing spirits from the corpses during the phase where the player must prevent them from reaching and healing the boss.\n\nFollowing Text Summary:\nThis text continues the strategy for the boss fight, focusing on the phase where Elder Jinchi attempts to heal. It instructs the player to sprint around the arena and quickly kill the walking corpses to absorb their health before they can reach the boss. After this phase, the fight resumes. Upon defeating the boss, the player is rewarded with a special item, the \"Fireproof Mantle Vessel,\" which is described as being highly effective against the chapter's final boss."
+    },
+    {
+      "fused_score": 0.4348669290542602,
+      "bm25_score": 0.0,
+      "dense_score": 0.6212384700775146,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0b/Mount_Mei_Walkthrough_%2818%29.png",
+        "h1_title": "The Four Heavenly Kings and Erlang Shen",
+        "alt_text": "Mount Mei Walkthrough \\(18\\).png",
+        "source_file": "163.The_Four_Heavenly_Kings_and_Erlang_Shen.md",
+        "h3_title": "",
+        "h2_title": "Erlang Shen Boss Fight and Guide"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide for a secret boss fight against Erlang Shen in the game \"Black Myth: Wukong.\" It details the fight's progression, explaining that at 70% health, Erlang Shen will imbue his sword with fire. At the halfway point, he performs a fire-breathing grab attack that drains the player's health, triggering the second phase of the fight and granting the player new fire-based abilities.\n\nImage Summary:\nThis image illustrates a moment from the described boss fight against Erlang Shen. From the player's perspective in the foreground, the massive, powerful boss is seen in an aggressive stance. The boss has a monstrous, rocky appearance with glowing, fiery elements on its body, and stands next to a large, molten weapon, all set within a rocky environment filled with embers. This visual corresponds to the guide's description of an intense, fire-themed battle.\n\nFollowing Text Summary:\nThe text concludes the guide by advising the player to persistently attack Erlang Shen using all their available spells until the boss is finally defeated."
+    },
+    {
+      "fused_score": 0.43420327901840206,
+      "bm25_score": 0.0,
+      "dense_score": 0.6202903985977173,
+      "metadata": {
+        "alt_text": "Field Fire Walkthrough \\(59\\).png",
+        "h1_title": "Yaksha King",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/67/Field_Fire_Walkthrough_%2859%29.png",
+        "h3_title": "",
+        "h2_title": "Yaksha King Boss Fight and Guide",
+        "source_file": "144.Yaksha_King.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Yaksha King, the final boss of Chapter 5 in \"Black Myth: Wukong.\" It describes the first phase of the fight, where the boss uses two glowing blades from his elbows for both melee and projectile attacks. He can also summon rings of blades from the ground. An ally, Zhu Bajie, assists the player during this initial stage.\n\nImage Summary:\nThis image depicts the \"Yaksha King Boss Fight\" described in the guide. In a dark, rocky arena, the player character on the left confronts the Yaksha King, a red-skinned figure with white hair. The King is in an aggressive stance, with two glowing orange blades crossed behind him, matching the text's description of his signature weapons.\n\nFollowing Text Summary:\nThe text details the second half of the fight, where the Yaksha King becomes more aggressive after the ally, Zhu Bajie, leaves. He switches to using a single, long-reaching blade for powerful, arcing attacks. The boss also gains a charging grab attack that deals significant damage. The guide recommends saving spells like Immobilize for this more challenging phase."
+    },
+    {
+      "fused_score": 0.43362082242965694,
+      "bm25_score": 0.0,
+      "dense_score": 0.6194583177566528,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/27/Woods_Ember_Walkthrough_%2851%29.png",
+        "source_file": "131.Father_of_Stones.md",
+        "alt_text": "Woods Ember Walkthrough \\(51\\).png",
+        "h1_title": "Father of Stones",
+        "h2_title": "Father of Stones Boss Fight and Guide",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a boss named \"Father of Stones\" from the game \"Black Myth: Wukong.\" It advises players to use pure attack power rather than elemental damage. A key strategic point is that the boss holds a skeleton in one arm, limiting its attacks to its free arm and creating opportunities for the player to dodge.\n\nImage Summary:\nThis image depicts a confrontation in a bleak, foggy landscape with barren trees. A player character, wearing a mask and holding a weapon, faces the \"Father of Stones\" boss. The large, stone-like creature is shown fallen on the ground, a moment which the accompanying text describes as a key vulnerability after it performs an attack. This illustrates a strategic opening for the player to strike the boss while it recovers.\n\nFollowing Text Summary:\nThis text provides a detailed guide to the boss's attack patterns, which include arm swings, leaps, and a rolling attack. It highlights his most dangerous moves: fiery kicks and a damaging roar. The recommended strategy is to bait these attacks, take advantage of the boss's slow recovery, and use heavy combos to knock him over, leaving him vulnerable to further damage."
+    },
+    {
+      "fused_score": 0.43361673355102537,
+      "bm25_score": 0.0,
+      "dense_score": 0.6194524765014648,
+      "metadata": {
+        "source_file": "60.Wandering_Wight.md",
+        "h1_title": "Wandering Wight",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3d/Wukong_Wight_1.jpg",
+        "h3_title": "",
+        "alt_text": "Wukong Wight 1.jpg",
+        "h2_title": "Wandering Wight Boss Fight and Guide"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Wandering Wight,\" a very challenging optional boss found early in the game \"Black Myth Wukong.\" It is recommended that players level up and acquire better abilities before attempting this fight. The text warns that the boss will disappear permanently if the player progresses too far in the main story without defeating it.\n\nImage Summary:\nThis in-game screenshot shows the \"Wandering Wight\" boss, a hunched, blue-skinned creature with a large, spiky head, standing in a forest clearing. The on-screen health bar at the bottom explicitly identifies the creature. The presence of player interface elements, such as health and ability icons, indicates that this is a depiction of the boss fight encounter described in the text.\n\nFollowing Text Summary:\nThis text provides a detailed strategy guide for defeating the Wandering Wight. It describes the boss's various attacks, such as foot stomps, spinning sweeps, a leaping stomp, and a powerful multi-stage earthquake attack. The guide offers tactical advice on how to dodge these moves, when to attack, and how to use specific abilities like \"Immobilize\" and the \"Red Tides Transformation\" to gain an advantage during the difficult fight."
+    },
+    {
+      "fused_score": 0.4334908545017242,
+      "bm25_score": 0.0,
+      "dense_score": 0.6192726492881775,
+      "metadata": {
+        "h1_title": "The Stone Monkey",
+        "h3_title": "The Stone Monkey Phase One",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/01/Water_Curtain_Cave_Walkthrough_%2818%29.png",
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "source_file": "160.The_Stone_Monkey.md",
+        "alt_text": "Water Curtain Cave Walkthrough \\(18\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Stone Monkey\" as a final, two-phase boss in Chapter 6 of the game \"Black Myth: Wukong.\" It advises players on how to prepare for the fight, recommending items that boost attack strength and noting that the boss is resistant to elemental damage. The guide suggests a build focused on high physical and critical attack strength.\n\nImage Summary:\nThis image visually depicts the \"Stone Monkey Phase One\" boss fight. It shows the player character, an armored monkey-like figure with a staff, confronting the larger, rock-textured Stone Monkey boss in a shallow body of water. The boss is in an aggressive, lunging pose, splashing water and initiating combat in a fantastical, rocky landscape.\n\nFollowing Text Summary:\nThis text details the Stone Monkey's attack patterns during the first phase of the battle. The boss uses punch combos and a ground-pound attack that creates a shockwave. As its health lowers, it gains new abilities, such as disappearing and reappearing, sending out shockwaves with its punches, and performing a dangerous grab attack. The player's objective is to dodge these moves to build up \"Focus\" for powerful staff attacks."
+    },
+    {
+      "fused_score": 0.4333973944187164,
+      "bm25_score": 0.0,
+      "dense_score": 0.6191391348838806,
+      "metadata": {
+        "source_file": "122.Venom_Daoist.md",
+        "h1_title": "Venom Daoist",
+        "h3_title": "",
+        "h2_title": "Venom Daoist Boss Fight and Guide - Second Encounter",
+        "alt_text": "Wukong YellowFlower 48.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8b/Wukong_YellowFlower_48.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the second boss encounter with the \"Venom Daoist\" in a guide for the game \"Black Myth Wukong.\" It describes the first phase of the fight, where the boss has two extra arms. The guide explains his familiar attacks from the previous encounter and details a new move where he throws a sword and then dashes to retrieve it while slicing with his other blade. The primary strategy is to destroy his extra arms to initiate the second phase of the battle.\n\nImage Summary:\nThis screenshot from the game illustrates a specific attack during the first phase of the \"Venom Daoist\" boss fight. The boss, identified by his name and health bar, is shown lunging across the stone floor towards the player. This action, combined with a sword seen flying through the air on the right, visually represents the new move described in the preceding text where he throws a sword and dashes to retrieve it.\n\nFollowing Text Summary:\nThis text details the second phase of the fight, which begins after the boss's extra arms are gone. He becomes more aggressive, using only two arms but employing several complex and rapid combo attacks with his swords. The guide advises players to be cautious, keep their distance, and attack only after his lengthy combos are finished. Upon defeat, the Venom Daoist provides a clue that unlocks a secret area, \"Purple Cloud Mountain.\""
+    },
+    {
+      "fused_score": 0.4332049250602722,
+      "bm25_score": 0.0,
+      "dense_score": 0.6188641786575317,
+      "metadata": {
+        "alt_text": "Wukong Wolves 49.jpg",
+        "h3_title": "",
+        "h2_title": "Lingxuzi Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/19/Wukong_Wolves_49.jpg",
+        "h1_title": "Lingxuzi",
+        "source_file": "61.Lingxuzi.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a mandatory boss fight against Lingxuzi, a large wolf-like creature, in a game titled \"Black Myth Wukong.\" It serves as a guide, detailing Lingxuzi's attack patterns, such as a leaping two-slash combo, a damaging howl, and various swipes. The guide advises players on how to recognize and dodge these moves, highlighting specific moments when it is safe to counter-attack.\n\nImage Summary:\nThis gameplay screenshot, taken from the \"Lingxuzi Boss Fight,\" depicts a dramatic moment in the battle. From a player's perspective, the large, muscular wolf boss Lingxuzi is shown leaping through the air with glowing red eyes, poised to strike from above. The image illustrates one of the key attacks described in the accompanying guide, set within a dark, forested environment.\n\nFollowing Text Summary:\nThe text continues the guide by describing Lingxuzi's most dangerous attacks, including a high leap from a rooftop that ends in a damaging \"bellyflop\" with a large shockwave, an action consistent with the image. It also mentions a hard-to-dodge grab attack. The guide suggests using specific spells like \"Red Waves\" and \"Immobilize\" to gain an advantage and concludes by listing the rewards for defeating the boss."
+    },
+    {
+      "fused_score": 0.2846558839828018,
+      "bm25_score": 0.9488529466093394,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "65.Elder_Jinchi.md",
+        "h1_title": "Elder Jinchi",
+        "h2_title": "Where to Find Elder Jinchi",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ab/Wukong_Bamboo_32.jpg",
+        "alt_text": "Wukong Bamboo 32.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide on how to find a secret boss named Elder Jinchi in the game \"Black Myth Wukong\". To do this, the player must locate and ring three bells. The text gives detailed instructions for finding the first bell, which is located in the Forest of Wolves at the end of an arena where an optional chief is fought.\n\nImage Summary:\nThis gameplay screenshot serves as a visual guide, showing the player's character running up a set of stone stairs in a misty, dense forest. A large red arrow points towards a small, shrine-like structure at the top of the stairs, indicating the location of the second bell needed to find Elder Jinchi.\n\nFollowing Text Summary:\nThe text describes the locations of the second and third bells, both of which are in the Bamboo Grove. After finding these, the player can access the boss. The text also includes a note advising the player to defeat another optional boss, the Wandering Wight, before facing Elder Jinchi to ensure they receive all possible rewards."
+    },
+    {
+      "fused_score": 0.2520550424602174,
+      "bm25_score": 0.8401834748673914,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "65.Elder_Jinchi.md",
+        "h1_title": "Elder Jinchi",
+        "h2_title": "Elder Jinchi Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/17/Wukong_Guanyin_7.jpg",
+        "alt_text": "Wukong Guanyin 7.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for an optional boss fight against \"Elder Jinchi.\" It explains that Jinchi shares many attacks with a previous boss, the \"Wandering Wight,\" but hits harder. The fight takes place in an arena filled with wandering, bronze-colored corpses. Initially, these corpses are not hostile and can be killed by the player for a small amount of health. The guide details some of Jinchi's attacks, including spinning attacks, stomps, and a powerful palm blast that is empowered by absorbing the spirits of the corpses.\n\nImage Summary:\nThis image captures a moment from the \"Elder Jinchi Fight\" described in the guide. The player character is on the ground, seemingly knocked down by the boss, Elder Jinchi, who is at the center of a bright, explosive energy burst. Surrounding them are numerous \"wandering bronze-colored corpses\" that populate the arena. The image serves to illustrate the intensity of the battle and one of the powerful attacks the player must face, as detailed in the accompanying text.\n\nFollowing Text Summary:\nThe text describes the later phases of the fight against Elder Jinchi. After losing some health, Jinchi will command the previously passive corpses to glow, chase, and explode near the player. At half health, Jinchi teleports to the center of the arena and attempts to heal by absorbing the corpses as they walk toward him. The player must intercept and kill these corpses to prevent Jinchi from restoring his health. The guide concludes by advising on how to finish the fight and lists the rewards for victory."
+    },
+    {
+      "fused_score": 0.24944004459610777,
+      "bm25_score": 0.8314668153203593,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "65.Elder_Jinchi.md",
+        "h1_title": "Elder Jinchi",
+        "h2_title": "Elder Jinchi Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e8/Wukong_Guanyin_6.jpg",
+        "alt_text": "Wukong Guanyin 6.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional boss fight against a character named Elder Jinchi. The fight takes place in an arena filled with wandering, bronze-colored corpses. Initially, these corpses are not hostile and can be destroyed by the player to regain a small amount of health, particularly when distancing oneself from the boss's tremor and earthquake attacks.\n\nImage Summary:\nThis image captures a moment from the boss fight against Elder Jinchi, as described in the accompanying guide. The large, spiky-headed boss is visible on the left, seemingly executing a powerful attack that fills the screen with dust and motion blur. In the chaotic environment, smaller figures, likely the \"wandering bronze-colored corpses,\" can be seen. The boss's health bar at the bottom of the screen confirms the subject is Elder Jinchi, visually representing the intense combat encounter detailed in the text.\n\nFollowing Text Summary:\nThis text details the various attack patterns and phases of the Elder Jinchi fight. It describes his spinning and stomping attacks, as well as a ground slam that creates shockwaves. The guide explains that as the fight progresses, the passive corpses will become active threats, chasing the player and exploding. In a later phase, Jinchi will attempt to absorb these corpses to heal himself, forcing the player to destroy them first to prevent this."
+    },
+    {
+      "fused_score": 0.24419921186863813,
+      "bm25_score": 0.8139973728954605,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "65.Elder_Jinchi.md",
+        "h1_title": "Elder Jinchi",
+        "h2_title": "Elder Jinchi Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/42/Wukong_Guanyin_10.jpg",
+        "alt_text": "Wukong Guanyin 10.jpg"
+      },
+      "document": "**Preceding Text Summary:**\nThe text provides a guide for an optional boss fight against \"Elder Jinchi.\" It details his attack patterns, which are similar to a previous enemy. A key mechanic involves numerous wandering corpses in the arena. Initially, these corpses are passive and can be killed by the player for a small amount of health. As the fight progresses, Jinchi can command them to glow, chase, and explode near the player. When Jinchi's health is reduced to half, he teleports to the center and begins a healing phase where the corpses walk towards him to be absorbed, restoring his health.\n\n**Image Summary:**\nThis gameplay screenshot illustrates a dynamic moment from the \"Elder Jinchi\" boss fight. The player character is depicted in blurred motion, suggesting they are sprinting or dodging through a dark, cavernous arena. Several shambling, corpse-like figures are visible, consistent with the guide's description of the boss's followers. The image captures the chaotic phase where the player must quickly move around the arena to intercept these walking corpses, preventing them from reaching and healing the boss, as described in the surrounding text.\n\n**Following Text Summary:**\nThe text explains the strategy for the phase depicted in the image. The player must race around the arena, using quick attacks to defeat the walking corpses before they reach Elder Jinchi, thereby preventing him from healing. After this phase, the fight resumes. The guide advises saving a specific transformation spell for after the healing segment and concludes by detailing the rewards received upon defeating the boss."
+    },
+    {
+      "fused_score": 0.244057494184681,
+      "bm25_score": 0.8135249806156034,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "65.Elder_Jinchi.md",
+        "h1_title": "Elder Jinchi",
+        "h2_title": "Elder Jinchi Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/77/Wukong_Guanyin_12.jpg",
+        "alt_text": "Wukong Guanyin 12.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a detailed guide for an optional boss fight against a character named Elder Jinchi. It explains his attack patterns, which are similar to a previous boss but more powerful. The guide highlights a unique mechanic involving wandering corpses in the arena: the player can kill them for a small amount of health, but the boss can also empower them to explode or absorb them to regain his own health during a specific phase of the fight.\n\nImage Summary:\nThis image is a screenshot from the described boss fight, showing the player confronting Elder Jinchi. The boss, a large, pale humanoid creature with pins in its head, is depicted mid-action and engulfed in flames. The user interface is visible, displaying Elder Jinchi's name and health bar at the bottom, and a list of the player's available combat moves, such as \"Light Attack 'Moon Dance'\" and \"Heavy Attack 'Moon Chase'\", on the left.\n\nFollowing Text Summary:\nThis text concludes the guide by offering final strategies for defeating Elder Jinchi, such as preventing him from healing and saving a specific spell for the end of the fight. It also lists the rewards for victory, which include a \"Fireproof Mantle Vessel\" and \"2,000 Will,\" and describes the events that occur immediately after the boss is defeated."
+    },
+    {
+      "fused_score": 0.24191633752343622,
+      "bm25_score": 0.8063877917447875,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "167.Secret_Bosses_in_Black_Myth_Wukong.md",
+        "h1_title": "Secret Bosses in Chapter 1",
+        "h2_title": "Elder Jinchi",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d1/Black_Myth_Wukong_Secrets_.png",
+        "alt_text": "Black Myth Wukong Secrets .png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the topic of secret bosses in Chapter 1, identifying one of them as Elder Jinchi, who can be found in a secret area called the Ancient Guanyin Temple.\n\nImage Summary:\nThis image visually introduces the secret boss named Elder Jinchi. He is depicted as a large, bald figure with spikes protruding from his head and a slight smile. The character is shown in a dark, atmospheric setting that appears to be a temple courtyard, consistent with the \"Ancient Guanyin Temple\" location mentioned in the text.\n\nFollowing Text Summary:\nThe text explains the method for encountering this boss: one must ring three bells guarded by other bosses to be transported to Elder Jinchi's location. Defeating him provides a valuable reward, the Fireproof Mantle Vessel."
+    },
+    {
+      "fused_score": 0.23918595995404973,
+      "bm25_score": 0.7972865331801658,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "65.Elder_Jinchi.md",
+        "h1_title": "Elder Jinchi",
+        "h2_title": "Elder Jinchi Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2c/Wukong_Guanyin_9.jpg",
+        "alt_text": "Wukong Guanyin 9.jpg"
+      },
+      "document": "**Preceding Text Summary:**\nThe preceding text introduces Elder Jinchi as an optional boss in a game. It provides a guide for the fight, explaining that Jinchi shares moves with a previous boss but hits harder. The guide details his attacks, such as spinning moves, stomps, and a powerful ground slam. A key mechanic involves initially passive corpses in the arena that can be killed for health. Later in the fight, Jinchi commands these corpses to become hostile, chasing the player and exploding.\n\n**Image Summary:**\nThis image illustrates a moment from the boss fight against Elder Jinchi. It shows the player character facing the large, monstrous boss, who is airborne and descending in an aggressive, prayer-like pose. This action likely depicts the \"frighteningly fast jumping stomp attack\" mentioned in the guide. The setting is a dark courtyard in front of a traditional building, establishing the combat arena described in the text.\n\n**Following Text Summary:**\nThe following text describes the second phase of the fight, which begins when Elder Jinchi reaches half health. He teleports away and hovers in a praying pose, attempting to heal by absorbing shambling bodies that walk toward him. The guide instructs the player to intercept and kill these bodies to prevent the boss from restoring health. After this healing phase, the fight resumes, and the text concludes by listing the rewards for defeating the boss."
+    },
+    {
+      "fused_score": 0.23679371942297178,
+      "bm25_score": 0.7893123980765726,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "65.Elder_Jinchi.md",
+        "h1_title": "Elder Jinchi",
+        "h2_title": "Elder Jinchi Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/23/Wukong_Guanyin_5.jpg",
+        "alt_text": "Wukong Guanyin 5.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional boss fight against a character named Elder Jinchi. The guide explains that Jinchi shares many attacks with a previous boss but is stronger. A unique feature of this fight is the presence of wandering, non-hostile corpses in the arena. Players can kill these corpses with a single hit to absorb their spirits and regain a small amount of health.\n\nImage Summary:\nThis image captures a moment from the described boss fight. In a dark, stone-paved arena, the player character runs from the boss, Elder Jinchi, a large-headed creature who is mid-attack, creating sparks. Several smaller, pale, humanoid figures, identified as the \"wandering corpses\" from the text, are scattered throughout the area, with some glowing with a reddish energy. The image serves to visually represent the combat encounter, showing the main antagonist, the player, and the unique corpse mechanic.\n\nFollowing Text Summary:\nThe text details the progression of the fight. Elder Jinchi has powerful attacks, including a shockwave ground slam. At a certain point, he commands the previously passive corpses to attack the player by glowing and exploding. Later, at half health, Jinchi enters a healing phase where he absorbs any corpses that reach him. The player must intercept and kill these corpses to prevent him from restoring his health before the fight resumes."
+    },
+    {
+      "fused_score": 0.23592516040615957,
+      "bm25_score": 0.7864172013538653,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 1 Secrets",
+        "h2_title": "Secret: Ancient Guanyin Temple - Elder Jinchi and the Fireproof Mantle",
+        "h3_title": "Relevant Guide Pages",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d1/Black_Myth_Wukong_Secrets_.png",
+        "alt_text": "Black Myth Wukong Secrets .png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is from a game guide's \"Chapter 1 Secrets\" section. It introduces a secret boss named Elder Jinchi, who can be found at the Ancient Guanyin Temple and is associated with an item called the Fireproof Mantle.\n\nImage Summary:\nThis image serves as a visual introduction to the secret boss, \"Elder Jinchi.\" He is depicted as a large, imposing figure with a bald, spiked head and closed eyes, set against the backdrop of a dark, temple-like location. The text overlay on the image explicitly identifies the character by name.\n\nFollowing Text Summary:\nThe following text explains how to encounter the character in the image. By ringing three bells in Chapter 1, the player is transported to a secret version of the Ancient Guanyin Temple to fight Elder Jinchi. Defeating him rewards the player with the \"Fireproof Mantle Vessel.\""
+    },
+    {
+      "fused_score": 0.22629287086459138,
+      "bm25_score": 0.7543095695486379,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "65.Elder_Jinchi.md",
+        "h1_title": "Elder Jinchi",
+        "h2_title": "Elder Jinchi Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/aa/Wukong_Guanyin_13.jpg",
+        "alt_text": "Wukong Guanyin 13.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide for an optional boss fight against Elder Jinchi. It details his attack patterns, which are similar to a previous enemy's but more powerful. A key mechanic involves wandering corpses in the arena, which can be killed by the player for a small amount of health. At certain points, the boss will command these corpses to become explosive threats or attempt to absorb them to regain his own health, forcing the player to kill them first.\n\nImage Summary:\nThis image illustrates the event that occurs after defeating the boss, Elder Jinchi. In a dark, misty forest, the player character observes a figure, identified in the text as a \"Wolf Guai,\" hanging from a tree as it disintegrates into dust. This visual represents the moment the player interacts with the creature to claim their reward for winning the fight.\n\nFollowing Text Summary:\nAfter the player defeats Elder Jinchi, they are returned to a location called the Marsh of the White Mist. The text explains that the player can then interact with a \"Wolf Guai hanging from the tree,\" which causes it to turn to dust. This action rewards the player with a Fireproof Mantle Vessel and 2,000 Will."
+    },
+    {
+      "fused_score": 0.22510057319921073,
+      "bm25_score": 0.7503352439973692,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "h1_title": "Chapter 1 Secret - Ancient Guanyin Temple Walkthrough",
+        "h2_title": "Yaoguai King Boss Battle - Elder Jinchi",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/23/Wukong_Guanyin_5.jpg",
+        "alt_text": "Wukong Guanyin 5.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a walkthrough for a secret boss battle against \"Elder Jinchi\" in the Ancient Guanyin Temple. It explains that the fight takes place in an arena filled with wandering corpses. Initially, these corpses are not hostile and can be killed by the player for a small amount of health. The text begins to describe the boss's attacks, which include various spinning and stomping moves.\n\nImage Summary:\nThis image captures a moment from the described boss battle against Elder Jinchi. The player character is shown on a stone-paved battleground, facing the large, monstrous boss who is mid-action. Scattered around the arena are the \"wandering bronze-colored corpses\" mentioned in the text, some of which are glowing. The scene illustrates the combat encounter, with the player navigating the arena while fighting the main boss and managing the surrounding corpses.\n\nFollowing Text Summary:\nThe text continues to detail the mechanics of the Elder Jinchi fight. It describes how the boss can empower his attacks and how the previously passive wandering corpses will eventually become active threats, glowing and chasing the player before exploding. A later phase of the fight involves the boss attempting to heal by absorbing these corpses, forcing the player to kill them first to prevent this. Defeating the boss rewards the player with a special item that provides an advantage against the chapter's final boss."
+    },
+    {
+      "fused_score": 0.22273774258996745,
+      "bm25_score": 0.7424591419665582,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "h1_title": "Chapter 1 Secret - Ancient Guanyin Temple Walkthrough",
+        "h2_title": "Yaoguai King Boss Battle - Elder Jinchi",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/77/Wukong_Guanyin_12.jpg",
+        "alt_text": "Wukong Guanyin 12.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a walkthrough for a secret boss battle against a \"Yaoguai King\" named Elder Jinchi in the Ancient Guanyin Temple. It details the boss's attack patterns, which are similar to a previous enemy's, and explains the fight's unique mechanic involving wandering corpses. These corpses can be killed by the player for a small amount of health, but the boss can also command them to attack or absorb them to regain his own health.\n\nImage Summary:\nThis image is a screenshot from the described boss battle, showing the enemy, Elder Jinchi, in mid-action. The boss is a large, pale, humanoid creature engulfed in flames, seemingly performing an attack. The game's user interface is visible, displaying the boss's name and health bar at the bottom, and a list of the player's available combat moves on the left. The image serves to visually represent the boss and the combat encounter detailed in the walkthrough.\n\nFollowing Text Summary:\nThe following text provides the concluding strategy for defeating Elder Jinchi, advising the player to prevent him from healing and to use a specific spell after his healing phase. Upon victory, the player is rewarded with a \"Fireproof Mantle Vessel,\" a rare and special item that grants the ability to negate fire damage, which is crucial for the chapter's final boss fight."
+    },
+    {
+      "fused_score": 0.2187125192896224,
+      "bm25_score": 0.729041730965408,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "65.Elder_Jinchi.md",
+        "h1_title": "Elder Jinchi",
+        "h2_title": "Where to Find Elder Jinchi",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3e/Wukong_Wolves_42.jpg",
+        "alt_text": "Wukong Wolves 42.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional boss, Elder Jinchi, who can be found in a secret area. To access this area, the player must locate and ring three specific bells scattered throughout the Black Wind Mountain region. Ringing the third bell will automatically transport the player to the boss's location.\n\nImage Summary:\nThis image serves as a visual guide, showing the player character approaching a small, temple-like structure built into a cliffside. A large red arrow points directly to a bell hanging within the structure, highlighting it as one of the three key objectives the player needs to interact with to find the boss, Elder Jinchi.\n\nFollowing Text Summary:\nThe text provides a detailed, step-by-step guide on the locations of the three bells. It specifies that the bells are found in the Forest of Wolves and the Bamboo Grove, describing the paths and nearby landmarks or enemies the player will encounter on the way to each one."
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "question": "Can you give me an introduction to the Flame Ebongold in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 0,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "390.Flame_Ebongold-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8018753886222838,
+      "bm25_score": 1.0,
+      "dense_score": 0.716964840888977,
+      "metadata": {
+        "source_file": "390.Flame_Ebongold.md",
+        "h1_title": "Flame Ebongold",
+        "chunk_index": 1
+      },
+      "document": "Flame Ebongold is one of the unique materials in Black Myth: Wukong. It is used for weapon and armor crafting to craft unique gear unlocked upon defeating a boss."
+    },
+    {
+      "fused_score": 0.6785811120592019,
+      "bm25_score": 0.8883565645490956,
+      "dense_score": 0.5886773467063904,
+      "metadata": {
+        "source_file": "390.Flame_Ebongold.md",
+        "h1_title": "Flame Ebongold",
+        "chunk_index": 3
+      },
+      "document": "To obtain the Flame Ebongold, you need to defeat Black Bear Guai in Black Wind Cave in Black Wind Mountain."
+    },
+    {
+      "fused_score": 0.6537319519525177,
+      "bm25_score": 0.8259594368952535,
+      "dense_score": 0.5799201726913452,
+      "metadata": {
+        "source_file": "371.Flame_Mediator.md",
+        "h1_title": "Flame Mediator",
+        "chunk_index": 1
+      },
+      "document": "The Flame Mediator is one of the Uncommon Soaks for your Gourds in Black Myth: Wukong."
+    },
+    {
+      "fused_score": 0.6458061538073023,
+      "bm25_score": 0.8200023048230676,
+      "dense_score": 0.5711506605148315,
+      "metadata": {
+        "source_file": "246.Ebongold_Set.md",
+        "h1_title": "Ebongold Set",
+        "chunk_index": 1
+      },
+      "document": "The Ebongold Set of Armor and Gear in Black Myth: Wukong consists of three Rare pieces. It is advanced, with a special stat, and a Unique Effect too. The Ebongold Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6011747668640492,
+      "bm25_score": 0.6849365467683071,
+      "dense_score": 0.5652768611907959,
+      "metadata": {
+        "source_file": "302.Flame_Orb.md",
+        "h1_title": "Flame Orb",
+        "chunk_index": 1
+      },
+      "document": "The Flame Orb is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    },
+    {
+      "fused_score": 0.5658087333499272,
+      "bm25_score": 0.5378045507467057,
+      "dense_score": 0.577810525894165,
+      "metadata": {
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.4324783980846405,
+      "bm25_score": 0.0,
+      "dense_score": 0.6178262829780579,
+      "metadata": {
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "h1_title": "Woods of Ember Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "Chapter 5 of Black Myth: Wukong begins in the Woods of Ember, with The Destined One and Zhu Bajie jumping straight into a fight. Below, you'll find a Walkthrough for the first major area of The Flaming Mountains called Woods of Ember, as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.4317418575286865,
+      "bm25_score": 0.0,
+      "dense_score": 0.6167740821838379,
+      "metadata": {
+        "h2_title": "Chapter 5 Walkthrough Sections",
+        "source_file": "35.Chapter_5_-_Golden_Child,_Crimson_Blood.md",
+        "chunk_index": 2,
+        "h1_title": "Chapter 5 - Golden Child, Crimson Blood"
+      },
+      "document": "Chapter 5 of Black Myth: Wukong takes place in The Flaming Mountains, where lava flows and the paths are covered in ash. With the help of familiar faces, the Destined One treads the treacherous path to come face to face with the Bull King."
+    },
+    {
+      "fused_score": 0.41444973945617675,
+      "bm25_score": 0.0,
+      "dense_score": 0.5920710563659668,
+      "metadata": {
+        "h1_title": "Mother of Flamlings",
+        "chunk_index": 1,
+        "source_file": "140.Mother_of_Flamlings.md"
+      },
+      "document": "Mother of Flamlings one of the optional Yaoguai Chief boss fights Chapter 5 in Black Myth: Wukong. You'll need to summon her with Fire Ore to make her appear, then you're in for a fight against her and her Flamlings."
+    },
+    {
+      "fused_score": 0.41428927183151243,
+      "bm25_score": 0.0,
+      "dense_score": 0.5918418169021606,
+      "metadata": {
+        "h1_title": "Forest of Wolves Walkthrough",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.41014636158943174,
+      "bm25_score": 0.0,
+      "dense_score": 0.5859233736991882,
+      "metadata": {
+        "h1_title": "Ebon Flow",
+        "source_file": "310.Ebon_Flow.md",
+        "chunk_index": 1
+      },
+      "document": "Ebon Flow is one of the Transformation Spells you can find in Black Myth: Wukong. Focused on dodging and deflecting attacks to then follow those actions up with powerful attacks, Ebon Flow can easily be missed within The New West as it is a part of a long quest chain."
+    },
+    {
+      "fused_score": 0.4073339223861694,
+      "bm25_score": 0.0,
+      "dense_score": 0.5819056034088135,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "472.Mother_of_Flamlings_Spirit.md",
+        "h1_title": "Mother of Flamlings Spirit"
+      },
+      "document": "The **Mother of Flamlings** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Mother of Flamlings offers up her Spirit for you to absorb, allowing you to use some of her powers for a short time. On this page, we will go over everything you need to know about the Mother of Flamlings, including where to find her, how to defeat her, and what power her Spirit gives you."
+    },
+    {
+      "fused_score": 0.4023403167724609,
+      "bm25_score": 0.0,
+      "dense_score": 0.5747718811035156,
+      "metadata": {
+        "chunk_index": 3,
+        "h1_title": "Black Myth: Wukong Guide",
+        "source_file": "1.black-myth-wukong.md"
+      },
+      "document": "Welcome to IGN's Guide to Black Myth: Wukong, an Action RPG by developer Game Science set in the ancient realm of the classic Chinese tale, Journey to the West. As a Monkey Warrior destined to follow in the footsteps of the legendary Sun Wukong, you'll journey across ancient China and face off against countless fearsome Yaoguai creatures."
+    },
+    {
+      "fused_score": 0.399311625957489,
+      "bm25_score": 0.0,
+      "dense_score": 0.57044517993927,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "chunk_index": 8,
+        "h2_title": "Walkthrough"
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.39660011529922484,
+      "bm25_score": 0.0,
+      "dense_score": 0.5665715932846069,
+      "metadata": {
+        "h1_title": "Walkthrough",
+        "source_file": "5.Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "IGN's Walkthrough for Black Myth: Wukong will guide you through the legendary adventure of the Destined One, following in the footsteps of Sun Wukong and his Journey to the West, and features and in-depth walkthrough for every main chapter and region within, where to find treasure and gear, and how to seek out and defeat the many Yaoguai Bosses."
+    },
+    {
+      "fused_score": 0.39496402144432063,
+      "bm25_score": 0.0,
+      "dense_score": 0.5642343163490295,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Flint Vanguard Spirit",
+        "source_file": "471.Flint_Vanguard_Spirit.md"
+      },
+      "document": "The **Flint Vanguard** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Flint Vanguard offers up its Spirit for you to absorb, allowing you to use some of its powers for a short time. On this page, we will go over everything you need to know about the Flint Vanguard, including where to find it, how to defeat it, and what power its Spirit gives you."
+    },
+    {
+      "fused_score": 0.3948074758052826,
+      "bm25_score": 0.0,
+      "dense_score": 0.5640106797218323,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location",
+        "h1_title": "Fiery Gourd",
+        "chunk_index": 3,
+        "source_file": "330.Fiery_Gourd.md"
+      },
+      "document": "The Fiery Gourd in Black Myth: Wukong can be found in Mindfulness Cliff in the Valley of Ecstasy in The New West. From the Shrine, drop down into the area below and continue through the caves and cliffs."
+    },
+    {
+      "fused_score": 0.3932198643684387,
+      "bm25_score": 0.0,
+      "dense_score": 0.5617426633834839,
+      "metadata": {
+        "source_file": "136.Keeper_of_the_Flaming_Mountains_and_Yin-Yang_Fish.md",
+        "chunk_index": 1,
+        "h1_title": "Keeper of the Flaming Mountains and Yin-Yang Fish"
+      },
+      "document": "The Keeper of the Flaming Mountains is a Character boss, while the Yin-Yang Fish is a Yaoguai King you'll fight at the start of The Emerald Hall in Chapter 5 in Black Myth: Wukong. The Keeper of the Flaming Mountains is a master of deception and uses his Yin-Yang ability to produce more than just the Yin-Yang Fish in this showdown."
+    },
+    {
+      "fused_score": 0.3912113070487976,
+      "bm25_score": 0.0,
+      "dense_score": 0.5588732957839966,
+      "metadata": {
+        "chunk_index": 6,
+        "h1_title": "Walkthrough",
+        "source_file": "5.Walkthrough.md",
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire"
+      },
+      "document": "Chapter 1 of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.39108096361160277,
+      "bm25_score": 0.0,
+      "dense_score": 0.5586870908737183,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "h1_title": "Sandgate Village Walkthrough",
+        "chunk_index": 3
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.692898553609848,
+      "bm25_score": 1.0,
+      "dense_score": 0.5612836480140686,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.34520574808120724,
+      "bm25_score": 0.0,
+      "dense_score": 0.49315106868743896,
+      "metadata": {
+        "alt_text": "Wukong Bamboo 25.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/29/Wukong_Bamboo_25.jpg",
+        "source_file": "63.Guangmou.md"
+      },
+      "document": "This is a screenshot from a third-person video game set in a lush bamboo forest. The player character, a monkey-like figure with a tail and a staff on their back, is in a combat stance facing an enemy named \"Guangmou\" and a shadowy creature. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.34417013525962825,
+      "bm25_score": 0.0,
+      "dense_score": 0.491671621799469,
+      "metadata": {
+        "alt_text": "Wukong Wolves 39.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/ce/Wukong_Wolves_39.jpg",
+        "source_file": "59.Guangzhi.md"
+      },
+      "document": "This is a screenshot from a third-person video game set in a dark, forested environment. The player's character, seen from behind with a staff on their back, is confronting a large, translucent, and fiery entity that is emanating embers. The game's user interface is visible, including a health bar identifying the enemy as \"Guangzhi.\" In the background, a traditional-style building can be seen on the left."
+    },
+    {
+      "fused_score": 0.3434827864170074,
+      "bm25_score": 0.0,
+      "dense_score": 0.4906896948814392,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/85/Wukong_BlackLoong_9.jpg",
+        "source_file": "87.Black_Loong.md",
+        "alt_text": "Wukong BlackLoong 9.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting an intense boss battle in a rocky, dimly lit environment. A player character, wielding a long weapon with a flaming tip, is engaged in combat with a large, monstrous creature identified by a health bar as \"Black Loong.\" The monster is shown mid-attack, with its fist glowing and emitting electrical energy that crackles across the ground."
+    },
+    {
+      "fused_score": 0.34148077964782714,
+      "bm25_score": 0.0,
+      "dense_score": 0.48782968521118164,
+      "metadata": {
+        "alt_text": "Wukong Guanyin 12.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/77/Wukong_Guanyin_12.jpg",
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game showing a combat scene against a boss named \"Elder Jinchi.\" The enemy is a monstrous, humanoid creature with a large, cracked head, engulfed in flames and captured mid-air. The game's user interface is visible, displaying the boss's health bar and a list of the player's available attacks, such as \"Moon Dance\" and \"Moon Chase.\""
+    },
+    {
+      "fused_score": 0.340121853351593,
+      "bm25_score": 0.0,
+      "dense_score": 0.48588836193084717,
+      "metadata": {
+        "alt_text": "Wukong Yellow 50.jpg",
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/69/Wukong_Yellow_50.jpg"
+      },
+      "document": "This is a screenshot from a video game, set in a rocky, cavernous area with large, weathered statues carved into the cliffside. An elderly man with white hair and a yellow robe, carrying gourds on his back, is speaking to a warrior in ornate armor who is seen from behind. Subtitles at the bottom of the screen indicate they are discussing a hidden treasure: \"a scale shed by the Old Loong King of Jing River upon his beheading.\""
+    },
+    {
+      "fused_score": 0.33962509632110593,
+      "bm25_score": 0.0,
+      "dense_score": 0.48517870903015137,
+      "metadata": {
+        "alt_text": "Wukong BlackWind 15.jpg",
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/ba/Wukong_BlackWind_15.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a combat scene in a dark, torch-lit, and leafy environment. A character in the foreground is engaged with a large, muscular, beast-like enemy identified by a health bar as the \"Black Wind King.\" Subtitles at the bottom of the screen display dialogue from the enemy, which reads: \"Burn, rob, and kill. Such are the deeds of you monkeys.\""
+    },
+    {
+      "fused_score": 0.3381020724773407,
+      "bm25_score": 0.0,
+      "dense_score": 0.4830029606819153,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "alt_text": "Black-myth-wukong-staff-of-blazing-karma.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/cf/Black-myth-wukong-staff-of-blazing-karma.jpg"
+      },
+      "document": "A dimly lit, close-up image shows a warrior with monkey-like features wearing ornate, dark armor with intricate gold detailing. The figure is holding a large, heavy staff or mace, the head of which is gnarled and glows with an orange light, resembling hot embers."
+    },
+    {
+      "fused_score": 0.33777588009834286,
+      "bm25_score": 0.0,
+      "dense_score": 0.4825369715690613,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c2/Wukong_LowerHollow_43.jpg",
+        "alt_text": "Wukong LowerHollow 43.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a nighttime combat scene in a traditional East Asian-style courtyard. A character, enveloped in golden, fiery energy, is fighting a large, demonic-looking boss identified as \"Zhu Bajie.\" The boss is unleashing a burst of red and black energy from its shadowy form, which has glowing red eyes. The scene is lit by lanterns on the surrounding buildings, and pink petals are floating in the air. The game's user interface, including health bars and ability icons, is visible on screen."
+    },
+    {
+      "fused_score": 0.33648291826248167,
+      "bm25_score": 0.0,
+      "dense_score": 0.4806898832321167,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 46.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.33578096628189086,
+      "bm25_score": 0.0,
+      "dense_score": 0.4796870946884155,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/92/Wukong_Thunderclap_93.jpg",
+        "alt_text": "Wukong Thunderclap 93.jpg",
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game, showing a combat scene in a dark, reddish environment. An enemy labeled \"Macaque Chief\" is in the center of the screen, engulfed in flames. The user interface on the left displays a list of the player's abilities: Light Attack \"Chop Wood,\" Heavy Attack \"Blow Fire,\" and a Spell called \"Fiery Burst.\""
+    },
+    {
+      "fused_score": 0.33446843624114986,
+      "bm25_score": 0.0,
+      "dense_score": 0.4778120517730713,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f6/Wukong_YellowLoong_13.jpg",
+        "source_file": "116.Yellow_Loong.md",
+        "alt_text": "Wukong YellowLoong 13.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat scene in a dark, misty forest. The player character is facing a large, horned enemy named \"Yellow Loong,\" who is wielding a polearm and is surrounded by blue lightning. The game's user interface is visible, displaying the player's available items and special abilities."
+    },
+    {
+      "fused_score": 0.33361899256706234,
+      "bm25_score": 0.0,
+      "dense_score": 0.4765985608100891,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_LowerHollow_63.jpg",
+        "alt_text": "Wukong LowerHollow 63.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a curved sword, is facing a large, black, boar-like creature with glowing eyes named \"Zhu Bajie\" in a dark, rocky, and wet environment. The user interface displays a tutorial for light and heavy attacks, along with the boss's health bar at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3334429621696472,
+      "bm25_score": 0.0,
+      "dense_score": 0.47634708881378174,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 40.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e0/Wukong_LowerHollow_40.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game showing an intense combat scene in a courtyard with cherry blossom trees. A monkey-like warrior, presumably the player character, is in a low stance facing a large, pig-like enemy named Zhu Bajie. The enemy is surrounded by a cloud of blue energy and flying debris, suggesting a powerful attack or impact. Subtitles at the bottom of the screen show Zhu Bajie saying, \"Darn it! Did you see all of that? You think I'm a bad joke, don't you?\". The image includes various user interface elements, such as health bars and ability icons."
+    },
+    {
+      "fused_score": 0.3323978781700134,
+      "bm25_score": 0.0,
+      "dense_score": 0.47485411167144775,
+      "metadata": {
+        "alt_text": "Wukong Guanyin 11.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fb/Wukong_Guanyin_11.jpg",
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game, showing a player character in a boss battle. The character, wielding a staff, is facing a large, golden, monk-like creature identified by a health bar as \"Elder Jinchi.\" The fight is taking place in a dark, gloomy courtyard with traditional East Asian-style buildings in the background, and rocks are levitating in the air."
+    },
+    {
+      "fused_score": 0.33238027095794676,
+      "bm25_score": 0.0,
+      "dense_score": 0.47482895851135254,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/89/Secrets_Wukong_%282%29.png",
+        "alt_text": "Secrets Wukong \\(2\\).png"
+      },
+      "document": "This is a screenshot from a video game, showing a warrior character confronting a large, monstrous boss named \"Black Loong.\" The battle takes place in a desolate, rocky landscape with a stone lantern in the background. The boss is a crouched, reptilian creature holding a large, spiked mace, while the player character is seen from behind, ready for combat."
+    },
+    {
+      "fused_score": 0.3322699964046478,
+      "bm25_score": 0.0,
+      "dense_score": 0.4746714234352112,
+      "metadata": {
+        "source_file": "471.Flint_Vanguard_Spirit.md",
+        "alt_text": "Flint Vanguard Spirit.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0b/Flint_Vanguard_Spirit.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game. The player is in the \"Spirits\" section, viewing the details of an \"Epic\" item called \"Flint Vanguard.\" The description explains that this spirit allows the player to transform and attack with stone fists, inflicting Scorch and Burn damage. It also passively increases Scorch Damage and Burn Resistance. A video demo of the spirit in action is displayed next to its description."
+    },
+    {
+      "fused_score": 0.33220173716545104,
+      "bm25_score": 0.0,
+      "dense_score": 0.47457391023635864,
+      "metadata": {
+        "alt_text": "Black-myth-wukong-spikeshaft-staff.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bc/Black-myth-wukong-spikeshaft-staff.jpg",
+        "source_file": "215.Weapons.md"
+      },
+      "document": "A dimly lit, close-up view shows a warrior with monkey-like features wearing ornate dark armor with gold details. The character holds a large, formidable staff that is intricately decorated with spiky, golden motifs and green accents, all set against a dark background."
+    },
+    {
+      "fused_score": 0.33063665628433225,
+      "bm25_score": 0.0,
+      "dense_score": 0.47233808040618896,
+      "metadata": {
+        "source_file": "63.Guangmou.md",
+        "alt_text": "Wukong Bamboo 24.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d3/Wukong_Bamboo_24.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game set in a bamboo forest. The player's character, seen from behind, is in the middle of a dynamic combat sequence, indicated by motion blur and streaks of blue and white magical energy. The character is facing an enemy named \"Guangmou,\" whose health bar is displayed at the bottom of the screen along with other user interface elements for abilities and health."
+    },
+    {
+      "fused_score": 0.3267707049846649,
+      "bm25_score": 0.0,
+      "dense_score": 0.4668152928352356,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/88/Wukong_BlackWind_38.jpg",
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "alt_text": "Wukong BlackWind 38.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle in a dark, fiery setting. A player character in the foreground faces a colossal, monstrous black bear named \"Black Bear Guai,\" which is wreathed in flames. The battle takes place on rocky ground with a burning, temple-like building and gnarled trees in the background, all under a dark sky. The game's user interface, showing health bars and ability icons, is visible at the bottom of the screen."
+    }
+  ]
+}

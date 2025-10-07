@@ -1,0 +1,528 @@
+{
+  "question": "Can you give me an introduction to the Mount Lingtai Seedlings in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "370.Mount_Lingtai_Seedlings-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.766087645292282,
+      "bm25_score": 1.0,
+      "dense_score": 0.6658394932746887,
+      "metadata": {
+        "source_file": "370.Mount_Lingtai_Seedlings.md",
+        "h1_title": "Mount Lingtai Seedlings",
+        "chunk_index": 1
+      },
+      "document": "The Mount Lingtai Seedlings is one of the Epic Soaks for your Gourds in Black Myth: Wukong. The Soak's ability is specalized and built around the A Pluck of Many Spell."
+    },
+    {
+      "fused_score": 0.61824772550957,
+      "bm25_score": 0.605235861218525,
+      "dense_score": 0.6238242387771606,
+      "metadata": {
+        "source_file": "370.Mount_Lingtai_Seedlings.md",
+        "h1_title": "Mount Lingtai Seedlings",
+        "h2_title": "Black Myth: Wukong Mount Lingtai Seedlings Location",
+        "chunk_index": 4
+      },
+      "document": "The Mount Lingtai Seedlings can be found in Woods of Ember at the Camp of Seasons Shrine in the Flaming Mountains. From the Shrine, cross the bridge and follow the path to the left. Along the next bridge and past the large tree, you can find the Soak sitting in the gazebo at the top of the hill."
+    },
+    {
+      "fused_score": 0.5793814457152122,
+      "bm25_score": 0.6493690930120924,
+      "dense_score": 0.549386739730835,
+      "metadata": {
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "h1_title": "Woods of Ember Walkthrough",
+        "h2_title": "Camp of Seasons",
+        "h3_title": "Tip!",
+        "chunk_index": 39
+      },
+      "document": "Now return and head up the long set of stairs. Clear the area of the Revenant Charface and the Revenant Charbones on either side. When it's safe, go into the small building on the right to pick up the Mount Lingtai Seedlings Soak from the golden turtle."
+    },
+    {
+      "fused_score": 0.5355343614598229,
+      "bm25_score": 0.392598521239266,
+      "dense_score": 0.5967925786972046,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "Chapter 6 of Black Myth: Wukong begins in the Foothills of Mount Huago with Zhu Bajie and the Destined One starting their ascent up the mountain after acquiring five of the Great Sage's relics. Below, you'll find a Walkthrough of the first major area of Mount Huaguo as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.5001629000356392,
+      "bm25_score": 0.3613603530495023,
+      "dense_score": 0.5596497058868408,
+      "metadata": {
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.4523472607135772,
+      "bm25_score": 0.0,
+      "dense_score": 0.6462103724479675,
+      "metadata": {
+        "h1_title": "Celestial Lotus Seeds",
+        "chunk_index": 4,
+        "h2_title": "Black Myth: Wukong Celestial Lotus Seeds Location",
+        "source_file": "351.Celestial_Lotus_Seeds.md"
+      },
+      "document": "The Celestial Lotus Seeds Soak in Black Myth: Wukong can be found in Bamboo Grove \\- Marsh of White Mist Shrine in Black Wind Mountain after talking to the Shen Monkey Vendor upon freeing him from the enemy attacking him."
+    },
+    {
+      "fused_score": 0.41598140001296996,
+      "bm25_score": 0.0,
+      "dense_score": 0.5942591428756714,
+      "metadata": {
+        "h1_title": "Forest of Wolves Walkthrough",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.4153919339179992,
+      "bm25_score": 0.0,
+      "dense_score": 0.5934170484542847,
+      "metadata": {
+        "source_file": "5.Walkthrough.md",
+        "h1_title": "Walkthrough",
+        "chunk_index": 6,
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire"
+      },
+      "document": "Chapter 1 of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.4102224230766296,
+      "bm25_score": 0.0,
+      "dense_score": 0.5860320329666138,
+      "metadata": {
+        "source_file": "9.Bamboo_Grove_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Bamboo Grove Walkthrough"
+      },
+      "document": "The Bamboo Grove is the second main region of Chapter 1's Black Wind Mountain in Black Myth: Wukong. Below you'll find a guide to the progressing through the grove and learning how to cultivate Spirits, accessing a secret realm, as well as how to defeat the many bosses of this area that include Baw-Li-Guhh-Lang, Guangmou, and the Whiteclad Noble."
+    },
+    {
+      "fused_score": 0.40537155270576475,
+      "bm25_score": 0.0,
+      "dense_score": 0.5791022181510925,
+      "metadata": {
+        "source_file": "7.Chapter_1_-_Black_Cloud,_Red_Fire.md",
+        "chunk_index": 2,
+        "h1_title": "Chapter 1 - Black Cloud, Red Fire",
+        "h2_title": "Chapter 1 Walkthrough Sections"
+      },
+      "document": "**Chapter 1** of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.3942978262901306,
+      "bm25_score": 0.0,
+      "dense_score": 0.5632826089859009,
+      "metadata": {
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Woods of Ember Walkthrough"
+      },
+      "document": "Chapter 5 of Black Myth: Wukong begins in the Woods of Ember, with The Destined One and Zhu Bajie jumping straight into a fight. Below, you'll find a Walkthrough for the first major area of The Flaming Mountains called Woods of Ember, as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.39427166581153866,
+      "bm25_score": 0.0,
+      "dense_score": 0.5632452368736267,
+      "metadata": {
+        "h1_title": "Fiery Gourd",
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location",
+        "source_file": "330.Fiery_Gourd.md",
+        "chunk_index": 3
+      },
+      "document": "The Fiery Gourd in Black Myth: Wukong can be found in Mindfulness Cliff in the Valley of Ecstasy in The New West. From the Shrine, drop down into the area below and continue through the caves and cliffs."
+    },
+    {
+      "fused_score": 0.3934596061706543,
+      "bm25_score": 0.0,
+      "dense_score": 0.5620851516723633,
+      "metadata": {
+        "source_file": "198.How_to_Upgrade_Your_Health,_Magic,_and_Stamina.md",
+        "h2_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "h1_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "h3_title": "How to Upgrade Health, Mana, and Stamina with Xu Dog",
+        "chunk_index": 12
+      },
+      "document": "In Chapter 2 of Black Myth: Wukong, you can explore the Crouching Tiger Temple. You can even enter the Crouching Tiger Temple Cellar if you use the Sterness of Stone and Keeness of Tiger Key Items to unlock it."
+    },
+    {
+      "fused_score": 0.3910700738430023,
+      "bm25_score": 0.0,
+      "dense_score": 0.5586715340614319,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "7.Chapter_1_-_Black_Cloud,_Red_Fire.md",
+        "h1_title": "Chapter 1 - Black Cloud, Red Fire"
+      },
+      "document": "Black Cloud, Red Fire is the first Chapter of Black Myth Wukong, taking place on Black Wind Mountain where the Destined One starts his adventure. This Walkthrough is divided up by the major regions in this chapter within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way."
+    },
+    {
+      "fused_score": 0.3903077483177185,
+      "bm25_score": 0.0,
+      "dense_score": 0.5575824975967407,
+      "metadata": {
+        "h1_title": "Sandgate Village Walkthrough",
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "chunk_index": 3
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.3880153477191925,
+      "bm25_score": 0.0,
+      "dense_score": 0.5543076395988464,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Guide",
+        "source_file": "1.black-myth-wukong.md",
+        "chunk_index": 3
+      },
+      "document": "Welcome to IGN's Guide to Black Myth: Wukong, an Action RPG by developer Game Science set in the ancient realm of the classic Chinese tale, Journey to the West. As a Monkey Warrior destined to follow in the footsteps of the legendary Sun Wukong, you'll journey across ancient China and face off against countless fearsome Yaoguai creatures."
+    },
+    {
+      "fused_score": 0.38639957308769224,
+      "bm25_score": 0.0,
+      "dense_score": 0.5519993901252747,
+      "metadata": {
+        "h2_title": "Chapter 5 Walkthrough Sections",
+        "source_file": "35.Chapter_5_-_Golden_Child,_Crimson_Blood.md",
+        "chunk_index": 2,
+        "h1_title": "Chapter 5 - Golden Child, Crimson Blood"
+      },
+      "document": "Chapter 5 of Black Myth: Wukong takes place in The Flaming Mountains, where lava flows and the paths are covered in ash. With the help of familiar faces, the Destined One treads the treacherous path to come face to face with the Bull King."
+    },
+    {
+      "fused_score": 0.38266150355339046,
+      "bm25_score": 0.0,
+      "dense_score": 0.5466592907905579,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "h2_title": "Walkthrough",
+        "source_file": "1.black-myth-wukong.md",
+        "chunk_index": 8
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.3805259823799133,
+      "bm25_score": 0.0,
+      "dense_score": 0.543608546257019,
+      "metadata": {
+        "h1_title": "Celestial Lotus Seeds",
+        "chunk_index": 1,
+        "source_file": "351.Celestial_Lotus_Seeds.md"
+      },
+      "document": "The Celestial Lotus Seeds are one of the many Soaks you will find for your Gourds in Black Myth: Wukong. They provide an extra healing boost on top of your Gourd if you have them equipped, allowing you to heal beyond what your Drink and Gourd allows."
+    },
+    {
+      "fused_score": 0.3804740786552429,
+      "bm25_score": 0.0,
+      "dense_score": 0.5435343980789185,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Luojia Fragrant Vine Locations",
+        "source_file": "415.Luojia_Fragrant_Vine_Locations.md"
+      },
+      "document": "**Luojia Fragrant Vines** are an item in Black Myth: Wukong that you can collect to increase the number of times you can use your Gourd before needing to refill it. More Gourd uses means more health in Black Myth: Wukong, so you will want to get your hands on each and every one of these vines."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.5742481559938919,
+      "bm25_score": 0.697165876768275,
+      "dense_score": 0.5215691328048706,
+      "metadata": {
+        "source_file": "477.Baw-Baw-Lang-Lang_Spirit.md",
+        "h1_title": "Baw-Baw-Lang-Lang Spirit",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/92/Baw-Baw-Lang-Lang_ice.jpg",
+        "alt_text": "Baw-Baw-Lang-Lang ice.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a character named \"Baw-Baw-Lang-Lang\" from the game \"Black Myth: Wukong.\" It explains that this character is a \"Spirit\" that can be channeled by the player. The method for acquiring this Spirit is described as unique and different from the usual \"defeat-and-collect\" tactic. The text serves as an introduction to a guide on how to obtain the Spirit and what abilities it provides.\n\nImage Summary:\nBased on the context, this image is a screenshot from the game \"Black Myth: Wukong\" and likely depicts the \"Baw-Baw-Lang-Lang Spirit.\" The image shows a blue-grey, wolf-like creature on all fours in a grassy area. A large cloud of white mist or smoke is erupting from its back, obscuring its head and upper body. The presence of a user interface with health bars and ability icons confirms it is a scene from a video game.\n\nFollowing Text Summary:\nThere is no text following the image to provide additional context."
+    },
+    {
+      "fused_score": 0.3944076836109161,
+      "bm25_score": 0.0,
+      "dense_score": 0.5634395480155945,
+      "metadata": {
+        "alt_text": "Walkthrough1.jpg",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Walkthrough1.jpg",
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "h1_title": "Walkthrough",
+        "source_file": "5.Walkthrough.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a walkthrough for a game titled \"Black Myth: Wukong.\" It explains that the game is structured into chapters and regions where the player, as the \"Destined One,\" will explore, fight creatures, and defeat bosses. The text then specifically introduces the start of the guide for \"Chapter 1 - Black Cloud, Red Fire.\"\n\nImage Summary:\nThis image serves as a visual header for the \"Chapter 1 - Black Cloud, Red Fire\" section of the walkthrough. It shows a character, presumably the player's character, viewed from behind and holding a staff. The character is standing at the entrance of a dark, cavernous area, looking towards a large, traditional-style building complex illuminated by torches. This scene likely depicts a key location the player will visit at the beginning of their journey.\n\nFollowing Text Summary:\nThis text provides an overview of Chapter 1, stating that it takes place on Black Wind Mountain, which is ruled by the Black Wind King. It then lists the main areas the player will navigate within this chapter: Forest of Wolves, Bamboo Grove, Black Wind Cave, and a secret location called the Ancient Guanyin Temple."
+    },
+    {
+      "fused_score": 0.38736267089843746,
+      "bm25_score": 0.0,
+      "dense_score": 0.553375244140625,
+      "metadata": {
+        "alt_text": "Temple of the Yellow Flowers Luojia Fragrant Vine.jpg",
+        "h1_title": "Luojia Fragrant Vine Locations",
+        "h3_title": "Temple of the Yellow Flowers Luojia Fragrant Vine",
+        "source_file": "415.Luojia_Fragrant_Vine_Locations.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c9/Temple_of_the_Yellow_Flowers_Luojia_Fragrant_Vine.jpg",
+        "h2_title": "The Webbed Hollow Luojia Fragrant Vines"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" explaining that \"Luojia Fragrant Vines\" are collectible items used to increase the number of health Gourd uses. It lists several locations where these vines can be found, with this specific section detailing a vine in the \"Temple of the Yellow Flowers\" area within \"The Webbed Hollow.\"\n\nImage Summary:\nThis image from the game shows a player character standing in a dark, rocky environment next to a large tree. Hanging from the tree are vines with small, glowing golden berries, which are the \"Luojia Fragrant Vines\" described in the text. A \"Gather\" prompt is visible, indicating that the player can interact with and collect these vines.\n\nFollowing Text Summary:\nThis text provides instructions on how to find the vine shown in the image. It states that after defeating a boss called the \"Violet Spider,\" the player can follow a trail to the Temple of the Yellow Flowers, where the vine is hanging from a tree at the start of the path."
+    },
+    {
+      "fused_score": 0.3871979475021362,
+      "bm25_score": 0.0,
+      "dense_score": 0.5531399250030518,
+      "metadata": {
+        "h1_title": "Luojia Fragrant Vine Locations",
+        "h3_title": "Windseal Gate Luojia Fragrant Vine",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2c/Windseal_Gate_Luojia_Fragrant_Vine.jpg",
+        "source_file": "415.Luojia_Fragrant_Vine_Locations.md",
+        "alt_text": "Windseal Gate Luojia Fragrant Vine.jpg",
+        "h2_title": "Yellow Wind Ridge Luojia Fragrant Vines"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" explaining that \"Luojia Fragrant Vines\" are collectible items that increase the player's health Gourd uses. The guide is currently detailing the location of the \"Windseal Gate Luojia Fragrant Vine\" within the \"Yellow Wind Ridge\" area.\n\nImage Summary:\nThis image visually depicts the location of the Windseal Gate Luojia Fragrant Vine. It shows a player character in a dimly lit, cave-like area, standing before a large statue carved into the rock face. To the left, the collectible vine, identifiable by its glowing golden berries, is draped over a large tree trunk.\n\nFollowing Text Summary:\nThe text provides instructions on how to reach the location shown in the image. To find the Windseal Gate Luojia Fragrant Vine, the player must first defeat two bosses, open a large stone door, and proceed to this cave with the statue. The text also warns that the vine is guarded by an enemy called the \"Gore-Eye Daoist Spirit.\""
+    },
+    {
+      "fused_score": 0.3860813081264496,
+      "bm25_score": 0.0,
+      "dense_score": 0.551544725894928,
+      "metadata": {
+        "source_file": "415.Luojia_Fragrant_Vine_Locations.md",
+        "h1_title": "Luojia Fragrant Vine Locations",
+        "h3_title": "Purple Mountain Luojia Fragrant Vine",
+        "alt_text": "Purple Mountain Vine.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/54/Purple_Mountain_Vine.jpg",
+        "h2_title": "The Webbed Hollow Luojia Fragrant Vines"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" explaining that Luojia Fragrant Vines are collectible items used to increase health. It describes them as draping vines with golden berries. This specific section focuses on finding the \"Purple Mountain Luojia Fragrant Vine\" within an area called \"The Webbed Hollow.\"\n\nImage Summary:\nThis image shows a player character in a forest setting, positioned to interact with a collectible item. A prompt on the screen reads \"[E] Gather,\" indicating the character is about to collect the Luojia Fragrant Vine, which is depicted as a vine with glowing golden berries growing on a large tree, matching the description in the text.\n\nFollowing Text Summary:\nThis text provides a step-by-step guide to acquiring the Luojia Fragrant Vine shown in the image. It explains that the player must first unlock a secret area called Purple Cloud Mountain, then navigate to a specific spot where the vine is guarded by an enemy known as a \"Verdant Glow Spirit.\""
+    },
+    {
+      "fused_score": 0.3813819348812103,
+      "bm25_score": 0.0,
+      "dense_score": 0.5448313355445862,
+      "metadata": {
+        "source_file": "415.Luojia_Fragrant_Vine_Locations.md",
+        "h1_title": "Luojia Fragrant Vine Locations",
+        "h3_title": "Longevity Road Luojia Fragrant Vine",
+        "h2_title": "The New West Luojia Fragrant Vines",
+        "alt_text": "Longevity Rd Luojia Fragrant Vine.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8f/Longevity_Rd_Luojia_Fragrant_Vine.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"Luojia Fragrant Vines\" as collectible items in the game \"Black Myth: Wukong\" that increase the uses of a health-restoring Gourd. It describes them as draping vines with golden berries. This specific section, \"Longevity Road Luojia Fragrant Vine,\" is part of \"The New West\" chapter, where players can find two of these vines.\n\nImage Summary:\nThis image serves as a visual guide, showing the location of the \"Longevity Road Luojia Fragrant Vine.\" A character is depicted in a snowy, wooded environment standing before a large tree. On the tree are the described vines with glowing golden berries, and a \"Gather\" prompt indicates that the player can interact with and collect them.\n\nFollowing Text Summary:\nThe text provides step-by-step directions to find the Luojia Fragrant Vine shown in the image, starting from the \"Longevity Road Keeper's Shrine.\" It explains that after following a specific path, the player will find the vine on a tree. It also warns that upon approaching the tree, the player will be ambushed by two enemies who must be defeated to collect the item."
+    },
+    {
+      "fused_score": 0.37798453569412227,
+      "bm25_score": 0.0,
+      "dense_score": 0.5399779081344604,
+      "metadata": {
+        "h1_title": "Luojia Fragrant Vine Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/10/Windrest_Bridge_Luojia_Fragrant_Vine.jpg",
+        "alt_text": "Windrest Bridge Luojia Fragrant Vine.jpg",
+        "h3_title": "Windrest Bridge Luojia Fragrant Vine",
+        "source_file": "415.Luojia_Fragrant_Vine_Locations.md",
+        "h2_title": "Yellow Wind Ridge Luojia Fragrant Vines"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a collectible item called \"Luojia Fragrant Vines\" from the game \"Black Myth: Wukong.\" These items, described as draping vines with golden berries, increase the number of times a player can use their health-restoring Gourd. The guide is currently detailing the location of the \"Windrest Bridge Luojia Fragrant Vine\" found in the \"Yellow Wind Ridge\" area.\n\nImage Summary:\nThis image serves as a visual guide, showing the location of the \"Windrest Bridge Luojia Fragrant Vine.\" A character is depicted in a rocky, dimly lit environment, standing before a large, gnarled tree. Hanging from the tree are the \"Luojia Fragrant Vines,\" which are visibly adorned with small, glowing golden lights, matching the description in the text.\n\nFollowing Text Summary:\nThis text provides specific directions to the location shown in the image. It explains that the Luojia Fragrant Vine can be found to the right of a village's exit, which becomes accessible after the player defeats an enemy called the \"Tiger Vanguard\" at the \"Crouching Tiger Temple.\""
+    },
+    {
+      "fused_score": 0.37711840271949765,
+      "bm25_score": 0.0,
+      "dense_score": 0.5387405753135681,
+      "metadata": {
+        "h2_title": "Black Wind Mountain Luojia Fragrant Vines",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0e/Marsh_of_White_Mist_Luojia_Fragrant_Vine.jpg",
+        "source_file": "415.Luojia_Fragrant_Vine_Locations.md",
+        "alt_text": "Marsh of White Mist Luojia Fragrant Vine.jpg",
+        "h1_title": "Luojia Fragrant Vine Locations",
+        "h3_title": "Marsh of the White Mist Luojia Fragrant Vine"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a collectible item called \"Luojia Fragrant Vines\" from the game \"Black Myth: Wukong.\" These vines, described as having golden berries, increase the uses of a health-restoring Gourd. The document is a guide to their locations, specifically focusing on the single vine found in the Marsh of the White Mist area within the Black Wind Mountain chapter.\n\nImage Summary:\nThis image serves as a visual guide, showing the player character in a misty, forested area next to a large tree. On the tree are the \"Luojia Fragrant Vines,\" which are identifiable by their glowing golden berries. A \"Gather\" prompt is visible on-screen, indicating that the player can collect this item. The scene visually corresponds to the guide's description of the vine's location in the Marsh of the White Mist.\n\nFollowing Text Summary:\nThe following text confirms the image's content, stating that this is the first Luojia Fragrant Vine in the game. It specifies its location as being among bamboo, directly opposite the \"Marsh of the White Mist Keeper's Shrine.\""
+    },
+    {
+      "fused_score": 0.375989830493927,
+      "bm25_score": 0.0,
+      "dense_score": 0.5371283292770386,
+      "metadata": {
+        "h1_title": "The Stone Monkey",
+        "h2_title": "Peak of Innocence",
+        "source_file": "160.The_Stone_Monkey.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/ca/Water_Curtain_Cave_Walkthrough_%284%29.png",
+        "h3_title": "",
+        "alt_text": "Water Curtain Cave Walkthrough \\(4\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe provided text is from a guide for the game \"Black Myth: Wukong.\" It introduces \"The Stone Monkey\" as a major boss in Chapter 6 and sets the scene for the \"Peak of Innocence\" section of the game.\n\nImage Summary:\nThis image illustrates the beginning of the \"Peak of Innocence\" section. It shows a character, presumably the player, walking up a rocky, sunlit path on a peak. Further up the path, another character stands next to a large, mysterious-looking round stone, which is the objective the player is heading towards.\n\nFollowing Text Summary:\nThe text instructs the player to ascend the peak to find a character named Zhu Bajie standing near a mysterious stone. Interacting with this stone will transport the player to a different realm, where they will meet an \"Old Monkey\" for the next stage of the narrative."
+    },
+    {
+      "fused_score": 0.3705936789512634,
+      "bm25_score": 0.0,
+      "dense_score": 0.5294195413589478,
+      "metadata": {
+        "h2_title": "Black Wind Mountain Celestial Nonary Pill",
+        "alt_text": "Black Mountain Nonary.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/02/Black_Mountain_Nonary.jpg",
+        "h1_title": "Celestial Nonary Pill Locations",
+        "h3_title": "",
+        "source_file": "420.Celestial_Nonary_Pill_Locations.md"
+      },
+      "document": "**Preceding Text Summary:**\nThe text introduces \"Celestial Nonary Pills\" as items in the game \"Black Myth: Wukong\" that permanently increase a player's maximum stamina. It provides a list of locations where these pills can be found, with the current section focusing specifically on the one in the Black Wind Mountain area.\n\n**Image Summary:**\nThis image is a screenshot from the game, showing the player character, a monkey-like figure holding a staff, in the Black Wind Mountain location. The character is standing on a weathered wooden platform before an ornate table or altar that holds golden bowls. The setting is a dimly lit, rocky environment, visually representing the area where the Celestial Nonary Pill can be found.\n\n**Following Text Summary:**\nThe text provides step-by-step instructions for finding the pill. After defeating a boss named the Black Wind King, the player must continue up a hill, fight through an ambush, and climb to a place called Bodhi Peak. The Celestial Nonary Pill is located there, inside a golden chest on the left."
+    },
+    {
+      "fused_score": 0.36880300045013426,
+      "bm25_score": 0.0,
+      "dense_score": 0.5268614292144775,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/ee/North_Shore_of_the_Bitter_Lake_Luojia_Fragrant_Vine.jpg",
+        "h2_title": "The New West Luojia Fragrant Vines",
+        "source_file": "415.Luojia_Fragrant_Vine_Locations.md",
+        "alt_text": "North Shore of the Bitter Lake Luojia Fragrant Vine.jpg",
+        "h1_title": "Luojia Fragrant Vine Locations",
+        "h3_title": "North Shore of the Bitter Lake Luojia Fragrant Vine"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a collectible item called \"Luojia Fragrant Vines\" from the game \"Black Myth: Wukong.\" These vines, which have small golden berries, can be collected to increase the number of times a player can use their health Gourd. The document is a guide to finding these vines, specifically focusing on the \"North Shore of the Bitter Lake\" location within \"The New West\" area.\n\nImage Summary:\nThis image serves as a visual guide, showing the precise location of the \"North Shore of the Bitter Lake Luojia Fragrant Vine.\" It depicts a character in a snowy, forested environment standing next to a large tree. On the tree are the collectible vines, identifiable by their glowing golden berries, with a \"Gather\" prompt indicating they can be collected.\n\nFollowing Text Summary:\nThis text provides explicit directions to the location shown in the image. It instructs the player to find a hill near large snake bones on a beach, follow stairs up, and then take a left turn into a small alcove to find the Luojia Fragrant Vine."
+    },
+    {
+      "fused_score": 0.36666451692581176,
+      "bm25_score": 0.0,
+      "dense_score": 0.5238064527511597,
+      "metadata": {
+        "h1_title": "Red Loong",
+        "source_file": "68.Red_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/55/Wukong_Sandgate_63.jpg",
+        "h3_title": "",
+        "h2_title": "Where to Find Red Loong",
+        "alt_text": "Wukong Sandgate 63.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Red Loong, a secret optional boss in the game \"Black Myth Wukong.\" Although located in a Chapter 1 area called Black Wind Mountain, the player cannot access this challenging fight until they have progressed to at least Chapter 2. Defeating Red Loong yields several rewards, including crafting materials and experience.\n\nImage Summary:\nThis image from a video game guide shows a player character running through a dry, rocky landscape with sparse vegetation. In the distance, there is a small shrine emitting a wisp of energy. Based on the context, this image serves as a visual guide, illustrating the path the player must take towards the \"Outside the Forest Shrine,\" a key landmark on the way to finding the secret boss, Red Loong.\n\nFollowing Text Summary:\nThe text provides a detailed walkthrough for accessing the Red Loong's lair. The player must first obtain a key item called the \"Loong Scales\" by luring an enemy to break a specific wall in the Valley of Despair. After acquiring the scales, the player must return to the Forest of Wolves, find a large waterfall near four statues, and use the item's power to evaporate the water, revealing the hidden path to the Red Loong."
+    },
+    {
+      "fused_score": 0.3659323990345001,
+      "bm25_score": 0.0,
+      "dense_score": 0.5227605700492859,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong",
+        "h3_title": "",
+        "h2_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "source_file": "1.black-myth-wukong.md",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is the main heading for the document, identifying the subject as \"Black Myth: Wukong\".\n\nImage Summary:\nThis image serves as a title banner for a \"Wiki Guide\" about the game \"Black Myth: Wukong.\" It features a character with monkey-like features wearing ornate, dark armor with gold embellishments. Based on the context, this character is the \"Monkey Warrior\" protagonist of the game.\n\nFollowing Text Summary:\nThe following text introduces the guide for \"Black Myth: Wukong,\" an action RPG releasing on August 20, 2024. It explains that players will control a Monkey Warrior in a world based on the Chinese tale \"Journey to the West,\" fighting creatures called Yaoguai and collecting relics."
+    },
+    {
+      "fused_score": 0.3646386444568634,
+      "bm25_score": 0.0,
+      "dense_score": 0.5209123492240906,
+      "metadata": {
+        "source_file": "421.Celestial_Taiyi_Pill_Locations.md",
+        "h3_title": "",
+        "h2_title": "Black Wind Mountain Celestial Taiyi Pill",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/42/Black_Mountain_Taiyi.jpg",
+        "h1_title": "Celestial Taiyi Pill Locations",
+        "alt_text": "Black Mountain Taiyi.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"Celestial Taiyi Pills,\" which are collectible items in the game \"Black Myth: Wukong\" used to upgrade a player's maximum Mana. It then begins a guide for finding the specific pill located in the Black Wind Mountain area.\n\nImage Summary:\nBased on the surrounding text, this image from the game \"Black Myth: Wukong\" shows the location of the Celestial Taiyi Pill in Black Wind Mountain. The player character stands on a wooden platform within a temple area, looking at a wooden bench where the collectible item is located.\n\nFollowing Text Summary:\nThe text explains that to acquire the Celestial Taiyi Pill, the player must first defeat the \"Black Wind King\" boss. Afterward, the pill can be found by exploring the wooden platforms within the temple and locating it on a wooden bench."
+    },
+    {
+      "fused_score": 0.3641730546951294,
+      "bm25_score": 0.0,
+      "dense_score": 0.520247220993042,
+      "metadata": {
+        "h2_title": "Chapter 2 - Yellow Sand, Desolate Dusk",
+        "alt_text": "Walkthrough2.jpg",
+        "h3_title": "",
+        "h1_title": "Walkthrough",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6f/Walkthrough2.jpg",
+        "source_file": "5.Walkthrough.md"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a walkthrough for the game \"Black Myth: Wukong.\" It explains that the player, as the \"Destined One,\" will travel through various regions, fight creatures and bosses called \"Yaoguai,\" and uncover secrets. The text then introduces the specific section this image belongs to: \"Chapter 2 - Yellow Sand, Desolate Dusk.\"\n\nImage Summary:\nThis image serves as a visual introduction to Chapter 2. It shows a character, likely the player's \"Destined One,\" standing on a rocky outcrop and looking out over a bleak, desolate landscape. The environment is a sandy, rocky desert with gnarled, leafless trees, a small shrine-like building, and a large, dark tornado swirling in the distance, perfectly matching the chapter's title, \"Yellow Sand, Desolate Dusk.\"\n\nFollowing Text Summary:\nThe following text provides more detail about Chapter 2, identifying the setting as the \"parched deserts of the Yellow Wind Ridge,\" which is controlled by a \"Yellow Wind Sage.\" It then lists the key areas the player will explore within this chapter, such as \"Sandgate Village\" and \"Fright Cliff,\" further defining the environment depicted in the image."
+    },
+    {
+      "fused_score": 0.3627827107906341,
+      "bm25_score": 0.0,
+      "dense_score": 0.5182610154151917,
+      "metadata": {
+        "h2_title": "",
+        "h3_title": "",
+        "h1_title": "Mountain-Shaking Claw",
+        "source_file": "397.Mountain-Shaking_Claw.md",
+        "alt_text": "Wukong Turtle 35.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9d/Wukong_Turtle_35.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a unique crafting material in the game \"Black Myth: Wukong\" called the \"Mountain-Shaking Claw.\" To obtain this item, which is used to craft the Golden Loong Staff, the player must defeat a boss named Cyan Loong.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle described in the text. The player character is in the foreground, facing a large, dark, monstrous creature identified by its health bar as \"Cyan Loong.\" The fight takes place in a stormy, desolate landscape, and this encounter is necessary to acquire the \"Mountain-Shaking Claw\" material.\n\nFollowing Text Summary:\nThe text serves as a navigational guide, directing the reader to other resources and guides for \"Black Myth: Wukong,\" covering topics like weapons, armor, and various other in-game items."
+    },
+    {
+      "fused_score": 0.3625239849090576,
+      "bm25_score": 0.0,
+      "dense_score": 0.5178914070129395,
+      "metadata": {
+        "alt_text": "Flaming Mountains Luojia Fragrant Vine.jpg",
+        "h2_title": "Flaming Mountains Luojia Fragrant Vines",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/49/Flaming_Mountains_Luojia_Fragrant_Vine.jpg",
+        "h3_title": "Fallen Furnace Crater Luojia Fragrant Vine",
+        "source_file": "415.Luojia_Fragrant_Vine_Locations.md",
+        "h1_title": "Luojia Fragrant Vine Locations"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" explaining how to find \"Luojia Fragrant Vines.\" These collectible items, described as vines with golden berries, increase the uses of a healing item. This specific section, \"Fallen Furnace Crater Luojia Fragrant Vine,\" provides instructions on how to reach a particular vine in the Flaming Mountains area after defeating an enemy named Flint Vanguard.\n\nImage Summary:\nThis image serves as a visual aid for the guide, showing the \"Luojia Fragrant Vine\" in its location. A character stands in a rocky, volcanic landscape near a lava flow, facing a large tree trunk entwined with the described vines and their glowing golden berries. An on-screen prompt to \"Gather\" confirms this is the collectible item mentioned in the text.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.3619259655475616,
+      "bm25_score": 0.0,
+      "dense_score": 0.5170370936393738,
+      "metadata": {
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4a/Foothills_Walkthrough_%28143%29.png",
+        "source_file": "157.Emerald-Armed_Mantis.md",
+        "alt_text": "Foothills Walkthrough \\(143\\).png",
+        "h2_title": "How to Find Emerald-Armed Mantis",
+        "h1_title": "Emerald-Armed Mantis"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Emerald-Armed Mantis,\" a key boss character in Chapter 6 of the game \"Black Myth: Wukong.\" It sets the stage for a guide on how to locate this enemy for a battle.\n\nImage Summary:\nThis image serves as a visual guide, showing a character on a cloud overlooking a vast, misty, and forested landscape. A red arrow directs the viewer's attention to a specific golden-leafed tree in the distance, indicating a key location within the game world.\n\nFollowing Text Summary:\nThe text provides instructions for finding the Emerald-Armed Mantis. After defeating other specific enemies, the player must locate the \"golden tree\" shown in the image, which will be surrounded by a slight fog. Approaching this tree will trigger the start of the encounter."
+    },
+    {
+      "fused_score": 0.3612029433250427,
+      "bm25_score": 0.0,
+      "dense_score": 0.516004204750061,
+      "metadata": {
+        "alt_text": "Wukong Wolves 46.jpg",
+        "h2_title": "Lingxuzi Boss Fight and Guide",
+        "h1_title": "Lingxuzi",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/81/Wukong_Wolves_46.jpg",
+        "source_file": "61.Lingxuzi.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Lingxuzi, a mandatory boss fight in the game \"Black Myth Wukong\". Described as a \"towering Wolf Guai\" and a \"Yaoguai King,\" he is the player's first significant challenge against a large, powerful enemy. Despite his strength, the text notes that his attacks are clearly telegraphed, and it lists the rewards for defeating him.\n\nImage Summary:\nThis image depicts a dynamic moment from the described boss fight. A player character is in the foreground, facing off against the massive, white-furred, wolf-like creature, Lingxuzi, who looms over them with glowing red eyes. The on-screen interface, including a health bar labeled \"Lingxuzi,\" confirms the identity of the boss. The motion blur and dramatic scale difference visually reinforce the text's description of a challenging battle against a \"large hulking beast.\"\n\nFollowing Text Summary:\nThis text provides a detailed strategy guide for defeating Lingxuzi. It breaks down his specific attack patterns, such as leaping strikes, a damaging howl, and a powerful bellyflop from a rooftop. The guide advises players on when to attack, how to dodge specific moves, and suggests using spells like \"Red Waves\" and \"Immobilize\" to gain an advantage. The core strategy emphasized is patience, waiting for openings to punish the boss's slow but powerful attacks."
+    },
+    {
+      "fused_score": 0.36078141331672664,
+      "bm25_score": 0.0,
+      "dense_score": 0.5154020190238953,
+      "metadata": {
+        "h1_title": "Elder Jinchi",
+        "h2_title": "Where to Find Elder Jinchi",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ab/Wukong_Bamboo_32.jpg",
+        "alt_text": "Wukong Bamboo 32.jpg",
+        "source_file": "65.Elder_Jinchi.md",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide on how to find a secret boss named Elder Jinchi in the game \"Black Myth Wukong\". To do this, the player must locate and ring three bells. The text gives detailed instructions for finding the first bell, which is located in the Forest of Wolves at the end of an arena where an optional chief is fought.\n\nImage Summary:\nThis gameplay screenshot serves as a visual guide, showing the player's character running up a set of stone stairs in a misty, dense forest. A large red arrow points towards a small, shrine-like structure at the top of the stairs, indicating the location of the second bell needed to find Elder Jinchi.\n\nFollowing Text Summary:\nThe text describes the locations of the second and third bells, both of which are in the Bamboo Grove. After finding these, the player can access the boss. The text also includes a note advising the player to defeat another optional boss, the Wandering Wight, before facing Elder Jinchi to ensure they receive all possible rewards."
+    }
+  ]
+}

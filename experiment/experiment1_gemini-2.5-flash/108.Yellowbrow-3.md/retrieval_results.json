@@ -1,0 +1,509 @@
+{
+  "question": "Can you give a introduction to Yellowbrow in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "108.Yellowbrow-3.md",
+  "difficulty": "3",
+  "doc_difficulty": "2",
+  "text_results": [
+    {
+      "fused_score": 0.7429001770064658,
+      "bm25_score": 0.8737691513847728,
+      "dense_score": 0.686813473701477,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "h1_title": "Yellowbrow",
+        "chunk_index": 1
+      },
+      "document": "Yellowbrow is a required Yaoguai King fight that you can encounter at the end of Chapter 3 in Black Myth Wukong. Located at the end of the New Thunderclap Temple, you'll have to defeat him twice in a drawn out battle to claim the Sage's Relic he guards."
+    },
+    {
+      "fused_score": 0.7153223527524937,
+      "bm25_score": 0.9438735091203018,
+      "dense_score": 0.6173718571662903,
+      "metadata": {
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md",
+        "h1_title": "Chapter 3 - White Snow, Ice Cold",
+        "h2_title": "Chapter 3 Walkthrough Sections",
+        "chunk_index": 2
+      },
+      "document": "Chapter 3 of Black Myth: Wukong takes place in the frigid mountains of The New West, where the devious Yellowbrow has taken control of one of the Great Sage's six senses for his own ends."
+    },
+    {
+      "fused_score": 0.6885860413492118,
+      "bm25_score": 0.9310321709117608,
+      "dense_score": 0.5846805572509766,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "h1_title": "New Thunderclap Temple Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "The New Thunderclap Temple is the final main region of Chapter 3 in The New West in Black Myth: Wukong. Below you'll find a guide for the New Thunderclap Temple Region, including how to navigate the temple, complete the Snow Fox Questline and defeat all of Yellowbrow's disciples, and finally face Yellowbrow himself."
+    },
+    {
+      "fused_score": 0.6863497379556385,
+      "bm25_score": 0.8424822897166303,
+      "dense_score": 0.6194357872009277,
+      "metadata": {
+        "source_file": "98.Non-White.md",
+        "h1_title": "Non-White",
+        "chunk_index": 1
+      },
+      "document": "Non-White is a required miniboss fight, and one of Yellowbrow's four disciples that you can encounter in Chapter 3 of Black Myth Wukong. This Yaoguai Chief is sent to block your progress into the Valley of Ecstasy, but you'll need to fight him twice to defeat this foe."
+    },
+    {
+      "fused_score": 0.6662851057097738,
+      "bm25_score": 0.8737691513847728,
+      "dense_score": 0.5773633718490601,
+      "metadata": {
+        "source_file": "100.Non-Able.md",
+        "h1_title": "Non-Able",
+        "chunk_index": 1
+      },
+      "document": "Non-Able is an optional miniboss fight, and one of Yellowbrow's four disciples that you can encounter in Chapter 3 of Black Myth Wukong. This Yaoguai Chief hides in the Valley of Ecstasy, serving a penance alone above a nearby brook."
+    },
+    {
+      "fused_score": 0.6598469618097034,
+      "bm25_score": 0.8424822897166303,
+      "dense_score": 0.5815746784210205,
+      "metadata": {
+        "source_file": "107.Non-Pure.md",
+        "h1_title": "Non-Pure",
+        "chunk_index": 1
+      },
+      "document": "Non-Pure is an optional miniboss fight, and one of Yellowbrow's four disciples that you can encounter in Chapter 3 of Black Myth Wukong. This Yaoguai Chief is located just below the entrance to the final boss of the New Thunderclap Temple, and can prove to be a formidable foe."
+    },
+    {
+      "fused_score": 0.6323502735252926,
+      "bm25_score": 0.7917254619981681,
+      "dense_score": 0.5640466213226318,
+      "metadata": {
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.44074006080627437,
+      "bm25_score": 0.0,
+      "dense_score": 0.6296286582946777,
+      "metadata": {
+        "source_file": "83.Yellow-Robed_Squire.md",
+        "chunk_index": 1,
+        "h1_title": "Yellow-Robed Squire"
+      },
+      "document": "The Yellow-Robed Squire is a optional Character questline culminating in a boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located at the far end of the Fright Cliff, you'll first have to fetch several items for this Drunken Boar before you can fight him to unlock a Secret Area."
+    },
+    {
+      "fused_score": 0.43409233689308163,
+      "bm25_score": 0.0,
+      "dense_score": 0.6201319098472595,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Yellow Loong",
+        "source_file": "116.Yellow_Loong.md"
+      },
+      "document": "Yellow Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 4 of Black Myth Wukong. Hiding across several rope bridges outside the middle of the Webbed Hollow, this boss can't be activated until you obtain a Key Item in the previous chapter. Yellow Loong is the final of four Loong Dragons that can be defeated to earn powerful weapon crafting materials."
+    },
+    {
+      "fused_score": 0.41713692545890807,
+      "bm25_score": 0.0,
+      "dense_score": 0.5959098935127258,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Yellow Wind Sage",
+        "source_file": "86.Yellow_Wind_Sage.md"
+      },
+      "document": "The Yellow Wind Sage is a required Yaoguai King and the final boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located at the center of the large black tornado in the Yellow Wind Formation in the center of the region, you'll need two Key Items to open a path to him."
+    },
+    {
+      "fused_score": 0.416038978099823,
+      "bm25_score": 0.0,
+      "dense_score": 0.5943413972854614,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Yellow Sand Formation Walkthrough"
+      },
+      "document": "The Yellow Sand Formation is final main region of Chapter 2 in the Yellow Wind Ridge of Black Myth: Wukong. Below you'll find a guide both for exploring the optional area of the Windrest Hamlet and the Tiger's Acolyte, as well as the final main boss fight against the Yellow Wind Sage."
+    },
+    {
+      "fused_score": 0.4158131718635559,
+      "bm25_score": 0.0,
+      "dense_score": 0.594018816947937,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "chunk_index": 3,
+        "h1_title": "Sandgate Village Walkthrough"
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.4093271255493164,
+      "bm25_score": 0.0,
+      "dense_score": 0.5847530364990234,
+      "metadata": {
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Forest of Wolves Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.40925586223602295,
+      "bm25_score": 0.0,
+      "dense_score": 0.5846512317657471,
+      "metadata": {
+        "h1_title": "Chapter 2 Walkthrough Sections",
+        "chunk_index": 2,
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md"
+      },
+      "document": "Chapter 2 of Black Myth: Wukong takes place in the arid badlands of the Yellow Wind Ridge, where a mysterious Rat Sage has taken control of the region with his Yaoguai army."
+    },
+    {
+      "fused_score": 0.4085543274879455,
+      "bm25_score": 0.0,
+      "dense_score": 0.5836490392684937,
+      "metadata": {
+        "h1_title": "Drunken Boar Questline",
+        "chunk_index": 1,
+        "source_file": "51.Drunken_Boar_Questline.md"
+      },
+      "document": "The Drunken Boar (aka Drunken Pig or his official name, the Yellow-Robed Squire) is a character you can meet and also fight in Chapter 2 of Black Myth Wukong. This character will ask you to complete a side quest for him that will unlock Chapter 2’s Secret Area: The Kingdom of Sahali."
+    },
+    {
+      "fused_score": 0.40359047055244446,
+      "bm25_score": 0.0,
+      "dense_score": 0.5765578150749207,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md",
+        "h1_title": "Chapter 3 - White Snow, Ice Cold"
+      },
+      "document": "White Snow, Ice Cold is the third Chapter of Black Myth Wukong, taking place in The New West where the Destined One must outwit the dangerous lord of the land, Yellowbrow, and escape his pagoda realm prison. This Walkthrough is divided up by the major regions in this chapter within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way."
+    },
+    {
+      "fused_score": 0.40170670747756954,
+      "bm25_score": 0.0,
+      "dense_score": 0.5738667249679565,
+      "metadata": {
+        "chunk_index": 3,
+        "source_file": "108.Yellowbrow.md",
+        "h1_title": "Yellowbrow",
+        "h2_title": "Where to Find Yellowbrow"
+      },
+      "document": "As a required boss fight, you'll encounter Yellowbrow at the top of the New Thunderclap Temple located beyond the Valley of Ecstasy. You need only follow the main path from the Temple Entrance Shrine and courtyard through the central plaza, and up a stairway where two Dark-faced Overlords guard the final stairs to the Mahavira Hall."
+    },
+    {
+      "fused_score": 0.40139474272727965,
+      "bm25_score": 0.0,
+      "dense_score": 0.573421061038971,
+      "metadata": {
+        "h1_title": "Bishui Golden-Eyed Beast",
+        "source_file": "146.Bishui_Golden-Eyed_Beast.md",
+        "chunk_index": 1
+      },
+      "document": "Bishui Golden-Eyed Beast is a secret Yaoguai King boss hidden in Chapter 5 of Chapter 5 in Black Myth: Wukong. You can find this ferocious beast at the end of the hidden area, with its two types of elemental attacks making it a difficult fight."
+    },
+    {
+      "fused_score": 0.39862390160560607,
+      "bm25_score": 0.0,
+      "dense_score": 0.5694627165794373,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Sandgate Village Walkthrough",
+        "source_file": "14.Sandgate_Village_Walkthrough.md"
+      },
+      "document": "Black Myth: Wukong's Chapter 2 begins at the outskirts of a Village in the Yellow Wind Ridge, which spreads out to reach multiple areas. Below you'll find a guide for the first major area of Yellow Wind Ridge: Sandgate Village, as well as how to defeat its many bosses that include Lang-Li-Guhh-Baw, the Earth Wolf, the King of Flowing Sands and his First and Second Rat Princes."
+    },
+    {
+      "fused_score": 0.39806026220321655,
+      "bm25_score": 0.0,
+      "dense_score": 0.5686575174331665,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "chunk_index": 8,
+        "h2_title": "Walkthrough",
+        "source_file": "1.black-myth-wukong.md"
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7251401703457583,
+      "bm25_score": 0.8817297951713368,
+      "dense_score": 0.6580303311347961,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "h1_title": "Yellowbrow",
+        "h2_title": "Yellowbrow Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/aa/Wukong_Thunderclap_74.jpg",
+        "alt_text": "Wukong Thunderclap 74.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Yellowbrow, a required boss in \"Black Myth Wukong\" found at the end of the New Thunderclap Temple. He is described as a large, formidable foe who uses a shape-changing spiked mace and a variety of lightning attacks. The guide warns that his initial attack is often a long-reaching mace thrust.\n\nImage Summary:\nThis image from the \"Yellowbrow Boss Fight and Guide\" depicts a key moment in the battle. The boss, Yellowbrow, a large bald man, stands over the player's character, who is on the ground. Yellowbrow is surrounded by crackling lightning, visually representing the electrical attacks described in the text. A dialogue box shows him speaking, taunting the player in a moment of dominance within the ornate temple setting.\n\nFollowing Text Summary:\nThe text provides a detailed guide on how to counter Yellowbrow's subsequent attacks. It describes various moves, including mace slams, ground sweeps that create shockwaves, ranged electrical currents, and a vanishing ability. The guide offers strategies for exploiting his openings, dealing with his electrical orbs, and surviving his ultimate attack—a massive electrical detonation. It also reveals that the fight has a second phase after his initial defeat."
+    },
+    {
+      "fused_score": 0.7232613980770111,
+      "bm25_score": 1.0,
+      "dense_score": 0.6046591401100159,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "h1_title": "Yellowbrow",
+        "h2_title": "Yellowbrow Boss Fight (Second Encounter)",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/14/Wukong_Thunderclap_102.jpg",
+        "alt_text": "Wukong Thunderclap 102.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the second boss fight against a character named Yellowbrow in the game \"Black Myth Wukong.\" This encounter occurs at the end of the New Thunderclap Temple. The fight begins with the player in a temporary special form and features a mix of Yellowbrow's previous attacks along with new, more challenging moves.\n\nImage Summary:\nThis image from the game \"Black Myth Wukong\" depicts the player character facing the boss, Yellowbrow, during their second encounter. As described in the following text, Yellowbrow is shown in his \"gold-plated protection form,\" a defensive state where he is covered in a golden sheen, making him impervious to normal attacks. The image illustrates this specific combat mechanic, where the player must find a way to break this protective layer to damage the boss.\n\nFollowing Text Summary:\nThe text provides a detailed guide for defeating Yellowbrow. It explains that to counter his gold-plated form, the player must use heavy attacks to shatter the protection and stun him. The guide then details Yellowbrow's other dangerous abilities, including a powerful lightning slam that permanently scars the arena, lightning storms, and a binding spell. The fight is divided into three phases, separated by unavoidable cutscenes where the player takes significant damage, making it a challenging endurance test."
+    },
+    {
+      "fused_score": 0.7076047781540242,
+      "bm25_score": 0.8926924875819976,
+      "dense_score": 0.6282814741134644,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "h1_title": "Yellowbrow",
+        "h2_title": "Yellowbrow Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a3/Wukong_Thunderclap_73.jpg",
+        "alt_text": "Wukong Thunderclap 73.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a mandatory boss fight against a character named Yellowbrow at the end of Chapter 3 in \"Black Myth Wukong.\" Yellowbrow is described as a large, formidable giant who uses a shape-changing spiked mace and a variety of lightning attacks that can inflict a \"Shock\" status effect on the player. The fight takes place in the New Thunderclap Temple.\n\nImage Summary:\nThis image captures a moment from the boss fight against Yellowbrow. From a third-person perspective, the player character faces the boss, who is unleashing a massive, chaotic electrical storm that fills the center of the screen with bright lightning. The setting is a large, dark, and ornately decorated temple chamber. The boss's health bar, labeled \"Yellowbrow,\" is visible at the bottom of the screen, confirming the identity of the foe.\n\nFollowing Text Summary:\nThe text provides a detailed guide to Yellowbrow's attack patterns. It describes his various mace attacks, his ability to vanish and reappear, and several ranged electrical attacks. A key move detailed is his ultimate attack, where he charges up to create a \"massive electrical storm\" and a \"giant detonation,\" which the image appears to depict. The guide advises on how to counter these moves and explains that after being defeated once, Yellowbrow traps the player, leading to a multi-stage battle."
+    },
+    {
+      "fused_score": 0.7010900671741152,
+      "bm25_score": 0.8858383282889211,
+      "dense_score": 0.6219122409820557,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "h1_title": "Yellowbrow",
+        "h2_title": "Yellowbrow Boss Fight (Second Encounter)",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d6/Wukong_Thunderclap_101.jpg",
+        "alt_text": "Wukong Thunderclap 101.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Yellowbrow, a mandatory boss in the game *Black Myth Wukong* who is fought at the end of the New Thunderclap Temple. The battle occurs in two encounters, and this section focuses on the second one. Defeating Yellowbrow yields various rewards, including experience points and crafting materials.\n\nImage Summary:\nThis image captures a moment from the second boss fight against Yellowbrow. The player character, in the foreground, is actively engaged in combat, swinging a glowing red weapon at the boss, Yellowbrow. The fight takes place in a dimly lit, temple-like arena with shafts of light illuminating the dusty ground. The boss's name and health bar are visible at the bottom of the screen, confirming the identity of the opponent.\n\nFollowing Text Summary:\nThe text provides a detailed guide for the second encounter with Yellowbrow, describing it as a challenging, multi-phase endurance battle. It outlines his new attacks, including a protective golden form that must be broken with heavy strikes, and devastating lightning attacks that can permanently scar the arena floor. The guide notes that the fight is broken into three phases by unavoidable cutscenes that damage the player, requiring careful management of health and resources to succeed."
+    },
+    {
+      "fused_score": 0.6935097564211539,
+      "bm25_score": 0.8818302912682466,
+      "dense_score": 0.6128009557723999,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "h1_title": "Yellowbrow",
+        "h2_title": "Yellowbrow Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7a/Wukong_Thunderclap_79.jpg",
+        "alt_text": "Wukong Thunderclap 79.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a mandatory boss fight against a character named Yellowbrow in a guide for the game *Black Myth Wukong*. Yellowbrow is described as a large, formidable opponent who uses a shape-shifting spiked mace and various lightning-based attacks. The guide details his initial attack patterns, including a long-reaching mace thrust, an overhead slam, a ground sweep that creates a shockwave, and the ability to vanish and reappear, providing strategies for the player to counter them.\n\nImage Summary:\nThis image is a screenshot from the described boss fight, showing the player's character facing the boss, Yellowbrow. Yellowbrow, a large, bald figure in yellow robes, is depicted mid-action, unleashing a powerful attack that creates a bright blue explosion of electricity on the ground. The player character is in a low, defensive stance, preparing to react to the attack within a dark, temple-like environment with large pillars.\n\nFollowing Text Summary:\nThe text continues the guide, explaining that as the fight progresses, Yellowbrow's attacks become more dangerous, with increased range and new moves like an electrical stomp. It details his ultimate attack: a massive, potentially fatal electrical storm that the player must either outrun or interrupt. The guide concludes by describing the end of this phase of the fight, where Yellowbrow, upon defeat, traps the player in his magic sack, leading to another battle before the final confrontation."
+    },
+    {
+      "fused_score": 0.6888749037043103,
+      "bm25_score": 0.8466913017484378,
+      "dense_score": 0.6212393045425415,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "h1_title": "Yellowbrow",
+        "h2_title": "Yellowbrow Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e8/Wukong_Thunderclap_76.jpg",
+        "alt_text": "Wukong Thunderclap 76.jpg"
+      },
+      "document": "Preceding Text Summary:\nThis text introduces the boss fight against Yellowbrow, a required enemy in \"Black Myth Wukong\" found at the New Thunderclap Temple. It describes Yellowbrow as a large, formidable foe who uses a shape-changing spiked mace and various lightning attacks. The guide details some of his initial moves, such as a long-reaching mace thrust and an overhead slam, advising players that these slow attacks leave him vulnerable to counter-attacks.\n\nImage Summary:\nThis image, from the \"Yellowbrow Boss Fight and Guide,\" shows the player character in a large, ornate temple facing the boss, Yellowbrow, who is currently invisible. A red arrow highlights a shadow on the ground, which, according to the guide's text, indicates where the vanished boss will reappear. This visual cue is presented to teach the player how to track the enemy's movements during this specific phase of the fight. The boss's health bar is visible at the bottom of the screen.\n\nFollowing Text Summary:\nThe following text explains the mechanic shown in the image: Yellowbrow can vanish, and his shadow reveals where he will reappear. Initially, he may just taunt, offering an opening for the player to attack. As the fight progresses, he will use more dangerous attacks, including summoning electrical orbs, performing a powerful stomp, and unleashing a massive electrical storm as an ultimate attack. The guide notes that after his health bar is depleted, the fight is not over, as he will trap the player for another battle."
+    },
+    {
+      "fused_score": 0.6794298360132716,
+      "bm25_score": 0.9270152083315923,
+      "dense_score": 0.5733218193054199,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "h1_title": "Yellowbrow",
+        "h2_title": "Yellowbrow Boss Fight (Second Encounter)",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/44/Wukong_Thunderclap_105.jpg",
+        "alt_text": "Wukong Thunderclap 105.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the second boss encounter with a character named Yellowbrow in the game \"Black Myth Wukong.\" This fight introduces new, more difficult attacks. A key mechanic is Yellowbrow's \"gold-plated protection form,\" which makes him impervious to light attacks and must be broken with several heavy strikes. Breaking this defense stuns him, creating an opportunity for the player. Yellowbrow also uses powerful lightning attacks, including one that creates a permanent, damaging \"electric scar\" on the ground.\n\nImage Summary:\nThis image is a screenshot from the described boss fight. It shows the player's character, a monkey-like warrior with a glowing weapon, facing the large, imposing boss, Yellowbrow, in a misty, cavernous arena. The boss's health bar, labeled \"Yellowbrow,\" is visible at the bottom of the screen, confirming this is the confrontation detailed in the text.\n\nFollowing Text Summary:\nThe text explains that the fight is structured in three phases, with Yellowbrow's health bar being depleted by a third in each. Between phases, Yellowbrow performs unavoidable attacks that significantly damage the player. As the fight progresses, he introduces deadlier moves, such as an electrical binding ring and a lightning storm. The final phase is an endurance test where Yellowbrow uses his most powerful attacks frequently, requiring the player to be cautious and use all their resources to win."
+    },
+    {
+      "fused_score": 0.6717586498707779,
+      "bm25_score": 0.8872198797763217,
+      "dense_score": 0.5794181227684021,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "h1_title": "Yellowbrow",
+        "h2_title": "Yellowbrow Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1a/Wukong_Thunderclap_77.jpg",
+        "alt_text": "Wukong Thunderclap 77.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a mandatory boss fight against a character named Yellowbrow in the game \"Black Myth Wukong.\" Located in the New Thunderclap Temple, Yellowbrow is described as a large, formidable foe who uses a shape-changing spiked mace and various lightning attacks. The guide details his initial moves, such as a long-reaching mace thrust and an overhead slam, advising players on how to find openings to attack him.\n\nImage Summary:\nThis image illustrates a specific attack during the boss fight with Yellowbrow, as detailed in the guide. The player character is seen facing Yellowbrow in a large, ornate temple. Yellowbrow is in the process of unleashing an attack where multiple beams of lightning, originating from glowing orbs in the air, strike the ground around the player. This visual serves as an example of the lightning-based assaults the player must navigate during the encounter.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, describing the attack shown in the image where Yellowbrow creates \"motes of electricity\" that race toward the player. It details more of his advanced and dangerous moves, including an electrified stomp and a powerful ultimate attack that creates a massive electrical storm. The guide provides strategies for surviving these attacks and explains that after his health is depleted, the fight continues in a new phase where the player is drawn into his \"magic seed sack.\""
+    },
+    {
+      "fused_score": 0.6670248926192316,
+      "bm25_score": 0.8969870012699872,
+      "dense_score": 0.5684697031974792,
+      "metadata": {
+        "source_file": "398.Cosmo_Radiance.md",
+        "h1_title": "Cosmo Radiance",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b0/Wukong_Thunderclap_78.jpg",
+        "alt_text": "Wukong Thunderclap 78.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes \"Cosmo Radiance,\" a unique crafting material in the game \"Black Myth: Wukong.\" This item is obtained by defeating the final chapter boss, a character named Yellowbrow, in the New Thunderclap Temple. The Cosmo Radiance is used to craft special gear, such as the Spikeshaft Staff.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" illustrating the boss fight mentioned in the text. It shows a player character facing the large, imposing boss named \"Yellowbrow,\" whose name and health bar are visible at the bottom of the screen. Defeating this character is necessary to acquire the \"Cosmo Radiance\" crafting material.\n\nFollowing Text Summary:\nThe text that follows the image serves as a directory, encouraging the reader to explore other related guides for \"Black Myth: Wukong.\" It provides links to information on other in-game items, including weapons, armor, and various collectibles, suggesting this page is part of a larger set of game guides."
+    },
+    {
+      "fused_score": 0.6662528220249502,
+      "bm25_score": 0.8926924875819976,
+      "dense_score": 0.5692072510719299,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "h1_title": "Yellowbrow",
+        "h2_title": "Yellowbrow Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/42/Wukong_Thunderclap_85.jpg",
+        "alt_text": "Wukong Thunderclap 85.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for a boss fight against a character named Yellowbrow in the game \"Black Myth Wukong.\" It details Yellowbrow's appearance and his combat style, which heavily features a shape-changing mace and numerous powerful lightning-based attacks. The guide explains his specific moves, including an ultimate attack that creates a massive, deadly electrical storm, and offers strategies for players to counter them.\n\nImage Summary:\nThis image, from the \"Yellowbrow Boss Fight and Guide,\" captures a climactic moment from the battle. A player character stands in a dark, temple-like hall as massive bolts of lightning strike the ground around them. This scene visually represents one of Yellowbrow's powerful electrical attacks described in the guide, likely his ultimate storm ability. The subtitle \"How dare you trespass upon this revered place with no remorse?\" reinforces the confrontational nature of the boss encounter.\n\nFollowing Text Summary:\nThe text explains that defeating Yellowbrow once does not end the encounter. After his health is depleted, he traps the player in his \"magic seed sack,\" initiating a new phase of the battle in a different location. The player must defeat another enemy inside this prison to escape and face Yellowbrow for a final confrontation, indicating the fight is a multi-stage, drawn-out battle."
+    },
+    {
+      "fused_score": 0.6495856175078767,
+      "bm25_score": 0.8349395226285914,
+      "dense_score": 0.570148229598999,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "h1_title": "Yellowbrow",
+        "h2_title": "Yellowbrow Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/ba/Wukong_Thunderclap_81.jpg",
+        "alt_text": "Wukong Thunderclap 81.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a mandatory boss fight against a character named Yellowbrow from the game \"Black Myth Wukong.\" Yellowbrow is described as a large, formidable foe who uses a shape-changing spiked mace and various lightning attacks. The guide details his initial moves, such as a long-range mace thrust and an overhead slam, advising players to attack during the openings these moves create.\n\nImage Summary:\nThis image captures a climactic moment from the boss fight against Yellowbrow. The large, bald boss is shown unleashing a massive, area-of-effect lightning attack that fills the arena with electrical energy. The player character, a smaller figure with a staff, is in the foreground, caught within this powerful electrical storm. The scene visually represents the dangerous lightning-based combat described in the guide.\n\nFollowing Text Summary:\nThe text continues the guide by detailing more of Yellowbrow's attacks, including ranged electrical currents, a stomp \"grab,\" and an ultimate attack. It specifically describes him slamming his weapon into the ground to create a massive, highly damaging electrical storm and detonation, which is likely the event depicted in the image. The guide provides strategies for surviving this and other attacks, and explains that after being defeated once, the fight enters a second phase."
+    },
+    {
+      "fused_score": 0.6262006804912088,
+      "bm25_score": 0.7181008807714774,
+      "dense_score": 0.5868148803710938,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "h1_title": "Yellowbrow",
+        "h2_title": "Yellowbrow Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9b/Wukong_Thunderclap_83.jpg",
+        "alt_text": "Wukong Thunderclap 83.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Yellowbrow, a mandatory boss in \"Black Myth Wukong.\" He is described as a large, formidable foe who uses a shape-changing spiked mace and various lightning-based attacks. The guide details several of his moves, including ranged thrusts, ground slams, and electrical shockwaves. It specifically describes the beginning of his ultimate attack, which he uses when his health is low: he proclaims he will fight \"devoid of any relics\" and begins charging his weapon with a large amount of crackling energy.\n\nImage Summary:\nThis image captures the moment during the boss fight with Yellowbrow when he unleashes his ultimate attack. As described in the text, he has slammed his charged weapon into the ground, creating a \"massive electrical storm.\" The image shows a powerful explosion of blue electrical energy erupting in the center of a large, dark, tiled room, with the energy radiating across the floor. The player character is positioned at a safe distance, observing the highly dangerous attack. The boss's health bar at the bottom of the screen is less than half full, consistent with the guide's description of"
+    },
+    {
+      "fused_score": 0.41681586503982543,
+      "bm25_score": 0.0,
+      "dense_score": 0.5954512357711792,
+      "metadata": {
+        "alt_text": "Wukong YellowLoong 3.jpg",
+        "h2_title": "Yellow Loong Boss Fight and Guide",
+        "source_file": "116.Yellow_Loong.md",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/04/Wukong_YellowLoong_3.jpg",
+        "h1_title": "Yellow Loong"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Yellow Loong, a challenging optional boss in Chapter 4 of \"Black Myth Wukong.\" It advises players to be well-prepared with upgraded gear and consumables before facing him. The guide then begins to detail Yellow Loong's initial moveset, which includes a dashing glaive thrust followed by a spinning strike that deals electric damage.\n\nImage Summary:\nThis image is a gameplay screenshot from the \"Yellow Loong Boss Fight.\" It depicts the player's character in close combat with the boss, Yellow Loong, who is a large, horned figure glowing with golden energy and wielding a polearm. The scene is filled with bright, radiating streaks of light, visually representing one of the powerful, likely electric, attacks described in the accompanying guide.\n\nFollowing Text Summary:\nThe text continues the detailed guide for defeating Yellow Loong. It describes more of his complex melee attacks, including sweeps that create electric waves and a dangerous unblockable grab. The guide outlines a strategy for the fight's two phases, explaining how to counter the boss's increasingly deadly attacks, such as his electrified dive-bombs in the second phase. Finally, it details the rewards for defeating him, which include a transformation spell and ultimate weapon crafting materials."
+    },
+    {
+      "fused_score": 0.4092432618141174,
+      "bm25_score": 0.0,
+      "dense_score": 0.5846332311630249,
+      "metadata": {
+        "h3_title": "Yaoguai Chief Miniboss Fight - Non-Pure",
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/42/Wukong_Thunderclap_85.jpg",
+        "h2_title": "Yaoguai King Boss Fight - Yellowbrow",
+        "h1_title": "New Thunderclap Temple Walkthrough",
+        "alt_text": "Wukong Thunderclap 85.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is a walkthrough for a boss fight against a character named Yellowbrow, the Yaoguai King, in the New Thunderclap Temple. The guide details Yellowbrow's various attacks, which involve a shape-changing spiked mace and numerous lightning-based abilities. It specifically warns of a powerful ultimate attack where he slams his weapon into the ground to create a massive, deadly electrical storm.\n\nImage Summary:\nThis image depicts the described boss fight from the player's perspective. The player character stands in a large, dark temple hall as massive bolts of lightning strike the ground around them. This visualizes one of Yellowbrow's powerful electrical attacks mentioned in the guide, likely his ultimate electrical storm. The dialogue at the bottom, \"How dare you trespass upon this revered place with no remorse?\", is spoken by the boss, establishing the confrontation.\n\nFollowing Text Summary:\nAfter the player depletes Yellowbrow's health bar in this battle, the fight is not over. Yellowbrow disappears, then uses a magic item to capture the player and transport them to a prison. This cutscene transitions the player to the next phase of the encounter, where they must fight another enemy, the Macaque Chief."
+    },
+    {
+      "fused_score": 0.408627051115036,
+      "bm25_score": 0.0,
+      "dense_score": 0.5837529301643372,
+      "metadata": {
+        "h1_title": "Yellow Loong",
+        "source_file": "116.Yellow_Loong.md",
+        "h2_title": "Yellow Loong Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f6/Wukong_YellowLoong_13.jpg",
+        "alt_text": "Wukong YellowLoong 13.jpg",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Yellow Loong as a challenging, optional secret boss from Chapter 4 of \"Black Myth Wukong.\" It serves as a guide for the first phase of the fight, detailing Yellow Loong's fast, lightning-imbued glaive attacks. The guide advises players to prepare with specific items like \"Shock-Quelling Powder\" and to counter the boss's moves using abilities such as \"Rock Solid\" and \"Immobilize.\""
+    },
+    {
+      "fused_score": 0.39623428583145137,
+      "bm25_score": 0.0,
+      "dense_score": 0.5660489797592163,
+      "metadata": {
+        "h2_title": "Yellow Loong Boss Fight and Guide",
+        "h3_title": "",
+        "source_file": "116.Yellow_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6a/Wukong_YellowLoong_2.jpg",
+        "alt_text": "Wukong YellowLoong 2.jpg",
+        "h1_title": "Yellow Loong"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Yellow Loong as a challenging, optional secret boss from a game titled \"Black Myth Wukong.\" It explains that this is the last of four dragon bosses and provides a list of rewards for defeating him. The guide advises players to be well-prepared with upgraded gear and consumables before attempting the fight, noting that the boss often begins the encounter with a charging glaive thrust.\n\nImage Summary:\nThis image is a screenshot from the game, depicting the \"Yellow Loong Boss Fight.\" It shows a player character, viewed from behind, confronting the boss named Yellow Loong in a grassy, rocky clearing. The boss is a humanoid figure in yellow robes with a long white beard, wielding a large polearm. The on-screen display includes health bars for both the player and the boss, confirming this is a combat encounter as described in the guide.\n\nFollowing Text Summary:\nThe text provides a detailed strategy guide for defeating Yellow Loong. It breaks down his attack patterns, which include various glaive strikes, spinning attacks, and powerful electric moves. The guide describes the fight in two phases, with the second phase becoming significantly more dangerous as the boss uses faster, electrified dive-bombing attacks. It offers specific tactics for dodging, countering, and interrupting his deadliest moves to ultimately win the fight and claim the rewards."
+    },
+    {
+      "fused_score": 0.3933789134025574,
+      "bm25_score": 0.0,
+      "dense_score": 0.5619698762893677,
+      "metadata": {
+        "h1_title": "New Thunderclap Temple Walkthrough",
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "h2_title": "Yaoguai King Boss Fight - Yellowbrow",
+        "alt_text": "Wukong Thunderclap 86.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a8/Wukong_Thunderclap_86.jpg",
+        "h3_title": "Yaoguai Chief Miniboss Fight - Non-Pure"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a detailed walkthrough for a boss fight against a character named Yellowbrow in the New Thunderclap Temple. It describes Yellowbrow's various attacks, which primarily involve a shape-changing spiked mace and powerful lightning abilities. The guide offers strategies on how to counter his moves, manage the \"Shock\" status effect, and exploit openings to defeat him. The fight ends when the player depletes Yellowbrow's health bar.\n\nImage Summary:\nBased on the surrounding text, this image depicts a climactic moment from the boss fight against Yellowbrow. Set within a temple interior bathed in ominous red light, the boss, Yellowbrow, is shown reaching towards a glowing orb of energy. The low-angle perspective from behind a silhouetted figure, presumably the player, highlights the dramatic power of the boss as he either executes a final, powerful attack or initiates the post-battle cutscene where he captures the player.\n\nFollowing Text Summary:\nAfter the player wins the battle, Yellowbrow is not truly vanquished. He freezes the player and uses a \"magic seed sack\" to pull them into a prison. Inside, the player finds their captured friend, Zhu Bajie, and is forced into another fight against a different boss, the Macaque Chief, for the \"final round.\""
+    },
+    {
+      "fused_score": 0.38919315338134763,
+      "bm25_score": 0.0,
+      "dense_score": 0.5559902191162109,
+      "metadata": {
+        "source_file": "116.Yellow_Loong.md",
+        "h3_title": "",
+        "h2_title": "Yellow Loong Boss Fight and Guide",
+        "alt_text": "Wukong YellowLoong 7.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f7/Wukong_YellowLoong_7.jpg",
+        "h1_title": "Yellow Loong"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Yellow Loong, a challenging, optional secret boss in the game \"Black Myth Wukong.\" It provides a detailed guide for the first phase of the battle, describing Yellow Loong's various melee and lightning-based attacks with his glaive. The guide offers strategies for players, advising them to prepare with specific items and armor, and explaining how to counter the boss's moves by building up focus, deflecting, and using special abilities when he is staggered.\n\nImage Summary:\nThis image captures a moment from the described boss fight against Yellow Loong. From a third-person perspective, the player character is seen facing the boss in a dark, overgrown, rocky environment. Yellow Loong, whose health bar is about half-depleted, is actively using a lightning-based attack, as shown by the blue energy and electrical arcs surrounding him and his weapon. The image serves to visually represent the intense, magic-infused combat detailed in the guide.\n\nFollowing Text Summary:\nThis text describes the second and more dangerous phase of the fight, which begins after Yellow Loong's health is significantly lowered. He gains new, extremely fast, and deadly attacks, primarily a series of electrified dive-bombs and ground slams. The guide provides specific strategies to interrupt this devastating attack sequence. It also notes that the boss becomes more evasive in this phase, requiring the player to adjust their tactics. Successfully defeating Yellow Loong rewards the player with a unique transformation spell and ultimate weapon crafting materials."
+    },
+    {
+      "fused_score": 0.3877228260040283,
+      "bm25_score": 0.0,
+      "dense_score": 0.5538897514343262,
+      "metadata": {
+        "h3_title": "Floating Sculpture",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/97/Wukong_Thunderclap_108.jpg",
+        "h1_title": "New Thunderclap Temple Walkthrough",
+        "h2_title": "Yaoguai King Boss Fight - Yellowbrow (Round Two)",
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "alt_text": "Wukong Thunderclap 108.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a walkthrough for the second boss fight against a character named Yellowbrow in the New Thunderclap Temple. It details the boss's various attacks, such as a protective gold form, powerful lightning strikes that can scar the arena, and binding spells. The guide explains that the fight is structured in three phases, separated by cutscenes where the player takes unavoidable damage. It also notes that the player begins the fight temporarily transformed into a \"Macaque Chief form.\"\n\nImage Summary:\nThis image from the walkthrough visually depicts the beginning of the \"Yaoguai King Boss Fight - Yellowbrow (Round Two).\" It shows the player character, in the temporary \"Macaque Chief form\" mentioned in the text, fighting the boss, Yellowbrow. The on-screen interface lists the special attacks available in this form, such as \"Chop Wood\" and \"Blow Fire,\" illustrating the gameplay moment described in the guide.\n\nFollowing Text Summary:\nThe following text concludes the guide for the Yellowbrow boss fight, offering final strategies like using consumables and transformations for survival. After defeating the boss, the player is rewarded with a new item, the \"Hubris Nose,\" which offers a choice of perks. This event marks the end of the \"New West\" chapter, and the text directs the player to the next region, the \"Webbed Hollow.\""
+    },
+    {
+      "fused_score": 0.3875798404216766,
+      "bm25_score": 0.0,
+      "dense_score": 0.5536854863166809,
+      "metadata": {
+        "source_file": "116.Yellow_Loong.md",
+        "alt_text": "Wukong YellowLoong 5.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2e/Wukong_YellowLoong_5.jpg",
+        "h3_title": "",
+        "h1_title": "Yellow Loong",
+        "h2_title": "Yellow Loong Boss Fight and Guide"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Yellow Loong, an optional and highly challenging secret boss in the game \"Black Myth Wukong.\" It advises players to be well-prepared with upgraded gear and consumables before facing him. The guide begins to detail Yellow Loong's moveset, describing his initial attacks which include a glaive thrust, a spinning strike that deals electric damage, and various other melee combos.\n\nImage Summary:\nThis image captures a moment from the boss fight against Yellow Loong. It shows a character in green on the left engaged in combat with the boss, whose health bar at the bottom identifies him as \"Yellow Loong.\" The scene is filled with bright blue, crackling energy, visually representing the powerful lightning and electric-based attacks that the accompanying guide describes as a key feature of this challenging encounter.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, detailing Yellow Loong's more dangerous attacks, including large electric waves and an unblockable grab. It describes a second phase where the boss becomes airborne and unleashes a series of extremely fast, electrified dive-bombs and lightning slams. The guide provides specific strategies for countering these deadly moves and concludes by describing the rewards for finally defeating the boss."
+    }
+  ]
+}

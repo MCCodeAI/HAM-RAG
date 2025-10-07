@@ -1,0 +1,520 @@
+{
+  "question": "Can you give me an introduction to the Samadhi Wind Agate in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "392.Samadhi_Wind_Agate-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.834949117898941,
+      "bm25_score": 1.0,
+      "dense_score": 0.7642130255699158,
+      "metadata": {
+        "source_file": "392.Samadhi_Wind_Agate.md",
+        "h1_title": "Samadhi Wind Agate",
+        "chunk_index": 1
+      },
+      "document": "Samadhi Wind Agate is one of the unique materials in Black Myth: Wukong. It is used for weapon and armor crafting to craft unique gear unlocked upon defeating a boss."
+    },
+    {
+      "fused_score": 0.6797524688702663,
+      "bm25_score": 0.8486153675654995,
+      "dense_score": 0.6073826551437378,
+      "metadata": {
+        "source_file": "392.Samadhi_Wind_Agate.md",
+        "h1_title": "Samadhi Wind Agate",
+        "chunk_index": 3
+      },
+      "document": "To obtain the Samadhi Wind Agate, you need to defeat Yellow Wind Sage in Yellow Sand Formation in Yellow Wind Ridge."
+    },
+    {
+      "fused_score": 0.658615586084462,
+      "bm25_score": 0.8943743405154576,
+      "dense_score": 0.5575761198997498,
+      "metadata": {
+        "source_file": "392.Samadhi_Wind_Agate.md",
+        "h1_title": "Samadhi Wind Agate",
+        "chunk_index": 2
+      },
+      "document": "The Samadhi Wind Agate can be used to craft the Rat Sage Staff from the Shrine."
+    },
+    {
+      "fused_score": 0.6418399358372755,
+      "bm25_score": 0.8719338260030969,
+      "dense_score": 0.543228268623352,
+      "metadata": {
+        "source_file": "221.Rat_Sage_Staff.md",
+        "h1_title": "Rat Sage Staff",
+        "h2_title": "Black Myth: Wukong Rat Sage Staff Location",
+        "chunk_index": 5
+      },
+      "document": "* 1 Samadhi Wind Agate\n  * 4 Refined Iron Sand\n  * 8 Yaoguai Core\n  * 21,000 Will"
+    },
+    {
+      "fused_score": 0.5819844540540683,
+      "bm25_score": 0.6257455933704337,
+      "dense_score": 0.5632296800613403,
+      "metadata": {
+        "source_file": "271.Agate_Jar.md",
+        "h1_title": "Agate Jar",
+        "chunk_index": 1
+      },
+      "document": "The Agate Jar is one of the Curios items you can find throughout Black Myth: Wukong. It is one of the strongest early-game Curios' thanks to its effect."
+    },
+    {
+      "fused_score": 0.5515680526735793,
+      "bm25_score": 0.5349429167119697,
+      "dense_score": 0.5586931109428406,
+      "metadata": {
+        "source_file": "5.Walkthrough.md",
+        "h1_title": "Walkthrough",
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "chunk_index": 6
+      },
+      "document": "Chapter 1 of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.5472928263144318,
+      "bm25_score": 0.5634996617491455,
+      "dense_score": 0.5403470396995544,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "h1_title": "Things Black Myth Wukong Doesn't Tell You",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong comes with an in-game journal with some hints and tips but even if you read the know-how and wisdom sections, there’s plenty that the game lets you figure out on your own. To give you a helping hand, here are some things that Black Myth: Wukong doesn’t tell you."
+    },
+    {
+      "fused_score": 0.4070142388343811,
+      "bm25_score": 0.0,
+      "dense_score": 0.5814489126205444,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Gall Gem Location",
+        "source_file": "350.Gall_Gem.md",
+        "h1_title": "Gall Gem",
+        "chunk_index": 4
+      },
+      "document": "The Gall Gem Soak in Black Myth: Wukong can be found in Bamboo Grove \\- Marsh of White Mist Shrine in Black Wind Mountain after talking to the Shen Monkey Vendor upon freeing him from the enemy attacking him."
+    },
+    {
+      "fused_score": 0.3943404674530029,
+      "bm25_score": 0.0,
+      "dense_score": 0.5633435249328613,
+      "metadata": {
+        "chunk_index": 3,
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "h1_title": "Sandgate Village Walkthrough"
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.3939979195594787,
+      "bm25_score": 0.0,
+      "dense_score": 0.5628541707992554,
+      "metadata": {
+        "source_file": "351.Celestial_Lotus_Seeds.md",
+        "h2_title": "Black Myth: Wukong Celestial Lotus Seeds Location",
+        "h1_title": "Celestial Lotus Seeds",
+        "chunk_index": 4
+      },
+      "document": "The Celestial Lotus Seeds Soak in Black Myth: Wukong can be found in Bamboo Grove \\- Marsh of White Mist Shrine in Black Wind Mountain after talking to the Shen Monkey Vendor upon freeing him from the enemy attacking him."
+    },
+    {
+      "fused_score": 0.3928349673748016,
+      "bm25_score": 0.0,
+      "dense_score": 0.5611928105354309,
+      "metadata": {
+        "h1_title": "Forest of Wolves Walkthrough",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.3859463334083557,
+      "bm25_score": 0.0,
+      "dense_score": 0.5513519048690796,
+      "metadata": {
+        "h1_title": "Walkthrough",
+        "source_file": "5.Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "IGN's Walkthrough for Black Myth: Wukong will guide you through the legendary adventure of the Destined One, following in the footsteps of Sun Wukong and his Journey to the West, and features and in-depth walkthrough for every main chapter and region within, where to find treasure and gear, and how to seek out and defeat the many Yaoguai Bosses."
+    },
+    {
+      "fused_score": 0.384004408121109,
+      "bm25_score": 0.0,
+      "dense_score": 0.5485777258872986,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "384.Yaoguai_Core.md",
+        "h1_title": "Yaoguai Core"
+      },
+      "document": "The Stone Spirit is one of the basic materials in Black Myth: Wukong."
+    },
+    {
+      "fused_score": 0.3834081411361694,
+      "bm25_score": 0.0,
+      "dense_score": 0.5477259159088135,
+      "metadata": {
+        "source_file": "330.Fiery_Gourd.md",
+        "h1_title": "Fiery Gourd",
+        "chunk_index": 3,
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location"
+      },
+      "document": "The Fiery Gourd in Black Myth: Wukong can be found in Mindfulness Cliff in the Valley of Ecstasy in The New West. From the Shrine, drop down into the area below and continue through the caves and cliffs."
+    },
+    {
+      "fused_score": 0.38250804543495176,
+      "bm25_score": 0.0,
+      "dense_score": 0.546440064907074,
+      "metadata": {
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.3823386490345001,
+      "bm25_score": 0.0,
+      "dense_score": 0.5461980700492859,
+      "metadata": {
+        "source_file": "210.How_to_Find_All_Purple_Talisman_Altars_in_Chapter_4.md",
+        "chunk_index": 1,
+        "h1_title": "How to Find All Purple Talisman Altars in Chapter 4"
+      },
+      "document": "Chapter 4 of Black Myth: Wukong has plenty of secrets to discover and one of these involves collecting the purple talismans you can find hanging from altars in the Webbed Hollow and Temple of the Yellow Flowers. Collecting them all will prompt cutscenes and a meeting with a hidden boss, so here's everything you need to do to uncover this extra content."
+    },
+    {
+      "fused_score": 0.38192020654678344,
+      "bm25_score": 0.0,
+      "dense_score": 0.5456002950668335,
+      "metadata": {
+        "h1_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "7.Chapter_1_-_Black_Cloud,_Red_Fire.md",
+        "chunk_index": 1
+      },
+      "document": "Black Cloud, Red Fire is the first Chapter of Black Myth Wukong, taking place on Black Wind Mountain where the Destined One starts his adventure. This Walkthrough is divided up by the major regions in this chapter within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way."
+    },
+    {
+      "fused_score": 0.3805274426937103,
+      "bm25_score": 0.0,
+      "dense_score": 0.5436106324195862,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "176.Stone_Essence.md",
+        "h1_title": "Stone Essence"
+      },
+      "document": "The Stone Essence is one of the more hidden Key Items in Black Myth: Wukong. It is dropped by a secret boss found in Fright Cliff and you will need it to help the Man-In-Stone within the same area."
+    },
+    {
+      "fused_score": 0.3802821099758148,
+      "bm25_score": 0.0,
+      "dense_score": 0.5432601571083069,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Collectibles",
+        "source_file": "414.Collectibles.md"
+      },
+      "document": "Black Myth: Wukong is full of collectibles that you can seek out to empower yourself or your Gourd. These collectibles can be tricky to get your hands on, especially if you want all of them. In this Black Myth Collectibles Hub, we will have directions to each and every collectible in the game so you can take down any foe necessary."
+    },
+    {
+      "fused_score": 0.37846410274505615,
+      "bm25_score": 0.0,
+      "dense_score": 0.5406630039215088,
+      "metadata": {
+        "source_file": "42.Foothills_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Foothills Walkthrough"
+      },
+      "document": "Chapter 6 of Black Myth: Wukong begins in the Foothills of Mount Huago with Zhu Bajie and the Destined One starting their ascent up the mountain after acquiring five of the Great Sage's relics. Below, you'll find a Walkthrough of the first major area of Mount Huaguo as well as information on the bosses you'll encounter along the way and items of interest."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7646641731262207,
+      "bm25_score": 1.0,
+      "dense_score": 0.6638059616088867,
+      "metadata": {
+        "source_file": "392.Samadhi_Wind_Agate.md",
+        "h1_title": "Samadhi Wind Agate",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b3/Wukong_Yellow_52.jpg",
+        "alt_text": "Wukong Yellow 52.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes \"Samadhi Wind Agate,\" a unique crafting material in the game \"Black Myth: Wukong.\" This material is used to craft special gear, such as the Rat Sage Staff. To acquire it, the player must defeat a boss named Yellow Wind Sage at a location called Yellow Wind Ridge.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" illustrating the boss battle described in the text. It shows a player character facing a large enemy identified by a health bar as \"Yellow Wind Sage.\" The confrontation takes place in a barren, sandy environment, with a prominent golden energy effect between the two figures, depicting an attack or a magical barrier. The image's purpose is to visually show the boss that must be defeated to obtain the Samadhi Wind Agate.\n\nFollowing Text Summary:\nThe following text serves as a navigational guide, encouraging readers to explore other related content. It points them towards comprehensive guides for \"Black Myth: Wukong,\" covering locations for all weapons, armor, and various other collectible items and abilities within the game."
+    },
+    {
+      "fused_score": 0.6202341097684714,
+      "bm25_score": 0.7048271159635693,
+      "dense_score": 0.5839799642562866,
+      "metadata": {
+        "source_file": "271.Agate_Jar.md",
+        "h1_title": "Agate Jar",
+        "h2_title": "Black Myth: Wukong Agate Jar Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a3/Agate_Jar_1.jpg",
+        "alt_text": "Agate Jar 1.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes an item called the \"Agate Jar\" from the game \"Black Myth: Wukong.\" It explains that this item provides a useful defense buff early in the game and details its location: inside a box in the Black Wind Cave arena, which becomes accessible after defeating the Black Wind King.\n\nImage Summary:\nThis screenshot from \"Black Myth: Wukong\" visually guides the player to the Agate Jar's location. It depicts the player character standing on a weathered wooden platform, looking towards a small, glowing box on a table. Based on the context, this box is the one in the arena that contains the Agate Jar.\n\nFollowing Text Summary:\nThe subsequent text serves as a call to action, encouraging the reader to look at other available guides for the game, which cover the locations of different items, weapons, and gear sets."
+    },
+    {
+      "fused_score": 0.48305837457023953,
+      "bm25_score": 0.35872888381755674,
+      "dense_score": 0.536342442035675,
+      "metadata": {
+        "source_file": "421.Celestial_Taiyi_Pill_Locations.md",
+        "h1_title": "Celestial Taiyi Pill Locations",
+        "h2_title": "Black Wind Mountain Celestial Taiyi Pill",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/42/Black_Mountain_Taiyi.jpg",
+        "alt_text": "Black Mountain Taiyi.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"Celestial Taiyi Pills,\" which are collectible items in the game \"Black Myth: Wukong\" used to upgrade a player's maximum Mana. It then begins a guide for finding the specific pill located in the Black Wind Mountain area.\n\nImage Summary:\nBased on the surrounding text, this image from the game \"Black Myth: Wukong\" shows the location of the Celestial Taiyi Pill in Black Wind Mountain. The player character stands on a wooden platform within a temple area, looking at a wooden bench where the collectible item is located.\n\nFollowing Text Summary:\nThe text explains that to acquire the Celestial Taiyi Pill, the player must first defeat the \"Black Wind King\" boss. Afterward, the pill can be found by exploring the wooden platforms within the temple and locating it on a wooden bench."
+    },
+    {
+      "fused_score": 0.47382390691995535,
+      "bm25_score": 0.34392997272014336,
+      "dense_score": 0.5294927358627319,
+      "metadata": {
+        "source_file": "177.Buddha's_Eyeball_Locations.md",
+        "h1_title": "Buddha's Eyeball Locations",
+        "h2_title": "Where to Use the Buddha's Eyeball in Black Myth: Wukong",
+        "h3_title": "Black Myth: Wukong Buddha's Eyeball 6 Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d7/Buddhas_Eye_Secret_Boss_%2813%29.png",
+        "alt_text": "Buddhas Eye Secret Boss \\(13\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" explaining what to do with the six \"Buddha's Eyeball\" Key Items. After collecting all of them in the Yellow Wind Ridge area, the player can go to the Rock Clash Platform arena. Using the eyeballs on a rock in this arena will summon a secret boss named Shigandang.\n\nImage Summary:\nThis image serves as a visual introduction to the secret boss, Shigandang, mentioned in the guide. It shows a large, menacing creature made of rock in a barren, rocky canyon. The name \"Shigandang\" is displayed on-screen, confirming this is the boss the player summons by using the Buddha's Eyeballs.\n\nFollowing Text Summary:\nThe text explains that the player can make the newly summoned Shigandang fight another boss, the Stone Vanguard, or fight them individually. Defeating Shigandang rewards the player with the \"Skanda of Feeling\" Key Item, while defeating the Stone Vanguard is necessary to progress in the area."
+    },
+    {
+      "fused_score": 0.3842931747436523,
+      "bm25_score": 0.0,
+      "dense_score": 0.5489902496337891,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/45/Skanda_of_Feeling.jpg",
+        "h1_title": "Skandha of Feeling",
+        "alt_text": "Skanda of Feeling.jpg",
+        "h2_title": "",
+        "h3_title": "",
+        "source_file": "178.Skandha_of_Feeling.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Skandha of Feeling\" as a rare and hard-to-find Key Item in the game \"Black Myth: Wukong.\" It is obtained early in the game but can only be used in the final chapter. The item's description hints that it was once hidden inside a Buddha's head and holds an unrevealed secret.\n\nImage Summary:\nThis image is a screenshot of the game's inventory screen, showcasing the \"Skandha of Feeling.\" The item is highlighted, displaying its \"Rare\" status, its classification as a \"Key Item,\" and its descriptive text. A 3D model of the item, which appears as a gnarled, organic sphere, is shown on the right, providing a visual reference for the article's subject.\n\nFollowing Text Summary:\nThis text provides instructions on how to obtain the \"Skandha of Feeling.\" The player must first collect six \"Buddha's Eyeballs\" throughout the Yellow Wind Ridge area. Doing so allows them to summon and defeat a secret boss named Shigandang, who will then drop the item."
+    },
+    {
+      "fused_score": 0.38284016251564024,
+      "bm25_score": 0.0,
+      "dense_score": 0.5469145178794861,
+      "metadata": {
+        "h1_title": "How to Defeat the Stone Vanguard With Another Boss",
+        "h2_title": "Where to Find the Stone Vanguard and Shigandang Boss",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/eb/Wukong_Shigandang_1.jpg",
+        "source_file": "203.How_to_Defeat_the_Stone_Vanguard_With_Another_Boss.md",
+        "alt_text": "Wukong Shigandang 1.jpg",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide on how to defeat the Stone Vanguard boss in the game \"Black Myth Wukong\" by summoning another boss. It directs the player to the Rockrest Flat area, where the Stone Vanguard is located, and points out a large, noticeable rock on the left side of the area's entrance.\n\nImage Summary:\nThis image shows a character in a video game standing before a large, distinctive rock formation with faces carved into it. Based on the context, this is the specific rock mentioned in the guide, located in the Rockrest Flat area. An on-screen prompt \"Deliever\" indicates that the player can interact with this rock, which serves as a visual cue for the next step in the strategy to summon the Shigandang boss.\n\nFollowing Text Summary:\nThe following text explains that interacting with the rock shown in the image reveals an inscription. This inscription confirms that the rock is actually the Shigandang Yaoguai King Boss, who has been sealed away and can be released by using six \"items of divinity.\""
+    },
+    {
+      "fused_score": 0.376367175579071,
+      "bm25_score": 0.0,
+      "dense_score": 0.5376673936843872,
+      "metadata": {
+        "h3_title": "",
+        "h2_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Stone_Essence_2.jpg",
+        "alt_text": "Stone Essence 2.jpg",
+        "h1_title": "Stone Essence",
+        "source_file": "176.Stone_Essence.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Stone Essence\" as a hidden Key Item from the game \"Black Myth: Wukong.\" It is obtained by defeating a secret boss in an area called Fright Cliff and is required to assist a character known as the Man-In-Stone.\n\nImage Summary:\nThis image displays the \"Stone Essence\" item within a video game's inventory screen. The item is a glowing, blueish cluster of crystals. The on-screen text describes it as a \"Rare Key Item\" and confirms it is an \"azure gravel obtained from the shattered remains of the Mother of Stones,\" visually representing the item discussed in the surrounding text.\n\nFollowing Text Summary:\nThis text provides a guide on how to acquire the Stone Essence. It specifies that the player must go to a cave in the Fright Cliff area and defeat a boss named the \"Mother of Stones,\" who will then drop the item."
+    },
+    {
+      "fused_score": 0.3751804828643799,
+      "bm25_score": 0.0,
+      "dense_score": 0.5359721183776855,
+      "metadata": {
+        "h3_title": "",
+        "h2_title": "Where To Use The Stone Essence in Black Myth: Wukong",
+        "alt_text": "Stone Essence 3.jpg",
+        "h1_title": "Stone Essence",
+        "source_file": "176.Stone_Essence.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b2/Stone_Essence_3.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text explains how to obtain a key item called \"Stone Essence\" by defeating a secret boss in the \"Fright Cliff\" area of the game \"Black Myth: Wukong.\" It then states that this item is to be given to a character known as the \"Man-In-Stone,\" who is located on a central path within the same area.\n\nImage Summary:\nThis in-game screenshot serves as a visual guide for the \"Stone Essence\" quest. It depicts a player character in a rocky, canyon-like environment. A large red arrow points towards a specific path between the rocks, indicating the location of the \"Man-In-Stone\" mentioned in the text.\n\nFollowing Text Summary:\nThe text describes the consequences of giving the Stone Essence to the Man-In-Stone. After he stands up, the player must kill him to obtain a reward, the \"Azure Dust Transformation Spells.\""
+    },
+    {
+      "fused_score": 0.3740885019302368,
+      "bm25_score": 0.0,
+      "dense_score": 0.534412145614624,
+      "metadata": {
+        "source_file": "350.Gall_Gem.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e8/Gall_Gem_1.jpg",
+        "h3_title": "",
+        "h1_title": "Gall Gem",
+        "alt_text": "Gall Gem 1.jpg",
+        "h2_title": "Black Myth: Wukong Gall Gem Location"
+      },
+      "document": "Preceding Text Summary:\nThe text describes an item called the \"Gall Gem\" from the game \"Black Myth: Wukong.\" This item, known as a \"Soak,\" provides a temporary poison resistance buff when the player heals using their Gourd. The text specifies that the Gall Gem is found along"
+    },
+    {
+      "fused_score": 0.372907942533493,
+      "bm25_score": 0.0,
+      "dense_score": 0.5327256321907043,
+      "metadata": {
+        "alt_text": "Skanda of Form 3.jpg",
+        "h3_title": "",
+        "h2_title": "",
+        "source_file": "170.Skandha_of_Form.md",
+        "h1_title": "Skandha of Form",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8f/Skanda_of_Form_3.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Skandha of Form\" as one of the first Key Items a player finds in the game *Black Myth: Wukong*. It clarifies that this item is part of a larger set and remains unusable until the other related items are also collected. The item's description hints at a hidden secret related to its past.\n\nImage Summary:\nThis image is a screenshot of a video game's inventory screen, displaying the \"Skandha of Form\" key item. The item is a white sphere with intricate, reddish-orange swirling patterns. The user interface shows that this is an \"Uncommon\" Key Item and provides a description stating it was once hidden and has a \"secret yet to be revealed,\" which directly corresponds to the context provided in the preceding text.\n\nFollowing Text Summary:\nThis text provides instructions on how to obtain the \"Skandha of Form.\" It is located in the first area of the game, near a shrine in Black Wind Mountain. The player can find it on the ground after encountering a monkey by a river, which runs off and leaves the item behind."
+    },
+    {
+      "fused_score": 0.3726520538330078,
+      "bm25_score": 0.0,
+      "dense_score": 0.5323600769042969,
+      "metadata": {
+        "alt_text": "Stone Essence 1.jpg",
+        "h2_title": "",
+        "h1_title": "Stone Essence",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fe/Stone_Essence_1.jpg",
+        "source_file": "176.Stone_Essence.md"
+      },
+      "document": "Preceding Text Summary:\nThe text provides instructions on how to find a key item called the \"Stone Essence\" in the game *Black Myth: Wukong*. It explains that this item is dropped by a secret boss, the Mother of Stones, who is located at the end of a cave pathway in an area called Fright Cliff.\n\nImage Summary:\nThis image serves as a visual guide, showing the location described in the text. It depicts a video game character standing at the entrance of a dark, torch-lit cave within a rocky, cliff-like environment. This is the specific pathway at Fright Cliff that the player must enter to find the boss and obtain the Stone Essence.\n\nFollowing Text Summary:\nThe following text transitions the guide from how to acquire the Stone Essence to its purpose, anticipating that the player now has the item and needs to know where to use it."
+    },
+    {
+      "fused_score": 0.3725948095321655,
+      "bm25_score": 0.0,
+      "dense_score": 0.532278299331665,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2c/Windseal_Gate_Luojia_Fragrant_Vine.jpg",
+        "h3_title": "Windseal Gate Luojia Fragrant Vine",
+        "alt_text": "Windseal Gate Luojia Fragrant Vine.jpg",
+        "h1_title": "Luojia Fragrant Vine Locations",
+        "h2_title": "Yellow Wind Ridge Luojia Fragrant Vines",
+        "source_file": "415.Luojia_Fragrant_Vine_Locations.md"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" explaining that \"Luojia Fragrant Vines\" are collectible items that increase the player's health Gourd uses. The guide is currently detailing the location of the \"Windseal Gate Luojia Fragrant Vine\" within the \"Yellow Wind Ridge\" area.\n\nImage Summary:\nThis image visually depicts the location of the Windseal Gate Luojia Fragrant Vine. It shows a player character in a dimly lit, cave-like area, standing before a large statue carved into the rock face. To the left, the collectible vine, identifiable by its glowing golden berries, is draped over a large tree trunk.\n\nFollowing Text Summary:\nThe text provides instructions on how to reach the location shown in the image. To find the Windseal Gate Luojia Fragrant Vine, the player must first defeat two bosses, open a large stone door, and proceed to this cave with the statue. The text also warns that the vine is guarded by an enemy called the \"Gore-Eye Daoist Spirit.\""
+    },
+    {
+      "fused_score": 0.3721042275428772,
+      "bm25_score": 0.0,
+      "dense_score": 0.531577467918396,
+      "metadata": {
+        "h3_title": "",
+        "source_file": "269.Wind_Chime.md",
+        "h1_title": "Wind Chime",
+        "h2_title": "Black Myth: Wukong Wind Chime Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Wukong_Wolves_8.jpg",
+        "alt_text": "Wukong Wolves 8.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Wind Chime,\" a special \"Curios\" item in the game \"Black Myth: Wukong\" that is exclusive to the Deluxe Edition. This item slightly increases the player's movement speed. The guide specifies its location: at the first Shrine in the Forest of Wolves, just after the first few enemies and before a bamboo bridge.\n\nImage Summary:\nThis image is a gameplay screenshot from \"Black Myth: Wukong\" that visually guides the player to the Wind Chime's location. It shows the player character on a path in a dark, mossy forest, approaching a couple of enemies with a large wooden gate or shrine in the background. This scene directly corresponds to the text's description of the area where the item is found.\n\nFollowing Text Summary:\nThe text confirms that other Deluxe Edition items, such as a weapon and gear, can also be collected at this same location. It concludes by promoting other game guides for finding various items like drinks, weapons, and armor sets."
+    },
+    {
+      "fused_score": 0.36984825134277344,
+      "bm25_score": 0.0,
+      "dense_score": 0.5283546447753906,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Walkthrough1.jpg",
+        "h3_title": "",
+        "source_file": "5.Walkthrough.md",
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "h1_title": "Walkthrough",
+        "alt_text": "Walkthrough1.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a walkthrough for a game titled \"Black Myth: Wukong.\" It explains that the game is structured into chapters and regions where the player, as the \"Destined One,\" will explore, fight creatures, and defeat bosses. The text then specifically introduces the start of the guide for \"Chapter 1 - Black Cloud, Red Fire.\"\n\nImage Summary:\nThis image serves as a visual header for the \"Chapter 1 - Black Cloud, Red Fire\" section of the walkthrough. It shows a character, presumably the player's character, viewed from behind and holding a staff. The character is standing at the entrance of a dark, cavernous area, looking towards a large, traditional-style building complex illuminated by torches. This scene likely depicts a key location the player will visit at the beginning of their journey.\n\nFollowing Text Summary:\nThis text provides an overview of Chapter 1, stating that it takes place on Black Wind Mountain, which is ruled by the Black Wind King. It then lists the main areas the player will navigate within this chapter: Forest of Wolves, Bamboo Grove, Black Wind Cave, and a secret location called the Ancient Guanyin Temple."
+    },
+    {
+      "fused_score": 0.36980782151222225,
+      "bm25_score": 0.0,
+      "dense_score": 0.5282968878746033,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location",
+        "source_file": "330.Fiery_Gourd.md",
+        "alt_text": "Wukong Mindcliff 9.jpg",
+        "h1_title": "Fiery Gourd",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/Wukong_Mindcliff_9.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Fiery Gourd,\" an item in the game \"Black Myth: Wukong.\" It details the gourd's abilities, which include granting immunity to chill effects and temporarily increasing stamina. The text then begins a guide on how to find it, stating its location is in Mindfulness Cliff and instructing the player to drop down from a shrine and navigate through caves and cliffs.\n\nImage Summary:\nThis image serves as a visual aid for the \"Black Myth: Wukong\" guide. It shows a player character in a snowy, rocky environment, illustrating the path described in the text. A red circle highlights a glowing green object on a ledge, indicating the location of an important item. A red arrow points to the game's user interface, likely showing where the Fiery Gourd will appear once collected or an associated ability.\n\nFollowing Text Summary:\nThe text confirms that the path shown in the image leads to a chest containing the Fiery Gourd. It also notes that another key item, the \"Skandha of Thought,\" is located nearby. The section concludes by promoting other guides for finding similar customization items within the game."
+    },
+    {
+      "fused_score": 0.36941470503807067,
+      "bm25_score": 0.0,
+      "dense_score": 0.5277352929115295,
+      "metadata": {
+        "source_file": "420.Celestial_Nonary_Pill_Locations.md",
+        "alt_text": "Black Mountain Nonary.jpg",
+        "h1_title": "Celestial Nonary Pill Locations",
+        "h3_title": "",
+        "h2_title": "Black Wind Mountain Celestial Nonary Pill",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/02/Black_Mountain_Nonary.jpg"
+      },
+      "document": "**Preceding Text Summary:**\nThe text introduces \"Celestial Nonary Pills\" as items in the game \"Black Myth: Wukong\" that permanently increase a player's maximum stamina. It provides a list of locations where these pills can be found, with the current section focusing specifically on the one in the Black Wind Mountain area.\n\n**Image Summary:**\nThis image is a screenshot from the game, showing the player character, a monkey-like figure holding a staff, in the Black Wind Mountain location. The character is standing on a weathered wooden platform before an ornate table or altar that holds golden bowls. The setting is a dimly lit, rocky environment, visually representing the area where the Celestial Nonary Pill can be found.\n\n**Following Text Summary:**\nThe text provides step-by-step instructions for finding the pill. After defeating a boss named the Black Wind King, the player must continue up a hill, fight through an ambush, and climb to a place called Bodhi Peak. The Celestial Nonary Pill is located there, inside a golden chest on the left."
+    },
+    {
+      "fused_score": 0.3686003088951111,
+      "bm25_score": 0.0,
+      "dense_score": 0.5265718698501587,
+      "metadata": {
+        "source_file": "390.Flame_Ebongold.md",
+        "h2_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b8/Flame_Ebongold.jpg",
+        "h1_title": "Flame Ebongold",
+        "h3_title": "",
+        "alt_text": "Flame Ebongold.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"Flame Ebongold\" as a unique crafting material from the game \"Black Myth: Wukong.\" It is used to craft special weapons and armor, such as the Wind Bear Staff, which become available after defeating a boss.\n\nImage Summary:\nThis image displays the \"Flame Ebongold\" item within the game's inventory screen. The item is highlighted, showing it is a \"Rare\" and \"Special Crafting Material\" used for making weapons. The player currently possesses one of this item, which is visually represented as an ornate, golden statuette on a dark, gnarled stand.\n\nFollowing Text Summary:\nThis text explains how to acquire the Flame Ebongold: the player must defeat a boss named \"Black Bear Guai\" in the Black Wind Cave. It also directs the reader to other game guides for finding more items, weapons, and gear."
+    },
+    {
+      "fused_score": 0.36723691821098325,
+      "bm25_score": 0.0,
+      "dense_score": 0.5246241688728333,
+      "metadata": {
+        "source_file": "212.How_to_Find_the_Five_Skandhas_and_Unlock_a_Secret_Boss_.md",
+        "h2_title": "How to Get the Skandha of Consciousness",
+        "h1_title": "How to Find the Five Skandhas and Unlock a Secret Boss",
+        "alt_text": "Five Skandhas \\(25\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/71/Five_Skandhas_%2825%29.png",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe provided text is from a guide for the game \"Black Myth: Wukong.\" It explains how to collect five key items called \"Skandhas\" to unlock a secret boss. This specific section focuses on the steps to acquire the \"Skandha of Consciousness.\"\n\nImage Summary:\nThis image displays a large, dark, and imposing rock formation under a cloudy sky. Based on the surrounding text, this formation appears to be a boss that the player must defeat. The shape of the rock, particularly the part that extends towards the ground, corresponds to the \"arm that touches the ground\" mentioned in the instructions for what to do after the fight.\n\nFollowing Text Summary:\nThe text instructs the player on the actions to take after defeating the boss shown in the image. The player must climb the boss's arm to trigger a cutscene with a monkey character, which will reward them with the \"Skandha of Consciousness\" item."
+    },
+    {
+      "fused_score": 0.36647868156433105,
+      "bm25_score": 0.0,
+      "dense_score": 0.5235409736633301,
+      "metadata": {
+        "h1_title": "Mountain-Shaking Claw",
+        "h2_title": "",
+        "source_file": "397.Mountain-Shaking_Claw.md",
+        "h3_title": "",
+        "alt_text": "Wukong Turtle 35.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9d/Wukong_Turtle_35.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a unique crafting material in the game \"Black Myth: Wukong\" called the \"Mountain-Shaking Claw.\" To obtain this item, which is used to craft the Golden Loong Staff, the player must defeat a boss named Cyan Loong.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle described in the text. The player character is in the foreground, facing a large, dark, monstrous creature identified by its health bar as \"Cyan Loong.\" The fight takes place in a stormy, desolate landscape, and this encounter is necessary to acquire the \"Mountain-Shaking Claw\" material.\n\nFollowing Text Summary:\nThe text serves as a navigational guide, directing the reader to other resources and guides for \"Black Myth: Wukong,\" covering topics like weapons, armor, and various other in-game items."
+    },
+    {
+      "fused_score": 0.3645314574241638,
+      "bm25_score": 0.0,
+      "dense_score": 0.5207592248916626,
+      "metadata": {
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/ca/Water_Curtain_Cave_Walkthrough_%284%29.png",
+        "alt_text": "Water Curtain Cave Walkthrough \\(4\\).png",
+        "source_file": "160.The_Stone_Monkey.md",
+        "h1_title": "The Stone Monkey",
+        "h2_title": "Peak of Innocence"
+      },
+      "document": "Preceding Text Summary:\nThe provided text is from a guide for the game \"Black Myth: Wukong.\" It introduces \"The Stone Monkey\" as a major boss in Chapter 6 and sets the scene for the \"Peak of Innocence\" section of the game.\n\nImage Summary:\nThis image illustrates the beginning of the \"Peak of Innocence\" section. It shows a character, presumably the player, walking up a rocky, sunlit path on a peak. Further up the path, another character stands next to a large, mysterious-looking round stone, which is the objective the player is heading towards.\n\nFollowing Text Summary:\nThe text instructs the player to ascend the peak to find a character named Zhu Bajie standing near a mysterious stone. Interacting with this stone will transport the player to a different realm, where they will meet an \"Old Monkey\" for the next stage of the narrative."
+    }
+  ]
+}

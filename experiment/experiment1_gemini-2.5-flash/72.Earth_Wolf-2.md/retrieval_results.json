@@ -1,0 +1,520 @@
+{
+  "question": "Where is the Earth Wolf located in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "72.Earth_Wolf-2.md",
+  "difficulty": "1",
+  "doc_difficulty": "2",
+  "text_results": [
+    {
+      "fused_score": 0.8392349302768707,
+      "bm25_score": 1.0,
+      "dense_score": 0.7703356146812439,
+      "metadata": {
+        "source_file": "429.Earth_Wolf_Spirit.md",
+        "h1_title": "Earth Wolf Spirit",
+        "chunk_index": 1
+      },
+      "document": "The **Earth Wolf** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Earth Wolf offers up its Spirit that you can absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about the Earth Wolf, including where to find it, how to defeat it, and what power its Spirit gives you."
+    },
+    {
+      "fused_score": 0.778842507568395,
+      "bm25_score": 0.8216513950539825,
+      "dense_score": 0.7604958415031433,
+      "metadata": {
+        "source_file": "72.Earth_Wolf.md",
+        "h1_title": "Earth Wolf",
+        "chunk_index": 1
+      },
+      "document": "The Earth Wolf is an optional Yaoguai Chief miniboss that you can encounter in Chapter 2 of Black Myth Wukong. As an optional foe, you can seek out this enemy to gain their Spirit power by defeating them inside the Sandgate Village."
+    },
+    {
+      "fused_score": 0.7507263169781426,
+      "bm25_score": 0.886283293729378,
+      "dense_score": 0.6926304697990417,
+      "metadata": {
+        "source_file": "429.Earth_Wolf_Spirit.md",
+        "h1_title": "Earth Wolf Spirit",
+        "chunk_index": 2
+      },
+      "document": "* Earth Wolf Location\n* Earth Wolf Fight\n* Earth Wolf Spirit"
+    },
+    {
+      "fused_score": 0.7118241707986009,
+      "bm25_score": 0.7115418250380002,
+      "dense_score": 0.7119451761245728,
+      "metadata": {
+        "source_file": "72.Earth_Wolf.md",
+        "h1_title": "Earth Wolf",
+        "h2_title": "Where to Find the Earth Wolf",
+        "chunk_index": 3
+      },
+      "document": "The Earth Wolf is located early in Chapter 2's Yellow Wind Ridge, once you enter the Sandgate Village and pass the Village Entrance Shrine. The miniboss is located behind a large gate guarded by many archers, forcing you to take the long way around."
+    },
+    {
+      "fused_score": 0.676108849314259,
+      "bm25_score": 0.6034177947951905,
+      "dense_score": 0.7072621583938599,
+      "metadata": {
+        "source_file": "429.Earth_Wolf_Spirit.md",
+        "h1_title": "Earth Wolf Spirit",
+        "h2_title": "Earth Wolf Location",
+        "chunk_index": 3
+      },
+      "document": "The Earth Wolf is in Sandgate Village in Yellow Wind Ridge. Follow the path from the Sandgate Village Keeper's Shrine and work your way around to the left, taking out the archers and other enemies as you go. You will eventually circle around to the Earth Wolf's arena, where you can fight for his Spirit."
+    },
+    {
+      "fused_score": 0.4558311522006988,
+      "bm25_score": 0.0,
+      "dense_score": 0.6511873602867126,
+      "metadata": {
+        "source_file": "60.Wandering_Wight.md",
+        "h1_title": "Wandering Wight",
+        "chunk_index": 4,
+        "h2_title": "Where to Find the Wandering Wight"
+      },
+      "document": "You can find him in the Forest of Wolves area by proceeding straight from the Outside the Forest Shrine, and past an axe-wielding Wolf Guai across a small bridge to a large clearing where the hulking giant patrols back and forth. Due to his staggering size, he’s hard to miss!"
+    },
+    {
+      "fused_score": 0.44721300601959224,
+      "bm25_score": 0.0,
+      "dense_score": 0.6388757228851318,
+      "metadata": {
+        "h1_title": "Snowhill Path Walkthrough",
+        "chunk_index": 3,
+        "source_file": "21.Snowhill_Path_Walkthrough.md"
+      },
+      "document": "In Black Myth Wukong's third chapter, the Destined One will travel far from the arid deserts to the snowy mountaintops of The New West, where you'll spy an odd character masquerading as a statue."
+    },
+    {
+      "fused_score": 0.4461207330226898,
+      "bm25_score": 0.0,
+      "dense_score": 0.6373153328895569,
+      "metadata": {
+        "source_file": "59.Guangzhi.md",
+        "chunk_index": 3,
+        "h2_title": "Where to Find Guangzhi",
+        "h1_title": "Guangzhi"
+      },
+      "document": "The Wolf Guai named Guangzhi is located partway through the Forest of Wolves, after you have defeated the Bullguard and reached the Outside the Forest Shrine."
+    },
+    {
+      "fused_score": 0.44515429735183715,
+      "bm25_score": 0.0,
+      "dense_score": 0.6359347105026245,
+      "metadata": {
+        "h3_title": "Yaoguai Chief Mini-Boss Fight - Earth Wolf",
+        "chunk_index": 51,
+        "h2_title": "Village Entrance",
+        "h1_title": "Sandgate Village Walkthrough",
+        "source_file": "14.Sandgate_Village_Walkthrough.md"
+      },
+      "document": "With enough damage dealt, the Earth Wolf will fall, revealing its Spirit to be claimed by you. You can look around the arena to harvest some Jade Lotus in the pond, or check the back of the houses to find other materials like Aged Ginseng."
+    },
+    {
+      "fused_score": 0.44052076339721674,
+      "bm25_score": 0.0,
+      "dense_score": 0.6293153762817383,
+      "metadata": {
+        "h1_title": "Chapter 3 - White Snow, Ice Cold",
+        "chunk_index": 2,
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md",
+        "h2_title": "Chapter 3 Walkthrough Sections"
+      },
+      "document": "Chapter 3 of Black Myth: Wukong takes place in the frigid mountains of The New West, where the devious Yellowbrow has taken control of one of the Great Sage's six senses for his own ends."
+    },
+    {
+      "fused_score": 0.43749862313270566,
+      "bm25_score": 0.0,
+      "dense_score": 0.6249980330467224,
+      "metadata": {
+        "source_file": "35.Chapter_5_-_Golden_Child,_Crimson_Blood.md",
+        "h2_title": "Chapter 5 Walkthrough Sections",
+        "chunk_index": 2,
+        "h1_title": "Chapter 5 - Golden Child, Crimson Blood"
+      },
+      "document": "Chapter 5 of Black Myth: Wukong takes place in The Flaming Mountains, where lava flows and the paths are covered in ash. With the help of familiar faces, the Destined One treads the treacherous path to come face to face with the Bull King."
+    },
+    {
+      "fused_score": 0.43598611354827876,
+      "bm25_score": 0.0,
+      "dense_score": 0.6228373050689697,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough"
+      },
+      "document": "Chapter 6 of Black Myth: Wukong begins in the Foothills of Mount Huago with Zhu Bajie and the Destined One starting their ascent up the mountain after acquiring five of the Great Sage's relics. Below, you'll find a Walkthrough of the first major area of Mount Huaguo as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.43419309854507443,
+      "bm25_score": 0.0,
+      "dense_score": 0.6202758550643921,
+      "metadata": {
+        "chunk_index": 6,
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "5.Walkthrough.md",
+        "h1_title": "Walkthrough"
+      },
+      "document": "Chapter 1 of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.4337037682533264,
+      "bm25_score": 0.0,
+      "dense_score": 0.6195768117904663,
+      "metadata": {
+        "h1_title": "Woods of Ember Walkthrough",
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "Chapter 5 of Black Myth: Wukong begins in the Woods of Ember, with The Destined One and Zhu Bajie jumping straight into a fight. Below, you'll find a Walkthrough for the first major area of The Flaming Mountains called Woods of Ember, as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.4331925749778747,
+      "bm25_score": 0.0,
+      "dense_score": 0.6188465356826782,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "146.Bishui_Golden-Eyed_Beast.md",
+        "h1_title": "Bishui Golden-Eyed Beast"
+      },
+      "document": "Bishui Golden-Eyed Beast is a secret Yaoguai King boss hidden in Chapter 5 of Chapter 5 in Black Myth: Wukong. You can find this ferocious beast at the end of the hidden area, with its two types of elemental attacks making it a difficult fight."
+    },
+    {
+      "fused_score": 0.43092983961105347,
+      "bm25_score": 0.0,
+      "dense_score": 0.6156140565872192,
+      "metadata": {
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md",
+        "h1_title": "Chapter 2 Walkthrough Sections",
+        "chunk_index": 2
+      },
+      "document": "Chapter 2 of Black Myth: Wukong takes place in the arid badlands of the Yellow Wind Ridge, where a mysterious Rat Sage has taken control of the region with his Yaoguai army."
+    },
+    {
+      "fused_score": 0.42896880507469176,
+      "bm25_score": 0.0,
+      "dense_score": 0.6128125786781311,
+      "metadata": {
+        "h1_title": "Black Wind Cave Walkthrough",
+        "chunk_index": 1,
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md"
+      },
+      "document": "The Black Wind Cave is the final region of Chapter 2's Black Wind Mountain in Black Myth: Wukong. Though it is a short area, it will prove to be a challenging one as you go up against the greedy King of the Mountain. Below you'll find a guide to the progressing through the cave to the mountaintop, as well as how to defeat the boss of this area in his two forms, the Black Wind King and the Black Bear Guai."
+    },
+    {
+      "fused_score": 0.4285139799118042,
+      "bm25_score": 0.0,
+      "dense_score": 0.6121628284454346,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "chunk_index": 8,
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "h2_title": "Walkthrough"
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.4284237325191498,
+      "bm25_score": 0.0,
+      "dense_score": 0.6120339035987854,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "h1_title": "Forest of Wolves Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.4260339915752411,
+      "bm25_score": 0.0,
+      "dense_score": 0.6086199879646301,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "h1_title": "Crouching Tiger Temple Walkthrough",
+        "chunk_index": 3
+      },
+      "document": "The Crouching Tiger Temple is one of the two sub-regions you’ll need to explore in Chapter 2 of Black Myth Wukong in order to unlock the large sealed doors that lead to the end of the chapter. You can first reach this area by heading through the Sandgate Village and defeating the King of Flowing Sands and Second Rat Prince, taking the left path through the Valley of Despair and through a crack in the wall leading to a small canyon."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7738422526452096,
+      "bm25_score": 0.9412254537255076,
+      "dense_score": 0.7021065950393677,
+      "metadata": {
+        "source_file": "72.Earth_Wolf.md",
+        "h1_title": "Earth Wolf",
+        "h2_title": "Where to Find the Earth Wolf",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/cd/Wukong_Sandgate_25.jpg",
+        "alt_text": "Wukong Sandgate 25.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional miniboss called the \"Earth Wolf\" from the game \"Black Myth Wukong.\" It can be found in Sandgate Village during Chapter 2, and defeating it rewards the player with the \"Earth Wolf Spirit.\" The section heading indicates that what follows is a guide to its location.\n\nImage Summary:\nThis image is a screenshot illustrating the location described in the text. It shows a combat scene in a desolate, grassy area within Sandgate Village, in front of a large, traditional gate. A character, likely the player, is fighting a ghostly, wolf-like creature, which is presumably the Earth Wolf miniboss or an enemy encountered on the way to it.\n\nFollowing Text Summary:\nThis text provides specific directions to find the Earth Wolf. It explains that the boss is behind a large, guarded gate in Sandgate Village. The player must take a path to the right of this gate, fight through several enemies, and circle around to find the boss inside a different archway."
+    },
+    {
+      "fused_score": 0.7586588621139526,
+      "bm25_score": 1.0,
+      "dense_score": 0.6552269458770752,
+      "metadata": {
+        "source_file": "429.Earth_Wolf_Spirit.md",
+        "h1_title": "Earth Wolf Spirit",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fb/Earth_Wolf_Pic.jpg",
+        "alt_text": "Earth Wolf Pic.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a foe from the game \"Black Myth: Wukong\" called the \"Earth Wolf.\" It explains that after defeating this enemy, the player can absorb its spirit to temporarily use its powers. The text serves as an introduction to a guide detailing the Earth Wolf's location, how to fight it, and the abilities its spirit grants.\n\nImage Summary:\nThis image is a gameplay screenshot illustrating the \"Earth Wolf Fight\" described in the preceding text. It shows a player character in combat with a large, monstrous creature identified by an on-screen health bar as the \"Earth Wolf.\" The creature, which appears to be made of earth and has glowing cracks, is captured mid-attack in a rocky, arid environment, visually representing the battle against this foe.\n\nFollowing Text Summary:\nThere is no following text, so no additional context is provided."
+    },
+    {
+      "fused_score": 0.7379272256644706,
+      "bm25_score": 0.9739988361306123,
+      "dense_score": 0.6367536783218384,
+      "metadata": {
+        "source_file": "72.Earth_Wolf.md",
+        "h1_title": "Earth Wolf",
+        "h2_title": "Earth Wolf Miniboss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3f/Wukong_Sandgate_39.jpg",
+        "alt_text": "Wukong Sandgate 39.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Earth Wolf,\" an optional miniboss from the game \"Black Myth Wukong.\" It notes that defeating this enemy rewards the player with its Spirit power. The guide mentions that the Earth Wolf has difficult-to-read rushing attacks and suggests using an Immobilize spell to interrupt them.\n\nImage Summary:\nThis image serves as a visual aid for the \"Earth Wolf Miniboss Fight and Guide.\" It shows a player character facing the Earth Wolf creature in a desolate, grassy environment. The boss is captured mid-air, performing a dynamic leaping attack towards the player, illustrating one of the key moves described in the guide.\n\nFollowing Text Summary:\nThe text provides a detailed strategy guide for defeating the Earth Wolf. It describes its various attacks, including the leaping headbutt shown in the image, a quick pounce, lunging bites, and a shoulder charge. The guide offers specific advice on when to dodge these moves and how to counter-attack effectively, particularly when the boss exposes its vulnerable belly."
+    },
+    {
+      "fused_score": 0.7163305200548864,
+      "bm25_score": 0.9263798122312947,
+      "dense_score": 0.6263093948364258,
+      "metadata": {
+        "source_file": "72.Earth_Wolf.md",
+        "h1_title": "Earth Wolf",
+        "h2_title": "Earth Wolf Miniboss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/13/Wukong_Sandgate_41.jpg",
+        "alt_text": "Wukong Sandgate 41.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Earth Wolf,\" an optional miniboss from the game \"Black Myth Wukong.\" It begins a guide on how to defeat this enemy, noting its rushing attack patterns. The guide advises that the fight often starts with a leaping headbutt, and players should dodge as it lands and then counter-attack.\n\nImage Summary:\nThis image is a screenshot from the game, visually depicting the \"Earth Wolf Miniboss Fight\" described in the guide. It shows a player character in combat with the large, monstrous Earth Wolf in a grassy, desolate area. The motion blur suggests the fast-paced action of the fight, as the player seemingly dodges one of the boss's lunging attacks, which is a core mechanic explained in the surrounding text.\n\nFollowing Text Summary:\nThe text continues the fight guide, detailing the Earth Wolf's other moves, such as a quick pounce, lunging bites, and a shoulder charge. It provides specific strategies for dodging each attack and highlights moments of vulnerability, like when the wolf falls on its back, exposing its unarmored belly. The guide concludes by explaining how to defeat the boss and claim its Spirit as a reward."
+    },
+    {
+      "fused_score": 0.7048777567771357,
+      "bm25_score": 0.9115219471942326,
+      "dense_score": 0.6163159608840942,
+      "metadata": {
+        "source_file": "72.Earth_Wolf.md",
+        "h1_title": "Earth Wolf",
+        "h2_title": "Earth Wolf Miniboss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d0/Wukong_Sandgate_43.jpg",
+        "alt_text": "Wukong Sandgate 43.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Earth Wolf, an optional miniboss in \"Black Myth Wukong.\" It serves as a guide, detailing the boss's various rushing attacks, including a leaping headbutt, a quick pounce, lunging bites, and a shoulder charge. The guide advises players on how to dodge these specific moves to create openings for counter-attacks.\n\nImage Summary:\nThis image is a screenshot from the \"Earth Wolf\" miniboss fight, illustrating one of the attacks described in the guide. A player character on the right is engaged in combat with the large, rocky Earth Wolf. The boss is shown in mid-motion, sliding across the ground in a fiery blur, visually representing the \"shoulder charge dash\" mentioned in the preceding text.\n\nFollowing Text Summary:\nThe text continues the guide by describing more of the Earth Wolf's attacks, such as claw slashes that can cause it to fall onto its back. This creates a key opportunity for the player to attack its exposed, unarmored belly for significant damage. Upon defeating the boss, the player is rewarded with its Spirit and can find other materials in the area."
+    },
+    {
+      "fused_score": 0.6938054150894097,
+      "bm25_score": 0.9147908510614808,
+      "dense_score": 0.5990973711013794,
+      "metadata": {
+        "source_file": "72.Earth_Wolf.md",
+        "h1_title": "Earth Wolf",
+        "h2_title": "Earth Wolf Miniboss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/22/Wukong_Sandgate_44.jpg",
+        "alt_text": "Wukong Sandgate 44.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Earth Wolf,\" an optional miniboss from the game \"Black Myth Wukong.\" It provides a guide for the beginning of the fight, detailing the boss's initial attacks, which include a leaping headbutt, a quick pounce, and a series of lunging bites. The guide advises players on how to dodge these moves and when to counter-attack.\n\nImage Summary:\nThis image is a screenshot from the \"Earth Wolf Miniboss Fight\" guide, visually depicting the combat encounter. It shows a player character in a grassy, village-like area fighting the \"Earth Wolf,\" a large, monstrous creature with a bony back. The creature is mid-attack, with orange energy effects, while the player appears to be maneuvering around it, illustrating the dynamic combat described in the text. A health bar at the bottom of the screen explicitly identifies the enemy as the \"Earth Wolf.\"\n\nFollowing Text Summary:\nThe text continues the fight guide, describing more of the Earth Wolf's attacks, such as a shoulder charge and claw slashes. It highlights a key strategy: when the boss falls onto its back, it exposes a vulnerable, unarmored area. The guide suggests attacking this weak spot with specific abilities for extra damage. Finally, it mentions the rewards for defeating the boss, including its Spirit and other collectible materials in the area."
+    },
+    {
+      "fused_score": 0.6913892312226679,
+      "bm25_score": 0.9433092817260117,
+      "dense_score": 0.5834234952926636,
+      "metadata": {
+        "source_file": "429.Earth_Wolf_Spirit.md",
+        "h1_title": "Earth Wolf Spirit",
+        "h2_title": "Earth Wolf Spirit",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f5/Earth_wolf_power.jpg",
+        "alt_text": "Earth wolf power.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Earth Wolf\" as an enemy in the game \"Black Myth: Wukong.\" Upon its defeat, the player can absorb its Spirit to temporarily gain its powers. This section is dedicated to explaining the details of the Earth Wolf Spirit.\n\nImage Summary:\nThis image shows the \"Earth Wolf Spirit\" selected in a video game's \"Equipment\" menu. The menu provides a detailed description of the Spirit, including its \"Epic\" rarity and high \"Qi Cost.\" Its primary ability is \"Wild Rapture,\" which allows the player to transform into the Earth Wolf and charge at foes. It also has a passive \"Equipped Effect\" that grants additional \"Focus\" on hit.\n\nFollowing Text Summary:\nThe text elaborates on the \"Wild Rapture\" ability, noting its power to stagger even large bosses, which creates opportunities for follow-up attacks. It also mentions a specific utility for the ability: smashing a wall to reveal a secret area. The text concludes by calling the Earth Wolf Spirit one of the best in the game."
+    },
+    {
+      "fused_score": 0.5921572323963127,
+      "bm25_score": 0.5975785839309563,
+      "dense_score": 0.5898337960243225,
+      "metadata": {
+        "source_file": "65.Elder_Jinchi.md",
+        "h1_title": "Elder Jinchi",
+        "h2_title": "Where to Find Elder Jinchi",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/75/Wukong_Bamboo_55.jpg",
+        "alt_text": "Wukong Bamboo 55.jpg"
+      },
+      "document": "Preceding Text Summary:\nTo find the optional boss Elder Jinchi, the player must ring three bells in the Black Wind Mountain region. The text provides detailed instructions on how to locate the first bell in the Forest of Wolves and the second bell in the Bamboo Grove, including descriptions of the paths and enemies encountered along the way.\n\nImage Summary:\nThis image serves as a visual guide, showing the location described in the following text. A player character with a staff is seen confronting a group of four wolf-like enemies in a misty, wooded plaza. In the background, a wolf can be seen hanging from a tree, confirming this is the area where the final bell is located.\n\nFollowing Text Summary:\nThis text describes how to find the third and final bell. After defeating a character named the Whiteclad Noble, the player should take a left path to a large plaza. Here, they will find several \"Wolf Guai\" (wolf creatures) near a wolf that has been hung from a tree, which is the scene depicted in the image. The final bell is located just beyond these enemies."
+    },
+    {
+      "fused_score": 0.4173729538917541,
+      "bm25_score": 0.0,
+      "dense_score": 0.5962470769882202,
+      "metadata": {
+        "h2_title": "Where to Find Elder Jinchi",
+        "h1_title": "Elder Jinchi",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ab/Wukong_Bamboo_32.jpg",
+        "alt_text": "Wukong Bamboo 32.jpg",
+        "source_file": "65.Elder_Jinchi.md"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide on how to find a secret boss named Elder Jinchi in the game \"Black Myth Wukong\". To do this, the player must locate and ring three bells. The text gives detailed instructions for finding the first bell, which is located in the Forest of Wolves at the end of an arena where an optional chief is fought.\n\nImage Summary:\nThis gameplay screenshot serves as a visual guide, showing the player's character running up a set of stone stairs in a misty, dense forest. A large red arrow points towards a small, shrine-like structure at the top of the stairs, indicating the location of the second bell needed to find Elder Jinchi.\n\nFollowing Text Summary:\nThe text describes the locations of the second and third bells, both of which are in the Bamboo Grove. After finding these, the player can access the boss. The text also includes a note advising the player to defeat another optional boss, the Wandering Wight, before facing Elder Jinchi to ensure they receive all possible rewards."
+    },
+    {
+      "fused_score": 0.40757291316986083,
+      "bm25_score": 0.0,
+      "dense_score": 0.5822470188140869,
+      "metadata": {
+        "source_file": "462.Elder_Armourworm_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4e/Elder_Armourworm_Location.jpg",
+        "h3_title": "",
+        "alt_text": "Elder Armourworm Location.jpg",
+        "h2_title": "Elder Armourworm Location",
+        "h1_title": "Elder Armourworm Spirit"
+      },
+      "document": "Preceding Text Summary:\nThe text provides instructions on how to find a foe called the \"Elder Armourworm\" in the game \"Black Myth: Wukong\". It describes a path from a shrine that leads to a small clearing overlooking the \"Webbed Hollow,\" which is where the Elder Armourworm is located.\n\nImage Summary:\nThis image visually illustrates the location described in the preceding text. It shows a video game character standing in the \"small clearing\" where the Elder Armourworm can be found. The scene is a dark, rocky area surrounded by cliffs, with the ground covered in web-like structures and numerous white, round objects, confirming the appearance of the destination for the player.\n\nFollowing Text Summary:\nThere is no text following the image to provide additional context."
+    },
+    {
+      "fused_score": 0.40558550953865047,
+      "bm25_score": 0.0,
+      "dense_score": 0.5794078707695007,
+      "metadata": {
+        "h2_title": "Towers of Karma",
+        "alt_text": "Wukong Karma 22.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/ed/Wukong_Karma_22.jpg",
+        "h3_title": "Yaoguai Chief Miniboss Battle - Old Ginseng Guai",
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "h1_title": "Valley of Ecstasy Walkthrough"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a walkthrough for the \"Towers of Karma\" area in the game \"Black Myth: Wukong.\" It details the strategy for defeating a miniboss named \"Old Ginseng Guai.\" After the battle, the guide instructs the player to find a new item, the \"Jade Essence,\" which is located on a small, snow-covered table behind a large stone monument in the boss arena.\n\nImage Summary:\nThis image serves as a visual guide, showing the player character in a snowy, forested environment. Following the instructions from the preceding text, the screenshot points out the exact location of the \"Jade Essence\" item. A red dashed circle highlights the small, snow-covered table where the item can be collected, helping the reader of the walkthrough find it easily.\n\nFollowing Text Summary:\nThe following text describes the path forward after collecting the item shown in the image. It guides the player to find a treasure chest in a nearby clearing while warning of a hidden enemy. The text concludes by describing the approach to a large gate guarded by two Wolf Guardians, which marks the entrance to the next area."
+    },
+    {
+      "fused_score": 0.4044748783111572,
+      "bm25_score": 0.0,
+      "dense_score": 0.5778212547302246,
+      "metadata": {
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Foothills_Walkthrough_%28134%29.png",
+        "h2_title": "How to Find Lang-Baw-Baw",
+        "source_file": "153.Lang-Baw-Baw.md",
+        "alt_text": "Foothills Walkthrough \\(134\\).png",
+        "h1_title": "Lang-Baw-Baw"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional boss character named Lang-Baw-Baw, a frog chief, who can be found in Chapter 6 of the game \"Black Myth: Wukong.\" This section of the document explains how to locate this character.\n\nImage Summary:\nThis image serves as a visual guide, showing a view from a high cliff looking down into a dark, forested valley under a stormy sky. A red arrow points to a specific muddy clearing below, indicating the location the player needs to reach to find the boss, Lang-Baw-Baw.\n\nFollowing Text Summary:\nThe text provides instructions for finding the boss. After defeating a different character, the player should go to the edge of a cliff and look down to spot a muddy clearing. This clearing is where the final frog boss, Lang-Baw-Baw, can be found."
+    },
+    {
+      "fused_score": 0.40276309847831726,
+      "bm25_score": 0.0,
+      "dense_score": 0.5753758549690247,
+      "metadata": {
+        "h1_title": "Red Loong",
+        "alt_text": "Wukong Sandgate 63.jpg",
+        "source_file": "68.Red_Loong.md",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/55/Wukong_Sandgate_63.jpg",
+        "h2_title": "Where to Find Red Loong"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Red Loong, a secret optional boss in the game \"Black Myth Wukong.\" Although located in a Chapter 1 area called Black Wind Mountain, the player cannot access this challenging fight until they have progressed to at least Chapter 2. Defeating Red Loong yields several rewards, including crafting materials and experience.\n\nImage Summary:\nThis image from a video game guide shows a player character running through a dry, rocky landscape with sparse vegetation. In the distance, there is a small shrine emitting a wisp of energy. Based on the context, this image serves as a visual guide, illustrating the path the player must take towards the \"Outside the Forest Shrine,\" a key landmark on the way to finding the secret boss, Red Loong.\n\nFollowing Text Summary:\nThe text provides a detailed walkthrough for accessing the Red Loong's lair. The player must first obtain a key item called the \"Loong Scales\" by luring an enemy to break a specific wall in the Valley of Despair. After acquiring the scales, the player must return to the Forest of Wolves, find a large waterfall near four statues, and use the item's power to evaporate the water, revealing the hidden path to the Red Loong."
+    },
+    {
+      "fused_score": 0.3995668053627014,
+      "bm25_score": 0.0,
+      "dense_score": 0.5708097219467163,
+      "metadata": {
+        "h3_title": "",
+        "alt_text": "Falcon Hermit Location.jpg",
+        "h2_title": "Falcon Hermit Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ab/Falcon_Hermit_Location.jpg",
+        "h1_title": "Falcon Hermit Spirit",
+        "source_file": "439.Falcon_Hermit_Spirit.md"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a guide for finding a foe named the \"Falcon Hermit\" in the game \"Black Myth: Wukong\". It instructs the player to drop down to a snowy hill near the Warding Temple and proceed upwards, stating that the Falcon Hermit will appear on a rock to the left.\n\nImage Summary:\nThis image visually illustrates the instructions from the text. It shows a video game scene from the player's perspective in a snowy, rocky landscape. In the distance, a winged figure, the Falcon Hermit, is visible standing on a large rock to the left, confirming the location described in the guide.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.39875324368476867,
+      "bm25_score": 0.0,
+      "dense_score": 0.569647490978241,
+      "metadata": {
+        "h3_title": "Guanyin Temple",
+        "h2_title": "Yaoguai King Boss Fight - Lingxuzi",
+        "alt_text": "Wukong Wolves 48.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bf/Wukong_Wolves_48.jpg",
+        "h1_title": "The Forest of Wolves",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the player's journey through \"The Forest of Wolves,\" where they learn combat mechanics by fighting lesser wolf enemies. A guide, the Keeper of Black Wind Mountain, directs the player to the Guanyin Temple. At this location, the player confronts the \"Yaoguai King Boss Fight - Lingxuzi,\" a large and powerful wolf beast. The text begins to detail Lingxuzi's attack patterns, such as a leaping strike, a damaging howl, and a strafing lunge, advising the player on how to dodge and counter them.\n\nImage Summary:\nThis image illustrates the boss fight against Lingxuzi at the Guanyin Temple. It shows a player character engaged in combat with Lingxuzi, a massive, grey, furry wolf-like creature with glowing red eyes. The creature is depicted in a low, aggressive stance on a stone path, seemingly in the middle of an attack. The presence of a health bar labeled \"Lingxuzi\" at the bottom of the screen confirms this is the boss battle described in the text.\n\nFollowing Text Summary:\nThe text continues to provide a strategy guide for defeating Lingxuzi. It details more of his attacks, including a diving bite, a powerful rooftop bellyflop that creates a shockwave, and a damaging uppercut grab. It suggests using specific spells like \"Red Waves\" and \"Immobilize\" to counter the boss's movements. After Lingxuzi is defeated, the player earns rewards, can collect items in the area, and then proceeds to the next region, \"The Bamboo Grove.\""
+    },
+    {
+      "fused_score": 0.39819557070732114,
+      "bm25_score": 0.0,
+      "dense_score": 0.5688508152961731,
+      "metadata": {
+        "h1_title": "How to Defeat the Stone Vanguard With Another Boss",
+        "source_file": "203.How_to_Defeat_the_Stone_Vanguard_With_Another_Boss.md",
+        "alt_text": "Wukong Sandgate 81.jpg",
+        "h3_title": "",
+        "h2_title": "Where to Find the Stone Vanguard and Shigandang Boss",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/88/Wukong_Sandgate_81.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for the game \"Black Myth Wukong,\" explaining a strategy to defeat the Stone Vanguard boss. This method involves summoning a second boss, the Shigandang Yaoguai King, to fight the Stone Vanguard. This specific section of the guide details where to find both of these bosses.\n\nImage Summary:\nThis image is a screenshot from the game, showing the player's character from a third-person perspective. The character is running through a desolate, rocky landscape with sparse grass and wooden structures, which, according to the context, is the \"Fright Cliff\" or \"Rockrest Flat\" area. The image illustrates the journey the player must take to find the location of the Stone Vanguard and Shigandang bosses, as described in the guide.\n\nFollowing Text Summary:\nThe text provides specific directions to the boss location, starting from Chapter 2's Yellow Wind Ridge. It instructs the player to travel through the \"Fright Cliff\" area to reach \"Rockrest Flat.\" Upon arrival, the player should look for an archway on the left, which leads to a field where the Stone Vanguard boss appears. The text also notes that a large rock to the left of the entrance is the sealed Shigandang boss."
+    },
+    {
+      "fused_score": 0.3971453547477722,
+      "bm25_score": 0.0,
+      "dense_score": 0.5673505067825317,
+      "metadata": {
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "h3_title": "",
+        "h2_title": "How to Access the Ancient Guanyin Temple",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/75/Wukong_Bamboo_55.jpg",
+        "alt_text": "Wukong Bamboo 55.jpg",
+        "h1_title": "Chapter 1 Secret - Ancient Guanyin Temple Walkthrough"
+      },
+      "document": "Preceding Text Summary:\nThe provided text is a walkthrough for accessing a secret area, the Ancient Guanyin Temple, in a game. To do so, the player must find and ring three large bells located in the Black Wind Mountain region. The text has already detailed the locations of the first two bells, one in the Forest of Wolves and another in a Bamboo Grove.\n\nImage Summary:\nThis image visually illustrates the location of the third and final bell. It shows the player character facing a group of hostile, wolf-like creatures in a misty, wooded plaza. In the background, a building is visible, and to the right, a wolf is depicted hanging from a tree. This scene directly corresponds to the guide's description of the area where the last bell is found.\n\nFollowing Text Summary:\nThe following text provides instructions for finding the final bell. After defeating a specific character, the player should take a left path to a large plaza. There, they will find several \"Wolf Guai\" (wolf creatures) near a wolf that has been hung from a tree. The text states that the final bell is located just beyond these enemies, which is the scene shown in the image."
+    },
+    {
+      "fused_score": 0.39702531695365906,
+      "bm25_score": 0.0,
+      "dense_score": 0.5671790242195129,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/02/Black_Mountain_Nonary.jpg",
+        "h3_title": "",
+        "alt_text": "Black Mountain Nonary.jpg",
+        "source_file": "420.Celestial_Nonary_Pill_Locations.md",
+        "h2_title": "Black Wind Mountain Celestial Nonary Pill",
+        "h1_title": "Celestial Nonary Pill Locations"
+      },
+      "document": "**Preceding Text Summary:**\nThe text introduces \"Celestial Nonary Pills\" as items in the game \"Black Myth: Wukong\" that permanently increase a player's maximum stamina. It provides a list of locations where these pills can be found, with the current section focusing specifically on the one in the Black Wind Mountain area.\n\n**Image Summary:**\nThis image is a screenshot from the game, showing the player character, a monkey-like figure holding a staff, in the Black Wind Mountain location. The character is standing on a weathered wooden platform before an ornate table or altar that holds golden bowls. The setting is a dimly lit, rocky environment, visually representing the area where the Celestial Nonary Pill can be found.\n\n**Following Text Summary:**\nThe text provides step-by-step instructions for finding the pill. After defeating a boss named the Black Wind King, the player must continue up a hill, fight through an ambush, and climb to a place called Bodhi Peak. The Celestial Nonary Pill is located there, inside a golden chest on the left."
+    },
+    {
+      "fused_score": 0.3967187762260437,
+      "bm25_score": 0.0,
+      "dense_score": 0.5667411088943481,
+      "metadata": {
+        "alt_text": "Wukong Wolves 30.jpg",
+        "h1_title": "Guangzhi",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/16/Wukong_Wolves_30.jpg",
+        "h2_title": "Where to Find Guangzhi",
+        "source_file": "59.Guangzhi.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional boss named Guangzhi, a Wolf Guai found in the Forest of Wolves. It states that to find him, one must first progress past a certain point in the area, specifically the Outside the Forest Shrine. Defeating Guangzhi yields significant rewards.\n\nImage Summary:\nThis image visually illustrates a key landmark on the path to find Guangzhi. It depicts a character in a dark, foggy forest approaching a small, guarded bridge lit by braziers, which is the location described in the surrounding text. The presence of on-screen interface elements confirms this is a scene from a video game.\n\nFollowing Text Summary:\nThe text provides step-by-step directions starting from the bridge shown in the image. It instructs the reader to cross the bridge and then head straight through a small archway to locate Guangzhi's lair."
+    },
+    {
+      "fused_score": 0.3955546140670776,
+      "bm25_score": 0.0,
+      "dense_score": 0.5650780200958252,
+      "metadata": {
+        "h1_title": "Wolf Assassin Spirit",
+        "h3_title": "",
+        "source_file": "427.Wolf_Assassin_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1c/Wolf_Assassin_Pic.jpg",
+        "h2_title": "",
+        "alt_text": "Wolf Assassin Pic.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Wolf Assassin,\" an enemy from the game \"Black Myth: Wukong.\" It explains that players can fight this foe and, upon defeating it, absorb its \"Spirit\" to temporarily use its powers. The text serves as an introduction to a guide detailing the Wolf Assassin's location, fight strategy, and the abilities its spirit grants.\n\nImage Summary:\nThis image is a screenshot from the game, illustrating the \"Wolf Assassin Fight\" described in the text. It shows the player's character, viewed from behind, standing in a wooded area and facing the Wolf Assassin. The Wolf Assassin is depicted as a glowing, blue, armored humanoid figure, ready for combat. The scene includes game interface elements, such as health bars and ability icons.\n\nFollowing Text Summary:\nThere is no following text provided."
+    }
+  ]
+}

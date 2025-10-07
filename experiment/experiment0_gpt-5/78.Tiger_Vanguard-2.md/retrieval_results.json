@@ -1,0 +1,662 @@
+{
+  "question": "Where is the Tiger Vanguard located in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "gpt-5-2025-08-07"
+  },
+  "filename": "78.Tiger_Vanguard-2.md",
+  "difficulty": "1",
+  "doc_difficulty": "2",
+  "text_results": [
+    {
+      "fused_score": 0.8325747728347779,
+      "bm25_score": 1.0,
+      "dense_score": 0.7608211040496826,
+      "metadata": {
+        "source_file": "78.Tiger_Vanguard.md",
+        "h1_title": "Tiger Vanguard",
+        "chunk_index": 1
+      },
+      "document": "The Tiger Vanguard is a required Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located in the center of the Crouching Tiger Temple, this fearsome Tiger Guai is one of the hardest bosses to overcome in all of Chapter 2."
+    },
+    {
+      "fused_score": 0.7217183244568166,
+      "bm25_score": 0.73444019170008,
+      "dense_score": 0.7162660956382751,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "h1_title": "Crouching Tiger Temple Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "The Crouching Tiger Temple is one of two possible second main regions of Chapter 2 in the Yellow Wind Ridge of Black Myth: Wukong. Below you'll find a guide for the Temple and its main boss fight against the Tiger Vanguard, as well as the secret Cellar beneath it once you have the Keeness of Tiger."
+    },
+    {
+      "fused_score": 0.683763809405972,
+      "bm25_score": 0.7872355428113192,
+      "dense_score": 0.6394187808036804,
+      "metadata": {
+        "source_file": "275.Tiger_Tally.md",
+        "h1_title": "Tiger Tally",
+        "chunk_index": 1
+      },
+      "document": "The Tiger Tally is another tiger-themed item you can find in Chapter 2 of Black Myth: Wukong, specifically a Curios item. It is one of the harder Curios items to find as it is located within the secret area of Chapter 2."
+    },
+    {
+      "fused_score": 0.6735921367775509,
+      "bm25_score": 0.7044796893236075,
+      "dense_score": 0.6603546142578125,
+      "metadata": {
+        "source_file": "82.Mad_Tiger.md",
+        "h1_title": "Mad Tiger",
+        "chunk_index": 1
+      },
+      "document": "The Mad Tiger is an optional secret Yaoguai Chief miniboss that you can encounter deep in a well in Chapter 2 of Black Myth Wukong. Not to be confused with his brother, the Tiger Vanguard of the Crouching Tiger Temple, you can only reach this boss by following the trail of a ghostly boy using the Old Rattle-Drum Key Item."
+    },
+    {
+      "fused_score": 0.6596569847963518,
+      "bm25_score": 0.6323194543196977,
+      "dense_score": 0.6713730692863464,
+      "metadata": {
+        "source_file": "198.How_to_Upgrade_Your_Health,_Magic,_and_Stamina.md",
+        "h1_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "h2_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "h3_title": "How to Upgrade Health, Mana, and Stamina with Xu Dog",
+        "chunk_index": 12
+      },
+      "document": "In Chapter 2 of Black Myth: Wukong, you can explore the Crouching Tiger Temple. You can even enter the Crouching Tiger Temple Cellar if you use the Sterness of Stone and Keeness of Tiger Key Items to unlock it."
+    },
+    {
+      "fused_score": 0.6490510703787252,
+      "bm25_score": 0.7125491306732249,
+      "dense_score": 0.6218376159667969,
+      "metadata": {
+        "source_file": "77.Stone_Vanguard.md",
+        "h1_title": "Stone Vanguard",
+        "chunk_index": 1
+      },
+      "document": "The Stone Vanguard is a required Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located near the end of the Fright Cliff area, imposing Rock Guai sports a formidable defense and exploding attacks."
+    },
+    {
+      "fused_score": 0.6381410711139,
+      "bm25_score": 0.5852188246546706,
+      "dense_score": 0.6608220338821411,
+      "metadata": {
+        "source_file": "355.Tiger_Relic.md",
+        "h1_title": "Tiger Relic",
+        "h2_title": "Black Myth: Wukong Tiger Relic Location",
+        "chunk_index": 4
+      },
+      "document": "The Tiger Relic is found on a platform beneath the Crouching Tiger Temple in Yellow Wind Ridge. To get it, you will need the Keeness of Tiger and Sterness of Stone from the Tiger Vanguard and Stone Vanguard in the chapter."
+    },
+    {
+      "fused_score": 0.5969075909270014,
+      "bm25_score": 0.5802912483656293,
+      "dense_score": 0.6040288805961609,
+      "metadata": {
+        "source_file": "86.Yellow_Wind_Sage.md",
+        "h1_title": "Yellow Wind Sage",
+        "h2_title": "Where to Find the Yellow Wind Sage",
+        "chunk_index": 5
+      },
+      "document": "The Keeness of Tiger can be gained by defeating the Tiger Vanguard in the Crouching Tiger Temple Region."
+    },
+    {
+      "fused_score": 0.47519065737724303,
+      "bm25_score": 0.0,
+      "dense_score": 0.6788437962532043,
+      "metadata": {
+        "chunk_index": 3,
+        "h1_title": "Crouching Tiger Temple Walkthrough",
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md"
+      },
+      "document": "The Crouching Tiger Temple is one of the two sub-regions you’ll need to explore in Chapter 2 of Black Myth Wukong in order to unlock the large sealed doors that lead to the end of the chapter. You can first reach this area by heading through the Sandgate Village and defeating the King of Flowing Sands and Second Rat Prince, taking the left path through the Valley of Despair and through a crack in the wall leading to a small canyon."
+    },
+    {
+      "fused_score": 0.46286661028862,
+      "bm25_score": 0.0,
+      "dense_score": 0.6612380146980286,
+      "metadata": {
+        "chunk_index": 3,
+        "source_file": "431.Tiger's Acolyte Spirit.md",
+        "h2_title": "Tiger's Acolyte Location",
+        "h1_title": "Tiger's Acolyte Spirit"
+      },
+      "document": "You will come across the Tiger's Acolyte after defeating the Tiger Vanguard at Crouching Tiger Temple. Follow the path leading out the back of the temple to find yourself in a small settlement. Fight your way through the settlement and turn right to find the Tiger's Acolyte standing in the middle of a bridge."
+    },
+    {
+      "fused_score": 0.449494057893753,
+      "bm25_score": 0.0,
+      "dense_score": 0.6421343684196472,
+      "metadata": {
+        "chunk_index": 11,
+        "h1_title": "Secret Bosses in Chapter 2",
+        "h2_title": "The Mad Tiger in the Well",
+        "source_file": "167.Secret_Bosses_in_Black_Myth_Wukong.md"
+      },
+      "document": "It's not just the Tiger Vanguard you can take down in Chapter 2, you can also find a Mad Tiger. First, find the Tiger's Acolyte in Windgate Village. He'll drop an Old Rattle-Drum which you can use in three spots across the chapter to uncover its secret. Once you've found all three and used the drum, a well will be revealed near Sandgate Village. Drop down into it and go head-to-head with the Mad Tiger."
+    },
+    {
+      "fused_score": 0.43745356202125546,
+      "bm25_score": 0.0,
+      "dense_score": 0.624933660030365,
+      "metadata": {
+        "h2_title": "Where To Use The Sterness of Stone in Black Myth: Wukong",
+        "source_file": "175.Sterness_of_Stone.md",
+        "h1_title": "Sterness of Stone",
+        "chunk_index": 6
+      },
+      "document": "The first Tally is at the Crouching Tiger Temple, within the arena where you fought the Tiger Vanguard."
+    },
+    {
+      "fused_score": 0.4367721796035766,
+      "bm25_score": 0.0,
+      "dense_score": 0.6239602565765381,
+      "metadata": {
+        "source_file": "79.Tiger's Acolyte.md",
+        "chunk_index": 1,
+        "h1_title": "Tiger's Acolyte"
+      },
+      "document": "The Tiger's Acolyte is an optional Yaoguai Chief miniboss that you can encounter in Chapter 2 of Black Myth Wukong. As an optional foe, you can seek out this boss in the Yellow Wind Formation high above on the Windrest Hamlet's bridge at the back of the region. He is required to defeat to unlock a secret boss using an item he drops."
+    },
+    {
+      "fused_score": 0.4339776813983917,
+      "bm25_score": 0.0,
+      "dense_score": 0.6199681162834167,
+      "metadata": {
+        "h2_title": "Rat Imperial Guard Location",
+        "h1_title": "Rat Imperial Guard Spirit",
+        "chunk_index": 3,
+        "source_file": "430.Rat_Imperial_Guard_Spirit.md"
+      },
+      "document": "The Rat Imperial Guard is accessible after defeating the Tiger Vanguard at Crouching Tiger Temple. After winning that fight, head out the back of Crouching Tiger Temple and work your way through the town that the path winds through. The Rat Imperial Guard is perched on a roof at the end of the town."
+    },
+    {
+      "fused_score": 0.4331968307495117,
+      "bm25_score": 0.0,
+      "dense_score": 0.6188526153564453,
+      "metadata": {
+        "source_file": "79.Tiger's Acolyte.md",
+        "chunk_index": 3,
+        "h2_title": "Where to Find the Tiger's Acolyte",
+        "h1_title": "Tiger's Acolyte"
+      },
+      "document": "As an optional boss, the Tiger's Acolyte is easily missed as he resides in an entirely optional area in the Yellow Wind Formation, far at the back of the Yellow Wind Ridge in Chapter 2. To reach him, you'll need to head past the Crouching Tiger Temple, and up toward the Windrest Bridge."
+    },
+    {
+      "fused_score": 0.4308917045593261,
+      "bm25_score": 0.0,
+      "dense_score": 0.6155595779418945,
+      "metadata": {
+        "source_file": "410.Mind_Core.md",
+        "h2_title": "Black Myth: Wukong Mind Core Locations",
+        "h1_title": "Mind Core",
+        "chunk_index": 14,
+        "h3_title": "Mind Core Location 5"
+      },
+      "document": "Within Chapter 2 - Yellow Wind Ridge, you will reach the Crouching Tiger Temple. At the top of it, you will fight the Tiger Vanguard. Defeating this boss will give you a Mind Core."
+    },
+    {
+      "fused_score": 0.43011752963066097,
+      "bm25_score": 0.0,
+      "dense_score": 0.6144536137580872,
+      "metadata": {
+        "source_file": "174.Keeness_of_Tiger.md",
+        "h1_title": "Keeness of Tiger",
+        "chunk_index": 2
+      },
+      "document": "The Keeness of Tiger can be found in the Crouching Tiger Temple: Temple Entrance Shrine area. You will get it automatically after defeating the Tiger Vanguard boss. This boss can't be skipped so you don't have to worry about missing out on the item."
+    },
+    {
+      "fused_score": 0.42453746199607845,
+      "bm25_score": 0.0,
+      "dense_score": 0.6064820885658264,
+      "metadata": {
+        "h1_title": "Keeness of Tiger",
+        "source_file": "174.Keeness_of_Tiger.md",
+        "chunk_index": 1
+      },
+      "document": "Keeness of Tiger is one of the main Key Items in Black Myth: Wukong's Yellow Wind Ridge area. It is a mandatory item you will come across throughout the chapter, as you need it to progress towards the chapter's final boss: the Yellow Wind Sage."
+    },
+    {
+      "fused_score": 0.42281558513641354,
+      "bm25_score": 0.0,
+      "dense_score": 0.6040222644805908,
+      "metadata": {
+        "h1_title": "Mind Core",
+        "h2_title": "Where to use Mind Cores in Black Myth: Wukong",
+        "source_file": "410.Mind_Core.md",
+        "chunk_index": 5
+      },
+      "document": "This will cause him to move on to the Cellar area of the Crouching Tiger Temple. From there, you will need to obtain both the Keeness of Tiger and Sterness of Stone Key Items from defeating the Tiger Vanguard and Stone Vanguard bosses along the chapter's main story path."
+    },
+    {
+      "fused_score": 0.42187376618385314,
+      "bm25_score": 0.0,
+      "dense_score": 0.6026768088340759,
+      "metadata": {
+        "h1_title": "Fiery Gourd",
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location",
+        "chunk_index": 3,
+        "source_file": "330.Fiery_Gourd.md"
+      },
+      "document": "The Fiery Gourd in Black Myth: Wukong can be found in Mindfulness Cliff in the Valley of Ecstasy in The New West. From the Shrine, drop down into the area below and continue through the caves and cliffs."
+    },
+    {
+      "fused_score": 0.1995781823255311,
+      "bm25_score": 0.6652606077517703,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "All Hidden Trophies and Achievements in Black Myth: Wukong",
+        "h3_title": "The Tiger Family",
+        "chunk_index": 112
+      },
+      "document": "**Defeat the Tiger Vanguard, past \"Tiger Vanguard\" and Mad Tiger in Chapter 2.**"
+    },
+    {
+      "fused_score": 0.18939732945999482,
+      "bm25_score": 0.6313244315333161,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "345.Sunset_of_the_Nine_Skies.md",
+        "h1_title": "Sunset of the Nine Skies",
+        "chunk_index": 1
+      },
+      "document": "Sunset of the Nine Skies is one of the Drinks in Black Myth: Wukong. It is one of the trickier ones to find, located towards the end of The Webbed Hollow."
+    },
+    {
+      "fused_score": 0.18543962424664642,
+      "bm25_score": 0.6181320808221548,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "272.Back_Scratcher.md",
+        "h1_title": "Back Scratcher",
+        "chunk_index": 1
+      },
+      "document": "The Back Scratcher is one of the Curios items you can easily miss in Black Myth: Wukong, especially as it is actually located in a chapter you have already completed by the time you have access to it."
+    },
+    {
+      "fused_score": 0.18376985841406307,
+      "bm25_score": 0.6125661947135436,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "198.How_to_Upgrade_Your_Health,_Magic,_and_Stamina.md",
+        "h1_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "h2_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "h3_title": "How to Upgrade Health, Mana, and Stamina with Xu Dog",
+        "chunk_index": 13
+      },
+      "document": "You can collect the Sterness of Stone from the Stone Vanguard near Rockrest Flat and the Keeness of Tiger from the Tiger Vanguard in the Crouching Tiger Temple."
+    },
+    {
+      "fused_score": 0.1809979533185024,
+      "bm25_score": 0.6033265110616747,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "h1_title": "Chapter 2 Secret - Kingdom of Sahali Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "The Kingdom of Sahali is a Secret Area found in Chapter 2's Yellow Wind Ridge of Black Myth Wukong. Below you'll find a guide to accessing the kingdom of the past by undertaking the Drunk Boar's Questline to find a Sobering Stone, and how to defeat the Tiger Vanguard and secret Yaoguai King Boss, Fuban."
+    },
+    {
+      "fused_score": 0.17800051648235543,
+      "bm25_score": 0.5933350549411848,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "343.Pinebrew.md",
+        "h1_title": "Pinebrew",
+        "chunk_index": 1
+      },
+      "document": "Pinebrew is one of the Drinks in Black Myth: Wukong that you can find in the latter half of the game. Located after The New West, it has one of the more unique effects out of the entire collection of Drinks available."
+    },
+    {
+      "fused_score": 0.17746408379726739,
+      "bm25_score": 0.5915469459908913,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "471.Flint_Vanguard_Spirit.md",
+        "h1_title": "Flint Vanguard Spirit",
+        "chunk_index": 1
+      },
+      "document": "The **Flint Vanguard** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Flint Vanguard offers up its Spirit for you to absorb, allowing you to use some of its powers for a short time. On this page, we will go over everything you need to know about the Flint Vanguard, including where to find it, how to defeat it, and what power its Spirit gives you."
+    },
+    {
+      "fused_score": 0.17226868339418935,
+      "bm25_score": 0.5742289446472979,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "179.Sobering_Stone.md",
+        "h1_title": "Sobering Stone",
+        "chunk_index": 2
+      },
+      "document": "The Sobering Stone is located in a vase in the village at Yellow Wind Formation - Windrest Bridge, to the left as you enter the village. From the Crouching Tiger Temple - Temple Entrance Shrine, take down Tiger Vanguard and continue up the hill. This will take you to the Yellow Wind Formation - Windrest Bridge Shrine."
+    },
+    {
+      "fused_score": 0.16988833467189549,
+      "bm25_score": 0.5662944489063183,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "295.Tiger_Tendon_Belt.md",
+        "h1_title": "Tiger Tendon Belt",
+        "chunk_index": 1
+      },
+      "document": "The Tiger Tendon Belt is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    },
+    {
+      "fused_score": 0.16932151555245853,
+      "bm25_score": 0.5644050518415284,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "175.Sterness_of_Stone.md",
+        "h1_title": "Sterness of Stone",
+        "h2_title": "Where To Use The Sterness of Stone in Black Myth: Wukong",
+        "chunk_index": 5
+      },
+      "document": "The Sterness of Stone can be used on the Tallies located in Chapter 2 - Yellow Wind Ridge. They allow you to access the path under the Crouching Tiger Temple, and open the locked doors at Sandgate Village - Valley of Despair and Yellow Sand Formation - Windrest Gate Shrines. You will need to use this with the Keeness of Tiger Key Item, which can be found at the Crouching Tiger Temple upon defeating the Tiger Vanguard."
+    },
+    {
+      "fused_score": 0.16789743991027503,
+      "bm25_score": 0.5596581330342502,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "120.Commander_Beetle.md",
+        "h1_title": "Commander Beetle",
+        "chunk_index": 1
+      },
+      "document": "The Commander Beetle is an optional Yaoguai Chief boss fight that you can find during Chapter 4 of Black Myth Wukong. Located between the Forest of Ferocity and the Temple Entrance itself, this boss trains a group of Daoists who will all try to stop you."
+    },
+    {
+      "fused_score": 0.16789743991027503,
+      "bm25_score": 0.5596581330342502,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "124.Daoist_Mi.md",
+        "h1_title": "Daoist Mi",
+        "chunk_index": 1
+      },
+      "document": "The Daoist Mi is an optional Yaoguai Chief boss fight that you can find during Chapter 4 of Black Myth Wukong. Located in the secret area of the Purple Cloud Mountain, the Daoist Mi will have a quest for you before you can face him in battle."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.5290225869764906,
+      "bm25_score": 0.42265794884828134,
+      "dense_score": 0.5746074318885803,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c7/Wukong_Tiger_13.jpg",
+        "alt_text": "Wukong Tiger 13.jpg"
+      },
+      "document": "This is a screenshot from a video game, capturing a dynamic combat scene. A large tiger, blurred with motion, is pouncing on a monstrous, humanoid creature that is standing in a pool of reddish water. The creature, identified by an on-screen health bar as \"Tiger Vanguard,\" has grey skin with golden, root-like patterns. The battle is set in front of ancient stone ruins and cliffs."
+    },
+    {
+      "fused_score": 0.5183481937994582,
+      "bm25_score": 0.42265794884828134,
+      "dense_score": 0.5593582987785339,
+      "metadata": {
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/41/Wukong_Sahali_16.jpg",
+        "alt_text": "Wukong Sahali 16.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game, showing a combat encounter in a rocky, canyon-like environment. The player's character is facing a large, anthropomorphic tiger warrior named \"Tiger Vanguard,\" who is wielding a long spear and is in a dynamic, aggressive stance. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.5117653107314867,
+      "bm25_score": 0.3731355189182899,
+      "dense_score": 0.5711780786514282,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/76/Wukong_Tiger_10.jpg",
+        "alt_text": "Wukong Tiger 10.jpg"
+      },
+      "document": "This is a screenshot from a fantasy video game depicting a combat encounter. In the foreground, a player-controlled character, an armored warrior wielding a staff, wades through a pool of dark red liquid. They are facing a large, muscular, anthropomorphic tiger enemy named \"Tiger Vanguard,\" who is sitting on a stone platform at the base of a massive, carved monument. The scene is set in a rocky, temple-like area, and the game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.5066285892149388,
+      "bm25_score": 0.47079878509726125,
+      "dense_score": 0.5219842195510864,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/05/Wukong_Tiger_8.jpg",
+        "alt_text": "Wukong Tiger 8.jpg"
+      },
+      "document": "This is a screenshot from a video game capturing an intense, action-filled combat sequence. A large, furry creature, identified by a health bar as \"Tiger Vanguard,\" is seen on the right. The scene is characterized by heavy motion blur with streaks of red and black, suggesting rapid movement. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.5057101450322891,
+      "bm25_score": 0.34485760064880866,
+      "dense_score": 0.5746469497680664,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/33/Wukong_Tiger_9.jpg",
+        "alt_text": "Wukong Tiger 9.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, depicting a boss battle. The player's character is wading through a pool of red liquid within a stone courtyard, facing a large, anthropomorphic tiger-like enemy. A health bar at the bottom of the screen identifies the enemy as \"Tiger Vanguard.\" The setting includes rocky cliffs and large stone structures in the background."
+    },
+    {
+      "fused_score": 0.49577249028112147,
+      "bm25_score": 0.3490241877842498,
+      "dense_score": 0.5586646199226379,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/02/Wukong_Tiger_6.jpg",
+        "alt_text": "Wukong Tiger 6.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a combat scene. A warrior character is crouched in a pool of dark red liquid, facing a large, muscular, bipedal tiger-like creature. The creature, identified by a health bar as \"Tiger Vanguard,\" looms over the warrior in an aggressive stance with a weapon on its back. The confrontation takes place in a courtyard with stone buildings in the background."
+    },
+    {
+      "fused_score": 0.49457703568364836,
+      "bm25_score": 0.3490241877842498,
+      "dense_score": 0.5569568276405334,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Wukong_Tiger_16.jpg",
+        "alt_text": "Wukong Tiger 16.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a combat scene. A player character is fighting a large, tiger-like creature with glowing eyes, identified by a health bar as \"Tiger Vanguard.\" The battle takes place in a dark, ruinous environment, with both combatants standing in a large pool of red liquid. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.49272887213847805,
+      "bm25_score": 0.3944335812933502,
+      "dense_score": 0.5348554253578186,
+      "metadata": {
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/54/Wukong_Sahali_17.jpg",
+        "alt_text": "Wukong Sahali 17.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game. The player's character, seen from behind, is in a rocky, desolate environment and is confronting a large, muscular, anthropomorphic tiger enemy. The enemy, identified by a health bar as \"Tiger Vanguard,\" is surrounded by a cloud of dust and flying debris, suggesting a powerful attack or impact has just occurred. The screen displays a user interface with health bars and ability icons typical of the genre."
+    },
+    {
+      "fused_score": 0.49257070044267415,
+      "bm25_score": 0.34485760064880866,
+      "dense_score": 0.5558763146400452,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/ec/Wukong_Tiger_5.jpg",
+        "alt_text": "Wukong Tiger 5.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a combat scene. A large, silhouetted, ape-like creature is in mid-air, lunging down towards a smaller, armored character wielding a polearm. The fight is taking place in a pool of red liquid, set against a bleak, rocky landscape under an overcast sky. A health bar at the bottom of the screen identifies the large creature as \"Tiger Vanguard.\""
+    },
+    {
+      "fused_score": 0.48545536854570703,
+      "bm25_score": 0.38348284889279466,
+      "dense_score": 0.5291578769683838,
+      "metadata": {
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/12/Wukong_Sahali_19.jpg",
+        "alt_text": "Wukong Sahali 19.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a combat scene in a rocky, arid environment. In the foreground, a player-controlled character is in a dynamic, blurred motion, facing a large, monstrous enemy identified by a health bar as a \"Tiger Vanguard.\" The creature, which has a tiger's head on a muscular humanoid body, is crouched in an aggressive stance and holds a spear. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.4837266955557034,
+      "bm25_score": 0.3490241877842498,
+      "dense_score": 0.5414563417434692,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/78/Wukong_Tiger_14.jpg",
+        "alt_text": "Wukong Tiger 14.jpg"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, showing a player character in combat with a large, monstrous enemy named \"Tiger Vanguard.\" The fight is taking place in a pool of red liquid within a grim, ancient-looking stone environment. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.482636251157612,
+      "bm25_score": 0.3812698394261811,
+      "dense_score": 0.526078999042511,
+      "metadata": {
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f2/Wukong_Sahali_20.jpg",
+        "alt_text": "Wukong Sahali 20.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game set in a rocky, arid environment. The player character, wearing armor and carrying a weapon on their back, is in combat with a large, dark, monstrous creature with a glowing eye. A health bar at the bottom of the screen identifies the enemy as \"Tiger Vanguard.\""
+    },
+    {
+      "fused_score": 0.4815265927267543,
+      "bm25_score": 0.36215075968122223,
+      "dense_score": 0.5326876640319824,
+      "metadata": {
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/95/Wukong_Sahali_13.jpg",
+        "alt_text": "Wukong Sahali 13.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game, showing a combat scene. An armored player character, seen from behind, is facing a large, bipedal, beast-like enemy identified as \"Tiger Vanguard.\" The confrontation takes place in a rocky, arid landscape with stone ruins in the background, and the game's user interface is visible on screen."
+    },
+    {
+      "fused_score": 0.47845881579977745,
+      "bm25_score": 0.33293408151012244,
+      "dense_score": 0.5408265590667725,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/31/Wukong_Tiger_18.jpg",
+        "alt_text": "Wukong Tiger 18.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting an intense combat scene. A large, muscular, tiger-like creature, identified by a health bar as \"Tiger Vanguard,\" is shown in mid-attack against a smaller, armored character. The fight is taking place in a pool of dark red liquid, and the motion blur suggests a fast-paced, violent action is in progress. Various game interface elements are visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.4648530309774479,
+      "bm25_score": 0.34078931986557154,
+      "dense_score": 0.5180231928825378,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/db/Wukong_Tiger_19.jpg",
+        "alt_text": "Wukong Tiger 19.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a combat encounter from a third-person perspective. A player character in ornate armor is fighting a large, furry, beast-like enemy identified by a health bar as \"Tiger Vanguard.\" The battle is taking place in a pool of dark red, blood-like water, with ancient stone structures in the background. The enemy is blurred by motion, suggesting a fast-paced attack."
+    },
+    {
+      "fused_score": 0.39644173383712766,
+      "bm25_score": 0.0,
+      "dense_score": 0.5663453340530396,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/95/Wukong_Tiger_11.jpg",
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "alt_text": "Wukong Tiger 11.jpg"
+      },
+      "document": "This is a screenshot from an action video game, showing a player character in combat with a large, leaping, tiger-like enemy named \"Tiger Vanguard.\" The battle takes place in a setting with East Asian-style architecture. The user interface is visible, displaying the enemy's health bar and descriptions for the player's light and heavy attacks, named \"Moon Dance\" and \"Moon Chase\" respectively."
+    },
+    {
+      "fused_score": 0.35603760480880736,
+      "bm25_score": 0.0,
+      "dense_score": 0.5086251497268677,
+      "metadata": {
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c0/Wukong_Sahali_12.jpg",
+        "alt_text": "Wukong Sahali 12.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a desolate, rocky landscape with ruined East Asian-style architecture. A character, seen from behind, confronts a large, anthropomorphic guard wielding a sword under a dilapidated stone gateway. According to the subtitles, the guard is speaking, saying, \"I am the vanguard of the Yellow Wind King. I patrol this land by royal decree.\" In the distant background, a pagoda and a large Buddha statue are visible."
+    },
+    {
+      "fused_score": 0.35388088822364805,
+      "bm25_score": 0.0,
+      "dense_score": 0.505544126033783,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f6/Wukong_Sahali_14.jpg",
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "alt_text": "Wukong Sahali 14.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a combat scene in a rocky, arid environment. A player character is on the ground, thrusting a fiery weapon or spell into a large, furry, bear-like enemy identified as \"Tiger Vanguard.\" On-screen dialogue from the enemy reads, \"This is my secret spell. Who taught you?\". The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3511968731880188,
+      "bm25_score": 0.0,
+      "dense_score": 0.5017098188400269,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/cb/Wukong_Tiger_7.jpg",
+        "alt_text": "Wukong Tiger 7.jpg"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, depicting a combat encounter. A player character is fighting a large, muscular monster identified by an on-screen health bar as \"Tiger Vanguard.\" The battle takes place in a pool of red liquid surrounded by stone ruins. The monster has a sword embedded in its back, and the player character is shown mid-attack with a weapon, creating a splash. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3490983188152313,
+      "bm25_score": 0.0,
+      "dense_score": 0.49871188402175903,
+      "metadata": {
+        "source_file": "63.Guangmou.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/29/Wukong_Bamboo_25.jpg",
+        "alt_text": "Wukong Bamboo 25.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a lush bamboo forest. The player character, a monkey-like figure with a tail and a staff on their back, is in a combat stance facing an enemy named \"Guangmou\" and a shadowy creature. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3,
+      "bm25_score": 1.0,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.10470725633527495,
+      "bm25_score": 0.3490241877842498,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/64/Wukong_Tiger_12.jpg",
+        "alt_text": "Wukong Tiger 12.jpg"
+      },
+      "document": "This is a screenshot from a video game capturing an intense combat scene. A character is fighting a large enemy identified by a health bar as \"Tiger Vanguard.\" The enemy is being struck by a massive, golden, explosive attack that radiates light and sparks. The game's user interface, including health bars, items, and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.10470725633527495,
+      "bm25_score": 0.3490241877842498,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/23/Wukong_Sahali_15.jpg",
+        "alt_text": "Wukong Sahali 15.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a chaotic and action-packed combat scene. A large, muscular enemy identified by a health bar as \"Tiger Vanguard\" is in the middle of an attack, surrounded by motion blur, dust, and a shower of golden sparks. The game's user interface, showing health bars and ability icons, is visible at the bottom and corners of the screen."
+    },
+    {
+      "fused_score": 0.10264681885513716,
+      "bm25_score": 0.3421560628504572,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/22/Wukong_Thunderclap_16.jpg",
+        "alt_text": "Wukong Thunderclap 16.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a snowy courtyard with East Asian-style architecture. A large, curved red arrow points from the player character, who is holding a spear, towards a small, ornate chest located in a shadowed alcove to the left."
+    },
+    {
+      "fused_score": 0.09988022445303672,
+      "bm25_score": 0.33293408151012244,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a5/Wukong_Tiger_17.jpg",
+        "alt_text": "Wukong Tiger 17.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a violent combat scene in a rocky, temple-like environment. A character is seen falling into a pool of blood-red water, while a large, orange, beast-like enemy, identified by a health bar as \"Tiger Vanguard,\" stands on the edge. A large blood splatter effect dominates the left side of the image, and various user interface elements are visible at the bottom of the screen."
+    }
+  ]
+}

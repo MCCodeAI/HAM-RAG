@@ -1,0 +1,830 @@
+{
+  "question": "Can you give me an introduction to the Tiny Piece of Gold in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "gpt-4o"
+  },
+  "filename": "378.Tiny_Piece_of_Gold-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.7870914220809936,
+      "bm25_score": 1.0,
+      "dense_score": 0.6958448886871338,
+      "metadata": {
+        "source_file": "378.Tiny_Piece_of_Gold.md",
+        "h1_title": "Tiny Piece of Gold",
+        "chunk_index": 1
+      },
+      "document": "The Tiny Piece of Gold is one of the basic Treasures in Black Myth: Wukong. Unlike other Crafting Materials, this can be sold as soon as you get it."
+    },
+    {
+      "fused_score": 0.6820789923496634,
+      "bm25_score": 0.7353767720287345,
+      "dense_score": 0.6592370867729187,
+      "metadata": {
+        "source_file": "379.Small_Piece_of_Gold.md",
+        "h1_title": "Small Piece of Gold",
+        "chunk_index": 1
+      },
+      "document": "The Small Piece of Gold is one of the basic Treasures in Black Myth: Wukong. Unlike other Crafting Materials, this can be sold as soon as you get it."
+    },
+    {
+      "fused_score": 0.4228657364845276,
+      "bm25_score": 0.0,
+      "dense_score": 0.6040939092636108,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "h1_title": "Forest of Wolves Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.42115216255187987,
+      "bm25_score": 0.0,
+      "dense_score": 0.6016459465026855,
+      "metadata": {
+        "chunk_index": 51,
+        "h2_title": "Windrest Hamlet",
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "h1_title": "Yellow Sand Formation Walkthrough",
+        "h3_title": "Yaoguai Chief Mini-Boss Fight - Tiger’s Acolyte"
+      },
+      "document": "Give it to him, and he’ll give you a cryptic message about the Realm of Gold located where the sun sets, but it’s not a lot to go on. He also mentions the Yellow Wind Guai said “our senior brother gave me a piece of gold. I’ll need it here when the time’s right.” The Boar thinks the time is right to try it now."
+    },
+    {
+      "fused_score": 0.40645030736923216,
+      "bm25_score": 0.0,
+      "dense_score": 0.5806432962417603,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "chunk_index": 1,
+        "h1_title": "Things Black Myth Wukong Doesn't Tell You"
+      },
+      "document": "Black Myth: Wukong comes with an in-game journal with some hints and tips but even if you read the know-how and wisdom sections, there’s plenty that the game lets you figure out on your own. To give you a helping hand, here are some things that Black Myth: Wukong doesn’t tell you."
+    },
+    {
+      "fused_score": 0.4052022814750671,
+      "bm25_score": 0.0,
+      "dense_score": 0.5788604021072388,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "chunk_index": 3,
+        "h1_title": "Black Myth: Wukong Guide"
+      },
+      "document": "Welcome to IGN's Guide to Black Myth: Wukong, an Action RPG by developer Game Science set in the ancient realm of the classic Chinese tale, Journey to the West. As a Monkey Warrior destined to follow in the footsteps of the legendary Sun Wukong, you'll journey across ancient China and face off against countless fearsome Yaoguai creatures."
+    },
+    {
+      "fused_score": 0.4048129618167877,
+      "bm25_score": 0.0,
+      "dense_score": 0.5783042311668396,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "h2_title": "Walkthrough",
+        "chunk_index": 8,
+        "source_file": "1.black-myth-wukong.md"
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.40293166041374207,
+      "bm25_score": 0.0,
+      "dense_score": 0.5756166577339172,
+      "metadata": {
+        "source_file": "5.Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Walkthrough"
+      },
+      "document": "IGN's Walkthrough for Black Myth: Wukong will guide you through the legendary adventure of the Destined One, following in the footsteps of Sun Wukong and his Journey to the West, and features and in-depth walkthrough for every main chapter and region within, where to find treasure and gear, and how to seek out and defeat the many Yaoguai Bosses."
+    },
+    {
+      "fused_score": 0.40097880363464355,
+      "bm25_score": 0.0,
+      "dense_score": 0.5728268623352051,
+      "metadata": {
+        "chunk_index": 3,
+        "h1_title": "Sandgate Village Walkthrough",
+        "source_file": "14.Sandgate_Village_Walkthrough.md"
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.40007357597351073,
+      "bm25_score": 0.0,
+      "dense_score": 0.5715336799621582,
+      "metadata": {
+        "h1_title": "Gold Sun Crow",
+        "chunk_index": 1,
+        "source_file": "297.Gold_Sun_Crow.md"
+      },
+      "document": "The Gold Sun Crow is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    },
+    {
+      "fused_score": 0.3984375238418579,
+      "bm25_score": 0.0,
+      "dense_score": 0.5691964626312256,
+      "metadata": {
+        "h1_title": "How to Find All Purple Talisman Altars in Chapter 4",
+        "chunk_index": 1,
+        "source_file": "210.How_to_Find_All_Purple_Talisman_Altars_in_Chapter_4.md"
+      },
+      "document": "Chapter 4 of Black Myth: Wukong has plenty of secrets to discover and one of these involves collecting the purple talismans you can find hanging from altars in the Webbed Hollow and Temple of the Yellow Flowers. Collecting them all will prompt cutscenes and a meeting with a hidden boss, so here's everything you need to do to uncover this extra content."
+    },
+    {
+      "fused_score": 0.39748994708061214,
+      "bm25_score": 0.0,
+      "dense_score": 0.5678427815437317,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "chunk_index": 5,
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "h2_title": "Beginner's Guide and Getting Started"
+      },
+      "document": "Black Myth: Wukong throws you into the action with only a brief tutorial. So, to help you understand some of the gameplay mechanics and features, we've compiled a list of handy beginner tips and tricks, as well as things that the game doesn't explain to you."
+    },
+    {
+      "fused_score": 0.3961695730686188,
+      "bm25_score": 0.0,
+      "dense_score": 0.5659565329551697,
+      "metadata": {
+        "h3_title": "How to Upgrade Health, Mana, and Stamina with Xu Dog",
+        "h2_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "chunk_index": 12,
+        "source_file": "198.How_to_Upgrade_Your_Health,_Magic,_and_Stamina.md",
+        "h1_title": "How to Upgrade Your Health, Magic, and Stamina"
+      },
+      "document": "In Chapter 2 of Black Myth: Wukong, you can explore the Crouching Tiger Temple. You can even enter the Crouching Tiger Temple Cellar if you use the Sterness of Stone and Keeness of Tiger Key Items to unlock it."
+    },
+    {
+      "fused_score": 0.39376585483551024,
+      "bm25_score": 0.0,
+      "dense_score": 0.5625226497650146,
+      "metadata": {
+        "chunk_index": 3,
+        "source_file": "414.Collectibles.md",
+        "h1_title": "Collectibles"
+      },
+      "document": "Black Myth Wukong Collectibles"
+    },
+    {
+      "fused_score": 0.39226465225219725,
+      "bm25_score": 0.0,
+      "dense_score": 0.5603780746459961,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough"
+      },
+      "document": "Chapter 6 of Black Myth: Wukong begins in the Foothills of Mount Huago with Zhu Bajie and the Destined One starting their ascent up the mountain after acquiring five of the Great Sage's relics. Below, you'll find a Walkthrough of the first major area of Mount Huaguo as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.39034371376037597,
+      "bm25_score": 0.0,
+      "dense_score": 0.5576338768005371,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Collectibles",
+        "source_file": "414.Collectibles.md"
+      },
+      "document": "Black Myth: Wukong is full of collectibles that you can seek out to empower yourself or your Gourd. These collectibles can be tricky to get your hands on, especially if you want all of them. In this Black Myth Collectibles Hub, we will have directions to each and every collectible in the game so you can take down any foe necessary."
+    },
+    {
+      "fused_score": 0.38968886733055114,
+      "bm25_score": 0.0,
+      "dense_score": 0.5566983819007874,
+      "metadata": {
+        "chunk_index": 3,
+        "h1_title": "Spirit Locations",
+        "source_file": "423.Spirit_Locations.md"
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.3895503878593445,
+      "bm25_score": 0.0,
+      "dense_score": 0.5565005540847778,
+      "metadata": {
+        "chunk_index": 18,
+        "h2_title": "Gourds, Gear, and Key Items",
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "source_file": "1.black-myth-wukong.md"
+      },
+      "document": "There is much treasure to find in Black Myth: Wukong, and much of it can improve your abilities. Find or craft new armor and weapons, upgrade and swap between Gourd Soaks and Drinks, and harness the power of mysterious Key Items with our guides."
+    },
+    {
+      "fused_score": 0.3891281902790069,
+      "bm25_score": 0.0,
+      "dense_score": 0.5558974146842957,
+      "metadata": {
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "chunk_index": 3,
+        "h1_title": "Snowhill Path Walkthrough"
+      },
+      "document": "In Black Myth Wukong's third chapter, the Destined One will travel far from the arid deserts to the snowy mountaintops of The New West, where you'll spy an odd character masquerading as a statue."
+    },
+    {
+      "fused_score": 0.3888318300247192,
+      "bm25_score": 0.0,
+      "dense_score": 0.555474042892456,
+      "metadata": {
+        "h1_title": "Gold Button",
+        "source_file": "301.Gold_Button.md",
+        "chunk_index": 1
+      },
+      "document": "The Gold Button is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    },
+    {
+      "fused_score": 0.23934226406161543,
+      "bm25_score": 0.7978075468720515,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "h1_title": "Fright Cliff Walkthrough",
+        "h2_title": "Rock Clash Platform",
+        "chunk_index": 77
+      },
+      "document": "At the base of a large statue here, you can find a chest to open containing a **Blood of the Iron Bull** , 1 **Small Piece of Gold** , and 4 **Tiny Piece of Gold**."
+    },
+    {
+      "fused_score": 0.22640311383975992,
+      "bm25_score": 0.7546770461325331,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "378.Tiny_Piece_of_Gold.md",
+        "h1_title": "Tiny Piece of Gold",
+        "chunk_index": 3
+      },
+      "document": "The Tiny Piece of Gold can be found throughout the game's six chapters in the following locations:"
+    },
+    {
+      "fused_score": 0.22640311383975992,
+      "bm25_score": 0.7546770461325331,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "h1_title": "The Forest of Wolves",
+        "h2_title": "Outside the Forest",
+        "chunk_index": 59
+      },
+      "document": "Once he’s gone, help yourself to the chest to find 2 **Evil Repelling Medicament** and 5 **Tiny Piece of Gold**!"
+    },
+    {
+      "fused_score": 0.22407501358841794,
+      "bm25_score": 0.7469167119613932,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "h1_title": "Sandgate Village Walkthrough",
+        "h2_title": "Village Entrance",
+        "h3_title": "Yaoguai Chief Mini-Boss Fight - Earth Wolf",
+        "chunk_index": 54
+      },
+      "document": "Since they’re all gone, head through the gate the archers were guarding and stick to the right side to find a path up to a chest, which you can loot to get 1 **Small Piece of Gold** and 3 **Tiny Piece of Gold**."
+    },
+    {
+      "fused_score": 0.2205670029360162,
+      "bm25_score": 0.735223343120054,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "h1_title": "Crouching Tiger Temple Walkthrough",
+        "h2_title": "Temple Entrance",
+        "chunk_index": 6
+      },
+      "document": "Be sure to stop and look to the right as you begin to climb the steps, and you’ll find an alcove with a shining chest that holds a **Blood of the Iron Bull** , 1 **Small Piece of Gold** , and 4 **Tiny Piece of Gold**."
+    },
+    {
+      "fused_score": 0.21558475170624977,
+      "bm25_score": 0.7186158390208326,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "h1_title": "Yellow Sand Formation Walkthrough",
+        "h2_title": "Windrest Bridge",
+        "chunk_index": 23
+      },
+      "document": "You can still search some of the smaller homes to find a chest in one that holds 2 **Silk** and 3 **Tiny Piece of Gold**."
+    },
+    {
+      "fused_score": 0.21126464397318365,
+      "bm25_score": 0.7042154799106122,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "h1_title": "The Forest of Wolves",
+        "chunk_index": 20
+      },
+      "document": "The route on the left leads down to a Wolf Scout guarding a small gold chest, which contains 5 **Tiny Piece of Gold** \\- an item that can be sold at shops to earn more Will."
+    },
+    {
+      "fused_score": 0.210689949651945,
+      "bm25_score": 0.7022998321731501,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "h1_title": "Yellow Sand Formation Walkthrough",
+        "h2_title": "Windrest Bridge",
+        "chunk_index": 13
+      },
+      "document": "Heading to the left side of the hamlet instead will place you between rows of houses and a large building on the side. Be sure to search the first house on the left to find a chest with 1 **Small Piece of Gold** and 3 **Tiny Piece of Gold**."
+    },
+    {
+      "fused_score": 0.20459485090098362,
+      "bm25_score": 0.681982836336612,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "h1_title": "Sandgate Village Walkthrough",
+        "h2_title": "Village Entrance",
+        "h3_title": "Yaoguai Chief Mini-Boss Fight - Lang-Li-Guhh-Baw",
+        "chunk_index": 40
+      },
+      "document": "At the top of the hill is one last shack, where you’ll find a big chest holding a **Blood of the Iron Bull** , 1 **Small Piece of Gold** , and 4 **Tiny Piece of Gold**. Plus, if you circle around the back, you can harvest a Fragrant Jade Flower."
+    },
+    {
+      "fused_score": 0.19610089506413667,
+      "bm25_score": 0.6536696502137889,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "h1_title": "Yellow Sand Formation Walkthrough",
+        "h2_title": "Windrest Bridge",
+        "chunk_index": 18
+      },
+      "document": "You can either try to lure them out by dashing around the corner, or use something like Cloud Step or Pluck of Many to confuse and draw their fire to take out the archers, and then the Governor. Once they’ve been defeated, help yourself to the spoils in the chest for 1 **Small Piece of Gold** and 3 **Tiny Piece of Gold**."
+    },
+    {
+      "fused_score": 0.19257939621082987,
+      "bm25_score": 0.6419313207027663,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "378.Tiny_Piece_of_Gold.md",
+        "h1_title": "Tiny Piece of Gold",
+        "chunk_index": 5
+      },
+      "document": "The Tiny Piece of Gold is only of an Uncommon rarity, meaning you will likely find a lot of them early on in your playthrough. Be sure to sell them at a vendor or the Shrine store as soon as you can."
+    },
+    {
+      "fused_score": 0.18855519754583194,
+      "bm25_score": 0.6285173251527731,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "h1_title": "Sandgate Village Walkthrough",
+        "h2_title": "Village Entrance",
+        "h3_title": "Yaoguai Chief Mini-Boss Fight - Lang-Li-Guhh-Baw",
+        "chunk_index": 28
+      },
+      "document": "Instead, stay out of their range and look for a small hilltop altar to the right that holds a chest, and you can find 3x **Tiny Piece of Gold** and 2x **Silk** inside."
+    },
+    {
+      "fused_score": 0.18829868477364167,
+      "bm25_score": 0.6276622825788056,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "h1_title": "Fright Cliff Walkthrough",
+        "h2_title": "Squall Hideout",
+        "h3_title": "The First Buddha’s Eyeball",
+        "chunk_index": 14
+      },
+      "document": "Look at the top of the ridge near where the Palestone emerged, and you can find a chest to open above the doorway you came through that holds 1 **Small Piece of Gold** and 3 **Tiny Piece of Gold**. Nearby, you can also find a wooden walkway taking you along the scaffolding that leads to the ranged Bladeblone that was harassing you earlier so you can deal with it."
+    },
+    {
+      "fused_score": 0.1876907063108509,
+      "bm25_score": 0.6256356877028364,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "256.Vajra_Armguard.md",
+        "h1_title": "Vajra Armguard",
+        "chunk_index": 1
+      },
+      "document": "The Vajra Armguard is a unique piece of Armor and Gear in Black Myth: Wukong. It comes with some basic defense, and a unique ability that no other piece of armor has."
+    },
+    {
+      "fused_score": 0.18430004414388754,
+      "bm25_score": 0.6143334804796251,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "244.Guanyin's_Prayer_Beads.md",
+        "h1_title": "Guanyin's Prayer Beads",
+        "chunk_index": 1
+      },
+      "document": "The Guanyin's Prayer Beads is a unique piece of Armor and Gear in Black Myth: Wukong It comes with some basic defense, and a unique ability that no other piece of armor has."
+    },
+    {
+      "fused_score": 0.18430004414388754,
+      "bm25_score": 0.6143334804796251,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "253.Skull_of_Turtle_Treasure.md",
+        "h1_title": "Skull of Turtle Treasure",
+        "chunk_index": 1
+      },
+      "document": "The Skull of Turtle Treasure is a unique piece of Armor and Gear in Black Myth: Wukong. It comes with some basic defense, and a unique ability that no other piece of armor has."
+    },
+    {
+      "fused_score": 0.18430004414388754,
+      "bm25_score": 0.6143334804796251,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "254.Ginseng_Cape.md",
+        "h1_title": "Ginseng Cape",
+        "chunk_index": 1
+      },
+      "document": "The Ginseng Cape is a Epic unique piece of Armor and Gear in Black Myth: Wukong. It comes with decent defense, and a unique ability that no other piece of armor has."
+    },
+    {
+      "fused_score": 0.18430004414388754,
+      "bm25_score": 0.6143334804796251,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "255.See_No_Evil.md",
+        "h1_title": "See No Evil",
+        "chunk_index": 1
+      },
+      "document": "See No Evil is an Epic unique piece of Armor and Gear in Black Myth: Wukong. It comes with low defense and a unique ability that no other piece of armor has."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6923950791358948,
+      "bm25_score": 1.0,
+      "dense_score": 0.560564398765564,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.525358521014734,
+      "bm25_score": 0.5602165429800217,
+      "dense_score": 0.5104193687438965,
+      "metadata": {
+        "source_file": "378.Tiny_Piece_of_Gold.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/59/Tiny_Piece_of_Gold.jpg",
+        "alt_text": "Tiny Piece of Gold.jpg"
+      },
+      "document": "This is a screenshot of a video game's inventory screen. The player is viewing the details of an item called \"Tiny Piece of Gold,\" which is categorized as an \"Uncommon\" treasure. The player currently holds 5 of this item, and the description suggests it can be used for trade at the \"Keeper's Shrine.\""
+    },
+    {
+      "fused_score": 0.4657975782716,
+      "bm25_score": 0.47380852360318915,
+      "dense_score": 0.4623643159866333,
+      "metadata": {
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d6/Wukong_YellowFlower_X.jpg",
+        "alt_text": "Wukong YellowFlower X.jpg"
+      },
+      "document": "This is a screenshot from a fantasy action video game. In a dark, watery, and rocky environment, a player character wielding a flaming sword confronts a large, anthropomorphic tiger creature. The game's user interface is visible, showing the player has recently acquired several items, including a \"Tiger Tendon Belt,\" \"Will,\" \"Tiny Piece of Gold,\" and \"Refined Iron Sand.\""
+    },
+    {
+      "fused_score": 0.46010084477886143,
+      "bm25_score": 0.4490710605457288,
+      "dense_score": 0.46482789516448975,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2b/Wukong_BlackWind_26.jpg",
+        "alt_text": "Wukong BlackWind 26.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game set in a dilapidated, mountainous village with East Asian-style architecture during sunrise or sunset. The player character, armed with a staff, is moving across a tiled roof. In the background, a large, brutish monster with an axe and another humanoid enemy are visible. The game's user interface is on screen, showing health bars, ability icons, and a list of recently collected items, including \"Will\" and \"Tiny Piece of Gold.\""
+    },
+    {
+      "fused_score": 0.431277447061058,
+      "bm25_score": 0.30793293024538665,
+      "dense_score": 0.4841393828392029,
+      "metadata": {
+        "source_file": "379.Small_Piece_of_Gold.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/44/Small_Piece_of_Gold.jpg",
+        "alt_text": "Small Piece of Gold.jpg"
+      },
+      "document": "This is a screenshot of a video game's inventory screen. The player is viewing the details of a \"Rare\" treasure item called \"Small Piece of Gold.\" The description states that the player holds one of these items, which can possibly be traded at the \"Keeper's Shrine.\" Other materials and items are visible in the inventory grid on the left."
+    },
+    {
+      "fused_score": 0.3902467449772047,
+      "bm25_score": 0.21819395498026967,
+      "dense_score": 0.4639836549758911,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Yellow_35.jpg",
+        "alt_text": "Wukong Yellow 35.jpg"
+      },
+      "document": "This is a screenshot from a video game, set within the weathered stone courtyard of a temple or ruin. In the center, a warrior with monkey-like features, clad in ornate armor and holding a staff, stands ready. To the right, a large, anthropomorphic pig-like creature sits on the ground. The background is dominated by a massive, carved statue and walls filled with smaller figures in niches. Subtitles at the bottom read, \"It's the right time now. I'm taking it to the right place to give it a try.\""
+    },
+    {
+      "fused_score": 0.3736761510372162,
+      "bm25_score": 0.0,
+      "dense_score": 0.5338230729103088,
+      "metadata": {
+        "alt_text": "Wukong Yellow 50.jpg",
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/69/Wukong_Yellow_50.jpg"
+      },
+      "document": "This is a screenshot from a video game, set in a rocky, cavernous area with large, weathered statues carved into the cliffside. An elderly man with white hair and a yellow robe, carrying gourds on his back, is speaking to a warrior in ornate armor who is seen from behind. Subtitles at the bottom of the screen indicate they are discussing a hidden treasure: \"a scale shed by the Old Loong King of Jing River upon his beheading.\""
+    },
+    {
+      "fused_score": 0.3375837445259094,
+      "bm25_score": 0.0,
+      "dense_score": 0.4822624921798706,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fc/Five_Skandhas_%2821%29.png",
+        "alt_text": "Five Skandhas \\(21\\).png",
+        "source_file": "159.Giant_Shigandang.md"
+      },
+      "document": "This is a screenshot from a video game, showing a character in ornate golden armor, resembling the Monkey King, floating on a cloud and holding a staff. The character is positioned on the left, overlooking a vast, dimly lit valley with steep, forested mountains. A large, red arrow has been added to the image, pointing towards a specific area on a dark cliff face in the distance."
+    },
+    {
+      "fused_score": 0.3358529806137085,
+      "bm25_score": 0.0,
+      "dense_score": 0.47978997230529785,
+      "metadata": {
+        "alt_text": "Zodiac Village \\(9\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4c/Zodiac_Village_%289%29.png",
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md"
+      },
+      "document": "A character with monkey-like features, dressed in ornate armor and a red and blue robe, stands on a snowy beach next to a turbulent sea. They are holding and looking at a large, unrolled scroll. The scene is viewed from over the shoulder of another character. Subtitles at the bottom read: \"The Painted Realm. A peaceful haven I built with my fellow deities.\""
+    },
+    {
+      "fused_score": 0.33472586870193477,
+      "bm25_score": 0.0,
+      "dense_score": 0.47817981243133545,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9e/Wukong_LowerHollow_54.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 54.jpg"
+      },
+      "document": "This is a screenshot from a third-person perspective video game set in a dark, rocky cavern. The player's character, wearing ornate armor, stands on ground covered in a thick, black, viscous liquid. In the distance, a large, shiny, monstrous creature named \"Zhu Bajie\" emerges from the liquid, appearing to be a boss enemy. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.32867637276649475,
+      "bm25_score": 0.0,
+      "dense_score": 0.4695376753807068,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 40.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e0/Wukong_LowerHollow_40.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game showing an intense combat scene in a courtyard with cherry blossom trees. A monkey-like warrior, presumably the player character, is in a low stance facing a large, pig-like enemy named Zhu Bajie. The enemy is surrounded by a cloud of blue energy and flying debris, suggesting a powerful attack or impact. Subtitles at the bottom of the screen show Zhu Bajie saying, \"Darn it! Did you see all of that? You think I'm a bad joke, don't you?\". The image includes various user interface elements, such as health bars and ability icons."
+    },
+    {
+      "fused_score": 0.32448214292526245,
+      "bm25_score": 0.0,
+      "dense_score": 0.46354591846466064,
+      "metadata": {
+        "alt_text": "Wukong Bamboo 25.jpg",
+        "source_file": "63.Guangmou.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/29/Wukong_Bamboo_25.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a lush bamboo forest. The player character, a monkey-like figure with a tail and a staff on their back, is in a combat stance facing an enemy named \"Guangmou\" and a shadowy creature. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3192418277263641,
+      "bm25_score": 0.0,
+      "dense_score": 0.4560597538948059,
+      "metadata": {
+        "source_file": "421.Celestial_Taiyi_Pill_Locations.md",
+        "alt_text": "Black Mountain Taiyi.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/42/Black_Mountain_Taiyi.jpg"
+      },
+      "document": "This is a video game screenshot depicting a monkey-like character holding an ornate staff. The character stands on a weathered wooden platform next to a table holding two golden bowls. The setting is a dark, lush grotto with a stone pagoda, a waterfall cascading down a mossy cliff, and bamboo plants in the background. Fallen leaves are scattered across the platform and float in the air."
+    },
+    {
+      "fused_score": 0.31858030557632444,
+      "bm25_score": 0.0,
+      "dense_score": 0.4551147222518921,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 46.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3176675677299499,
+      "bm25_score": 0.0,
+      "dense_score": 0.45381081104278564,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 63.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_LowerHollow_63.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a curved sword, is facing a large, black, boar-like creature with glowing eyes named \"Zhu Bajie\" in a dark, rocky, and wet environment. The user interface displays a tutorial for light and heavy attacks, along with the boss's health bar at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.31742870211601254,
+      "bm25_score": 0.0,
+      "dense_score": 0.45346957445144653,
+      "metadata": {
+        "source_file": "224.Golden_Loong_Staff.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Golden_Loong_Staff_1.jpg",
+        "alt_text": "Golden Loong Staff 1.jpg"
+      },
+      "document": "This is a screenshot of a video game's weapon crafting menu, showing the details for a \"Mythical\" weapon called the \"Golden Loong Staff.\" The staff has an attack power of 108 and a unique effect that enhances \"Pillar Stance\" moves. The player currently has \"Insufficient Materials\" to craft it, lacking the required \"Kun Steel\" and \"Will.\""
+    },
+    {
+      "fused_score": 0.3161444187164306,
+      "bm25_score": 0.0,
+      "dense_score": 0.45163488388061523,
+      "metadata": {
+        "alt_text": "Wukong Thunderclap 28.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/78/Wukong_Thunderclap_28.jpg",
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person video game set in a snowy, mountainous environment with architectural ruins. The player character, holding a weapon with a glowing tip, stands near a hunched figure in the snow. The game's interface shows that the player has just acquired an item called \"Bronze Buddha Pendant,\" and a red circle highlights a golden, turtle-shaped object on a stone pedestal."
+    },
+    {
+      "fused_score": 0.3141082406044006,
+      "bm25_score": 0.0,
+      "dense_score": 0.4487260580062866,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 43.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c2/Wukong_LowerHollow_43.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game, showing a nighttime combat scene in a traditional East Asian-style courtyard. A character, enveloped in golden, fiery energy, is fighting a large, demonic-looking boss identified as \"Zhu Bajie.\" The boss is unleashing a burst of red and black energy from its shadowy form, which has glowing red eyes. The scene is lit by lanterns on the surrounding buildings, and pink petals are floating in the air. The game's user interface, including health bars and ability icons, is visible on screen."
+    },
+    {
+      "fused_score": 0.30999019742012024,
+      "bm25_score": 0.0,
+      "dense_score": 0.44284313917160034,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2e/Five_Skandhas_.png",
+        "alt_text": "Five Skandhas .png",
+        "source_file": "212.How_to_Find_the_Five_Skandhas_and_Unlock_a_Secret_Boss_.md"
+      },
+      "document": "This is a screenshot from a video game showing a player character in ornate armor interacting with an anthropomorphic dog-like NPC named Xu Dog in a forest. An on-screen menu presents several interaction options, including \"Request Medicine,\" \"Make Medicines,\" and \"Store.\" Dialogue from Xu Dog is displayed at the bottom, reading, \"'Mine eyes doth see the Dao from the confines of my abode.' Greetings, brave one!\""
+    },
+    {
+      "fused_score": 0.3095792233943939,
+      "bm25_score": 0.0,
+      "dense_score": 0.44225603342056274,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bc/Black-myth-wukong-spikeshaft-staff.jpg",
+        "alt_text": "Black-myth-wukong-spikeshaft-staff.jpg"
+      },
+      "document": "A dimly lit, close-up view shows a warrior with monkey-like features wearing ornate dark armor with gold details. The character holds a large, formidable staff that is intricately decorated with spiky, golden motifs and green accents, all set against a dark background."
+    },
+    {
+      "fused_score": 0.1486953661112655,
+      "bm25_score": 0.495651220370885,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "469.Misty_Cloud,_Cloudy_Mist_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7d/Misty_Cloud_Location.jpg",
+        "alt_text": "Misty Cloud Location.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a dark, rocky, and desolate landscape. The player character is seen from behind, running up a slope while wielding a large staff with glowing, fiery ends. The game's user interface is visible, showing health and resource bars, ability icons, and a list of recently acquired items, including \"Will\" and a \"Tiny Piece of Gold.\""
+    },
+    {
+      "fused_score": 0.1390780634983922,
+      "bm25_score": 0.46359354499464067,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/48/Wukong_Yellow_9.jpg",
+        "alt_text": "Wukong Yellow 9.jpg"
+      },
+      "document": "This is a third-person screenshot from a fantasy action video game. The player character, a warrior in ornate armor wielding a staff, is in a rustic village with East Asian-style architecture. A defeated enemy lies on the ground, and a list on the right shows recently acquired items: \"Will,\" \"Tiny Piece of Gold,\" and \"Stone Spirit.\" The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.131965362442649,
+      "bm25_score": 0.4398845414754967,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "179.Sobering_Stone.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2e/Sobering_Stone_2.jpg",
+        "alt_text": "Sobering Stone 2.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game set in a dark, rustic environment. A character wearing patterned blue clothing and holding a long staff stands on a dirt path before an open doorway. Through the doorway, a glowing, spherical object emits sparks in a dimly lit room. The game's user interface is visible, showing health bars, ability icons, and a list of recently collected items: \"Will,\" \"Tiny Piece of Gold,\" and \"Stone Spirit.\""
+    },
+    {
+      "fused_score": 0.12524504252371294,
+      "bm25_score": 0.41748347507904315,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0a/Black-myth-wukong-chu-bai-spear.jpg",
+        "alt_text": "Black-myth-wukong-chu-bai-spear.jpg"
+      },
+      "document": "A figure with simian-like features is shown in dim lighting, wearing ornate black and gold armor. They are holding a large, intricately crafted polearm with a silver and gold blade."
+    },
+    {
+      "fused_score": 0.10068469411364632,
+      "bm25_score": 0.33561564704548774,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b1/Black-myth-wukong-celestial-taiyi-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-taiyi-pill.jpg"
+      },
+      "document": "A small, mottled sphere with a patch of orange-gold rests inside an ornate, leaf-shaped dish. The dish is pale blue with intricate, flowing gold accents and veining, all set against a solid black background."
+    },
+    {
+      "fused_score": 0.09766871062126001,
+      "bm25_score": 0.32556236873753336,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Death.jpg",
+        "alt_text": "Wukong Death.jpg"
+      },
+      "document": "A figure with light-colored hair, dressed in black and gold attire, lies on their back in a dimly lit, rocky environment with reddish-brown earth. Small, white particles are floating around the figure's upper body."
+    },
+    {
+      "fused_score": 0.09339811927242947,
+      "bm25_score": 0.3113270642414316,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/43/Black-myth-wukong-Cuo-Jin-Yin-Belt-Hook.jpg",
+        "alt_text": "Black-myth-wukong-Cuo-Jin-Yin-Belt-Hook.jpg"
+      },
+      "document": "A close-up photograph displays an ornate, double-headed, serpent-like object against a plain black background. The creature's curved body is decorated with intricate, scale-like patterns in shades of turquoise and blue, accented with metallic gold or bronze designs. One head features large, protruding black eyes and swirling patterns, while a second, more stylized head is depicted on the side of its body."
+    },
+    {
+      "fused_score": 0.08606717289606661,
+      "bm25_score": 0.286890576320222,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "325.Gourds.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6e/Trailblazers_Scarlet_Gourd_.jpg",
+        "alt_text": "Trailblazers Scarlet Gourd .jpg"
+      },
+      "document": "A close-up shot shows a hand with long, black, pointed fingernails holding an ornate, red, gourd-shaped flask. The flask is decorated with gold patterns and has a blue cord tied around its neck. In the dark background, a garment adorned with old, round coins with square holes is partially visible."
+    },
+    {
+      "fused_score": 0.0850950073241256,
+      "bm25_score": 0.28365002441375203,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "240.Folk_Set.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/60/Folk_Opera_Mask.jpg",
+        "alt_text": "Folk Opera Mask.jpg"
+      },
+      "document": "This is a screenshot of a video game's equipment menu, showing the details of a piece of headgear. The selected item is an \"Uncommon\" \"Folk Opera Mask,\" which provides 7 defense points. Its special effect, \"Every Bit Counts,\" moderately increases the \"Will\" gained from defeating enemies. On the right, a character model is shown wearing the ornate red and gold mask."
+    },
+    {
+      "fused_score": 0.07739320383627361,
+      "bm25_score": 0.25797734612091205,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "246.Ebongold_Set.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/61/Ebongold_Silk_Robe.jpg",
+        "alt_text": "Ebongold Silk Robe.jpg"
+      },
+      "document": "This is a screenshot of an armor crafting menu from a video game. The player is viewing the \"Ebongold Silk Robe,\" a rare chest piece with a special ability called \"Dance of the Black Wind.\" The menu displays the item's stats and the required crafting materials, indicating the player has enough resources to create it. On the right, a character model is shown alongside their current stats."
+    },
+    {
+      "fused_score": 0.07149346550375496,
+      "bm25_score": 0.23831155167918322,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/62/Wukong_Bamboo_35.jpg",
+        "alt_text": "Wukong Bamboo 35.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a dark, forested environment. The player's character, armed with a staff, is on a rickety wooden bridge and is confronting a hostile, beast-like creature further ahead. The game's user interface, including health bars and ability icons, is visible, along with subtitles at the bottom that read, \"Come, come! Help a big brother and give them a drubbing!\""
+    },
+    {
+      "fused_score": 0.06886380588060502,
+      "bm25_score": 0.22954601960201676,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "154.Gold_Armored_Rhino.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e4/Foothills_Walkthrough_%2849%29.png",
+        "alt_text": "Foothills Walkthrough \\(49\\).png"
+      },
+      "document": "In a grassy clearing with wooded hills in the background, a large, rhinoceros-like creature with blue and gold markings is surrounded by several armored, fantasy-style warriors. Some of the warriors are enveloped in a white, smoky aura. In the foreground, another warrior in ornate armor stands over a fallen creature with similar blue and gold coloring."
+    },
+    {
+      "fused_score": 0.06822541535202636,
+      "bm25_score": 0.2274180511734212,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "387.Fine_Gold_Thread.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/70/Fine_Gold_Thread.jpg",
+        "alt_text": "Fine Gold Thread.jpg"
+      },
+      "document": "This is a screenshot of a video game's inventory screen, showing the \"Materials\" section. The selected item is \"Fine Gold Thread,\" a Legendary crafting material used for armor. The player currently holds two of this item, and its description states it is spun from delicate gold foil."
+    },
+    {
+      "fused_score": 0.06271741660667442,
+      "bm25_score": 0.20905805535558142,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bc/Black-myth-wukong-fire-date.jpg",
+        "alt_text": "Black-myth-wukong-fire-date.jpg"
+      },
+      "document": "A small pile of dried, reddish-orange, textured pods rests on a square piece of light brown paper. The arrangement is set on a dark surface in a dimly lit environment."
+    }
+  ]
+}

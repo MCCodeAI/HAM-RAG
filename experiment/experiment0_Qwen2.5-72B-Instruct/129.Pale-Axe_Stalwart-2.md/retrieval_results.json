@@ -1,0 +1,828 @@
+{
+  "question": "Where is the Pale-Axe Stalwart located in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "qwen2.5-7b-instruct"
+  },
+  "filename": "129.Pale-Axe_Stalwart-2.md",
+  "difficulty": "1",
+  "doc_difficulty": "2",
+  "text_results": [
+    {
+      "fused_score": 0.8386255621910095,
+      "bm25_score": 1.0,
+      "dense_score": 0.7694650888442993,
+      "metadata": {
+        "source_file": "129.Pale-Axe_Stalwart.md",
+        "h1_title": "Pale-Axe Stalwart",
+        "chunk_index": 1
+      },
+      "document": "The Pale-Axe Stalwart is a Character boss you'll go up against at the start of Chapter 5 in Black Myth: Wukong. After defeating the imposing Stalwart, you'll be asked to complete a side quest for him."
+    },
+    {
+      "fused_score": 0.6846775917611032,
+      "bm25_score": 0.8362542484871249,
+      "dense_score": 0.6197161674499512,
+      "metadata": {
+        "source_file": "129.Pale-Axe_Stalwart.md",
+        "h1_title": "Pale-Axe Stalwart",
+        "h2_title": "Pale-Axe Stalwart Boss Fight and Guide",
+        "chunk_index": 4
+      },
+      "document": "The health bar for the Pale-Axe Stalwart will appear as soon as you approach the open area. There will be Revenants and Bull Soldiers fighting around you, but you can ignore these and focus solely on the Pale-Axe Stalwart for this miniboss fight."
+    },
+    {
+      "fused_score": 0.6437302246004147,
+      "bm25_score": 0.6253900774021293,
+      "dense_score": 0.6515902876853943,
+      "metadata": {
+        "source_file": "211.How_to_Unlock_the_Chapter_5_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 5 Secret Area",
+        "h2_title": "Defeat Crimson-Silver Cart",
+        "chunk_index": 13
+      },
+      "document": "After the boss fight in The Emerald Hall, follow the path until you reach the Crimson-Silver Cart. You'll find the Pale-Axe Stalwart here fighting the cart if you've exhausted his dialogue at the previous location."
+    },
+    {
+      "fused_score": 0.6420003560877204,
+      "bm25_score": 0.8024388643424911,
+      "dense_score": 0.5732409954071045,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "All Hidden Trophies and Achievements in Black Myth: Wukong",
+        "h3_title": "A Willing Warrior",
+        "chunk_index": 213
+      },
+      "document": "**Complete the Pale-Axe Stalwart's questline, revealing the hidden area in Chapter 5.**"
+    },
+    {
+      "fused_score": 0.5867220962185653,
+      "bm25_score": 0.6012695114278104,
+      "dense_score": 0.5804874897003174,
+      "metadata": {
+        "source_file": "211.How_to_Unlock_the_Chapter_5_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 5 Secret Area",
+        "h2_title": "Defeat the Pale-Axe Stalwart",
+        "chunk_index": 3
+      },
+      "document": "Follow the path from the Ashen Pass I Keeper's Shrine (the first shrine in Chapter 5). You'll come to an area where a fight is happening and fire is being thrown down. Beat the Pale-Axe Stalwart here, and he becomes an NPC to talk to."
+    },
+    {
+      "fused_score": 0.580271139158705,
+      "bm25_score": 0.6012695114278104,
+      "dense_score": 0.5712718367576599,
+      "metadata": {
+        "source_file": "129.Pale-Axe_Stalwart.md",
+        "h1_title": "Pale-Axe Stalwart",
+        "h2_title": "Pale-Axe Stalwart Boss Fight and Guide",
+        "chunk_index": 8
+      },
+      "document": "When you've knocked his health bar almost all the way down, he will kneel. To make the area safer, clear out the rest of the fighting Yaoguais, then approach the Pale-Axe Stalwart, who will now become an NPC with his own side quest for you to complete."
+    },
+    {
+      "fused_score": 0.5681435663506476,
+      "bm25_score": 0.5389136933634969,
+      "dense_score": 0.5806706547737122,
+      "metadata": {
+        "source_file": "211.How_to_Unlock_the_Chapter_5_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 5 Secret Area",
+        "h2_title": "Speak to Pale-Axe Stalwart Again",
+        "chunk_index": 10
+      },
+      "document": "The Pale-Axe Stalwart will move after you defeat the Brown-Iron Cart and Gray-Bronze Cart (as long as you've exhausted his dialogue). He'll appear as a marker next to the Keeper's Shrine called Camp of Seasons, which is the shrine that was unlocked after defeating Brown-Iron Cart."
+    },
+    {
+      "fused_score": 0.4094274282455444,
+      "bm25_score": 0.0,
+      "dense_score": 0.5848963260650635,
+      "metadata": {
+        "source_file": "77.Stone_Vanguard.md",
+        "h1_title": "Stone Vanguard",
+        "chunk_index": 1
+      },
+      "document": "The Stone Vanguard is a required Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located near the end of the Fright Cliff area, imposing Rock Guai sports a formidable defense and exploding attacks."
+    },
+    {
+      "fused_score": 0.40777184963226315,
+      "bm25_score": 0.0,
+      "dense_score": 0.582531213760376,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Man-in-Stone",
+        "source_file": "76.Man-in-Stone.md"
+      },
+      "document": "The Man-in-Stone is a optional Character questline culminating in a boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located in a crevice of the Fright Cliff, you'll have to help the man trapped in stone recover an item, and then beat him up to earn your reward."
+    },
+    {
+      "fused_score": 0.40730300545692444,
+      "bm25_score": 0.0,
+      "dense_score": 0.5818614363670349,
+      "metadata": {
+        "chunk_index": 3,
+        "source_file": "129.Pale-Axe_Stalwart.md",
+        "h2_title": "How to Find Pale-Axe Stalwart",
+        "h1_title": "Pale-Axe Stalwart"
+      },
+      "document": "Before you go over to them, harvest the **Fire Bellflower** by the Buddha statue on the right. Then, go straight up and into the midst of the fighting, to find the Pale-Axe Stalwart taking on nearby Revenants. Alongside the fighting, the area is also being pelted with firebombs so having the Fireproof Mantle Vessel here can help you focus more on the fighting and less on the fire attacks."
+    },
+    {
+      "fused_score": 0.40674954652786255,
+      "bm25_score": 0.0,
+      "dense_score": 0.5810707807540894,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "42.Foothills_Walkthrough.md",
+        "h1_title": "Foothills Walkthrough"
+      },
+      "document": "Chapter 6 of Black Myth: Wukong begins in the Foothills of Mount Huago with Zhu Bajie and the Destined One starting their ascent up the mountain after acquiring five of the Great Sage's relics. Below, you'll find a Walkthrough of the first major area of Mount Huaguo as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.40630753040313716,
+      "bm25_score": 0.0,
+      "dense_score": 0.5804393291473389,
+      "metadata": {
+        "h1_title": "Wandering Wight",
+        "h2_title": "Where to Find the Wandering Wight",
+        "source_file": "60.Wandering_Wight.md",
+        "chunk_index": 4
+      },
+      "document": "You can find him in the Forest of Wolves area by proceeding straight from the Outside the Forest Shrine, and past an axe-wielding Wolf Guai across a small bridge to a large clearing where the hulking giant patrols back and forth. Due to his staggering size, he’s hard to miss!"
+    },
+    {
+      "fused_score": 0.4053965032100677,
+      "bm25_score": 0.0,
+      "dense_score": 0.5791378617286682,
+      "metadata": {
+        "h1_title": "Snowhill Path Walkthrough",
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "chunk_index": 3
+      },
+      "document": "In Black Myth Wukong's third chapter, the Destined One will travel far from the arid deserts to the snowy mountaintops of The New West, where you'll spy an odd character masquerading as a statue."
+    },
+    {
+      "fused_score": 0.40426576137542725,
+      "bm25_score": 0.0,
+      "dense_score": 0.5775225162506104,
+      "metadata": {
+        "chunk_index": 2,
+        "source_file": "130.Brown-Iron_Cart.md",
+        "h2_title": "How to Find the Brown-Iron Cart",
+        "h1_title": "Brown-Iron Cart"
+      },
+      "document": "After defeating the Pale-Axe Stalwart, go up the stairs and begin your ascent of the mountain. At the top of these steps, the health bar for the Brown-Iron Cart will appear and you can find it blocking the path to the left. However, there's also a broken set of stairs to the immediate right, which you can climb up. This will bring you to a small roof you can run along to collect a green Wisp."
+    },
+    {
+      "fused_score": 0.402611893415451,
+      "bm25_score": 0.0,
+      "dense_score": 0.5751598477363586,
+      "metadata": {
+        "h1_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "h2_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "source_file": "198.How_to_Upgrade_Your_Health,_Magic,_and_Stamina.md",
+        "h3_title": "How to Upgrade Health, Mana, and Stamina with Xu Dog",
+        "chunk_index": 12
+      },
+      "document": "In Chapter 2 of Black Myth: Wukong, you can explore the Crouching Tiger Temple. You can even enter the Crouching Tiger Temple Cellar if you use the Sterness of Stone and Keeness of Tiger Key Items to unlock it."
+    },
+    {
+      "fused_score": 0.4024583101272583,
+      "bm25_score": 0.0,
+      "dense_score": 0.5749404430389404,
+      "metadata": {
+        "chunk_index": 2,
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md",
+        "h2_title": "Chapter 3 Walkthrough Sections",
+        "h1_title": "Chapter 3 - White Snow, Ice Cold"
+      },
+      "document": "Chapter 3 of Black Myth: Wukong takes place in the frigid mountains of The New West, where the devious Yellowbrow has taken control of one of the Great Sage's six senses for his own ends."
+    },
+    {
+      "fused_score": 0.3999690592288971,
+      "bm25_score": 0.0,
+      "dense_score": 0.5713843703269958,
+      "metadata": {
+        "chunk_index": 2,
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md",
+        "h1_title": "Chapter 2 Walkthrough Sections"
+      },
+      "document": "Chapter 2 of Black Myth: Wukong takes place in the arid badlands of the Yellow Wind Ridge, where a mysterious Rat Sage has taken control of the region with his Yaoguai army."
+    },
+    {
+      "fused_score": 0.3991264581680298,
+      "bm25_score": 0.0,
+      "dense_score": 0.5701806545257568,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "chunk_index": 3,
+        "h1_title": "Crouching Tiger Temple Walkthrough"
+      },
+      "document": "The Crouching Tiger Temple is one of the two sub-regions you’ll need to explore in Chapter 2 of Black Myth Wukong in order to unlock the large sealed doors that lead to the end of the chapter. You can first reach this area by heading through the Sandgate Village and defeating the King of Flowing Sands and Second Rat Prince, taking the left path through the Valley of Despair and through a crack in the wall leading to a small canyon."
+    },
+    {
+      "fused_score": 0.3961200058460235,
+      "bm25_score": 0.0,
+      "dense_score": 0.5658857226371765,
+      "metadata": {
+        "h1_title": "Gall Gem",
+        "source_file": "350.Gall_Gem.md",
+        "h2_title": "Black Myth: Wukong Gall Gem Location",
+        "chunk_index": 4
+      },
+      "document": "The Gall Gem Soak in Black Myth: Wukong can be found in Bamboo Grove \\- Marsh of White Mist Shrine in Black Wind Mountain after talking to the Shen Monkey Vendor upon freeing him from the enemy attacking him."
+    },
+    {
+      "fused_score": 0.39448441267013545,
+      "bm25_score": 0.0,
+      "dense_score": 0.5635491609573364,
+      "metadata": {
+        "h1_title": "Apramana Bat",
+        "source_file": "97.Apramana_Bat.md",
+        "chunk_index": 1
+      },
+      "document": "Apramana Bat is an optional and missable Yaoguai Chief boss fight, and can be encountered in Chapter 3 of Black Myth Wukong. First located along the North Shore of the Bitter Lake, you'll want to face it before entering the Valley of Ecstasy or you'll miss out on this fight altogether."
+    },
+    {
+      "fused_score": 0.2640270142464801,
+      "bm25_score": 0.8800900474882671,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "211.How_to_Unlock_the_Chapter_5_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 5 Secret Area",
+        "chunk_index": 2
+      },
+      "document": "1. Defeat the Pale-Axe Stalwart\n  2. Defeat the Brown-Iron Cart\n  3. Defeat Gray-Bronze Cart\n  4. Speak to Pale-Axe Stalwart Again\n  5. Defeat Crimson-Silver Cart\n  6. Find the Cooling Slope\n  7. Defeat Rusty-Gold Cart\n  8. Speak to the Pale-Axe Stalwart One More Time"
+    },
+    {
+      "fused_score": 0.2537952564851874,
+      "bm25_score": 0.845984188283958,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "211.How_to_Unlock_the_Chapter_5_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 5 Secret Area",
+        "h2_title": "Defeat Crimson-Silver Cart",
+        "chunk_index": 15
+      },
+      "document": "After the fight, speak to the Pale-Axe Stalwart again and exhaust his dialogue."
+    },
+    {
+      "fused_score": 0.21328555375251296,
+      "bm25_score": 0.7109518458417099,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "137.Crimson-Silver_Cart.md",
+        "h1_title": "Crimson-Silver Cart",
+        "h2_title": "Crimson Silver Cart Boss Fight and Guide",
+        "chunk_index": 5
+      },
+      "document": "If you've exhausted all the dialogue with the Pale-Axe Stalwart so far, the first thing you'll notice is that you've got his help when it comes to beating this boss."
+    },
+    {
+      "fused_score": 0.20897275896085926,
+      "bm25_score": 0.6965758632028642,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "420.Celestial_Nonary_Pill_Locations.md",
+        "h1_title": "Celestial Nonary Pill Locations",
+        "h2_title": "Flaming Mountains Celestial Nonary Pill",
+        "chunk_index": 11
+      },
+      "document": "* Defeat the Pale-Axe Stalwart at the beginning of Chapter 5. Exhaust all dialogue with him. \n  * Defeat the Gray-Bronze Cart.\n  * Defeat the Crimson-Silver Cart.\n  * Speak to the Pale-Axe Stalwart again at the Crimson-Silver Cart location. Exhaust all dialogue with him. \n  * Complete the Iron Ball challenge to remove all barriers on the hill. \n  * Head back down the hill and take the new pathway on the left. \n  * Run towards the large gate to the right of the Cooling Slope Keeper's Shrine and defeat the Rusty-Gold Cart. \n  * Speak to the Pale-Axe Stalwart once again to open the gate to Bushui Cave."
+    },
+    {
+      "fused_score": 0.20897275896085926,
+      "bm25_score": 0.6965758632028642,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "473.Top_Takes_Bottom,_Bottom_Takes_Top_Spirit.md",
+        "h1_title": "Top Takes Bottom, Bottom Takes Top Spirit",
+        "h2_title": "Top Takes Bottom, Bottom Takes Top Location",
+        "chunk_index": 4
+      },
+      "document": "* Defeat the Pale-Axe Stalwart at the beginning of Chapter 5. Exhaust all dialogue with him.\n  * Defeat the Gray-Bronze Cart.\n  * Defeat the Crimson-Silver Cart.\n  * Speak to the Pale-Axe Stalwart again at the Crimson-Silver Cart location. Exhaust all dialogue with him.\n  * Complete the Iron Ball challenge to remove all barriers on the hill.\n  * Head back down the hill and take the new pathway on the left.\n  * Run towards the large gate to the right of the Cooling Slope Keeper's Shrine and defeat the Rusty-Gold Cart.\n  * Speak to the Pale-Axe Stalwart once again to open the gate to Bushui Cave."
+    },
+    {
+      "fused_score": 0.20398301438644714,
+      "bm25_score": 0.6799433812881571,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "37.Furnace_Valley_Walkthrough.md",
+        "h1_title": "Furnace Valley Walkthrough",
+        "h2_title": "The Emerald Hall",
+        "h3_title": "Yaoguai Chief - Crimson Silver Cart",
+        "chunk_index": 86
+      },
+      "document": "After the fight, speak to the Pale-Axe Stalwart again and exhaust his dialogue. Then go along the tree trunk near him to collect the green Wisps that sit on it."
+    },
+    {
+      "fused_score": 0.1996295508656303,
+      "bm25_score": 0.6654318362187677,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "h1_title": "Woods of Ember Walkthrough",
+        "h2_title": "Ashen Pass I",
+        "h3_title": "Yoaguai Chief - Brown-Iron Cart",
+        "chunk_index": 26
+      },
+      "document": "With the first of the five element carts down, go and activate the Camp of Seasons Keeper's Shrine. Rest here, then go back on yourself to see the Pale-Axe Stalwart again."
+    },
+    {
+      "fused_score": 0.19545802998699938,
+      "bm25_score": 0.6515267666233313,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "137.Crimson-Silver_Cart.md",
+        "h1_title": "Crimson-Silver Cart",
+        "h2_title": "Crimson Silver Cart Boss Fight and Guide",
+        "chunk_index": 8
+      },
+      "document": "To make the fight easier, use Immobilize to keep the cart locked in place. That way, you and the Pale-Axe Stalwart can work together to quickly whittle down its health."
+    },
+    {
+      "fused_score": 0.19545802998699938,
+      "bm25_score": 0.6515267666233313,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "142.Rusty-Gold_Cart.md",
+        "h1_title": "Rusty-Gold Cart",
+        "h2_title": "Rusty-Gold Cart Boss Fight and Guide",
+        "chunk_index": 4
+      },
+      "document": "Let the cutscene play out as you approach and see the Pale-Axe Stalwart from the mouth of the cart, and then be prepared to use everything you've got against the most aggressive coffin cart of the Chapter."
+    },
+    {
+      "fused_score": 0.19545802998699938,
+      "bm25_score": 0.6515267666233313,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "h1_title": "Woods of Ember Walkthrough",
+        "h2_title": "Ashen Pass I",
+        "h3_title": "Boss Fight - Pale-Axe Stalwart",
+        "chunk_index": 17
+      },
+      "document": "Speak to the Pale-Axe Stalwart, who will be pleased you've not been harmed. Keep prompting him to talk so you exhaust all of his dialogue. Eventually, he'll tell you about the five element carts and ask you to destroy them."
+    },
+    {
+      "fused_score": 0.19545802998699938,
+      "bm25_score": 0.6515267666233313,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "38.Field_of_Fire_Walkthrough.md",
+        "h1_title": "Field of Fire Walkthrough",
+        "h2_title": "Cooling Slope",
+        "h3_title": "Yaoguai Chief - Rusty-Gold Cart",
+        "chunk_index": 58
+      },
+      "document": "When you've beaten the final cart, you'll receive the Flame Orb Curio. Head over to the area on the right before the doorway and speak to the Pale-Axe Stalwart one final time."
+    },
+    {
+      "fused_score": 0.19145727942171298,
+      "bm25_score": 0.6381909314057099,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "211.How_to_Unlock_the_Chapter_5_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 5 Secret Area",
+        "h2_title": "Speak to the Pale-Axe Stalwart One More Time",
+        "chunk_index": 20
+      },
+      "document": "Once the Rusty-Gold Cart is beaten, speak to the Pale-Axe Stalwart who lies by a rock nearby. After the conversation and the cutscene, you can then approach the frozen-over entrance and break through to head inside."
+    },
+    {
+      "fused_score": 0.15892713369176018,
+      "bm25_score": 0.5297571123058673,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "37.Furnace_Valley_Walkthrough.md",
+        "h1_title": "Furnace Valley Walkthrough",
+        "h2_title": "Return to the Pale-Axe Stalwart",
+        "chunk_index": 6
+      },
+      "document": "Now that you've beaten two of the Five Element Carts, return to the Camp of Seasons Keeper's Shrine and revisit the Pale-Axe Stalwart. Exhaust all dialogue again, where he'll tell you that the carts belong to the Red Boy, and then jump back to the Valley Entrance Keeper's Shrine to continue your exploration."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6371637582778931,
+      "bm25_score": 1.0,
+      "dense_score": 0.4816625118255615,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.40725388475041663,
+      "bm25_score": 0.2745784503811292,
+      "dense_score": 0.464114785194397,
+      "metadata": {
+        "source_file": "211.How_to_Unlock_the_Chapter_5_Secret_Area.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/32/Chapter_5_Secret_Area_%285%29.png",
+        "alt_text": "Chapter 5 Secret Area \\(5\\).png"
+      },
+      "document": "In a dimly lit stone chamber with elaborately carved walls, a warrior figure holding an ornate staff confronts a much larger, bull-headed creature wielding a massive double-bladed axe. The two figures are positioned opposite each other on the cracked stone floor, seemingly poised for a confrontation."
+    },
+    {
+      "fused_score": 0.3423933923244476,
+      "bm25_score": 0.0,
+      "dense_score": 0.48913341760635376,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 46.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3394743502140045,
+      "bm25_score": 0.0,
+      "dense_score": 0.4849633574485779,
+      "metadata": {
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "alt_text": "Wukong Sahali 12.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c0/Wukong_Sahali_12.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a desolate, rocky landscape with ruined East Asian-style architecture. A character, seen from behind, confronts a large, anthropomorphic guard wielding a sword under a dilapidated stone gateway. According to the subtitles, the guard is speaking, saying, \"I am the vanguard of the Yellow Wind King. I patrol this land by royal decree.\" In the distant background, a pagoda and a large Buddha statue are visible."
+    },
+    {
+      "fused_score": 0.33942849636077876,
+      "bm25_score": 0.0,
+      "dense_score": 0.4848978519439697,
+      "metadata": {
+        "source_file": "167.Secret_Bosses_in_Black_Myth_Wukong.md",
+        "alt_text": "Secret Bosses Wukong .png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/85/Secret_Bosses_Wukong_.png"
+      },
+      "document": "A warrior in East Asian attire is captured mid-action, wielding a long polearm with an ornate golden blade. The scene is set in a snowy mountain landscape, with a traditional building featuring a snow-covered tiled roof in the background. To the right, a large, gnarled, leafless tree stands against a steep, snow-covered cliff face."
+    },
+    {
+      "fused_score": 0.33315553069114684,
+      "bm25_score": 0.0,
+      "dense_score": 0.4759364724159241,
+      "metadata": {
+        "alt_text": "Five Skandhas \\(4\\).png",
+        "source_file": "212.How_to_Find_the_Five_Skandhas_and_Unlock_a_Secret_Boss_.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/32/Five_Skandhas_%284%29.png"
+      },
+      "document": "A character in ornate golden armor stands on a snow-covered path in a rocky, mountainous region. Ahead, large Buddhist-style statues are carved into the cliff face above a dark cave entrance. A large red arrow points towards the cave, highlighting it as a point of interest."
+    },
+    {
+      "fused_score": 0.3319987118244171,
+      "bm25_score": 0.0,
+      "dense_score": 0.4742838740348816,
+      "metadata": {
+        "alt_text": "Wukong Snowhill 18.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e1/Wukong_Snowhill_18.jpg",
+        "source_file": "21.Snowhill_Path_Walkthrough.md"
+      },
+      "document": "This is a third-person video game screenshot set in a snowy, rocky environment. The player's character, armed with a staff, is running towards a large, ape-like enemy identified by a health bar as \"Macaque Chief,\" who is wielding a long, glowing white sword near a cliff face."
+    },
+    {
+      "fused_score": 0.33161072731018065,
+      "bm25_score": 0.0,
+      "dense_score": 0.47372961044311523,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e3/Wukong_BlackWind_1.jpg",
+        "alt_text": "Wukong BlackWind 1.jpg",
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game, showing a character from behind holding a gnarled staff. The character stands before the dark entrance to a location identified by on-screen text as \"Black Wind Cave,\" with the name also displayed in Chinese characters (黑风洞). The cave is situated in a rocky, moss-covered environment, with a large tree whose branches, adorned with hanging paper talismans, extend over the entrance. A small, glowing green object is visible in the shadows to the right."
+    },
+    {
+      "fused_score": 0.329334557056427,
+      "bm25_score": 0.0,
+      "dense_score": 0.4704779386520386,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 63.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_LowerHollow_63.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a curved sword, is facing a large, black, boar-like creature with glowing eyes named \"Zhu Bajie\" in a dark, rocky, and wet environment. The user interface displays a tutorial for light and heavy attacks, along with the boss's health bar at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.32730230093002316,
+      "bm25_score": 0.0,
+      "dense_score": 0.46757471561431885,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 53.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8a/Wukong_LowerHollow_53.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game depicting a battle in a dark, surreal landscape. A large, boar-headed humanoid figure, identified by a health bar as \"Zhu Bajie,\" is mid-swing with a large, glowing orange rake, attacking a smaller, armored character. The ground is covered in a black, viscous substance, and large, dark, branching tendrils float in the air above the combatants."
+    },
+    {
+      "fused_score": 0.3272302865982055,
+      "bm25_score": 0.0,
+      "dense_score": 0.4674718379974365,
+      "metadata": {
+        "alt_text": "Wukong Bitter 67.jpg",
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b4/Wukong_Bitter_67.jpg"
+      },
+      "document": "A warrior with monkey-like features, wearing ornate armor and holding a staff, stands in a snowy, mountainous landscape. The scene is dominated by massive stone sculptures carved into the rock, including a giant, laughing face and numerous seated figures. A traditional, snow-covered building is also visible, nestled into the mountainside."
+    },
+    {
+      "fused_score": 0.327051168680191,
+      "bm25_score": 0.0,
+      "dense_score": 0.46721595525741577,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/70/Wukong_Turtle_18.jpg",
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "alt_text": "Wukong Turtle 18.jpg"
+      },
+      "document": "A low-angle shot captures a monkey-like warrior in snow-dusted armor, crouching on a wintry mountainside while gripping a staff. Looming over the character is a massive, circular stone structure with ornate carvings, set against a dark and cloudy sky."
+    },
+    {
+      "fused_score": 0.326361608505249,
+      "bm25_score": 0.0,
+      "dense_score": 0.4662308692932129,
+      "metadata": {
+        "alt_text": "Snow Fox Questline \\(12\\).png",
+        "source_file": "53.Snow_Fox_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/50/Snow_Fox_Questline_%2812%29.png"
+      },
+      "document": "This is a screenshot from a video game set in a snowy, mountainous region with large, traditional East Asian-style buildings. In a stone courtyard, a warrior character viewed from behind and holding a polearm is highlighted by a red arrow. Ahead of them, a large, muscular figure and a smaller, fur-clad companion are walking away."
+    },
+    {
+      "fused_score": 0.32561396956443783,
+      "bm25_score": 0.0,
+      "dense_score": 0.46516281366348267,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b2/Woods_Ember_Walkthrough_%28106%29.png",
+        "source_file": "133..Quick_as_Fire,_Fast_as_Wind.md",
+        "alt_text": "Woods Ember Walkthrough \\(106\\).png"
+      },
+      "document": "In a dark, cavernous landscape, a warrior armed with a large polearm stands facing a giant, floating, demonic head with tusks that emerges from the shadows on the left. To the right, a large, pale, pig-like creature with dark markings lies curled on the rocky ground. The background is a massive wall of hexagonal rock columns, many of which are carved with faces, and small fires are scattered throughout the scene."
+    },
+    {
+      "fused_score": 0.32556586265563964,
+      "bm25_score": 0.0,
+      "dense_score": 0.46509408950805664,
+      "metadata": {
+        "source_file": "209.How_to_Unlock_the_Chapter_4_Secret_Area.md",
+        "alt_text": "Chapter 4 Secret Area \\(2\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/42/Chapter_4_Secret_Area_%282%29.png"
+      },
+      "document": "This is a video game screenshot set in a dark, cavernous area with East Asian-style architecture. In the foreground, an armored character holding a large weapon stands on rocky ground. A large red arrow points towards a stone lantern or small pagoda on the right side of the image."
+    },
+    {
+      "fused_score": 0.3249045073986053,
+      "bm25_score": 0.0,
+      "dense_score": 0.4641492962837219,
+      "metadata": {
+        "alt_text": "Wukong Bitter 62.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/21/Wukong_Bitter_62.jpg",
+        "source_file": "23.Bitter_Lake_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game set in a dark, rocky cave. In the background, a large, seated Buddha statue presides over the scene. At the statue's base, a character is engaged in combat with a pale, beast-like creature. The player's character, holding a long staff, is in the foreground. A large red arrow points to a smaller, standing statue in an alcove to the right of the main Buddha figure."
+    },
+    {
+      "fused_score": 0.3245324194431305,
+      "bm25_score": 0.0,
+      "dense_score": 0.463617742061615,
+      "metadata": {
+        "alt_text": "Wukong Yellow 33.jpg",
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/55/Wukong_Yellow_33.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a rocky, arid landscape. A character in armor, seen from behind, is facing a large, bipedal, boar-like monster. To the left of the creature is a small stone altar with a lit candle. Subtitles at the bottom of the screen read: \"The Temple of Crouching Tiger, they say there's meat there. Worth a look!\""
+    },
+    {
+      "fused_score": 0.32433097958564755,
+      "bm25_score": 0.0,
+      "dense_score": 0.4633299708366394,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fc/Five_Skandhas_%2821%29.png",
+        "alt_text": "Five Skandhas \\(21\\).png",
+        "source_file": "159.Giant_Shigandang.md"
+      },
+      "document": "This is a screenshot from a video game, showing a character in ornate golden armor, resembling the Monkey King, floating on a cloud and holding a staff. The character is positioned on the left, overlooking a vast, dimly lit valley with steep, forested mountains. A large, red arrow has been added to the image, pointing towards a specific area on a dark cliff face in the distance."
+    },
+    {
+      "fused_score": 0.32431212067604065,
+      "bm25_score": 0.0,
+      "dense_score": 0.4633030295372009,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/97/Wukong_Thunderclap_12.jpg",
+        "alt_text": "Wukong Thunderclap 12.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a snowy courtyard with traditional East Asian architecture. The player character, wearing shaggy armor and holding a polearm, is in the foreground. In the background, a red dashed circle highlights a small, glowing, box-like item at the base of a stone monument."
+    },
+    {
+      "fused_score": 0.3241681754589081,
+      "bm25_score": 0.0,
+      "dense_score": 0.46309739351272583,
+      "metadata": {
+        "alt_text": "Woods Ember Walkthrough \\(48\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3d/Woods_Ember_Walkthrough_%2848%29.png",
+        "source_file": "36.Woods_of_Ember_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game set in a dark, foggy, and rocky valley. A character, seen from behind and holding a glowing weapon, stands at the bottom of the landscape. Ahead, a stone staircase leads up a cliff to a traditional East Asian-style pavilion. The scene is filled with bare, gnarled trees and stone statues. A large red arrow points to a specific spot on a rocky ledge to the left."
+    },
+    {
+      "fused_score": 0.10785516188525554,
+      "bm25_score": 0.35951720628418515,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b1/Black-myth-wukong-celestial-taiyi-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-taiyi-pill.jpg"
+      },
+      "document": "A small, mottled sphere with a patch of orange-gold rests inside an ornate, leaf-shaped dish. The dish is pale blue with intricate, flowing gold accents and veining, all set against a solid black background."
+    },
+    {
+      "fused_score": 0.10785516188525554,
+      "bm25_score": 0.35951720628418515,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "377.Crafting_Materials.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f3/Black-myth-wukong-buddhas-left-hand.jpg",
+        "alt_text": "Black-myth-wukong-buddhas-left-hand.jpg"
+      },
+      "document": "A close-up photograph shows a sculpture of a pale, white hand with long, pointed black fingernails. The hand is resting on a gnarled, dark brown, wood-like structure that is mounted on a flat, circular base."
+    },
+    {
+      "fused_score": 0.10621521328820814,
+      "bm25_score": 0.3540507109606938,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "169.Key_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8a/Black-myth-wukong-proto-amourworm.jpg",
+        "alt_text": "Black-myth-wukong-proto-amourworm.jpg"
+      },
+      "document": "A small, stylized object with a pale, bulbous body and a glossy black head and tail rests on a dark surface. The head is adorned with an intricate, light-colored filigree pattern, while the tail curves smoothly upwards."
+    },
+    {
+      "fused_score": 0.10462438891943197,
+      "bm25_score": 0.34874796306477324,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "319.Vessels.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9e/Black-myth-wukong-plantain-fan.jpg",
+        "alt_text": "Black-myth-wukong-plantain-fan.jpg"
+      },
+      "document": "A close-up, artistic shot shows a dark, skeletal figure against a black background. The figure, which appears to be a torso with a skull-like head and a long, thin arm, is enveloped in swirling wisps of pale blue and white smoke."
+    },
+    {
+      "fused_score": 0.10308051409499107,
+      "bm25_score": 0.3436017136499702,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "207.How_to_Open_the_Purple_Seal_Prison_Doors_in_the_Pagoda_Realm.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0a/How_to_Unlock_Purple_Magic_Seals_%2817%29.png",
+        "alt_text": "How to Unlock Purple Magic Seals \\(17\\).png"
+      },
+      "document": "A character in a yellow robe and a wide-brimmed hat stands in a reddish-brown cavern, facing a large, ornate, black metal gate. To the left, a pale, robed figure leans against the gate, next to a glowing purple, wreath-like object."
+    },
+    {
+      "fused_score": 0.10264681885513716,
+      "bm25_score": 0.3421560628504572,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/22/Wukong_Thunderclap_16.jpg",
+        "alt_text": "Wukong Thunderclap 16.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a snowy courtyard with East Asian-style architecture. A large, curved red arrow points from the player character, who is holding a spear, towards a small, ornate chest located in a shadowed alcove to the left."
+    },
+    {
+      "fused_score": 0.09578240913955645,
+      "bm25_score": 0.31927469713185486,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "22.Pagoda_Realm_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/70/Wukong_Pagoda_125.jpg",
+        "alt_text": "Wukong Pagoda 125.jpg"
+      },
+      "document": "This is a screenshot from a third-person perspective video game set in a snowy, mountainous environment with East Asian-style architecture. The player character, armed with a staff, is running through the snow towards a treasure chest, which is highlighted by a red dashed circle. The chest is located on a stone platform next to a large building."
+    },
+    {
+      "fused_score": 0.09091834586961574,
+      "bm25_score": 0.30306115289871915,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "33.Chapter_4_Secret_-_Purple_Cloud_Mountain_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8c/Wukong_PurpleCloud_38.jpg",
+        "alt_text": "Wukong PurpleCloud 38.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in an East Asian-style environment. The player character, wearing a green tunic and wielding a large weapon with a red, glowing effect, stands on a cobblestone path. In front of them is a large, open-sided wooden building, and a red dashed circle highlights a wooden chest located in the shadows underneath it."
+    },
+    {
+      "fused_score": 0.08586554685211086,
+      "bm25_score": 0.2862184895070362,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "129.Pale-Axe_Stalwart.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/15/Woods_Ember_Walkthrough_%2821%29.png",
+        "alt_text": "Woods Ember Walkthrough \\(21\\).png"
+      },
+      "document": "A group of monstrous, armed figures are gathered in a desolate, foggy landscape filled with ancient ruins and bare trees. A large, central, bull-like warrior wields a massive axe, surrounded by other humanoid creatures, with small fires burning on the rocky ground."
+    },
+    {
+      "fused_score": 0.08466910470577975,
+      "bm25_score": 0.28223034901926586,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "129.Pale-Axe_Stalwart.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/01/Woods_Ember_Walkthrough_%2822%29.png",
+        "alt_text": "Woods Ember Walkthrough \\(22\\).png"
+      },
+      "document": "In a dark and desolate rocky landscape, a large, bull-like creature is engulfed in flames and embers. It wields a large, double-bladed axe that also glows with fire. The creature stands before a ruined stone wall decorated with carved niches containing small, seated statues."
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.07523433393415645,
+      "bm25_score": 0.2507811131138548,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "211.How_to_Unlock_the_Chapter_5_Secret_Area.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Chapter_5_Secret_Area_%281%29.png",
+        "alt_text": "Chapter 5 Secret Area \\(1\\).png"
+      },
+      "document": "This is a dark and atmospheric image of a tense scene in a bleak, rocky landscape. In the foreground, a large, fur-covered creature wielding a massive, ornate axe faces a muscular, shirtless man who is hunched over a large, shelled creature. The gloomy setting is filled with leafless, gnarled trees, and a stone staircase leading up to a small pagoda is visible in the misty background."
+    },
+    {
+      "fused_score": 0.07523433393415645,
+      "bm25_score": 0.2507811131138548,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "29.Webbed_Hollow_-_Upper_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/20/Wukong_UpperHollow_7.jpg",
+        "alt_text": "Wukong UpperHollow 7.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game, set within a dark and rocky cave. The player character, a warrior-like figure wearing a fur cloak and holding an axe, stands on a path lit by torches. In the distance, a large, glowing blue crystalline formation is highlighted by a red circle. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.06923392474271232,
+      "bm25_score": 0.23077974914237442,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "58.Bullguard.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/89/Wukong_Wolves_18.jpg",
+        "alt_text": "Wukong Wolves 18.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, depicting a combat scene in a dark forest. A large, hunched monster named \"Büllguard\" is in mid-swing with a massive axe, attacking a smaller, human-like character who is on the ground. Sparks are flying near the point of impact, suggesting a block or parry. The game's user interface, including health bars for both the enemy and the player, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.06845397713086337,
+      "bm25_score": 0.22817992376954457,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "107.Non-Pure.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/52/Wukong_Thunderclap_66.jpg",
+        "alt_text": "Wukong Thunderclap 66.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a confrontation in a dimly lit, stone-floored chamber. A player character is facing a large, muscular, bald enemy who is wielding a massive axe. The enemy, identified by a health bar as \"Non-Pure,\" wears a blue robe, a beaded necklace, and has a prominent teal tattoo on his left arm, which is highlighted by a red arrow. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.06702394420116595,
+      "bm25_score": 0.22341314733721981,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Black-myth-wukong-celestial-nonary-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-nonary-pill.jpg"
+      },
+      "document": "A decorative object is shown against a solid black background. It features a textured, golden sphere that appears to be floating above a bowl shaped like a lotus flower. The lotus bowl has layered petals with a rustic, multi-toned finish in shades of dark blue, black, and bronze."
+    },
+    {
+      "fused_score": 0.06621612444581078,
+      "bm25_score": 0.22072041481936927,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "445.Non-Pure_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2c/Non_pure.png",
+        "alt_text": "Non pure.png"
+      },
+      "document": "This is a screenshot from a third-person video game set in a dimly lit stone chamber. The player character, seen from behind, is holding a long spear with a glowing, fiery tip. They are facing a large, bald, tattooed man who is wielding a massive double-bladed axe. An on-screen prompt \"Take\" is displayed over the large man, suggesting an available interaction. Various other game interface elements, such as health bars and ability icons, are visible on the screen."
+    },
+    {
+      "fused_score": 0.06411708281500741,
+      "bm25_score": 0.21372360938335805,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "377.Crafting_Materials.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/31/Black-myth-wukong-celestial-ribbon.jpg",
+        "alt_text": "Black-myth-wukong-celestial-ribbon.jpg"
+      },
+      "document": "This is a digital illustration of a mat with a blue and purple gradient, partially rolled up against a solid black background."
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "question": "Can you give me an introduction to the Amber Prayer Beads in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "299.Amber_Prayer_Beads-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.821697437763214,
+      "bm25_score": 1.0,
+      "dense_score": 0.7452820539474487,
+      "metadata": {
+        "source_file": "299.Amber_Prayer_Beads.md",
+        "h1_title": "Amber Prayer Beads",
+        "chunk_index": 1
+      },
+      "document": "The Amber Prayer Beads is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    },
+    {
+      "fused_score": 0.6921978878840087,
+      "bm25_score": 0.7388569275088701,
+      "dense_score": 0.6722011566162109,
+      "metadata": {
+        "source_file": "244.Guanyin's_Prayer_Beads.md",
+        "h1_title": "Guanyin's Prayer Beads",
+        "chunk_index": 1
+      },
+      "document": "The Guanyin's Prayer Beads is a unique piece of Armor and Gear in Black Myth: Wukong It comes with some basic defense, and a unique ability that no other piece of armor has."
+    },
+    {
+      "fused_score": 0.6373595390169489,
+      "bm25_score": 0.6857947619254945,
+      "dense_score": 0.6166015863418579,
+      "metadata": {
+        "source_file": "244.Guanyin's_Prayer_Beads.md",
+        "h1_title": "Guanyin's Prayer Beads",
+        "chunk_index": 5
+      },
+      "document": "Guanyin's Prayer Beads"
+    },
+    {
+      "fused_score": 0.6204961804351437,
+      "bm25_score": 0.6403679145048815,
+      "dense_score": 0.6119797229766846,
+      "metadata": {
+        "source_file": "299.Amber_Prayer_Beads.md",
+        "h1_title": "Amber Prayer Beads",
+        "h2_title": "Black Myth: Wukong Amber Prayer Beads Location",
+        "chunk_index": 4
+      },
+      "document": "The Amber Prayer Beads can be found in the Flaming Mountains. It is along the Gray-Bronze Cart path during the Woods of Ember. You will find yourself in a cave along this path. Within the cave you can find a path with some lava on the right. Ignore the left path."
+    },
+    {
+      "fused_score": 0.6041275925639887,
+      "bm25_score": 0.49554966131965983,
+      "dense_score": 0.6506609916687012,
+      "metadata": {
+        "source_file": "244.Guanyin's_Prayer_Beads.md",
+        "h1_title": "Guanyin's Prayer Beads",
+        "chunk_index": 4
+      },
+      "document": "The Guanyin's Prayer Beads is obtained in a chest within the secret area in Chapter 1 - Black Wind Mountain: Ancient Guanyin Temple. To get to this area you will have to ring all three bells in the chapter, which the video below will take you through."
+    },
+    {
+      "fused_score": 0.49149029753447243,
+      "bm25_score": 0.3570300109466138,
+      "dense_score": 0.5491161346435547,
+      "metadata": {
+        "source_file": "414.Collectibles.md",
+        "h1_title": "Collectibles",
+        "chunk_index": 3
+      },
+      "document": "Black Myth Wukong Collectibles"
+    },
+    {
+      "fused_score": 0.48936971328497597,
+      "bm25_score": 0.3570300109466138,
+      "dense_score": 0.5460867285728455,
+      "metadata": {
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.4082619309425354,
+      "bm25_score": 0.0,
+      "dense_score": 0.5832313299179077,
+      "metadata": {
+        "h1_title": "Mani Bead",
+        "source_file": "278.Mani_Bead.md",
+        "chunk_index": 1
+      },
+      "document": "The Mani Bead is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    },
+    {
+      "fused_score": 0.40616049766540524,
+      "bm25_score": 0.0,
+      "dense_score": 0.5802292823791504,
+      "metadata": {
+        "source_file": "210.How_to_Find_All_Purple_Talisman_Altars_in_Chapter_4.md",
+        "h1_title": "How to Find All Purple Talisman Altars in Chapter 4",
+        "chunk_index": 1
+      },
+      "document": "Chapter 4 of Black Myth: Wukong has plenty of secrets to discover and one of these involves collecting the purple talismans you can find hanging from altars in the Webbed Hollow and Temple of the Yellow Flowers. Collecting them all will prompt cutscenes and a meeting with a hidden boss, so here's everything you need to do to uncover this extra content."
+    },
+    {
+      "fused_score": 0.4061536967754364,
+      "bm25_score": 0.0,
+      "dense_score": 0.580219566822052,
+      "metadata": {
+        "chunk_index": 3,
+        "h1_title": "Mani Bead",
+        "source_file": "278.Mani_Bead.md"
+      },
+      "document": "Curios items in Black Myth: Wukong can't be upgraded, so you can't increase their power or potency. Therefore, the Mani Bead will stay at its current power throughout the game. If you want a better buff or something else to fit your build, you will need to switch it out."
+    },
+    {
+      "fused_score": 0.3987025499343872,
+      "bm25_score": 0.0,
+      "dense_score": 0.5695750713348389,
+      "metadata": {
+        "source_file": "414.Collectibles.md",
+        "h1_title": "Collectibles",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong is full of collectibles that you can seek out to empower yourself or your Gourd. These collectibles can be tricky to get your hands on, especially if you want all of them. In this Black Myth Collectibles Hub, we will have directions to each and every collectible in the game so you can take down any foe necessary."
+    },
+    {
+      "fused_score": 0.3867598533630371,
+      "bm25_score": 0.0,
+      "dense_score": 0.5525140762329102,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "How to Ring the Three Bells in Chapter 1",
+        "source_file": "199.How_to_Ring_the_Three_Bells_in_Chapter_1.md"
+      },
+      "document": "Black Myth: Wukong has plenty of secrets to uncover throughout the game, starting from the very first chapter. In Chapter 1, you’ll be asked if you’ve seen the three bells, but if you haven’t rung them yet and you’re stuck on how to find them all, here’s our guide on how to find and ring the three bells."
+    },
+    {
+      "fused_score": 0.38668804764747616,
+      "bm25_score": 0.0,
+      "dense_score": 0.5524114966392517,
+      "metadata": {
+        "source_file": "351.Celestial_Lotus_Seeds.md",
+        "chunk_index": 4,
+        "h2_title": "Black Myth: Wukong Celestial Lotus Seeds Location",
+        "h1_title": "Celestial Lotus Seeds"
+      },
+      "document": "The Celestial Lotus Seeds Soak in Black Myth: Wukong can be found in Bamboo Grove \\- Marsh of White Mist Shrine in Black Wind Mountain after talking to the Shen Monkey Vendor upon freeing him from the enemy attacking him."
+    },
+    {
+      "fused_score": 0.38528426885604855,
+      "bm25_score": 0.0,
+      "dense_score": 0.5504060983657837,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Buddha's Eyeball Locations",
+        "source_file": "177.Buddha's_Eyeball_Locations.md"
+      },
+      "document": "The Buddha's Eyeballs are one of the first Key Items you will come across during your time in Yellow Wind Ridge in Black Myth: Wukong. These eyeballs are scattered around the land on the heads of Buddha statues. With six to find, chances are you might miss one or two in your travels across the area. Plus, when it comes to using the Buddha's Eyeballs, it can be tricky to find out what to do."
+    },
+    {
+      "fused_score": 0.38460292816162106,
+      "bm25_score": 0.0,
+      "dense_score": 0.5494327545166016,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "h2_title": "Gourds, Gear, and Key Items",
+        "chunk_index": 18,
+        "source_file": "1.black-myth-wukong.md"
+      },
+      "document": "There is much treasure to find in Black Myth: Wukong, and much of it can improve your abilities. Find or craft new armor and weapons, upgrade and swap between Gourd Soaks and Drinks, and harness the power of mysterious Key Items with our guides."
+    },
+    {
+      "fused_score": 0.38350790143012997,
+      "bm25_score": 0.0,
+      "dense_score": 0.5478684306144714,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "h1_title": "Curios",
+        "chunk_index": 1
+      },
+      "document": "Curios in Black Myth: Wukong act as accessories, equipment you can equip to boost your stats or unlock new buffs. Most of these can be found in boxes throughout the game's chapters. However, some are dropped by bosses or unlocked in other, more unique ways."
+    },
+    {
+      "fused_score": 0.382174551486969,
+      "bm25_score": 0.0,
+      "dense_score": 0.5459636449813843,
+      "metadata": {
+        "source_file": "216.Willow_Wood_Staff.md",
+        "chunk_index": 5,
+        "h1_title": "Willow Wood Staff"
+      },
+      "document": "For even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.38204112052917477,
+      "bm25_score": 0.0,
+      "dense_score": 0.5457730293273926,
+      "metadata": {
+        "h1_title": "Luojia Fragrant Vine Locations",
+        "chunk_index": 1,
+        "source_file": "415.Luojia_Fragrant_Vine_Locations.md"
+      },
+      "document": "**Luojia Fragrant Vines** are an item in Black Myth: Wukong that you can collect to increase the number of times you can use your Gourd before needing to refill it. More Gourd uses means more health in Black Myth: Wukong, so you will want to get your hands on each and every one of these vines."
+    },
+    {
+      "fused_score": 0.3804822564125061,
+      "bm25_score": 0.0,
+      "dense_score": 0.5435460805892944,
+      "metadata": {
+        "h1_title": "Key Items",
+        "source_file": "169.Key_Items.md",
+        "chunk_index": 3,
+        "h2_title": "Black Myth: Wukong Key Items Locations"
+      },
+      "document": "Below, you can find a list of all the Key Items in Black Myth: Wukong, where they are located, and the use for each of them. Clicking on each one will take you to a breakdown of where to find them in more detail. You can also use our Walkthrough. Additionally, you can also check each one off as you obtain them."
+    },
+    {
+      "fused_score": 0.37710046172142025,
+      "bm25_score": 0.0,
+      "dense_score": 0.5387149453163147,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "How to Unlock the Chapter 1 Secret Area",
+        "source_file": "200.How_to_Unlock_the_Chapter_1_Secret_Area.md"
+      },
+      "document": "Black Myth: Wukong is full of secrets, including hidden areas that can only be unlocked through solving a puzzle or finding a key item. One such secret area is in Chapter 1 and requires ringing three bells to access it. On this page, you'll find information on how to find each of the three bells and what awaits you in the hidden temple."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7455777466297149,
+      "bm25_score": 1.0,
+      "dense_score": 0.63653963804245,
+      "metadata": {
+        "source_file": "299.Amber_Prayer_Beads.md",
+        "h1_title": "Amber Prayer Beads",
+        "h2_title": "Black Myth: Wukong Amber Prayer Beads Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/12/Woods_Ember_Walkthrough_%2895%29.png",
+        "alt_text": "Woods Ember Walkthrough \\(95\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Amber Prayer Beads,\" an equippable item in the game \"Black Myth: Wukong\" that moderately increases focus gain speed. It then provides instructions on how to find this item, stating it is in a cave within the Flaming Mountains. The player is instructed to follow a path with lava on the right and ignore the path on the left.\n\nImage Summary:\nThis image serves as a visual guide, illustrating the location described in the text. It shows a video game character from a third-person perspective standing at a fork inside a dark, rocky cave. This corresponds to the point in the guide where the player must choose between a left path and a right path to find the Amber Prayer Beads.\n\nFollowing Text Summary:\nThe text continues the instructions, telling the player to proceed down the path shown in the image until they are outside, where they will find the prayer beads on the ground. It concludes by advertising other guides for finding items in the game."
+    },
+    {
+      "fused_score": 0.7026063093812793,
+      "bm25_score": 0.9316115807399256,
+      "dense_score": 0.6044611930847168,
+      "metadata": {
+        "source_file": "299.Amber_Prayer_Beads.md",
+        "h1_title": "Amber Prayer Beads",
+        "h2_title": "Black Myth: Wukong Amber Prayer Beads Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/de/Woods_Ember_Walkthrough_%2891%29.png",
+        "alt_text": "Woods Ember Walkthrough \\(91\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text describes an equippable item called \"Amber Prayer Beads\" from the game \"Black Myth: Wukong.\" It explains that this item moderately increases focus gain speed and cannot be upgraded. The text provides specific directions to find the beads, instructing the player to navigate a cave path in the Flaming Mountains and locate the item on the ground upon exiting the cave.\n\nImage Summary:\nThis image visually guides the player to the location of the Amber Prayer Beads. It depicts a character from a third-person perspective standing at the exit of a dark, carved cave and looking out into a bright, rocky landscape. A red circle highlights the exact spot on the ground outside the cave where the item can be found, directly corresponding to the instructions in the preceding text.\n\nFollowing Text Summary:\nThe following text concludes the guide by encouraging readers to explore other guides for the game. It mentions the availability of walkthroughs for finding other categories of items, such as Drinks, Soaks, Weapons, and Armor sets."
+    },
+    {
+      "fused_score": 0.657380453347502,
+      "bm25_score": 0.7001642902670233,
+      "dense_score": 0.6390445232391357,
+      "metadata": {
+        "source_file": "244.Guanyin's_Prayer_Beads.md",
+        "h1_title": "Guanyin's Prayer Beads",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8a/Guanyin%27s_Prayer_Beads_2.jpg",
+        "alt_text": "Guanyin's Prayer Beads 2.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a unique piece of arm armor from the game \"Black Myth: Wukong\" called \"Guanyin's Prayer Beads.\" It specifies that the item provides 10 Defense and has a special effect that moderately increases the player's maximum health and mana for a long duration after \"absorbing the lingering will.\"\n\nImage Summary:\nThis image is a screenshot of the in-game equipment menu, visually presenting the \"Guanyin's Prayer Beads.\" A pop-up window details the item's properties, confirming it is an \"Uncommon\" piece of arm armor with 10 Defense and the unique health and mana-boosting effect described in the text. A character model on the right is shown wearing the beads.\n\nFollowing Text Summary:\nThe text explains how to obtain the \"Guanyin's Prayer Beads\" by finding a chest in a secret area in Chapter 1, which requires ringing three bells. It also notes that the armor can be upgraded later in the game and points readers to other guides for finding more in-game items."
+    },
+    {
+      "fused_score": 0.495861906163115,
+      "bm25_score": 0.3940791896721347,
+      "dense_score": 0.5394830703735352,
+      "metadata": {
+        "source_file": "270.Cat_Eye_Beads.md",
+        "h1_title": "Cat Eye Beads",
+        "h2_title": "Black Myth: Wukong Cat Eye Beads Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6a/Wandering_Wight_.jpg",
+        "alt_text": "Wandering Wight .jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes an item called \"Cat Eye Beads\" from the game \"Black Myth: Wukong.\" These beads increase the player's critical hit chance. To obtain them, the player must find and defeat a specific enemy, the \"Wandering Wight,\" located in the Forest of Wolves on Black Wind Mountain. The text warns that this enemy will disappear permanently if the player defeats another area boss, Elder Jinchi, first.\n\nImage Summary:\nThis image from \"Black Myth: Wukong\" illustrates the encounter described in the text. It shows the player character running along a path in a dark, misty forest, confronting a large, imposing, monstrous figure. This figure is the \"Wandering Wight,\" the boss that must be defeated to acquire the Cat Eye Beads. The image serves to show the player what this enemy and its location look like.\n\nFollowing Text Summary:\nThe following text points the reader to other related guides for the game. It specifically mentions a guide on how to ring the three bells in Black Wind Mountain (an action related to the preceding text) and offers links to other guides for finding items like Drinks, Weapons, and Armor sets."
+    },
+    {
+      "fused_score": 0.3772537529468536,
+      "bm25_score": 0.0,
+      "dense_score": 0.5389339327812195,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c3/Mani_Bead_2.jpg",
+        "h1_title": "Mani Bead",
+        "h2_title": "",
+        "source_file": "278.Mani_Bead.md",
+        "alt_text": "Mani Bead 2.jpg",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe Mani Bead is an equippable \"Curios\" item in the game *Black Myth: Wukong*. When the player is affected by the \"Chilled\" ice status, this item moderately increases their critical hit chance. It is noted as being especially useful in the game's third chapter, which is set in an icy area.\n\nImage Summary:\nThis image shows the \"Equipment\" menu of a video game, displaying details for the \"Mani Bead.\" The item, a blue and gold bead resembling an eye, is highlighted in the \"Curios Obtained\" inventory. The on-screen description confirms its purpose: it is a \"Rare\" item that \"moderately increases Critical Hit Chance\" when in a \"Chilled State.\"\n\nFollowing Text Summary:\nCurios items in *Black Myth: Wukong*, including the Mani Bead, cannot be upgraded. Their power and effects are fixed throughout the game. To obtain a different or more suitable buff, the player must equip a different item."
+    },
+    {
+      "fused_score": 0.3697421908378601,
+      "bm25_score": 0.0,
+      "dense_score": 0.5282031297683716,
+      "metadata": {
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/50/8_ForestofWolves_7.mp4.00_04_31_28.Still005.jpg",
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md",
+        "h2_title": "How to Gain Guidance to Absorb Spirits",
+        "h1_title": "How to Increase Gourd Uses and Healing Amount",
+        "alt_text": "8 ForestofWolves 7.mp4.00 04 31 28.Still005.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for the game \"Black Myth: Wukong,\" explaining how to upgrade an item called the Gourd. The Gourd is used for both healing and absorbing \"Spirits\" to gain \"Will.\" This section of the guide specifically addresses how to get the \"guidance\" required to begin absorbing these spirits.\n\nImage Summary:\nThis image serves as a visual example of the game's spirit absorption mechanic. A character in a forest is shown interacting with a glowing purple spirit, which has been left behind by a defeated enemy. As a result, the player is shown receiving rewards on the right side of the screen, including \"Will\" and a \"Stone Spirit,\" demonstrating the successful use of the Gourd after gaining the necessary guidance.\n\nFollowing Text Summary:\nThe text provides a step-by-step solution for the player. To absorb spirits, the player must find a specific character with a large gourd on his back, located near the Snake Trail Shrine. Speaking to this character will upgrade the player's Gourd, enabling them to absorb spirits from defeated enemies to gain \"Will\" and harness special \"Spirit Attacks.\""
+    },
+    {
+      "fused_score": 0.36730463504791255,
+      "bm25_score": 0.0,
+      "dense_score": 0.5247209072113037,
+      "metadata": {
+        "alt_text": "20240815101010 1.jpg",
+        "h3_title": "",
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md",
+        "h2_title": "How to Gain Guidance to Absorb Spirits",
+        "h1_title": "How to Increase Gourd Uses and Healing Amount",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c9/20240815101010_1.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text explains that in the game *Black Myth: Wukong*, the Gourd is a key item used for healing and absorbing Spirits. Early in the game, players will be unable to absorb spirits and will receive a notification stating they \"Cannot absorb Spirits without guidance,\" indicating the need to find a way to unlock this ability.\n\nImage Summary:\nSet within a bamboo forest, the image depicts a monkey-like character observing an elderly man. The man, who has white hair and a beard, is standing at a wooden table, holding a large brush over a scroll. Based on the context, this image likely shows the player character meeting the non-player character (NPC) who will provide the \"guidance\" needed to upgrade the Gourd for Spirit Absorption.\n\nFollowing Text Summary:\nThis text provides the solution, explaining that players must find a \"strange man with a giant gourd on his back\" in the Bamboo Grove. Speaking to this man will upgrade the player's Gourd, enabling them to absorb spirits from defeated enemies. The text also notes that any previously encountered spirits can be retrieved at a Shrine after receiving this upgrade."
+    },
+    {
+      "fused_score": 0.367032641172409,
+      "bm25_score": 0.0,
+      "dense_score": 0.5243323445320129,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Wind Chime Location",
+        "source_file": "269.Wind_Chime.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Wukong_Wolves_8.jpg",
+        "h1_title": "Wind Chime",
+        "alt_text": "Wukong Wolves 8.jpg",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Wind Chime,\" a special \"Curios\" item in the game \"Black Myth: Wukong\" that is exclusive to the Deluxe Edition. This item slightly increases the player's movement speed. The guide specifies its location: at the first Shrine in the Forest of Wolves, just after the first few enemies and before a bamboo bridge.\n\nImage Summary:\nThis image is a gameplay screenshot from \"Black Myth: Wukong\" that visually guides the player to the Wind Chime's location. It shows the player character on a path in a dark, mossy forest, approaching a couple of enemies with a large wooden gate or shrine in the background. This scene directly corresponds to the text's description of the area where the item is found.\n\nFollowing Text Summary:\nThe text confirms that other Deluxe Edition items, such as a weapon and gear, can also be collected at this same location. It concludes by promoting other game guides for finding various items like drinks, weapons, and armor sets."
+    },
+    {
+      "fused_score": 0.3650036811828613,
+      "bm25_score": 0.0,
+      "dense_score": 0.5214338302612305,
+      "metadata": {
+        "h2_title": "",
+        "source_file": "178.Skandha_of_Feeling.md",
+        "h1_title": "Skandha of Feeling",
+        "h3_title": "",
+        "alt_text": "Skanda of Feeling.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/45/Skanda_of_Feeling.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Skandha of Feeling\" as a rare and hard-to-find Key Item in the game \"Black Myth: Wukong.\" It is obtained early in the game but can only be used in the final chapter. The item's description hints that it was once hidden inside a Buddha's head and holds an unrevealed secret.\n\nImage Summary:\nThis image is a screenshot of the game's inventory screen, showcasing the \"Skandha of Feeling.\" The item is highlighted, displaying its \"Rare\" status, its classification as a \"Key Item,\" and its descriptive text. A 3D model of the item, which appears as a gnarled, organic sphere, is shown on the right, providing a visual reference for the article's subject.\n\nFollowing Text Summary:\nThis text provides instructions on how to obtain the \"Skandha of Feeling.\" The player must first collect six \"Buddha's Eyeballs\" throughout the Yellow Wind Ridge area. Doing so allows them to summon and defeat a secret boss named Shigandang, who will then drop the item."
+    },
+    {
+      "fused_score": 0.3632318615913391,
+      "bm25_score": 0.0,
+      "dense_score": 0.5189026594161987,
+      "metadata": {
+        "h1_title": "Virtuous Bamboo Engraving",
+        "h2_title": "Black Myth: Wukong Virtuous Bamboo Engraving Location",
+        "h3_title": "",
+        "source_file": "293.Virtuous_Bamboo_Engraving.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/86/Wukong_YellowFlower_14.jpg",
+        "alt_text": "Wukong YellowFlower 14.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Virtuous Bamboo Engraving,\" an equippable item in the game \"Black Myth: Wukong\" that slightly increases the player's Might recovery rate. It explains that this item cannot be upgraded and provides its location, stating that the best place to acquire it is by defeating \"Snake Heads\" enemies at the entrance to the \"Temple of Yellow Flowers.\"\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" visually illustrating the location described in the text. It shows a player character in a forested area with stone paths and temple-like ruins, which corresponds to the \"Temple of Yellow Flowers entrance.\" A red circle highlights a specific spot in the scene, likely indicating the area where the player can find the enemies that drop the \"Virtuous Bamboo Engraving\" item.\n\nFollowing Text Summary:\nThe text concludes the guide by encouraging the reader to explore other guides for \"Black Myth: Wukong.\" It lists other available guides for finding items such as Drinks, Soaks, Weapons, and Armor sets in the game."
+    },
+    {
+      "fused_score": 0.3629379630088806,
+      "bm25_score": 0.0,
+      "dense_score": 0.5184828042984009,
+      "metadata": {
+        "h1_title": "The Spirit of Captain Kalpa-Wave",
+        "h2_title": "Where to use The Spirit of Captain Kalpa-Wave in Black Myth: Wukong",
+        "source_file": "185.The_Spirit_of_Captain_Kalpa-Wave.md",
+        "h3_title": "",
+        "alt_text": "Wukong Longevity 28.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3e/Wukong_Longevity_28.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a key item from the game \"Black Myth: Wukong\" called \"The Spirit of Captain Kalpa-Wave.\" It explains that this item, along with three other similar \"Spirit\" items, must be collected and given to a prisoner located in a cell at the Pagoda Realm. In exchange for all four items, the prisoner will give the player the \"Chubai Spearhead.\"\n\nImage Summary:\nBased on the context, this image visually depicts the interaction described in the text. A character is shown presenting a small, ornate item to a dark, obscured figure in the foreground. This likely illustrates the player character giving one of the required \"Spirit\" items to the prisoner in their cell to progress the quest for the Chubai Spearhead.\n\nFollowing Text Summary:\nThe following text clarifies that the \"Chubai Spearhead,\" which is obtained from the prisoner, is a material used to craft a powerful, high-end weapon in the game."
+    },
+    {
+      "fused_score": 0.3626592934131622,
+      "bm25_score": 0.0,
+      "dense_score": 0.518084704875946,
+      "metadata": {
+        "h2_title": "",
+        "h1_title": "Samadhi Wind Agate",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b3/Wukong_Yellow_52.jpg",
+        "source_file": "392.Samadhi_Wind_Agate.md",
+        "alt_text": "Wukong Yellow 52.jpg",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text describes \"Samadhi Wind Agate,\" a unique crafting material in the game \"Black Myth: Wukong.\" This material is used to craft special gear, such as the Rat Sage Staff. To acquire it, the player must defeat a boss named Yellow Wind Sage at a location called Yellow Wind Ridge.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" illustrating the boss battle described in the text. It shows a player character facing a large enemy identified by a health bar as \"Yellow Wind Sage.\" The confrontation takes place in a barren, sandy environment, with a prominent golden energy effect between the two figures, depicting an attack or a magical barrier. The image's purpose is to visually show the boss that must be defeated to obtain the Samadhi Wind Agate.\n\nFollowing Text Summary:\nThe following text serves as a navigational guide, encouraging readers to explore other related content. It points them towards comprehensive guides for \"Black Myth: Wukong,\" covering locations for all weapons, armor, and various other collectible items and abilities within the game."
+    },
+    {
+      "fused_score": 0.3622504889965057,
+      "bm25_score": 0.0,
+      "dense_score": 0.5175006985664368,
+      "metadata": {
+        "h3_title": "",
+        "source_file": "206.How_to_Claim_Deluxe_Edition_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/66/How_To_Claim_Deluxe_Edition_Items_%282%29.png",
+        "h1_title": "How to Claim Deluxe Edition Items",
+        "alt_text": "How To Claim Deluxe Edition Items \\(2\\).png",
+        "h2_title": "Claiming Deluxe Edition Items in Black Myth: Wukong"
+      },
+      "document": "Preceding Text Summary:\nA guide for the game \"Black Myth: Wukong\" explains that to claim Deluxe Edition items, players must first progress through the beginning of the game's first chapter, which takes place in the \"Forest of the Wolves.\" This applies to both new players and those who upgrade from the Standard Edition.\n\nImage Summary:\nThis image displays the in-game \"Keeper's Shrine\" that players must find to claim their items. The shrine is an ornate, wooden structure set in a rocky, moss-covered clearing. A subtitle at the bottom, \"What are you waiting for?\", prompts the player to interact with this specific location as instructed by the guide.\n\nFollowing Text Summary:\nAfter a cutscene, players must interact with the shrine shown in the image and navigate to the \"Trailblazer's Gift\" section to claim their 7 bonus items, including a weapon and armor. The text clarifies that if a player purchases the Deluxe Edition after this point, they can collect their items from any shrine."
+    },
+    {
+      "fused_score": 0.3587645947933197,
+      "bm25_score": 0.0,
+      "dense_score": 0.5125208497047424,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3a/Wukong_Mindcliff_16.jpg",
+        "h2_title": "Black Myth: Wukong Maitreya's Orb Location",
+        "source_file": "282.Maitreya's_Orb.md",
+        "alt_text": "Wukong Mindcliff 16.jpg",
+        "h1_title": "Maitreya's Orb",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text describes an item called \"Maitreya's Orb\" from the game \"Black Myth: Wukong.\" This equippable item can negate a fatal blow for the player. The text provides specific instructions on how to find the orb: it is located at the Mindfullness Cliff Shrine in the Valley of Ecstasy, inside a box within a room with lit torches at the top of a long staircase.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" serving as a visual guide for finding Maitreya's Orb. It depicts the player character in a dark, torch-lit room, which matches the location described in the preceding text. The player is facing a large, muscular enemy, highlighted by a red arrow, and two smaller kneeling figures. The image illustrates the specific room and a key enemy the player will encounter while following the guide's instructions.\n\nFollowing Text Summary:\nThe following text concludes the guide by directing the reader to other available guides for finding different types of items in the game, such as Drinks, Soaks, Weapons, and Armor sets. This reinforces that the image is part of a comprehensive item location guide."
+    },
+    {
+      "fused_score": 0.35857462882995605,
+      "bm25_score": 0.0,
+      "dense_score": 0.5122494697570801,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Bee Mountain Stone Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/87/Wukong_YellowFlower_5.jpg",
+        "h1_title": "Bee Mountain Stone",
+        "h3_title": "",
+        "alt_text": "Wukong YellowFlower 5.jpg",
+        "source_file": "366.Bee_Mountain_Stone.md"
+      },
+      "document": "Preceding Text Summary:\nThe text describes an in-game item for \"Black Myth: Wukong\" called the \"Bee Mountain Stone Soak.\" It explains that this item gives the player a chance to use their healing gourd without consuming a charge. The text then provides specific, step-by-step directions to find this item at the Temple of Yellow Flowers.\n\nImage Summary:\nThis in-game screenshot serves as a visual guide, illustrating the location described in the text. It shows the player's character in an outdoor temple area. A red circle highlights a glowing container on a bench to the left, indicating the precise location of the \"Bee Mountain Stone\" item for the player to collect.\n\nFollowing Text Summary:\nThis text provides additional context, explaining that \"Soaks\" are common items scattered throughout the game. It encourages the reader to explore a full game walkthrough and to look for other types of items that are key to upgrading their healing abilities."
+    },
+    {
+      "fused_score": 0.35809919238090515,
+      "bm25_score": 0.0,
+      "dense_score": 0.5115702748298645,
+      "metadata": {
+        "h1_title": "Plaguebane Gourd",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Old_Rattle-Drum_Spot_1.jpg",
+        "h2_title": "Black Myth: Wukong Plaguebane Gourd Location",
+        "source_file": "329.Plaguebane_Gourd.md",
+        "alt_text": "Old Rattle-Drum Spot 1.jpg",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Plaguebane Gourd,\" a unique item in *Black Myth: Wukong* that halves health recovery in exchange for a temporary attack boost. To obtain it, the player must first find the \"Old Rattle-Drum\" key item by following a boy's voice to three locations. The text provides directions to the first of these locations, a small square area in Windrest Hamlet where the player can use the drum.\n\nImage Summary:\nThis image depicts a gameplay scene from *Black Myth: Wukong*, showing the player character in a desolate, black-and-white courtyard. A \"Use\" prompt is visible, indicating an interaction point. Subtitles at the bottom read, \"I'm here, little monkey.\" According to the surrounding text, this is the first location where the player uses the Old Rattle-Drum, with the monochrome visual style and the boy's voice confirming they are in the correct place to advance the quest for the Plaguebane Gourd.\n\nFollowing Text Summary:\nThe text confirms that the black-and-white screen and the boy's voice shown in the image are the correct cues for the player. It then gives instructions for the second and third locations where the drum must be used. After using the drum at the final location, the player can enter a well, defeat a boss called the Mad Tiger, and open a chest to receive the Plaguebane Gourd."
+    },
+    {
+      "fused_score": 0.356162691116333,
+      "bm25_score": 0.0,
+      "dense_score": 0.5088038444519043,
+      "metadata": {
+        "alt_text": "Wukong Mindcliff 9.jpg",
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location",
+        "source_file": "330.Fiery_Gourd.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/Wukong_Mindcliff_9.jpg",
+        "h3_title": "",
+        "h1_title": "Fiery Gourd"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Fiery Gourd,\" an item in the game \"Black Myth: Wukong.\" It details the gourd's abilities, which include granting immunity to chill effects and temporarily increasing stamina. The text then begins a guide on how to find it, stating its location is in Mindfulness Cliff and instructing the player to drop down from a shrine and navigate through caves and cliffs.\n\nImage Summary:\nThis image serves as a visual aid for the \"Black Myth: Wukong\" guide. It shows a player character in a snowy, rocky environment, illustrating the path described in the text. A red circle highlights a glowing green object on a ledge, indicating the location of an important item. A red arrow points to the game's user interface, likely showing where the Fiery Gourd will appear once collected or an associated ability.\n\nFollowing Text Summary:\nThe text confirms that the path shown in the image leads to a chest containing the Fiery Gourd. It also notes that another key item, the \"Skandha of Thought,\" is located nearby. The section concludes by promoting other guides for finding similar customization items within the game."
+    },
+    {
+      "fused_score": 0.35533882379531856,
+      "bm25_score": 0.0,
+      "dense_score": 0.5076268911361694,
+      "metadata": {
+        "h3_title": "",
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Walkthrough1.jpg",
+        "h1_title": "Walkthrough",
+        "alt_text": "Walkthrough1.jpg",
+        "source_file": "5.Walkthrough.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a walkthrough for a game titled \"Black Myth: Wukong.\" It explains that the game is structured into chapters and regions where the player, as the \"Destined One,\" will explore, fight creatures, and defeat bosses. The text then specifically introduces the start of the guide for \"Chapter 1 - Black Cloud, Red Fire.\"\n\nImage Summary:\nThis image serves as a visual header for the \"Chapter 1 - Black Cloud, Red Fire\" section of the walkthrough. It shows a character, presumably the player's character, viewed from behind and holding a staff. The character is standing at the entrance of a dark, cavernous area, looking towards a large, traditional-style building complex illuminated by torches. This scene likely depicts a key location the player will visit at the beginning of their journey.\n\nFollowing Text Summary:\nThis text provides an overview of Chapter 1, stating that it takes place on Black Wind Mountain, which is ruled by the Black Wind King. It then lists the main areas the player will navigate within this chapter: Forest of Wolves, Bamboo Grove, Black Wind Cave, and a secret location called the Ancient Guanyin Temple."
+    },
+    {
+      "fused_score": 0.3545573472976684,
+      "bm25_score": 0.0,
+      "dense_score": 0.5065104961395264,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f8/Wukong_BlackWind_32.jpg",
+        "source_file": "219.Wind_Bear_Staff.md",
+        "h2_title": "Black Myth: Wukong Wind Bear Staff Location",
+        "h1_title": "Wind Bear Staff",
+        "alt_text": "Wukong BlackWind 32.jpg",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe preceding text describes the \"Wind Bear Staff,\" a powerful early-game weapon in the game \"Black Myth: Wukong.\" It explains that this weapon becomes available to craft after the player defeats a mandatory boss named \"Black Bear Guai\" in Chapter 1 at Black Wind Mountain.\n\nImage Summary:\nThis image is a screenshot from the game, visually depicting the boss battle mentioned in the text. It shows a player character facing a large, monstrous bear-like creature identified by an on-screen health bar as \"Black Bear Guai.\" The fight takes place in a fiery, rocky area, illustrating the encounter required to unlock the Wind Bear Staff.\n\nFollowing Text Summary:\nThe following text provides the specific crafting recipe for the Wind Bear Staff. It lists the required materials (1 Flame Ebongold, 4 Yaoguai Core, 8 Stone Spirit) and the cost in \"Will\" (8,100) needed to create the weapon at an in-game Shrine."
+    },
+    {
+      "fused_score": 0.35374315977096554,
+      "bm25_score": 0.0,
+      "dense_score": 0.5053473711013794,
+      "metadata": {
+        "source_file": "203.How_to_Defeat_the_Stone_Vanguard_With_Another_Boss.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/eb/Wukong_Shigandang_1.jpg",
+        "alt_text": "Wukong Shigandang 1.jpg",
+        "h1_title": "How to Defeat the Stone Vanguard With Another Boss",
+        "h3_title": "",
+        "h2_title": "Where to Find the Stone Vanguard and Shigandang Boss"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide on how to defeat the Stone Vanguard boss in the game \"Black Myth Wukong\" by summoning another boss. It directs the player to the Rockrest Flat area, where the Stone Vanguard is located, and points out a large, noticeable rock on the left side of the area's entrance.\n\nImage Summary:\nThis image shows a character in a video game standing before a large, distinctive rock formation with faces carved into it. Based on the context, this is the specific rock mentioned in the guide, located in the Rockrest Flat area. An on-screen prompt \"Deliever\" indicates that the player can interact with this rock, which serves as a visual cue for the next step in the strategy to summon the Shigandang boss.\n\nFollowing Text Summary:\nThe following text explains that interacting with the rock shown in the image reveals an inscription. This inscription confirms that the rock is actually the Shigandang Yaoguai King Boss, who has been sealed away and can be released by using six \"items of divinity.\""
+    }
+  ]
+}

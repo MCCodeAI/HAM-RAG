@@ -1,0 +1,805 @@
+{
+  "question": "Where is the Snow Fox located in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "Qwen2.5-7B-Instruct-Local"
+  },
+  "filename": "53.Snow_Fox_Questline-1.md",
+  "difficulty": "2",
+  "doc_difficulty": "3",
+  "text_results": [
+    {
+      "fused_score": 0.8015834752243389,
+      "bm25_score": 0.9276498766480648,
+      "dense_score": 0.7475550174713135,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "h1_title": "Snow Fox Questline",
+        "chunk_index": 1
+      },
+      "document": "The Snow Fox is a character you can encounter in Chapter 3 of Black Myth: Wukong. Completing her side quest will unlock a secret boss for you to take on and a unique Curio."
+    },
+    {
+      "fused_score": 0.7322788278979983,
+      "bm25_score": 0.9554339782141732,
+      "dense_score": 0.6366409063339233,
+      "metadata": {
+        "source_file": "167.Secret_Bosses_in_Black_Myth_Wukong.md",
+        "h1_title": "Secret Bosses in Chapter 3",
+        "h1_content": "Chapter 3 will have you finding secret areas, bringing together NPCs and continuing to take down the Loongs. Here are all the secret bosses you can encounter.",
+        "h2_title": "Non-Void",
+        "chunk_index": 18
+      },
+      "document": "The Snow Fox Questline in Chapter 3 will see you track down a monk who has wronged a fox guai. Transform into a fox and confront the monk at New Thunderclap Temple to face Non-Void."
+    },
+    {
+      "fused_score": 0.7235374115284274,
+      "bm25_score": 0.9142237181054192,
+      "dense_score": 0.6418147087097168,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 3 Secrets",
+        "h1_content": "The secrets in Chapter 3 will have you continuing to fight hidden bosses, collecting the spirits of important captains, and taking you to an NPC hub.",
+        "h2_title": "Non-Void and the Fox",
+        "chunk_index": 34
+      },
+      "document": "Toward the end of Chapter 3, in the Forest of Felicity, you can find the soul of a fox guai trapped in a corpse along the path to the New Thunderclap Temple. The fox will hand you an object that allows you to shapeshift and take on her form and asks that you seek revenge. Wear the fox guise when you get to the New Thunderclap Temple, to find the monk who betrayed here. It's only when you're in fox form that Non-Void will show himself as a boss for the chapter.\n### Relevant Guide Pages\n* Snow Fox Questline"
+    },
+    {
+      "fused_score": 0.6988400813069935,
+      "bm25_score": 0.8576512919952456,
+      "dense_score": 0.6307781338691711,
+      "metadata": {
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "h1_title": "Valley of Ecstasy Walkthrough",
+        "h1_content": "The Valley of Ecstasy is the fourth main region of Chapter 3 in The New West in Black Myth: Wukong. Below you'll find a guide for the Valley of Ecstasy Region, including how to reach the valley itself by defeating Non-White, and exploring the different parts of the valley to uncover several Yaoguai Chiefs on the path to the New Thunderclap Temple, and completing the Treasure Hunter's Quest and the Pagoda Realm Prisoner's Quest by defeating the final Captain.\n- **Jump to a Section:**\n- **Mindfulness Cliff**\n- Yaoguai Chief - Non-White\n- Yaoguai Chief - Non-White (Round Two)\n- **Forest of Felicity**\n- Yaoguai Chief - Lang-Li-Guhh-Lang\n- **Brook of Bliss**\n- Yaoguai Chief - Non-Able\n- **Towers of Karma**\n- Yauoguai Chief - Old Ginseng Guai\n- **Longevity Road**\n- Yaoguai Chief - Captain Kalpa-Wave\nAfter you solved the monk's riddle by praying at four Buddha Statues in the Precept Corridor, you'll split up from Zhu Bajie and make your way into the belly button of a large Buddha statue along the cliffs, taking you up a narrow pathway and into the Mindfulness Cliff.",
+        "h2_title": "Forest of Felicity",
+        "chunk_index": 5
+      },
+      "document": "As you slide into the Valley of Ecstasy proper and watch the familiar Apramana Bat fly past you (provided you fought him at the Bitter Lake), you may notice you're entering a sizeable region. Luckily there's a Shrine near your landing spot, but it can be easy to get turned around and lost in this expansive valley, so we'll break it down for you:\n* You'll start in the **Forest of Felicity** , which with your back to the slope, comprises much of the area directly in front of you that includes a winding main path through this region, and also a hidden canyon to the left.\n* A large sloping hill to the right of the Shrine leads down to the **Brook of Bliss** , where a sizable and traversable river cuts through this part of the valley, leading to a cliff with a secret cave underneath.\n* Ahead of the forest is a second lower valley to the left as the main path cuts right, leading to the **Towers of Karma** area and a large forested field.\n* Following the main path as it crosses a high road between the brook and towers leads beyond a giant guarded archway to **Longevity Road** , which has its own optional forests and fields on both sides as the central path leads on to New Thunderclap Temple.\nOf course, you're free to explore as much (or as little) of these sub-regions of the valley as you'd like, but with the amount of questlines and yaoguai chiefs to find in each spot, we'll be covering each of them.\n### The Snow Fox's Quest\nNot far from the Forest Shrine, look for a small arch along the main path, and you'll find a unique corpse sitting along the wood posts that looks different from the rest. You can interact to hear a voice -- coming not from the body, but from the fox pelt around its neck. Apparently that story about the snow fox and the human you saw after completing Chapter 2 actually happened, and the fox guai wants revenge.\nShe'll gift you the Snow Fox Brush, allowing you to take the form of the Snow Fox and seek out the human scholar who resides in New Thunderclap Temple.\nHowever, it's a long road to get there, and you can't attack in this form, so for now it's better that you De-transform, and use the key item later on when you're close to your target.\nBack at the Forest Shrine, look left from the main road to find two different passageways into a canyon. The passage before reaching the Shrine leads past a green Wisp you can absorb into a small pond where a new Frog Guai miniboss is waiting."
+    },
+    {
+      "fused_score": 0.6831126462116357,
+      "bm25_score": 0.8386632438151426,
+      "dense_score": 0.6164481043815613,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "h1_title": "New Thunderclap Temple Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "The New Thunderclap Temple is the final main region of Chapter 3 in The New West in Black Myth: Wukong. Below you'll find a guide for the New Thunderclap Temple Region, including how to navigate the temple, complete the Snow Fox Questline and defeat all of Yellowbrow's disciples, and finally face Yellowbrow himself. \n\n* **Jump to a Section:**\n* **Temple Entrance**\n  - Yaoguai Chief - Monk from the Sea\n* **Temple Main Plaza**\n  - Yaoguai Chief - Non-Void\n* **Temple Inner Courtyard**\n  - Yaoguai Chief - Non-Pure\n* **Mahavira Hall**\n  - Yaoguai King - Yellowbrow\n  - Yaoguai Chief - Macaque Chief\n  - Yaoguai King - Yellowbrow (Round Two)\n\nNow that you've made your way through the Valley of Ecstasy (and hopefully accepted the Snow Fox's request in the Forest of Felicity), the grand New Thunderclap Temple awaits. \n\nThe temple is a sprawling complex teeming with Yellowbrow's minions, and is comprised of three main plazas leading to the large pagoda tower in the distance, with additional and optional areas on both sides as you make your way up."
+    },
+    {
+      "fused_score": 0.6530972360880647,
+      "bm25_score": 0.7645099160775455,
+      "dense_score": 0.6053489446640015,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "h1_title": "Snow Fox Questline",
+        "h1_content": "The Snow Fox is a character you can encounter in Chapter 3 of Black Myth: Wukong. Completing her side quest will unlock a secret boss for you to take on and a unique Curio.",
+        "h2_title": "Where to Find the Snow Fox",
+        "chunk_index": 2
+      },
+      "document": "To meet the fox, progress through Chapter 3 until you get to the Valley of Ectascy section, which is toward the end. You'll eventually slide down a snowy slope, and arrive at the Forest of Felicity. To the left of the Forest of Felicity Keeper's Shrine, you'll see a skeletal body slumped against a post at the start of a wooden path.\nApproach the body and interact with it, to learn about the fox guai whose soul resides in it. You'll need to keep prompting the fox to talk throughout this interaction, to learn the entire story of the fox being caught in a hunter's trap and rescued by a young scholar. Despite the fox trying to thank the scholar by helping him, the scholar ended up taking the fox's life. With revenge in mind, the fox has managed to track down the scholar, who is now a monk in the New Thunderclap Temple – a place you'll conveniently be visiting soon.\nWhen the story is over, examine the body and the fox will beg you to transform and wear the fur so you can confront the monk. After this, you'll automatically become the fox, and receive a Snow Fox Brush special item.\n### Returning to Fox Form\nMuch like previous transformations, if you're in this state and are hit, you'll automatically return back to your original form. The difference with this instance, however, is that you can rest at a Keeper's Shrine and then use the Snow Fox Brush from your inventory to return to fox form.\nAlthough you're automatically thrown into the fox form, we'd recommend **not worrying about it until you are ready to explore the New Thunderclap Temple.** To get there, you'll need to follow the wooden paths behind the body and turn right when you see the stone figures.\nKeep following this snowy path through the archways. You'll go past a red one with torches, where you'll take the path around to the left and end up at the Longevity Road Keeper's Shrine.\nFrom here, you'll go through the arch behind it and take a right. Head up the stairs and you'll be at the start of the New Thunderclap Temple.\nIf it's your first time visiting, you'll have a boss to deal with before you can enter. But after this, you can go and activate the Temple Entrance Keeper's Shrine. Go right from the shrine and down to the building up ahead.\nHead through to the other side, where you'll see two sets of stairs. Take the ones on the left, and go up.\nWhen you get to the top, turn right and look for the stairs on the left just up ahead. Go down these and straight across into the building.\nAs you head inside, **stick to the right side of the building and then go up the then go up the stairs**. This will bring you to the top of the building, where you'll want to go outside using the door on the left. When you're on the balcony, go right, and then right again to find a wooden bridge.\nGo up the sloped wooden bridge, and straight up the stairs to the left. This will bring you to the temple where the monk is. However, **this is also when you'll need to be in fox form**. Doing so will activate a cutscene and trigger a boss fight against the Yaoguai Chief Non-Void. Transform into the fox by using the Snow Fox Brush from your inventory, then step inside the temple.\n### Yaoguai Chief Boss - Non-Void\nDuring this fight, you'll see Non-Void disappear intermittently either as a reflexive dodging move to counter your attacks, or in between his own attacks. He'll often throw punches or kicks, and quickly spin away becoming almost invisible and putting distance between the two of you. On top of this, he can become completely invisible and dash across to the other side of the room.\nTo counter this, you want to get him to stay still as often as possible. So for this fight, you'll need to be quite aggressive to try and interrupt the flow of his attacks and keep him stunned for as long as you can.\nUse Spirits that can deliver heavy hits like Wandering Wight. If you can land the head-smashing Faithful Kowtow move on him, you can knock him completely over. This will stagger him for a moment, giving you the chance to move in quickly to follow up with combos.\nTeam this spells like a Pluck of Many to overwhelm him, and transformations. Azure Dust is good if you can keep him pinned, so you can continue with the heavy attacks and build Might for a finisher while doing so. Alternatively, Red Tides works due to the quick nature of the attacks, and the ability to inflict burn damage.\nIf you're having a hard time finding the right moment to attack, try getting him to stand still as often as possible by using Immobilize. We'd also recommend having Cloud Step equipped for this fight so you can match his dashing ability. Using Cloud Step will allow you to gain the upper hand on him at times and surprise him.\nThe biggest attack he performs is one where he whips up a load of papers into a tornado that will follow you around the temple. You can dodge this or run away from it, but he'll use it as cover at times to get closer to you. Toward the end of this move, the papers will start to fall and there's an opening where he doesn't move much at all. This is the perfect moment to Immobolize him or dash over to attack as much as you can.\nAny chance you get where you're able to make him stagger backward, keep attacking. When he appears to be losing his balance, he'll be slower to get back into his pattern of attacks and you can keep finishing combos and use your Focus points for heavier attacks.\nWhen he's down, you'll earn 1x Tonifying Decoction, 2x Cold Iron Leaves, Blood of the Iron Bull, 1,201 Will, and you'll be able to absorb the spirit of Non-Void."
+    },
+    {
+      "fused_score": 0.5965305773555676,
+      "bm25_score": 0.40431800423047276,
+      "dense_score": 0.6789073944091797,
+      "metadata": {
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md",
+        "h1_title": "Chapter 3 - White Snow, Ice Cold",
+        "chunk_index": 1
+      },
+      "document": "White Snow, Ice Cold is the third Chapter of Black Myth Wukong, taking place in The New West where the Destined One must outwit the dangerous lord of the land, Yellowbrow, and escape his pagoda realm prison. This Walkthrough is divided up by the major regions in this chapter within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way."
+    },
+    {
+      "fused_score": 0.4721305906772613,
+      "bm25_score": 0.0,
+      "dense_score": 0.6744722723960876,
+      "metadata": {
+        "h2_title": "Chapter 3 Walkthrough Sections",
+        "h1_title": "Chapter 3 - White Snow, Ice Cold",
+        "chunk_index": 2,
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md",
+        "h1_content": "White Snow, Ice Cold is the third Chapter of Black Myth Wukong, taking place in The New West where the Destined One must outwit the dangerous lord of the land, Yellowbrow, and escape his pagoda realm prison. This Walkthrough is divided up by the major regions in this chapter within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way."
+      },
+      "document": "Chapter 3 of Black Myth: Wukong takes place in the frigid mountains of The New West, where the devious Yellowbrow has taken control of one of the Great Sage's six senses for his own ends.\nSee the links below to get started with help for a particular section:\n* **Snowhill Path**\n* **Pagoda Realm**\n* **Bitter Lake**\n* **Valley of Ecstasy**\n* **New Thunderclap Temple**"
+    },
+    {
+      "fused_score": 0.4598731756210327,
+      "bm25_score": 0.0,
+      "dense_score": 0.6569616794586182,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "h1_title": "Snowhill Path Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 3 begins in the freezing mountain trail toward The New West. Below you'll find a guide for the first major area of The New West: Snowhill Path, as well as how to win your first encounter with Macaque Chief, and defeat the mighty Kang-Jin Loong. \n\n  * **Jump to a Section:**\n* **Frost-Clad Pat**\n  - Yaoguai Chief - Macaque Chief\n* **Mirrormere**\n  - Yaoguai Queen - Kang-Jin Loong\n\nIn Black Myth Wukong's third chapter, the Destined One will travel far from the arid deserts to the snowy mountaintops of The New West, where you'll spy an odd character masquerading as a statue. \n\nOnce you've taken off your own disguise, you'll find yourself in a frozen cave full of giant statues with only one way forward. That way is blocked by a tough looking new enemy, the Monk Supporter. \n\n\n\nThese foes are fairly slow but durable, and will use the large stones they carry to try pummeling you with. Thankfully, they are fairly susceptible to being deflected with Rock Solid. \n\n\n\nHead up the stairs at the end of the path to reach a high ledge in the cave, and on the way down you'll meet another new enemy. These Cyan Bats like to cling to ceiling and drop down to ambush you. While they are way less durable than the Swift Bats of the Yellow Wind Ridge, they can dive at you with their spears, or send ice attack projectiles your way that will try to inflict you with frostbite. If they try to dart out of reach, use the Thrust Stance to chase them down. \n\n\n\nBe sure to look to the left as you head down from the ledge, and you'll find a small pool of water with some Jade Lotus, and another Monk Supporter guarding a**Small Chest** , likely containing some Cold Iron Leaves and other materials. \n\n\n\nHead upwards to a break in the cave as the snowy wind billows down, and prepare for the low visibility to mask another Cyan Bat hiding around the corner."
+    },
+    {
+      "fused_score": 0.4570702910423278,
+      "bm25_score": 0.0,
+      "dense_score": 0.652957558631897,
+      "metadata": {
+        "chunk_index": 2,
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "h1_title": "Walkthrough",
+        "source_file": "5.Walkthrough.md",
+        "h1_content": "IGN's Walkthrough for Black Myth: Wukong will guide you through the legendary adventure of the Destined One, following in the footsteps of Sun Wukong and his Journey to the West, and features and in-depth walkthrough for every main chapter and region within, where to find treasure and gear, and how to seek out and defeat the many Yaoguai Bosses.\nIn Black Myth: Wukong, you'll need to trek across deadly regions divided up by chapters that you can freely travel between once unlocking Shrines to rest at. Between these shrines you'll have to fight against deadly Yaoguai creatures, and uncover both optional and required Yaoguai Chief \"minibosses\" and Yaoguai King bosses at the end of each region. Every area is also home to many secrets, including treasures, characters and hidden questlines, and even secret bosses.\nThis Walkthrough is divided up by chapter and the major regions within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way.\nDon't miss these guides as you get started:\n* Things Black Myth Wukong Doesn't Tell You\n* Essential Tips and Tricks\n* Best Skills to Unlock"
+      },
+      "document": "Chapter 1 of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins.\n* **Forest of Wolves**\n* **Bamboo Grove**\n* **Black Wind Cave**\n* **Chapter 1 Secret - Ancient Guanyin Temple**"
+    },
+    {
+      "fused_score": 0.4380038499832153,
+      "bm25_score": 0.0,
+      "dense_score": 0.6257197856903076,
+      "metadata": {
+        "h2_title": "Chapter 5 Walkthrough Sections",
+        "h1_title": "Chapter 5 - Golden Child, Crimson Blood",
+        "source_file": "35.Chapter_5_-_Golden_Child,_Crimson_Blood.md",
+        "chunk_index": 2,
+        "h1_content": "Golden Child, Crimson Blood is the fifth Chapter of Black Myth: Wukong, taking place in The Flaming Mountains where five element carts guard the mysteries of the region. This Walkthrough is divided up by the major regions in this chapter marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way."
+      },
+      "document": "Chapter 5 of Black Myth: Wukong takes place in The Flaming Mountains, where lava flows and the paths are covered in ash. With the help of familiar faces, the Destined One treads the treacherous path to come face to face with the Bull King.\nThis walkthrough covers the following sections:\n* **Woods of Ember**\n* **Furnace Valley**\n* **Field of Fire**\n* **Chapter 5 Secret - Bishui Cave**"
+    },
+    {
+      "fused_score": 0.435002863407135,
+      "bm25_score": 0.0,
+      "dense_score": 0.6214326620101929,
+      "metadata": {
+        "h1_title": "Forest of Wolves Walkthrough",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi. \n\n  * **Jump to A Section:**\n* **Front Hills**\n  - Yaoguai Chief - Bullguard\n* **Outside the Forest**\n  - Yaoguai Chief - Guangzhi\n* **Guanyin Temple**\n  - Yaoguai King - Lingxuzi"
+    },
+    {
+      "fused_score": 0.4290102362632751,
+      "bm25_score": 0.0,
+      "dense_score": 0.6128717660903931,
+      "metadata": {
+        "h1_content": "Black Cloud, Red Fire is the first Chapter of Black Myth Wukong, taking place on Black Wind Mountain where the Destined One starts his adventure. This Walkthrough is divided up by the major regions in this chapter within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way.",
+        "chunk_index": 2,
+        "h1_title": "Chapter 1 - Black Cloud, Red Fire",
+        "h2_title": "Chapter 1 Walkthrough Sections",
+        "source_file": "7.Chapter_1_-_Black_Cloud,_Red_Fire.md"
+      },
+      "document": "**Chapter 1** of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins.\nSee the links below to get started with help for a particular section:\n* **Forest of Wolves**\n* **Bamboo Grove**\n* **Black Wind Cave**\n* **Chapter 1 Secret - Ancient Guanyin Temple**"
+    },
+    {
+      "fused_score": 0.42511461973190307,
+      "bm25_score": 0.0,
+      "dense_score": 0.6073065996170044,
+      "metadata": {
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Woods of Ember Walkthrough"
+      },
+      "document": "Chapter 5 of Black Myth: Wukong begins in the Woods of Ember, with The Destined One and Zhu Bajie jumping straight into a fight. Below, you'll find a Walkthrough for the first major area of The Flaming Mountains called Woods of Ember, as well as information on the bosses you'll encounter along the way and items of interest. \n\n  * **Jump to a Section:**\n* ** **Ashen Pass I\n  - Boss Fight - Pale-Axe Stalwart\n  - Yoaguai Chief - Brown-Iron Cart\n* **Camp of Seasons**\n* **Height of Ember**\n  - Yoaguai Chief - Father of Stones\n  - Yoaguai Chief - Gray-Bronze Cart\n  - Yoaguai Chief - Quick as Fire, Fast as Wind\n* **Ashen Pass II**"
+    },
+    {
+      "fused_score": 0.4238186955451965,
+      "bm25_score": 0.0,
+      "dense_score": 0.6054552793502808,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Black Wind Cave Walkthrough"
+      },
+      "document": "The Black Wind Cave is the final region of Chapter 2's Black Wind Mountain in Black Myth: Wukong. Though it is a short area, it will prove to be a challenging one as you go up against the greedy King of the Mountain. Below you'll find a guide to the progressing through the cave to the mountaintop, as well as how to defeat the boss of this area in his two forms, the Black Wind King and the Black Bear Guai. \n\n  * **Jump to A Section:**\n* **Cave Interior**\n  - Black Wind King\n* **Outside the Cave**\n* **Bodhi Peak**\n  - Black Bear Guai"
+    },
+    {
+      "fused_score": 0.42309955358505247,
+      "bm25_score": 0.0,
+      "dense_score": 0.6044279336929321,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "7.Chapter_1_-_Black_Cloud,_Red_Fire.md",
+        "h1_title": "Chapter 1 - Black Cloud, Red Fire"
+      },
+      "document": "Black Cloud, Red Fire is the first Chapter of Black Myth Wukong, taking place on Black Wind Mountain where the Destined One starts his adventure. This Walkthrough is divided up by the major regions in this chapter within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way."
+    },
+    {
+      "fused_score": 0.423015022277832,
+      "bm25_score": 0.0,
+      "dense_score": 0.6043071746826172,
+      "metadata": {
+        "h1_title": "Chapter 3 Secret - Mount Mei Walkthrough",
+        "source_file": "44.Chapter_3_Secret_-_Mount_Mei_Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "Mount Mei is the secret area in Chapter 3 - White Snow, Ice Cold of Black Myth: Wukong. However, you'll only be able to access it in Chapter 5 after completing all the secret areas in the game. We'd recommend waiting until you've finished Chapter 6 of the game and beat it before you visit Mount Mei, due to it being a vital place to see for the secret ending of the game. \n\n  * **Jump to a Section:**\n* **How to Unlock Mount Mei**\n* **How to Enter Mount Mei from The Great Pagoda**\n* **Mount Mei**\n  - Erlang, The Sacred Divinity\n  - The Four Heavenly Kings\n  - Erlang Shen"
+    },
+    {
+      "fused_score": 0.4216693639755249,
+      "bm25_score": 0.0,
+      "dense_score": 0.6023848056793213,
+      "metadata": {
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md",
+        "h1_title": "Chapter 2 Walkthrough Sections",
+        "chunk_index": 2
+      },
+      "document": "Chapter 2 of Black Myth: Wukong takes place in the arid badlands of the Yellow Wind Ridge, where a mysterious Rat Sage has taken control of the region with his Yaoguai army. \n\nSee the links below to get started with help for a particular section: \n\n  * **Sandgate Village**\n* **Fright Cliff**\n* **Crouching Tiger Temple**\n* **Yellow Sand Formation**\n* **Chapter 2 Secret - Kingdom of Sahali**"
+    },
+    {
+      "fused_score": 0.4211075186729431,
+      "bm25_score": 0.0,
+      "dense_score": 0.6015821695327759,
+      "metadata": {
+        "source_file": "209.How_to_Unlock_the_Chapter_4_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 4 Secret Area",
+        "chunk_index": 1
+      },
+      "document": "The secrets continue into Chapter 4 of Black Myth: Wukong, with an entire hidden area called the Purple Cloud Mountain to discover. If you want to be able to access this, there are actions you'll need to take early on in the level, which involve defeating the Venom Doaist mini-boss. Want to know the right path to follow in the Webbed Hollow to get started? Here's how to do it. \n\n  * How to Find the Venom Daoist\n* How to Find the Venom Daoist for the Second Time"
+    },
+    {
+      "fused_score": 0.4208991527557373,
+      "bm25_score": 0.0,
+      "dense_score": 0.6012845039367676,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "h1_content": "",
+        "h2_title": "Walkthrough",
+        "chunk_index": 4
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights.\nClick the links below to find a specific Walkthrough Section by Chapter and Region:\n* **Chapter 1 - Black Cloud, Red Fire**\n*  Forest of Wolves\n*  Bamboo Grove\n* Black Wind Cave\n* Chapter 1 Secret - Ancient Guanyin Temple\n* **Chapter 2 - Yellow Sand, Desolate Dusk**\n* Sandgate Village\n* Fright Cliff\n* Crouching Tiger Temple\n* Yellow Sand Formation\n* **Chapter 3 - White Snow, Ice Cold**\n* Snowhill Path\n* Pagoda Realm\n* Bitter Lake\n* Valley of Ecstasy\n* New Thunderclap Temple\n* **Chapter 4 - Rosy Cheeks, Gray Hair**\n* Village of Lanxi\n* Webbed Hollow - Upper Hollow\n* Webbed Hollow - Middle Hollow\n* Webbed Hollow - Lower Hollow\n* ** Chapter 5 - Golden Child, Crimson Blood**\n* Woods of Ember\n* Furnace Valley\n* Field of Fire\n* Chapter 5 Secret - Bishui Cave Walkthrough\n* ** Chapter 6 - Unfinished**\n* Foothills\n* Water Curtain Cave\n* The Secret of The Great Pagoda - Mount Mei\n* Endings Explained\n**See Also - List of Yaoguai Chief and Yaoguai King Bosses and Boss Guides**"
+    },
+    {
+      "fused_score": 0.3,
+      "bm25_score": 1.0,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "285.Snow_Fox_Brush.md",
+        "h1_title": "Snow Fox Brush",
+        "chunk_index": 1
+      },
+      "document": "The Snow Fox Brush is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu. \n\nWith the Snow Fox Brush equipped the duration of your Transformation Spells is moderately increased. \n\nCurios items in Black Myth: Wukong can't be upgraded, so you can't increase their power or potency. Therefore, the item will stay at its current power throughout the game. If you want a better buff or something else to fit your build, you will need to switch it out."
+    },
+    {
+      "fused_score": 0.2880319664093977,
+      "bm25_score": 0.9601065546979923,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "285.Snow_Fox_Brush.md",
+        "h1_title": "Snow Fox Brush",
+        "h1_content": "The Snow Fox Brush is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu.\nWith the Snow Fox Brush equipped the duration of your Transformation Spells is moderately increased.\nCurios items in Black Myth: Wukong can't be upgraded, so you can't increase their power or potency. Therefore, the item will stay at its current power throughout the game. If you want a better buff or something else to fit your build, you will need to switch it out.",
+        "h2_title": "Black Myth: Wukong Snow Fox Brush Location",
+        "chunk_index": 2
+      },
+      "document": "To get the Snow Fox Brush, you need to complete the Snow Fox questline in The New West. Then in the Forest of Felicity in the Valley of Ecstasy in The New West, you need to obtain the fox form from the body near to the Shrine.\nWith it, travel to the New Thunderclap Temple entrance and find Non-Void at the top of the temple.\nApproach as the fox form and defeat him. Once defeated, grab his spirit and then return to the Forest of Felicity in the Valley of Ecstasy. Interact with the fox that is now here to get the Curios item.\nFor even more guides and tips on finding all the items, be sure to check out our other guides. These include a breakdown of the Drinks locations, Soaks locations, where to find new Weapons, and all the Armor and Gear sets in the game."
+    },
+    {
+      "fused_score": 0.2824934454259653,
+      "bm25_score": 0.941644818086551,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "h1_title": "Snow Fox Questline",
+        "h1_content": "The Snow Fox is a character you can encounter in Chapter 3 of Black Myth: Wukong. Completing her side quest will unlock a secret boss for you to take on and a unique Curio.",
+        "h2_title": "How to Complete the Snox Fox Mission",
+        "chunk_index": 3
+      },
+      "document": "When you've beaten Non-Void, return to the fox guai near the Forest of Felicity Keeper's Shrine. Examine the body and the spirit of the fox can finally be free. By completing the mission, you'll earn the Snow Fox Brush Curio."
+    },
+    {
+      "fused_score": 0.27154923339777304,
+      "bm25_score": 0.9051641113259102,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "47.Side_Questlines.md",
+        "h1_title": "Side Questlines",
+        "h1_content": "Black Myth Wukong features a small collection of characters and items that you can meet who have their own small Side Questlines that you can pursue independently of your main objective in each Chapter. These Questlines are not tracked, and can be easily missed if you don't explore each chapter thoroughly or miss out on speaking to particular characters or using a Key Item in the right place.\nBelow you will find a list of all known Questlines, how to start them, and what they unlock. Select a questline from the list below to learn more.",
+        "h2_title": "Chapter 3 Side Questlines",
+        "chunk_index": 4
+      },
+      "document": "* Snow Fox Questline"
+    },
+    {
+      "fused_score": 0.2438199636787412,
+      "bm25_score": 0.8127332122624707,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "106.Non-Void.md",
+        "h1_title": "Non-Void",
+        "chunk_index": 1
+      },
+      "document": "Non-Void is an optional miniboss fight, and one of Yellowbrow's four disciples that you can encounter in Chapter 3 of Black Myth Wukong. The target of a Snow Fox's revenge and questline you can undertake, Non-Void hides within the New Thunderclap Temple. \n\n  * **Rewards:** Non-Void Spirit, Blood of the Iron Bull, Cold Iron Leaves, Random Materials, 1847 Experience, 1195 Will"
+    },
+    {
+      "fused_score": 0.24372624881526825,
+      "bm25_score": 0.8124208293842275,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "106.Non-Void.md",
+        "h1_title": "Non-Void",
+        "h1_content": "Non-Void is an optional miniboss fight, and one of Yellowbrow's four disciples that you can encounter in Chapter 3 of Black Myth Wukong. The target of a Snow Fox's revenge and questline you can undertake, Non-Void hides within the New Thunderclap Temple.\n* **Rewards:** Non-Void Spirit, Blood of the Iron Bull, Cold Iron Leaves, Random Materials, 1847 Experience, 1195 Will",
+        "h2_title": "Where to Find Non-Void",
+        "chunk_index": 2
+      },
+      "document": "Non-Void is an optional boss, but also cannot be triggered unless you have started the Snow Fox Quest near the Forest of Felicity Shrine in the Valley of Ecstasy. The Fox will tell you that a monk killed her, and now resides in the New Thunderclap Temple, but doesn't tell you exactly where.\nYou'll need to enter the large temple complex, and make your way straight from the Shrine through the entrance courtyard and into the central plaza. After climbing the stairs, head left from the small central building to enter a large building on the left, where you can climb the stairs up and find a door up to a large temple building.\nAt the entrance to this temple, you can now use the Snow Fox Brush in your inventory to transform into The Fox, and step inside to trigger a cutscene (if you enter first you can speak to him, but transforming near the monk will instantly trigger the fight without a scene).\n### Non-Void Miniboss Fight and Guide\nThe monk who killed the Fox Guai you encountered in the Forest of Felicity, Non-Void is one of the disciples of Yellowbrow, and has his own set of peculiar moves. While he doesn't deal elemental damage, he can be a hard target to pin down due to his ability to become non-corporeal, causing some of your attacks to pass right through him!\nThe key to defeating this foe is to learn his attacks, and more importantly learning which parts leave him vulnerable to counters, and when you won't able to hurt him. Whenever he becomes transparent, avoid using any moves like Immobilize as you'll just waste their cooldowns and mana.\nInstead, watch his attacks carefully. His most basic attack will begin when he draws his arm in before lashing out with a straight jab with his long claws. Ignore the urge to retaliate, and instead wait a moment for him to follow-up with an incorporeal backhand followed by a blazing palm strike.\nYou'll have two options to counter this move: by dodging the third and final strike, you can use this time to capitalize on the end of his combo with Immobilize or Spirit Attacks to send him stumbling.\nOnce you've learned the timing of his combo, you can also perform a Rock Solid Deflection on his second strike even when he's incorporeal, and the deflection will knock him backward and out of his transparent form, allowing you to press your attack.\nIf you take too long to recover and try to rush him, he's likely to fade away and warp backward while immune to damage, so only expend your focus points if you're catching him at the right time.\nHe can also form energy around himself by moving his arms in a circle. This will cause all the scattered pages around the floor to form into a whirling tornado, which he'll send at you.\nWhile it can be dodged, the paper tornado will constantly follow you, and Non-Void will use this opportunity to cast more projectiles at you. Luckily, you can actually utilize your Staff Spin to disperse the tornado. The moment you see the papers flutter back to the ground, resume your assault!\nWhen trying to press your attack against him, watch for one of his incorporeal evasions where he twirls around to the side of you. He'll often end this movement by preparing a large palm blast attack. Though he'll do so while still transparent, it can be deflected with Rock Solid, or evaded as he'll return to solid form after the attack ends.\nAnother attack he can perform while you engage him from the front will start when he bunches up his fists close to his body. He'll explode outward with a simultaneous punch and kick move, and then after a moment will follow up with two charging fist strikes while phased out, sending him forward several steps to pursue any backward evasions.\nOnce you learn to anticipate these attacks, you'll find it easier to outmaneuver him, and look for the best opening to expend your focus points and deal the most damage (doing so when he's Immobilized is also a good guarantee).\nSimilarly, any Transformation can deal good damage here, but be sure not to expend your final attack when he's phasing out, or you'll waste it entirely.\nWhen Non-Void finally falls to your assault, you'll be able to absorb the Non-Void Spirit.\n### Completing the Snow Fox Questline\nYou should make a point to return to the Forest of Felicity the next chance you get, and return to talk to the Snow Fox pelt on the corpse near the Shrine. As thanks, The Fox will give the **Snow Fox Brush Curio** , which will extend your Transformation times by a great deal!"
+    },
+    {
+      "fused_score": 0.24198599695998457,
+      "bm25_score": 0.8066199898666153,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "447.Non-Void_Spirit.md",
+        "h1_title": "Non-Void Spirit",
+        "h1_content": "**Non-Void** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Non-Void offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about Non-Void, including where to find him, how to defeat him, and what power his Spirit gives you.\n* Non-Void Location\n* Non-Void Fight\n* Non-Void Spirit",
+        "h2_title": "Non-Void Location",
+        "chunk_index": 2
+      },
+      "document": "Non-Void is the most difficult Non-Enemy to find and is part of his own side quest. At the end of Chapter 2, you will be told a story about a man who saved a dying fox. The man had a dream that the fox attacked his family one night and killed the fox upon waking for fear that the dream may become a reality.\nWhile exploring the New West, you will come across a corpse slumped over at a gate. Interact with the corpse to get a mission from the fox. She wants you to take her to the man who took her life. The man in question is Non-Void, and he can be found on the left wing of the New Thunderclap Temple complex.\nTo get there, head to the New Thunderclap Temple and pass through the entrance. Head straight ahead through the second building and take the stairs on the left. Keep heading left and into the red building on the side. Run up the stairs on the right, around the veranda, and up the stairs at the back to find yourself in the left-wing courtyard. Run up the stone stairs to find Non-Void waiting in the temple.\nIf you get hit as the fox you will transform back into the monkey. Use the Snow Fox Brush to turn back into the fox again before entering the temple to complete her quest. The brush will be in your inventory after initiating the quest."
+    },
+    {
+      "fused_score": 0.22016280377207054,
+      "bm25_score": 0.7338760125735685,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "h1_content": "",
+        "h2_title": "Side Quests",
+        "chunk_index": 5
+      },
+      "document": "As you follow the main story, you'll also encounter a number of NPCs that have side quests to complete. Doing so will reward you with unique items, special Spirits, and even reveal hidden areas in chapters.\n* **Side Questlines**\n* Shen Monkey Questline\n* Xu Dog Questline\n* Man-in-Stone Questline\n* Drunken Boar Questline\n* Old Rattle-Drum Questline\n* Snow Fox Questline"
+    },
+    {
+      "fused_score": 0.18587530005149697,
+      "bm25_score": 0.6195843335049899,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "h1_title": "New Thunderclap Temple Walkthrough",
+        "h1_content": "The New Thunderclap Temple is the final main region of Chapter 3 in The New West in Black Myth: Wukong. Below you'll find a guide for the New Thunderclap Temple Region, including how to navigate the temple, complete the Snow Fox Questline and defeat all of Yellowbrow's disciples, and finally face Yellowbrow himself.\n* **Jump to a Section:**\n* **Temple Entrance**\n- Yaoguai Chief - Monk from the Sea\n* **Temple Main Plaza**\n- Yaoguai Chief - Non-Void\n* **Temple Inner Courtyard**\n- Yaoguai Chief - Non-Pure\n* **Mahavira Hall**\n- Yaoguai King - Yellowbrow\n- Yaoguai Chief - Macaque Chief\n- Yaoguai King - Yellowbrow (Round Two)\nNow that you've made your way through the Valley of Ecstasy (and hopefully accepted the Snow Fox's request in the Forest of Felicity), the grand New Thunderclap Temple awaits.\nThe temple is a sprawling complex teeming with Yellowbrow's minions, and is comprised of three main plazas leading to the large pagoda tower in the distance, with additional and optional areas on both sides as you make your way up.",
+        "h2_title": "Yaoguai Chief Miniboss Fight - Non-Void",
+        "chunk_index": 5
+      },
+      "document": "The monk who killed the Fox Guai you encountered in the Forest of Felicity, Non-Void is one of the disciples of Yellowbrow, and has his own set of peculiar moves. While he doesn't deal elemental damage, he can be a hard target to pin down due to his ability to become non-corporeal, causing some of your attacks to pass right through him!\nThe key to defeating this foe is to learn his attacks, and more importantly learning which parts leave him vulnerable to counters, and when you won't able to hurt him. Whenever he becomes transparent, avoid using any moves like Immobilize as you'll just waste their cooldowns and mana.\nInstead, watch his attacks carefully. His most basic attack will begin when he draws his arm in before lashing out with a straight jab with his long claws. Ignore the urge to retaliate, and instead wait a moment for him to follow-up with an incorporeal backhand followed by a blazing palm strike.\nYou'll have two options to counter this move: by dodging the third and final strike, you can use this time to capitalize on the end of his combo with Immobilize or Spirit Attacks to send him stumbling.\nOnce you've learned the timing of his combo, you can also perform a Rock Solid Deflection on his second strike even when he's incorporeal, and the deflection will knock him backward and out of his transparent form, allowing you to press your attack.\nIf you take too long to recover and try to rush him, he's likely to fade away and warp backward while immune to damage, so only expend your focus points if you're catching him at the right time.\nHe can also form energy around himself by moving his arms in a circle. This will cause all the scattered pages around the floor to form into a whirling tornado, which he'll send at you.\nWhile it can be dodged, the paper tornado will constantly follow you, and Non-Void will use this opportunity to cast more projectiles at you. Luckily, you can actually utilize your Staff Spin to disperse the tornado. The moment you see the papers flutter back to the ground, resume your assault!\nWhen trying to press your attack against him, watch for one of his incorporeal evasions where he twirls around to the side of you. He'll often end this movement by preparing a large palm blast attack. Though he'll do so while still transparent, it can be deflected with Rock Solid, or evaded as he'll return to solid form after the attack ends.\nAnother attack he can perform while you engage him from the front will start when he bunches up his fists close to his body. He'll explode outward with a simultaneous punch and kick move, and then after a moment will follow up with two charging fist strikes while phased out, sending him forward several steps to pursue any backward evasions.\nOnce you learn to anticipate these attacks, you'll find it easier to outmaneuver him, and look for the best opening to expend your focus points and deal the most damage (doing so when he's Immobilized is also a good guarantee).\nSimilarly, any Transformation can deal good damage here, but be sure not to expend your final attack when he's phasing out, or you'll waste it entirely.\nWhen Non-Void finally falls to your assault, you'll be able to absorb the Non-Void Spirit.\n### Completing the Snow Fox Questline\nYou should make a point to return to the Forest of Felicity the next chance you get, and return to talk to the Snow Fox pelt on the corpse near the Shrine. As thanks, The Fox will give the **Snow Fox Brush Curio** , which will extend your Transformation times by a great deal!\nExiting Non-Void's temple room, head back down the stairs and take a left to find a large bamboo garden area. A large frozen river snakes through the middle of this area, and there are many assorted enemies to watch out for here.\nHead along the outer path past a Supporter Monk to a far building past the frozen waterfall. You can find a small gold pot at the base of the frozen falls here, but there are two Guardian Wolves overlooking it that you'll need to lure out and take care of first. Be wary you don't pull too far back down the frozen river and alert a Thunder Rhino Master on top of some rocks. After defeating them, open the pot to find a **Celestial Nonary Pill** to increase your stamina.\nOnce you've claimed the pill, hop up the other side of the frozen river to fight the Clay Vajra. Follow the path around the frozen river past where several Censor Holders are praying before a Dual-Blade Monk, and you'll find a **Treasure Chest** in front of a large stone monument near where the frozen river leads to the bridge you ran across earlier.\nNow you can return back to the Main Plaza, and this time head up past where you defeated the other Clay Vajra for its Spirit, and enter the last part of the temple."
+    },
+    {
+      "fused_score": 0.1655004363474571,
+      "bm25_score": 0.5516681211581903,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "h1_title": "Woods of Ember Walkthrough",
+        "h1_content": "Chapter 5 of Black Myth: Wukong begins in the Woods of Ember, with The Destined One and Zhu Bajie jumping straight into a fight. Below, you'll find a Walkthrough for the first major area of The Flaming Mountains called Woods of Ember, as well as information on the bosses you'll encounter along the way and items of interest.\n* **Jump to a Section:**\n* ** **Ashen Pass I\n- Boss Fight - Pale-Axe Stalwart\n- Yoaguai Chief - Brown-Iron Cart\n* **Camp of Seasons**\n* **Height of Ember**\n- Yoaguai Chief - Father of Stones\n- Yoaguai Chief - Gray-Bronze Cart\n- Yoaguai Chief - Quick as Fire, Fast as Wind\n* **Ashen Pass II**",
+        "h2_title": "Ashen Pass II",
+        "chunk_index": 5
+      },
+      "document": "After defeating them, the fox gaui will transform into Pingping the Bull King's daughter, and thank you for saving her. Once the cutscene is over, you'll receive your rewards for defeating Quick as Fire, Fast as Wind and the next Keeper's Shrine will be available to you, if you follow the path to the left and up the stairs.\nOnce you've activated the shrine, look opposite it to find a small area where a chest sits. Open this to collect a **Celestial Jade Lotus Pill**.\nReturn to the path and go right to follow the fox guai through a tunnel in the mountains. Collect the green Wisp straight up ahead and squeeze through the crack to continue following the fox. Stick with her right up until you reach the part of the mountain where a fire is raging.\nThe fox will go right, but take a left first to collect a green Wisp up the slope. Then head in the direction that the fox went, to get to the edge of the cliff. She'll transform back into a human, and the next thing for you to do is to jump from the cliff and down into Furnace Valley."
+    },
+    {
+      "fused_score": 0.1629031282263605,
+      "bm25_score": 0.5430104274212016,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "h1_title": "Curios",
+        "h1_content": "Curios in Black Myth: Wukong act as accessories, equipment you can equip to boost your stats or unlock new buffs. Most of these can be found in boxes throughout the game's chapters. However, some are dropped by bosses or unlocked in other, more unique ways.\nThese buffs range from minor, small boosts to more significant upgrades that are vital to your survival and taking on the tougher bosses hidden in the game.",
+        "h2_title": "Black Myth: Wukong Curios Locations",
+        "chunk_index": 2
+      },
+      "document": "Below, you can find a list of all the Curios in the game, along with their locations. You can also click the links to find detailed breakdowns of each Curios item's location. In addition to our walkthrough, you can check each Curios accessory off below as you find them.\nImage | Curios | Rarity | Equipped Effect | Location | Collected\n---|---|---|---|---|---\n| Wind Chime| Rare | Slightly increases movement speed | Deluxe Edition exclusive curios. Can be picked up from the first Shrine “Front Hills” in the Forest of Wolves in Black Wind Mountain | Wind Chime\n| Cat Eye Beads| Rare | Slightly increases critical hit chance | Defeat Wandering Wight in the Forest of Wolves - Outside the Forest in Black Wind Mountain | Cat Eye Beads\n| Agate Jar| Rare | Moderately increases defense | Located in a box in the arena after fighting the Black Wind King in Black Wind Cave - Cave Interior in Black Wind Mountain | Agate Jar\n| Back Scratcher| Rare | Considerably increases maximum stamina | Purchase from the Shrine store in Black Wind Mountain, after completing Chapter 1 | Back Scratcher\n| Tridacna Pendant| Rare | Slightly reduces cooldown of all spells | Defeat Black Loong behind the sand waterfall at Fright Cliff - Rockrest Flat (secret boss) in Yellow Wind Ridge (requires Loong Scales) | Tridacna Pendant\n| Glazed Reliquary| Rare | While perfect dodging, recovers a small ammount of stamina | Located in the cave past the Tiger Acolyte in Yellow Sand Formation - Windrest Hamlet in Yellow Wind Ridge | Glazed Reliquary\n| Tiger Tally| Rare | Upon successful hits with light attack combo, moderately increases attack for a short duration | Defeat \"Tiger Vanguard\" in the Secret: Kingdom of Sahali area in Yellow Wind Ridge| Tiger Tally\n| Boshan Censer| Rare | Grants considerable damage reduction when Gourd use is depleted | Defeat Red Loong in Forest of Wolves - Outside the Forest behind the waterfall (secret boss) in Black Wind Mountain| Boshan Censer\n| Goldflora Hairpin| Epic | Slightly increases Will gained from defeating enemies | Purchased from the Man-In-Stone's Shop in Yellow Wind Ridge after completing the Man-In-Stone questline| Goldflora Hairpin\n| Mani Bead| Rare | In Chilled state, moderately increases critical hit chance | Randomly dropped from frozen corpses in The New West | Mani Bead\n| Fine China Tea Bowl| Rare | Moderately increases stamina recovery rate. | In a box by a statue and a blade-wielding enemy in the Pagoda Realm along the lowest level, at the end of the path from the Pagoda Realm- Lower Pagoda Shrine in The New West | Fine China Tea Bowl\n| Frostsprout Twig| Rare | Moderately increases Chill resistance | Drop down behind the Pagoda Realm - Upper Pagoda Shrine in The New West and kill Captain Lotus-Vision | Frostspout Twig\n| Auspicious Lantern| Rare | Inflicts chants-beguiled effect to the bearer in Cloud Step Moderately increases Attack, but massively reduces Maximum Health | Kill all 9 Lantern Wardens in the Pagoda Realm in The New West before defeating Captain Wise-Voice| Auspicious Lantern\n| Maitreya's Orb| Epic | Land enough successful hits on the enemy to avoid the next fatal blow | Found in Mindfullness Cliff in Valley of Ecstasy in The New West, in a box by a statue several rooms along the path up the long staircase ahead from the Shrine | Maitreya's Orb\n| Gold Spikeplate| Epic | Considerably increases Defense Deals Damage to surrounding enemies upon taking hits. | Found in Longevity road in Valley of Ecstasy in The New West, by defeating the Dark-faced Overlord along the road. | Gold Spikeplate\n| Bronze Buddha Pendant| Rare | Slightly increases four bane resistance | Found randomly from killing Wolf Guardians in The New West | Bronze Buddha Pendant\n| Snow Fox Brush| Rare | Moderately increases the duration of Transformations | Complete the Snow Fox questlineObtain the fox form in Forest of Felicity in Valley of Ecstasy in The New West, from the dead body by some beamsThen, head to New Thunderclap Temple and find Non-Void and talk to him in fox form, defeating him in a fightReturn to the Forest of Felicity in Valley of Ecstasy, and interact with the Fox to obtain the Curios | Snow Fox Brush\n| Beast Buddha| Rare | Moderately increases critical hit damage | Dropped randomly from any Dual-Blade Monk within The New West | Beast Buddha\n| Thunderflame Seal| Epic | Considerably increases maximum Mana | Dropped randomly from any Lightning Mages in The New West | Thunderflame Seal\n| Thunderstone| Rare | Moderately increases Shock resistance | Found in a box in the largest Pagoda in New Thunderclap Temple - Temple Entrance in The New West | Thunderstone\n| Cuo Jin-Yin Belt Hook| Rare | Moderately increases Poison Resistance | Found in Village of Lanxi in The Webbed Hollow, in a chest ahead of you after waking up upon defeating The Second Sister| Cuo Jin-Yin Belt Hook\n| Spine In the Sack| Rare | Moderately increases Poison Damage | Found in The Webbed Hollow by destroying any cocoons, randomly dropped | Spine In The Sack\n| Golden Carp| Epic | Moderately increases the chance of obtaining materials from defeated enemies | Found in The Webbed Hollow upon defeating Yellow Loong | Golden Carp\n| Jade Moon Rabbit| Epic | Slightly increases Damage Reduction This effect is enhanced when equipped with Gold Sun Crow| Found in The Webbed Hollow upon defeating Zhu Bajie | Jade Moon Rabbit\n| Virtuous Bamboo Engraving| Rare | Slightly increases Might recovery rate | Found in The Webbed Hollow randomly by defeating Snake Heads | Virtuous Bamboo Engraving\n| Tablet of the Three Supreme| Rare | Considerably increases critical hit chance when health is low | Found in Temple of Yellow Flowers in Forest of Ferocity in The Webbed Hollow by following the path ahead from the Shrine after defeating Commander Beatle| Tablet of the Three Supreme\n| Tiger Tendon Belt| Legendary | For a brief moment after seeing through the enemy, considerably increases Attack. | Found in The Webbed Hollow by defeating Tiger Monks, randomly dropped | Tiger Tendon Belt\n| Celestial Registry Tablet| Epic | Slightly increases the experience points you gain from defeating enemies | Found in The Webbed Hollow in Purple Cloud Mountain in a small gazebo in the initial opening area | Celestial Registry Tablet\n| Gold Sun Crow| Epic | Slightly increases damage bonus The effect is enhanced if you also equip the Jade Moon Rabbit. | Found in The Webbed Hollow in the secret area, Purple Cloud Mountain, in a chest up a log you can climb up to reach the peak of the area | Gold Sun Crow\n| Preservation Orb| Epic | For a relatively long duration after resurrection, increases maximum Health, Mana, and Stamina | Found in The Webbed Hollow in a box in the opening area where you gain access to Purple Cloud Mountain<br/>This is only accessible after completing Chapter 4, providing you haven't finished the area |**Preservation Orb**\n| Amber Prayer Beads| Epic | Moderately increases the speed in which you gain focus point | Found in Height of Ember in Woods of Ember along the Gray-Bronze Cart boss path in a box | Amber Prayer Beads\n| White Seashell Waist Chain| Epic | Slightly increases attack | Found in Woods of Ember randomly dropped from Brutes | White Seashell Waist Chain\n| Gold Button| Epic | Significantly increases your attack power while at full health | Found from one of the Fire Giants in The Emerald Hall in Furnace Valley in Flaming Mountains | Gold Button\n| Flame Orb| Rare | Moderately increases Burn resistance | Found in Flaming mountains upon defeating the Rusty-Gold Cart| Flame Orb\n| Daoist's Basket of Fire and Water| Epic | Moderately increases the attack power of all Burn-inflicting and Chill-inflicting transformations | Found in Flaming Mountains upon defeating Bishui Golden-Eyed Beast| Daoist's Basket of Fire and Water\n| Waterward Orb| Epic | Considerably increases Defense when in water | Found in Mount Huaguo upon defeating Jiao-Loong of Waves| Waterward Orb\n| Celestial Birthstone Fragment| Legendary | Ignores the enemy's Four Bane resistances | Found in Mount Huaguo upon defeating Lang-Baw-Baw| Celestial Birthstone Fragment"
+    },
+    {
+      "fused_score": 0.1486476181381343,
+      "bm25_score": 0.4954920604604477,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "h1_title": "New Thunderclap Temple Walkthrough",
+        "h1_content": "The New Thunderclap Temple is the final main region of Chapter 3 in The New West in Black Myth: Wukong. Below you'll find a guide for the New Thunderclap Temple Region, including how to navigate the temple, complete the Snow Fox Questline and defeat all of Yellowbrow's disciples, and finally face Yellowbrow himself.\n* **Jump to a Section:**\n* **Temple Entrance**\n- Yaoguai Chief - Monk from the Sea\n* **Temple Main Plaza**\n- Yaoguai Chief - Non-Void\n* **Temple Inner Courtyard**\n- Yaoguai Chief - Non-Pure\n* **Mahavira Hall**\n- Yaoguai King - Yellowbrow\n- Yaoguai Chief - Macaque Chief\n- Yaoguai King - Yellowbrow (Round Two)\nNow that you've made your way through the Valley of Ecstasy (and hopefully accepted the Snow Fox's request in the Forest of Felicity), the grand New Thunderclap Temple awaits.\nThe temple is a sprawling complex teeming with Yellowbrow's minions, and is comprised of three main plazas leading to the large pagoda tower in the distance, with additional and optional areas on both sides as you make your way up.",
+        "h2_title": "Temple Main Plaza",
+        "chunk_index": 4
+      },
+      "document": "Heading through here will lead you to the same central plaza that can be reached from the Temple Entrance Shrine's main path, or the higher path on the right.\nTaking either side path to each this plaza leads to a large road with a few patrolling Monk Supporters and an Overseeing Monk, with two Thunder Rhino Masters guarding the main stairs upward.\nIf you check to the side of the stairs first, you can find a green Wisp to absorb in a large pot, but you'll need to watch out for a Wolf Guardian standing on a wooden platform above looking to ambush you.\nAt the top of the stairs, you can look left to find the two sets of stairs back down to the Temple Entrance's main path where four Thunder Rhino Masters have gathered -- attacking them from the back will allow you to ambush them one by one.\nIt's worth noting that this area only has two real Shrines, and the other is up near the boss room past two Dark-faced Overlords. Given there's more optional bosses and enemies to face, it's not a bad idea to go back and rest at the entrance before making a beeline through the side path to return to the main plaza.\nAt the top of the stairs where all the mages were positioned, there's actually not too much to find here. Several Monk Supporters patrol the building exterior, where you can also find a few Overseeing Monks training along the corners.\nThe interior building hides three more Overseeing Monks and a patrolling Dual-Blade Monk, but nothing in the way of actual rewards.\nIf you want to advance to the main boss, the large stairway on the other side of the building will lead you to the Inner Courtyard, but there's another optional side path to explore first, on the opposite side as the other optional path we explored earlier.\nYou can still find another Clay Vajra to battle at the foot of the main stairs. It's a tougher fight than the previous one, and you'll be rewarded for besting it with the Clay Vajra Spirit to add to your collection.\nWhile looking up at the stairs leading up to the pagoda, take the path left to a side stairway going down and guarded by a Thunder Rhino Master.\nBe sure to look to your right after defeating him, and you can spot a wooden platform beyond a tree along the walls that holds a **Treasure Chest** with materials inside.\nHead down the stairs to reach another large building, and a long pathway in front of it. To your right is a small frozen pond under part of a bridge, where another lesser Sea Monk hides along with a green Wisp to absorb.\nTo the left of the building, there's more wooden platforms below the wall where a Wolf Guardian waits near a patrolling Supporter Monk. In the snow-filled corner of this area, you'll find more wooden platforms with another **Treasure Chest** you can loot for random materials.\nHead back to the main building and quickly dart inside to avoid the lightning strikes of the Thunder Rhino Masters on the balcony above.\nThe darkened room is small, and hides another Overseeing Monk, as well as stairs leading upward to the right.\nBeware of more Overseeing Monks as you ascend, and try to stay patient using thrust attacks from out of their range to conserve your health from getting hit by their martial arts counters.\nOnce at the top of the building, be ready for another Overseeing Monk to ambush you, and then head out to the balcony to deal with the lightning mages.\nBefore heading through the doors behind the two mages, look instead for another path along the balcony leading to a large bridge.\nTake this bridge path up to find a massive statue altar at the far end. Standing next to a pillar nearby, you'll have your third meeting with the friendly Horse Guai. It seems he's quite bewitched by Yellowbrow and has lost the will to continue his quest.\nWhile there's nothing you can do to resolve his dilemma (other than beat up Yellowbrow yourself), you can keep talking to him and he'll give you the **Trailblazer's Scarlet Gourd** , a new gourd bottle you can try that grants a full heal on the first swig!\nBe sure to also inspect the small gold box at the foot of the large statue altar, and you'll get the Body-**Fleeting Powder Formula** , plus three extra powders for free that can allow you to fight without expending stamina for a short duration.\nHead back along the bridge and through the balcony to the large doorway, and on the other side you can find a green Wisp to absorb hiding in the corner, and a small ramp leading to a large building at the top of several stone stairs.\nMany Censor Holders pray around this area, but most will ignore you. There's also a lone Overseeing Monk praying to an altar off to the left, which holds another green Wisp to absorb.\nOnce you reach the top of the stairs, you'll find a few small sealed shacks on the side with Overseeing Monks, and the main building entrance guarded by two Thunder Rhino Masters.\nAfter defeating them, you can spot a lone monk standing inside. This is the target of the Snow Fox's quest for revenge, and you can now use the Snow Fox Brush in your inventory to transform into The Fox, and step inside to trigger a cutscene (if you enter first you can speak to him, but transforming near the monk will instantly trigger the fight without a scene)."
+    },
+    {
+      "fused_score": 0.12425658089812527,
+      "bm25_score": 0.41418860299375093,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "342.Jade_Essence.md",
+        "h1_title": "Jade Essence",
+        "h1_content": "Jade Essence is one of the Drinks you can find in Black Myth: Wukong. Like the others, these provide different healing effects and boosts. The Jade Essence is one of the more basic upgrades, but a good one.\nWith the Drink equipped, each sip will recover 36% of your maximum health (a respectable amount) and boost your mana by a moderate amount. That second bonus is the strongest part, as Mana recovery can be vital to survival during some of the more challenging areas. As with all Drinks, the potency of this can be increased by finding the Awoken Wine Worm locations around the game. Our page has every one of them highlighted for you.\nYou can then use these special Crafting Materials to upgrade the Drink at the Shen Monkey Vendor in Bamboo Grove within Black Wind Mountain. Each upgrade will provide a sizeable buff to your healing potential, but as you level the Drink up, more Awoken Wine Worms will be needed.\nThis carries over to New Game Plus too, as you can upgrade your Drinks even more, but even more Awoken Wine Worms will be needed, so you will have to recollect them all in your New Game Plus run.",
+        "h2_title": "Black Myth: Wukong Jade Essence Location",
+        "chunk_index": 2
+      },
+      "document": "The Jade Essence Drink can be found in the Valley of Ecstasy, Towers of Karma Shrine, in The New West. From the Shrine, along the path to the left, you will eventually find a monument in the back of the area. Sitting behind this monument is the drink on a small snow-covered rock.\nThere aren't too many Drinks in the game compared to the Soaks, so be sure to keep your eye out for them. For even more guides on these areas, check out our full Black Myth: Wukong walkthrough."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7331994593143463,
+      "bm25_score": 1.0,
+      "dense_score": 0.6188563704490662,
+      "metadata": {
+        "source_file": "285.Snow_Fox_Brush.md",
+        "h1_title": "Snow Fox Brush",
+        "h2_title": "Black Myth: Wukong Snow Fox Brush Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5c/Wukong_Felicity_3.jpg",
+        "alt_text": "Wukong Felicity 3.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes an item in the game \"Black Myth: Wukong\" called the Snow Fox Brush, which moderately increases the duration of Transformation Spells. To acquire this item, the player must first complete the Snow Fox questline and then find a body near a shrine in the Forest of Felicity to obtain a \"fox form.\"\n\nImage Summary:\nThis image depicts a key moment in the \"Snow Fox questline.\" An elderly, ape-like character sits in a snowy forest, pleading with the player. The dialogue at the bottom, \"I beg you, sir, to take my fur and wear my form,\" indicates that this is the character from whom the player obtains the \"fox form\" mentioned in the guide, which is a necessary step to acquire the Snow Fox Brush.\n\nFollowing Text Summary:\nThe text outlines the next steps to obtain the Snow Fox Brush after acquiring the fox form. The player must travel to the New Thunderclap Temple, use the fox form to approach and defeat a character named Non-Void, and then return to the Forest of Felicity to interact with a fox to finally receive the item."
+    },
+    {
+      "fused_score": 0.7235816107953457,
+      "bm25_score": 0.9759559587521248,
+      "dense_score": 0.6154211759567261,
+      "metadata": {
+        "source_file": "285.Snow_Fox_Brush.md",
+        "h1_title": "Snow Fox Brush",
+        "h2_title": "Black Myth: Wukong Snow Fox Brush Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/20/Wukong_Thunderclap_47.jpg",
+        "alt_text": "Wukong Thunderclap 47.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Snow Fox Brush,\" a non-upgradable Curios item in the game \"Black Myth: Wukong\" that increases the duration of Transformation Spells. To obtain it, the player must complete the Snow Fox questline, acquire a fox form, and then travel to the entrance of the New Thunderclap Temple to find a character named Non-Void.\n\nImage Summary:\nThis image illustrates a key step in the quest for the Snow Fox Brush. It shows the player's character standing before the entrance to the New Thunderclap Temple. Inside the large, open doorway, a figure, presumably Non-Void, is visible sitting on an ornate golden throne, waiting to be confronted by the player.\n\nFollowing Text Summary:\nThe text provides the final instructions for obtaining the Snow Fox Brush. After reaching the location shown in the image, the player must use their fox form to defeat Non-Void, collect his spirit, and then return to the Forest of Felicity to interact with a fox, which will grant them the item."
+    },
+    {
+      "fused_score": 0.7167171923861184,
+      "bm25_score": 0.9291912014435662,
+      "dense_score": 0.6256569027900696,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "h1_title": "Snow Fox Questline",
+        "h2_title": "Where to Find the Snow Fox",
+        "h3_title": "Returning to Fox Form",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/50/Snow_Fox_Questline_%2812%29.png",
+        "alt_text": "Snow Fox Questline \\(12\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe guide details the \"Snow Fox Questline,\" where the player encounters a fox spirit seeking revenge on a monk located in the New Thunderclap Temple. The player gains the ability to transform into the fox using a \"Snow Fox Brush.\" The text provides detailed directions on how to travel to the temple, advising the player to wait until they arrive before transforming. The directions lead the player to the temple entrance and up a set of stairs on the left.\n\nImage Summary:\nThis image depicts the player's character in a large, snowy courtyard surrounded by traditional temple buildings. Based on the context, this is the New Thunderclap Temple. A large red arrow points to the right, indicating the path the player should take to continue navigating the area, as described in the guide's instructions for the \"Snow Fox Questline.\"\n\nFollowing Text Summary:\nThe text provides the final set of directions to the monk's location within the temple, which involves going up and down more stairs and crossing a wooden bridge. It emphasizes that the player must transform into the snow fox using the \"Snow Fox Brush\" just before entering the final temple building. This action is required to trigger a cutscene and initiate a boss fight."
+    },
+    {
+      "fused_score": 0.7103213979847172,
+      "bm25_score": 0.9344963279190789,
+      "dense_score": 0.6142464280128479,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "h1_title": "Snow Fox Questline",
+        "h2_title": "Where to Find the Snow Fox",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/ba/Snow_Fox_Questline_%284%29.png",
+        "alt_text": "Snow Fox Questline \\(4\\).png"
+      },
+      "document": "Preceding Text Summary:\nA guide for the \"Snow Fox Questline\" explains that to begin the quest, the player must progress to the Forest of Felicity in Chapter 3. There, they will find a skeletal body slumped against a post at the start of a wooden path, which is where they can meet the Snow Fox.\n\nImage Summary:\nThis image shows the player character in a snowy, wooded environment, having located the skeletal body described in the text. The character is standing on a wooden path and interacting with the body, which is slumped against a torchlit post. Dialogue at the bottom of the screen, \"I was a fox guai who practiced to become one of the humans,\" confirms that this interaction has initiated the Snow Fox questline.\n\nFollowing Text Summary:\nAfter interacting with the body, the player learns the story of the fox spirit residing within it. The fox was betrayed and killed by a scholar it tried to help and now seeks revenge. The quest continues with the fox asking the player to transform into it to confront the scholar, who is now a monk."
+    },
+    {
+      "fused_score": 0.6962732519109186,
+      "bm25_score": 0.8309216583434532,
+      "dense_score": 0.638566792011261,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "h1_title": "Snow Fox Questline",
+        "h2_title": "Where to Find the Snow Fox",
+        "h3_title": "Returning to Fox Form",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/96/Snow_Fox_Questline_%288%29.png",
+        "alt_text": "Snow Fox Questline \\(8\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Snow Fox Questline,\" which begins in the Forest of Felicity. To start the quest, the player must find and interact with a skeletal body. This reveals the story of a fox spirit who wants revenge on a monk. The player is then automatically transformed into the fox and given a \"Snow Fox Brush\" item, which allows them to transform back into the fox at a shrine if they lose the form.\n\nImage Summary:\nThis image provides a visual guide for the player in a snowy, forested area. A large red arrow points directly to a skeletal body slumped against a post next to a wooden path. Based on the context, this is the specific location the player needs to find to initiate the Snow Fox questline.\n\nFollowing Text Summary:\nThe text provides detailed, step-by-step directions from the location shown in the image to the New Thunderclap Temple. It advises the player to wait until they reach the final temple building before transforming. Once there, the player must use the \"Snow Fox Brush\" to become the fox, which will trigger a cutscene and a boss fight against the monk."
+    },
+    {
+      "fused_score": 0.6955915125585413,
+      "bm25_score": 0.9107615260206385,
+      "dense_score": 0.6033757925033569,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "h1_title": "Snow Fox Questline",
+        "h2_title": "Where to Find the Snow Fox",
+        "h3_title": "Returning to Fox Form",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/06/Snow_Fox_Questline_%289%29.png",
+        "alt_text": "Snow Fox Questline \\(9\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Snow Fox Questline,\" where the player character is asked to transform into a fox to confront a monk at the New Thunderclap Temple. It explains that after an initial transformation, the player can revert to fox form using a \"Snow Fox Brush\" item. The text then provides directions to the temple, instructing the player to follow a path and turn right upon seeing stone figures.\n\nImage Summary:\nThis image visually illustrates a step in the \"Snow Fox Questline.\" It depicts the player character in a snowy landscape, standing on a stone path with several stone figures visible in the distance. A large red arrow points to the right, indicating the correct direction to take, as described in the preceding text, to continue towards the New Thunderclap Temple.\n\nFollowing Text Summary:\nThe text continues the directions, guiding the player from the \"Longevity Road Keeper's Shrine\" to the specific temple building where the monk is located. It emphasizes that the player must use the \"Snow Fox Brush\" to transform into the fox right before entering the monk's room to trigger a cutscene and a boss fight."
+    },
+    {
+      "fused_score": 0.6797474479176837,
+      "bm25_score": 0.7763990480033022,
+      "dense_score": 0.6383253335952759,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "h1_title": "Snow Fox Questline",
+        "h2_title": "Where to Find the Snow Fox",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/cd/Snow_Fox_Questline_%287%29.png",
+        "alt_text": "Snow Fox Questline \\(7\\).png"
+      },
+      "document": "Preceding Text Summary:\nThis section of the \"Snow Fox Questline\" guide explains that the Snow Fox is a character found in Chapter 3. Completing her quest unlocks additional content. The guide will now specify her location.\n\nImage Summary:\nThis image serves as a visual guide, showing a player character in a snowy forest. The character is standing near a small, lit shrine, which the text identifies as the \"Forest of Felicity Keeper's Shrine.\" A red circular icon highlights a specific area to the left of the shrine, indicating the location of the quest's starting point.\n\nFollowing Text Summary:\nThe text provides step-by-step instructions for finding the Snow Fox. It directs the player to the location shown in the image, the Forest of Felicity. To the left of the shrine, the player must interact with a skeletal body to learn the fox's story of betrayal and begin the quest, which involves transforming into the fox to seek revenge."
+    },
+    {
+      "fused_score": 0.672099898784403,
+      "bm25_score": 0.8370226175554727,
+      "dense_score": 0.6014187335968018,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "h1_title": "Snow Fox Questline",
+        "h2_title": "Where to Find the Snow Fox",
+        "h3_title": "Returning to Fox Form",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1f/Snow_Fox_Questline_%2810%29.png",
+        "alt_text": "Snow Fox Questline \\(10\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text outlines the \"Snow Fox Questline,\" where the player obtains the ability to transform into a fox to seek revenge on a monk located in the New Thunderclap Temple. The text provides detailed directions to reach the temple, advising the player to wait until they are at the temple before transforming. The instructions lead the player to the entrance of the temple area and direct them towards a building just ahead.\n\nImage Summary:\nThis image serves as a visual guide for the \"Snow Fox Questline,\" showing the player's character looking towards the snowy New Thunderclap Temple. A large red arrow points to a set of stairs on the left, indicating the correct path the player must take to navigate the complex, as detailed in the accompanying text.\n\nFollowing Text Summary:\nThe following text provides step-by-step navigational instructions that begin from the location shown in the image, starting with taking the stairs indicated by the red arrow. The path leads through the temple complex to the building where the target monk resides. The text explicitly states that before entering this final location, the player must use the \"Snow Fox Brush\" to transform into the fox, which will trigger a boss fight and continue the quest."
+    },
+    {
+      "fused_score": 0.667565527661984,
+      "bm25_score": 0.8311272167641084,
+      "dense_score": 0.5974676609039307,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "h1_title": "Snow Fox Questline",
+        "h2_title": "Where to Find the Snow Fox",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/dc/Snow_Fox_Questline_.png",
+        "alt_text": "Snow Fox Questline .png"
+      },
+      "document": "Preceding Text Summary:\nThe text provides instructions on how to begin the \"Snow Fox Questline\" in Chapter 3. To do this, the player must find a skeletal body in a snowy area called the Forest of Felicity. Interacting with this body reveals the soul of a fox who tells its story of being betrayed and killed by a scholar, who is now a monk the fox wants revenge on.\n\nImage Summary:\nThis image visually depicts the location described in the text. In a snowy, wooded setting, a white fox with a red-tipped tail stands on a wooden path, facing a skeletal body slumped against a post. This is the scene where the player encounters the soul of the Snow Fox to initiate the quest.\n\nFollowing Text Summary:\nAfter the fox's story concludes, the player must examine the body again. The fox's soul will then ask the player to transform into the fox by wearing its fur. Upon doing so, the player automatically takes the form of the fox and receives a \"Snow Fox Brush\" special item."
+    },
+    {
+      "fused_score": 0.6669856152410312,
+      "bm25_score": 0.7573100200874952,
+      "dense_score": 0.6282751560211182,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "h1_title": "Snow Fox Questline",
+        "h2_title": "Where to Find the Snow Fox",
+        "h3_title": "Returning to Fox Form",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ad/Snow_Fox_Questline_%2811%29.png",
+        "alt_text": "Snow Fox Questline \\(11\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Snow Fox Questline,\" where the player encounters a fox's spirit. To seek revenge on a monk who betrayed it, the fox asks the player to transform into its form using a \"Snow Fox Brush\" item. The text provides directions for reaching the monk's location, the New Thunderclap Temple, which involves following a snowy path past several landmarks.\n\nImage Summary:\nThis image shows the player character having arrived at the New Thunderclap Temple, the destination described in the preceding text. The character stands on a snow-dusted stone path, facing a large, traditional temple building. A red arrow points towards the entrance, indicating the direction the player should proceed to continue the quest.\n\nFollowing Text Summary:\nThe text provides a detailed walkthrough of the New Thunderclap Temple area. It guides the player through a series of buildings, stairs, and bridges to reach the specific temple where the monk resides. The text concludes by instructing the player that they must use the Snow Fox Brush to transform into the fox right before entering this final location to trigger a boss fight and progress the quest."
+    },
+    {
+      "fused_score": 0.6490711480331193,
+      "bm25_score": 0.7472425997097528,
+      "dense_score": 0.6069976687431335,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "h1_title": "Snow Fox Questline",
+        "h2_title": "Where to Find the Snow Fox",
+        "h3_title": "Returning to Fox Form",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/17/Snow_Fox_Questline_%2813%29.png",
+        "alt_text": "Snow Fox Questline \\(13\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a walkthrough for the \"Snow Fox Questline.\" After finding the Snow Fox and learning its story, the player is tasked with confronting a monk in the New Thunderclap Temple. The text gives detailed, step-by-step directions to navigate through the temple, culminating in reaching a balcony with a wooden bridge.\n\nImage Summary:\nThis image provides a visual guide for the player's next step in the quest. Viewed from a doorway on a balcony, it shows a wooden bridge in a snowy, temple-like environment. A red arrow indicates the path forward: across the bridge and up a distant set of stairs, leading to the location of the monk.\n\nFollowing Text Summary:\nThe text instructs the player to cross the wooden bridge and climb the stairs shown in the image to reach the monk's temple. It critically notes that the player must transform into the fox using the \"Snow Fox Brush\" item *before* entering the temple to trigger a cutscene and a boss fight."
+    },
+    {
+      "fused_score": 0.612757984068274,
+      "bm25_score": 0.6847538261489058,
+      "dense_score": 0.5819026231765747,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "h1_title": "Snow Fox Questline",
+        "h2_title": "Where to Find the Snow Fox",
+        "h3_title": "Returning to Fox Form",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/57/Snow_Fox_Questline_%2814%29.png",
+        "alt_text": "Snow Fox Questline \\(14\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Snow Fox Questline,\" where the player must help a fox's spirit get revenge on a monk. After finding the fox and accepting the quest, the player is given detailed instructions on how to navigate through a snowy landscape to reach the New Thunderclap Temple. The directions lead the player through several areas and up and down various stairs, culminating in entering the building shown in the image.\n\nImage Summary:\nThis image serves as a visual guide within the New Thunderclap Temple. It depicts the dimly lit interior of an ornate, temple-like building. A large red arrow points the player toward a set of wooden stairs on the right side of the room, indicating the correct path to proceed on the quest.\n\nFollowing Text Summary:\nThe text confirms the action shown in the image, instructing the player to go up the stairs on the right. It then provides the final set of directions to reach the monk's location, which involves crossing a balcony and a wooden bridge. The text stresses that before entering the final temple, the player must use the \"Snow Fox Brush\" item to transform into the fox, which will trigger a boss fight."
+    },
+    {
+      "fused_score": 0.4196617245674133,
+      "bm25_score": 0.0,
+      "dense_score": 0.599516749382019,
+      "metadata": {
+        "source_file": "439.Falcon_Hermit_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ab/Falcon_Hermit_Location.jpg",
+        "alt_text": "Falcon Hermit Location.jpg",
+        "h3_title": "",
+        "h1_title": "Falcon Hermit Spirit",
+        "h2_title": "Falcon Hermit Location"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a guide for finding a foe named the \"Falcon Hermit\" in the game \"Black Myth: Wukong\". It instructs the player to drop down to a snowy hill near the Warding Temple and proceed upwards, stating that the Falcon Hermit will appear on a rock to the left.\n\nImage Summary:\nThis image visually illustrates the instructions from the text. It shows a video game scene from the player's perspective in a snowy, rocky landscape. In the distance, a winged figure, the Falcon Hermit, is visible standing on a large rock to the left, confirming the location described in the guide.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.41874944567680356,
+      "bm25_score": 0.0,
+      "dense_score": 0.5982134938240051,
+      "metadata": {
+        "h3_title": "",
+        "h1_title": "Walkthrough",
+        "h2_title": "Chapter 3 - White Snow, Ice Cold",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/96/Walkthrough3.jpg",
+        "source_file": "5.Walkthrough.md",
+        "alt_text": "Walkthrough3.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a walkthrough for the game \"Black Myth: Wukong\". It explains that the game is divided into chapters and that the player, as the \"Destined One,\" will explore various regions, fight bosses, and find secrets. The text then introduces the specific section, \"Chapter 3 - White Snow, Ice Cold.\"\n\nImage Summary:\nThis image serves as a visual introduction to \"Chapter 3 - White Snow, Ice Cold.\" It depicts the protagonist, a monkey-like figure, standing on a snowy ledge and looking out over a vast, wintry landscape of snow-covered mountains. In the distance, across a body of water, stands a temple-like structure, likely a key destination within this chapter. The scene visually establishes the cold, treacherous environment the player is about to enter.\n\nFollowing Text Summary:\nThe following text outlines the objectives for Chapter 3. The player must travel through treacherous mountain paths in a region called \"The New West\" to find a location named \"Goldenbrow's Temple.\" It also lists several key areas within this chapter, including \"Snowhill Path,\" \"Pagoda Realm,\" and \"Bitter Lake,\" which are likely represented by the landscape shown in the image."
+    },
+    {
+      "fused_score": 0.4153957307338714,
+      "bm25_score": 0.0,
+      "dense_score": 0.5934224724769592,
+      "metadata": {
+        "h2_title": "The New West Meditation Spots (Chapter 3)",
+        "h1_title": "Meditation Spots",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2f/The_Track_Mindfulness_Cliff_Meditation_Spot.jpg",
+        "alt_text": "The Track Mindfulness Cliff Meditation Spot.jpg",
+        "h3_title": "The Track, Mindfulness Cliff Meditation Spot",
+        "source_file": "479.Meditation_Spots.md"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" detailing the locations of \"Meditation Spots\" which grant the player a free Skill Point. This specific section focuses on finding the \"Mindfulness Cliff Meditation Spot\" located in \"The New West\" region.\n\nImage Summary:\nThis image is a gameplay screenshot showing the location of the \"Mindfulness Cliff Meditation Spot.\" A character is depicted in a snowy, circular arena at the base of a large rock cliff. According to the context, this arena is where a specific spirit must be defeated before the Meditation Spot can be accessed. A glowing, golden object lies on the ground near the character.\n\nFollowing Text Summary:\nThe text provides instructions for reaching this location, which involves passing through small cave entrances to find a large arena. To unlock the Meditation Spot, the player must first defeat a spirit named \"Non-White\" in this arena. The spot itself is described as facing a golden mural on the wall."
+    },
+    {
+      "fused_score": 0.41284815073013303,
+      "bm25_score": 0.0,
+      "dense_score": 0.5897830724716187,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3a/Old_Gensing_Guai_Location_3.png",
+        "h1_title": "Old Ginseng Guai Spirit",
+        "alt_text": "Old Gensing Guai Location 3.png",
+        "h2_title": "Old Ginseng Guai Location",
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe preceding text provides instructions on how to find a foe named \"Old Ginseng Guai\" in the game \"Black Myth: Wukong\". It directs the player to a clearing near the \"Towers of Karma Keeper's Shrine,\" located in a small open area beneath a stone pagoda. The clearing is described as being filled with ginseng plants on frozen ground, with the foe being the plant in the very center.\n\nImage Summary:\nThis image visually illustrates the location described in the text. It shows a character in a snowy, forested clearing, which corresponds to the \"frozen ground\" and \"open area\" mentioned. In the background, a stone pagoda is visible through the trees, matching the description of the landmark. The image serves as a visual guide to help the player identify the correct location to find the Old Ginseng Guai.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.4075213015079498,
+      "bm25_score": 0.0,
+      "dense_score": 0.5821732878684998,
+      "metadata": {
+        "source_file": "99.Lang-Li-Guhh-Lang.md",
+        "h1_title": "Lang-Li-Guhh-Lang",
+        "h3_title": "",
+        "alt_text": "Wukong Felicity 4.jpg",
+        "h2_title": "Where to Find Lang-Li-Guhh-Lang",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8e/Wukong_Felicity_4.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional boss named Lang-Li-Guhh-Lang, a frost-powered frog creature found in the \"Valley of Ecstasy.\" It details the rewards for defeating it and explains that the general area is located after sliding down a large snowy slope.\n\nImage Summary:\nThis image from the game \"Black Myth Wukong\" serves as a visual guide. It shows a player character in a snowy, rocky landscape standing before a dark tunnel entrance in a cliff face. Based on the context, this tunnel is one of the entrances to the area where the boss, Lang-Li-Guhh-Lang, can be found.\n\nFollowing Text Summary:\nThe text provides more specific directions, explaining that after arriving in the \"Forest of Felicity,\" there are two small tunnels in a ridge on the left. Both of these tunnels lead to a canyon with a frozen pond where the frog boss awaits."
+    },
+    {
+      "fused_score": 0.39988135695457455,
+      "bm25_score": 0.0,
+      "dense_score": 0.571259081363678,
+      "metadata": {
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "h1_title": "Valley of Ecstasy Walkthrough",
+        "h3_title": "The Snow Fox's Quest",
+        "alt_text": "Wukong Brook 1.jpg",
+        "h2_title": "Brook of Bliss",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c5/Wukong_Brook_1.jpg"
+      },
+      "document": "Preceding Text Summary:\nThis text is from a walkthrough for the \"Valley of Ecstasy\" region in a game. It introduces the \"Brook of Bliss\" area and a specific objective within it titled \"The Snow Fox's Quest,\" setting the stage for the player's journey into this new section.\n\nImage Summary:\nThis in-game screenshot shows the player character, a monkey-like figure with a staff, on a snowy slope in a forest. The character is facing two enemies: a hunched, humanoid figure on the ground and another enemy partially obscured by a tree, indicated by a red target icon. The image illustrates the beginning of the path into the \"Brook of Bliss\" and the initial enemies the player will encounter.\n\nFollowing Text Summary:\nThe text provides a detailed guide for navigating the \"Brook of Bliss.\" It describes two paths down into the area, both lined with \"Frozen Corpses\" and \"Cyan Bats\" hiding in trees, which corresponds to the enemies shown in the image. The guide details further enemy encounters, item locations, and secret areas, leading the player towards a treasure chest and a bound man who is central to the quest."
+    },
+    {
+      "fused_score": 0.39712591171264644,
+      "bm25_score": 0.0,
+      "dense_score": 0.5673227310180664,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/ed/Wukong_Karma_22.jpg",
+        "h2_title": "Towers of Karma",
+        "h1_title": "Valley of Ecstasy Walkthrough",
+        "h3_title": "Yaoguai Chief Miniboss Battle - Old Ginseng Guai",
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "alt_text": "Wukong Karma 22.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a walkthrough for the \"Towers of Karma\" area in the game \"Black Myth: Wukong.\" It details the strategy for defeating a miniboss named \"Old Ginseng Guai.\" After the battle, the guide instructs the player to find a new item, the \"Jade Essence,\" which is located on a small, snow-covered table behind a large stone monument in the boss arena.\n\nImage Summary:\nThis image serves as a visual guide, showing the player character in a snowy, forested environment. Following the instructions from the preceding text, the screenshot points out the exact location of the \"Jade Essence\" item. A red dashed circle highlights the small, snow-covered table where the item can be collected, helping the reader of the walkthrough find it easily.\n\nFollowing Text Summary:\nThe following text describes the path forward after collecting the item shown in the image. It guides the player to find a treasure chest in a nearby clearing while warning of a hidden enemy. The text concludes by describing the approach to a large gate guarded by two Wolf Guardians, which marks the entrance to the next area."
+    },
+    {
+      "fused_score": 0.396731960773468,
+      "bm25_score": 0.0,
+      "dense_score": 0.5667599439620972,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "h2_title": "Temple Inner Courtyard",
+        "h1_title": "New Thunderclap Temple Walkthrough",
+        "alt_text": "Wukong Thunderclap 62.jpg",
+        "h3_title": "Completing the Snow Fox Questline",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/35/Wukong_Thunderclap_62.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe walkthrough guides the player through the \"Temple Inner Courtyard\" in the New Thunderclap Temple. After defeating two bosses and resting, the player is instructed to return to the main floor of the courtyard. The text describes one side of this area as having a sealed door, an enemy, and an item.\n\nImage Summary:\nThis image illustrates a location within the \"Temple Inner Courtyard\" as part of the \"Snow Fox Questline.\" It shows the player's character in a snowy courtyard facing an open doorway into a dark temple hall where a large statue is visible. Peeking from behind the large wooden door on the right is a small, white, fox-like creature, which is the Snow Fox from the quest.\n\nFollowing Text Summary:\nThis text clarifies that the scene in the image is the \"opposite side of the Courtyard\" from the previously mentioned sealed door. This open doorway leads the player to the last of a character named Yellowbrow's disciples."
+    },
+    {
+      "fused_score": 0.26511486395329514,
+      "bm25_score": 0.8837162131776505,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "106.Non-Void.md",
+        "h1_title": "Non-Void",
+        "h2_title": "Where to Find Non-Void",
+        "h3_title": "Completing the Snow Fox Questline",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/ca/Wukong_Thunderclap_68.jpg",
+        "alt_text": "Wukong Thunderclap 68.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes how to find an optional boss named Non-Void. To encounter this boss, the player must first begin the \"Snow Fox Quest\" by speaking to a Snow Fox. The quest requires the player to go to the New Thunderclap Temple and use an item called the \"Snow Fox Brush\" to transform into the fox, which will trigger the boss fight.\n\nImage Summary:\nThis image illustrates the conclusion of the \"Snow Fox Questline.\" It depicts a player character in a snowy, wooded area, standing near what appears to be a corpse. A user interface pop-up on the right side of the screen highlights an item called the \"Snow Fox Brush,\" indicating that the player is receiving or has just received this item as part of the quest.\n\nFollowing Text Summary:\nThe text provides instructions for completing the quest after the boss fight. The player should return to the Forest of Felicity and interact with the Snow Fox pelt on a corpse. As a reward, the player will receive the \"Snow Fox Brush Curio,\" an item that extends the duration of the player's transformations."
+    },
+    {
+      "fused_score": 0.2349813133525787,
+      "bm25_score": 0.7832710445085957,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "h1_title": "New Thunderclap Temple Walkthrough",
+        "h2_title": "Yaoguai Chief Miniboss Fight - Non-Void",
+        "h3_title": "Completing the Snow Fox Questline",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/ca/Wukong_Thunderclap_68.jpg",
+        "alt_text": "Wukong Thunderclap 68.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a walkthrough for a video game, detailing a miniboss fight against a character named \"Non-Void\" in the New Thunderclap Temple. It provides strategies for defeating this enemy, who can become incorporeal. After defeating Non-Void, the guide transitions to a new sub-section titled \"Completing the Snow Fox Questline,\" setting the stage for the next objective.\n\nImage Summary:\nThis image illustrates a key moment in the \"Snow Fox Questline.\" The player character is shown in a snowy forest environment, having just received an item called the \"Snow Fox Brush,\" which is categorized as a \"Curio.\" The scene takes place on a wooden path next to a seated or fallen figure, visually representing the reward for completing a part of the quest mentioned in the surrounding text.\n\nFollowing Text Summary:\nThe following text instructs the player to return to the Forest of Felicity to speak with the Snow Fox's pelt. As a reward for completing this task, the player receives the \"Snow Fox Brush Curio,\" which extends transformation times. The guide then directs the player to a new area, a bamboo garden with a frozen river, detailing enemies to fight and items to collect before proceeding to the next part of the temple."
+    },
+    {
+      "fused_score": 0.23285892785142934,
+      "bm25_score": 0.7761964261714311,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "h1_title": "Snow Fox Questline",
+        "h2_title": "Where to Find the Snow Fox",
+        "h3_title": "Yaoguai Chief Boss - Non-Void",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/49/Snow_Fox_Questline_%2857%29.png",
+        "alt_text": "Snow Fox Questline \\(57\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text describes how to begin the \"Snow Fox Questline\" by finding the spirit of a snow fox who seeks revenge on a monk. The player agrees to help, transforms into the fox, and confronts the monk, who is a boss named Non-Void. The text then provides a strategy guide for this fight, detailing the boss's evasive, disappearing attacks and recommending an aggressive approach using heavy-hitting abilities to stagger him.\n\nImage Summary:\nThis image depicts the conclusion of the boss fight against \"Non-Void\" from the \"Snow Fox Questline.\" In a dark, stone chamber, a translucent, defeated figure labeled \"Non-Void\" lies on the ground with an empty health bar. A taller, hazy figure of a bald, bearded man in robes stands over him. The scene illustrates the moment of victory"
+    },
+    {
+      "fused_score": 0.23014458715460967,
+      "bm25_score": 0.767148623848699,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "106.Non-Void.md",
+        "h1_title": "Non-Void",
+        "h2_title": "Where to Find Non-Void",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/20/Wukong_Thunderclap_47.jpg",
+        "alt_text": "Wukong Thunderclap 47.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes how to find an optional boss named Non-Void, who is located in the New Thunderclap Temple. To encounter him, the player must first start the \"Snow Fox Quest\". The text provides step-by-step directions through the temple complex, leading to a large temple building where the boss is hiding.\n\nImage Summary:\nThis image shows the destination described in the preceding text. A character, viewed from behind, stands on a stone path before the open doors of a large temple. Inside, a figure can be seen sitting in front of an ornate golden wall or throne. The image serves as a visual confirmation for the player that they have successfully followed the directions and found the entrance to the building where Non-Void resides.\n\nFollowing Text Summary:\nThe text explains the next step to be taken at the location shown in the image. To initiate the boss fight, the player must use an item called the \"Snow Fox Brush\" to transform into a fox before entering the temple. This action will trigger a cutscene and the battle with the monk inside."
+    },
+    {
+      "fused_score": 0.21763594554588883,
+      "bm25_score": 0.7254531518196294,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "106.Non-Void.md",
+        "h1_title": "Non-Void",
+        "h2_title": "Where to Find Non-Void",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/58/Wukong_Thunderclap_38.jpg",
+        "alt_text": "Wukong Thunderclap 38.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional boss named Non-Void, who is located in the New Thunderclap Temple. To encounter this boss, the player must first begin the Snow Fox Quest, in which a fox seeks revenge on a monk who killed her.\n\nImage Summary:\nThis image shows a player character standing in a snowy courtyard before a large, traditional temple building. Based on the context, this is the New Thunderclap Temple, and the image serves as a visual guide showing the player the location where the boss, Non-Void, can be found.\n\nFollowing Text Summary:\nThe text provides specific directions for navigating the temple complex shown in the image. It instructs the player to enter a building on the left side of the central plaza and find a specific temple entrance. At this entrance, the player must use an item to transform into a fox to trigger the boss fight with Non-Void."
+    },
+    {
+      "fused_score": 0.2136170172151843,
+      "bm25_score": 0.7120567240506144,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "h1_title": "Valley of Ecstasy Walkthrough",
+        "h2_title": "Forest of Felicity",
+        "h3_title": "The Snow Fox's Quest",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5c/Wukong_Felicity_3.jpg",
+        "alt_text": "Wukong Felicity 3.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is a walkthrough for a game, guiding the player through the \"Valley of Ecstasy\" region. The player has just entered the \"Forest of Felicity\" sub-region, and the walkthrough is about to describe how to begin \"The Snow Fox's Quest.\"\n\nImage Summary:\nThis image marks the beginning of \"The Snow Fox's Quest.\" It shows a deceased, humanoid figure sitting in a snowy forest. The dialogue at the bottom, \"I beg you, sir, to take my fur and wear my form. Confront him and calm my sorrowful"
+    },
+    {
+      "fused_score": 0.2090972144683425,
+      "bm25_score": 0.6969907148944751,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "h1_title": "Snow Fox Questline",
+        "h2_title": "Where to Find the Snow Fox",
+        "h3_title": "Yaoguai Chief Boss - Non-Void",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a1/Snow_Fox_Questline_%2816%29.png",
+        "alt_text": "Snow Fox Questline \\(16\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text describes how to begin the \"Snow Fox Questline.\" The player finds the spirit of a fox who was betrayed and killed by a scholar. This scholar is now a monk in the New Thunderclap Temple. The player agrees to help the fox get revenge by transforming into it to confront the monk, who is identified as the boss, Non-Void.\n\nImage Summary:\nThis image depicts the setting for the boss fight mentioned in the text. A figure, presumably the monk and boss Non-Void, is shown from behind, standing in a temple before a massive, ornate, golden, multi-armed statue. The scene establishes the location where the player, transformed as the Snow Fox, will confront him.\n\nFollowing Text Summary:\nThis text provides a detailed strategy guide for defeating the boss, Non-Void. It describes his attacks, which involve disappearing and creating a paper tornado, and recommends aggressive tactics to counter him. The guide suggests using specific abilities to stun or immobilize him, creating openings for attack, and lists the rewards earned upon his defeat."
+    },
+    {
+      "fused_score": 0.20779553705129958,
+      "bm25_score": 0.6926517901709986,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "h1_title": "Snow Fox Questline",
+        "h2_title": "Where to Find the Snow Fox",
+        "h3_title": "Yaoguai Chief Boss - Non-Void",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3a/Snow_Fox_Questline_%2864%29.png",
+        "alt_text": "Snow Fox Questline \\(64\\).png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Snow Fox Questline,\" where the player encounters a fox spirit seeking revenge on a monk who killed her. The player transforms into the fox to confront this monk, Non-Void, in a boss battle. The guide provides strategies for fighting Non-Void, describing him as an agile enemy who disappears and dashes frequently, and recommends using aggressive tactics and specific abilities to stagger him.\n\nImage Summary:\nThis image depicts the boss fight against the monk, Non-Void, as described in the \"Snow Fox Questline\" guide. The scene takes place in a temple-like room where Non-Void is in the middle of performing an attack, creating a swirling mass of golden, paper-like objects. The player character, currently in the form of the fox (\"Yaoguai\"), is facing him, ready for combat.\n\nFollowing Text Summary:\nThe text continues the boss fight guide by specifically describing the attack shown in the image: a tornado of papers that follows the player. It advises players to dodge this attack and then counter-attack when the papers fall and Non-Void becomes briefly stationary. The text concludes by listing the rewards earned for defeating the boss."
+    }
+  ]
+}

@@ -1,0 +1,784 @@
+{
+  "question": "What is the Old Rattle-Drum in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "Llama-3.1-70B-Instruct"
+  },
+  "filename": "180.Old_Rattle-Drum-1.md",
+  "difficulty": "2",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8391985661434429,
+      "bm25_score": 0.8553303899524269,
+      "dense_score": 0.8322849273681641,
+      "metadata": {
+        "source_file": "180.Old_Rattle-Drum.md",
+        "h1_title": "Old Rattle-Drum",
+        "chunk_index": 1
+      },
+      "document": "The Old Rattle-Drum is one of the more well-hidden Key Items in Black Myth: Wukong. However, it is one of the more important optional ones, as it unlocks a secret area, a hidden boss, and one of the Gourds in the game."
+    },
+    {
+      "fused_score": 0.8309435188770293,
+      "bm25_score": 1.0,
+      "dense_score": 0.7584907412528992,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "h1_title": "Old Rattle-Drum Questline",
+        "chunk_index": 1
+      },
+      "document": "The Rattle-Drum Questline is a hidden side quest in Chapter 2 of Black Myth Wukong, and involves using a specific Old Rattle-Drum Key Item to communicate with the spirit of a boy, and unlock a hidden boss - the Mad Tiger."
+    },
+    {
+      "fused_score": 0.7060198982066248,
+      "bm25_score": 0.6488009557148929,
+      "dense_score": 0.7305423021316528,
+      "metadata": {
+        "source_file": "180.Old_Rattle-Drum.md",
+        "h1_title": "Old Rattle-Drum",
+        "h2_title": "Black Myth: Wukong Old Rattle-Drum Location",
+        "chunk_index": 3
+      },
+      "document": "The Old Rattle-Drum is located on the bridge at the end of the Windrest Hamlet in Yellow Wind Formation in Yellow Wind Ridge. It is given to you after defeating the Tiger Acolyte on the bridge."
+    },
+    {
+      "fused_score": 0.6791547052308159,
+      "bm25_score": 0.8600488080727514,
+      "dense_score": 0.6016286611557007,
+      "metadata": {
+        "source_file": "180.Old_Rattle-Drum.md",
+        "h1_title": "Old Rattle-Drum",
+        "h2_title": "Black Myth: Wukong Old Rattle-Drum Location",
+        "chunk_index": 5
+      },
+      "document": "Here is where you will find the Tiger's Acolyte and get the Old Rattle-Drum."
+    },
+    {
+      "fused_score": 0.6765795841264608,
+      "bm25_score": 0.749628071800829,
+      "dense_score": 0.6452730894088745,
+      "metadata": {
+        "source_file": "329.Plaguebane_Gourd.md",
+        "h1_title": "Plaguebane Gourd",
+        "h2_title": "Black Myth: Wukong Plaguebane Gourd Location",
+        "chunk_index": 4
+      },
+      "document": "To get the Old Rattle Drum, you will have to enter the Windrest Hamlet in the Yellow Sand Formation area and the head to three specific locations around the area, following a boy's voice. Our Old Rattle-Drum questline guide has everything you need to know, and you can also find a brief breakdown of the quest below:"
+    },
+    {
+      "fused_score": 0.6443486761989006,
+      "bm25_score": 0.557647331536415,
+      "dense_score": 0.6815063953399658,
+      "metadata": {
+        "source_file": "82.Mad_Tiger.md",
+        "h1_title": "Mad Tiger",
+        "h2_title": "Where to Find the Mad Tiger",
+        "chunk_index": 3
+      },
+      "document": "After defeating the Tiger’s Acolyte, you’ll gain the Old-Rattle Drum, which appears to have belonged to the Acolyte’s son, but no other details are provided. You will need to find three areas where you can use the drum to summon a spirit, in locations all across the Yellow Wind Ridge. The only clue you’ll have is that entering the correct area will cause your vision to warp, and the ghostly voice of a boy calling out to you."
+    },
+    {
+      "fused_score": 0.6346492518930071,
+      "bm25_score": 0.6243833270167093,
+      "dense_score": 0.6390489339828491,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "h1_title": "Yellow Sand Formation Walkthrough",
+        "h2_title": "Windseal Gate",
+        "chunk_index": 61
+      },
+      "document": "If you already used the Old Rattle-Drum back in Windrest Hamlet, you’ll again hear the spirit of a boy call out to you. Use the drum here, and prepare to fend off the zombies as he speaks to you. Interestingly, he mentions a secret and a well before clamming up, giving you one final clue to the third location."
+    },
+    {
+      "fused_score": 0.6298362445773491,
+      "bm25_score": 0.557647331536415,
+      "dense_score": 0.6607743501663208,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "h1_title": "Old Rattle-Drum Questline",
+        "h2_title": "Where to Find the Old Rattle-Drum",
+        "chunk_index": 3
+      },
+      "document": "After defeating the Tiger’s Acolyte, you’ll gain the Old-Rattle Drum, which appears to have belonged to the Acolyte’s son, but no other details are provided. You will need to find three areas where you can use the drum to summon a spirit, in **locations all across the Yellow Wind Ridge**. The only clue you’ll have is that entering the correct area will **cause your vision to warp** , and the ghostly voice of a boy calling out to you."
+    },
+    {
+      "fused_score": 0.5713895138320911,
+      "bm25_score": 0.5674907949956222,
+      "dense_score": 0.5730603933334351,
+      "metadata": {
+        "source_file": "409.Blood_of_the_Iron_Bull.md",
+        "h1_title": "Blood of the Iron Bull",
+        "h2_title": "Blood of the Iron Bull Locations",
+        "h3_title": "Blood of the Iron Bull Location 13",
+        "chunk_index": 26
+      },
+      "document": "After defeating the Tiger's Acolyte in Yellow Sand Formation \\- Windrest Hamlet, you will get the Old Rattle-Drum. You will need to complete this questline to then take on the Mad Tiger. Defeating the Mad-Tiger will give you another Blood of the Iron Bull."
+    },
+    {
+      "fused_score": 0.48491530418395995,
+      "bm25_score": 0.0,
+      "dense_score": 0.6927361488342285,
+      "metadata": {
+        "chunk_index": 19,
+        "h1_title": "Tiger's Acolyte",
+        "h3_title": "Tiger’s Acolyte Mini-Boss Fight and Guide",
+        "h2_title": "Where to Find the Tiger's Acolyte",
+        "source_file": "79.Tiger's Acolyte.md"
+      },
+      "document": "When the Tiger’s Acolyte falls, he’ll drop a curious Key Item, the **Old-Rattle Drum** , as well as leaving behind the Tiger’s Acolyte Spirit to absorb. The child’s toy actually serves an important purpose to unlock another boss. You’ll need it to commune with a child’s spirit in various spots around the Yellow Wind Ridge."
+    },
+    {
+      "fused_score": 0.48027592897415156,
+      "bm25_score": 0.0,
+      "dense_score": 0.6861084699630737,
+      "metadata": {
+        "chunk_index": 43,
+        "h2_title": "Windrest Hamlet",
+        "h3_title": "Yaoguai Chief Mini-Boss Fight - Tiger’s Acolyte",
+        "h1_title": "Yellow Sand Formation Walkthrough",
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md"
+      },
+      "document": "When the Tiger’s Acolyte falls, he’ll drop a curious Key Item, the **Old-Rattle Drum** , as well as leaving behind the Tiger’s Acolyte Spirit to absorb. The child’s toy actually serves an important purpose to unlock another boss. You’ll need it to commune with a child’s spirit in various spots around the Yellow Wind Ridge, with the first being a short backtrack away."
+    },
+    {
+      "fused_score": 0.4687390744686126,
+      "bm25_score": 0.0,
+      "dense_score": 0.6696272492408752,
+      "metadata": {
+        "chunk_index": 4,
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "h2_title": "First Location - Windrest Hamlet",
+        "h1_title": "Old Rattle-Drum Questline"
+      },
+      "document": "The first location you can use the Old-Rattle Drum is close to where you fought the Tiger’s Acolyte, further back in the **Windrest Hamlet**. Return across the bridge to the **Windrest Hamlet Shrine** and pass back through the large gate, immediately taking a left to the **large house surrounded by sitting Withering Corpses**."
+    },
+    {
+      "fused_score": 0.45303310751914977,
+      "bm25_score": 0.0,
+      "dense_score": 0.6471901535987854,
+      "metadata": {
+        "chunk_index": 6,
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "h2_title": "Second Location - Windseal Gate",
+        "h1_title": "Old Rattle-Drum Questline"
+      },
+      "document": "The second location where you can use the Old-Rattle Drum is on the path down from the sealed stone door where you fought the King of Flowing Sands and his Second Rat Prince son, using the **Keenness of Tiger** and **Sterness of Stone** items from the Vanguard bosses (The Stone Vanguard and Tiger Vanguard) to open the door."
+    },
+    {
+      "fused_score": 0.4412493348121643,
+      "bm25_score": 0.0,
+      "dense_score": 0.6303561925888062,
+      "metadata": {
+        "h1_title": "Old Rattle-Drum Questline",
+        "chunk_index": 2,
+        "h2_title": "Where to Find the Old Rattle-Drum",
+        "source_file": "52.Old_Rattle-Drum_Questline.md"
+      },
+      "document": "This secret questline can begin once you obtain the **Old-Rattle Drum Key Item**. It is dropped by a Yaoguai Chief Miniboss called the Tiger’s Acolyte. This boss battle can be found at the far end of the Yellow Wind Formation region, at the very end of the **Windrest Hamlet** along a large stone bridge leading back to the Fright Cliff region."
+    },
+    {
+      "fused_score": 0.4208526313304901,
+      "bm25_score": 0.0,
+      "dense_score": 0.601218044757843,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "chunk_index": 44,
+        "h3_title": "Yaoguai Chief Mini-Boss Fight - Tiger’s Acolyte",
+        "h2_title": "Windrest Hamlet",
+        "h1_title": "Yellow Sand Formation Walkthrough"
+      },
+      "document": "Return across the bridge to the Windrest Hamlet Shrine and pass back through the large gate, immediately taking a left to the large house surrounded by sitting Withering Corpses. A visual cue will appear along with the voice of a child beckoning you, and you’ll be able to use the Rattle-Drum in front of the house. Be warned, as doing so will provoke all the nearby corpses to attack you, but you’ll also get some interesting dialogue from the child."
+    },
+    {
+      "fused_score": 0.3965868055820465,
+      "bm25_score": 0.0,
+      "dense_score": 0.5665525794029236,
+      "metadata": {
+        "h1_title": "Old Rattle-Drum Questline",
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "chunk_index": 8,
+        "h2_title": "Second Location - Windseal Gate"
+      },
+      "document": "On the other side of the ruined building, there’s a long roof-like walkway and several Withering Corpses milling about, along with a Ginsengling hiding by a wooden chest. If you already used the Old Rattle-Drum back in Windrest Hamlet, you’ll again hear the spirit of a boy call out to you. Use the drum here, and prepare to fend off the zombies as he speaks to you. Interestingly, he mentions a **secret and a well** before clamming up, giving you one final clue to the third location."
+    },
+    {
+      "fused_score": 0.38958314061164856,
+      "bm25_score": 0.0,
+      "dense_score": 0.5565473437309265,
+      "metadata": {
+        "chunk_index": 5,
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "h2_title": "First Location - Windrest Hamlet",
+        "h1_title": "Old Rattle-Drum Questline"
+      },
+      "document": "A visual cue will appear along with the **voice of a child** beckoning you, and you’ll be able to use the Rattle-Drum in front of the house. Be warned, as doing so will provoke all the nearby corpses to attack you, but you’ll also get some interesting dialogue from the child."
+    },
+    {
+      "fused_score": 0.3867003560066223,
+      "bm25_score": 0.0,
+      "dense_score": 0.5524290800094604,
+      "metadata": {
+        "h1_title": "Sandgate Village Walkthrough",
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "chunk_index": 3
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.3865504860877991,
+      "bm25_score": 0.0,
+      "dense_score": 0.5522149801254272,
+      "metadata": {
+        "source_file": "200.How_to_Unlock_the_Chapter_1_Secret_Area.md",
+        "h1_title": "How to Unlock the Chapter 1 Secret Area",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong is full of secrets, including hidden areas that can only be unlocked through solving a puzzle or finding a key item. One such secret area is in Chapter 1 and requires ringing three bells to access it. On this page, you'll find information on how to find each of the three bells and what awaits you in the hidden temple."
+    },
+    {
+      "fused_score": 0.3849698424339294,
+      "bm25_score": 0.0,
+      "dense_score": 0.5499569177627563,
+      "metadata": {
+        "source_file": "383.Silk.md",
+        "h2_title": "Black Myth: Wukong Silk Locations",
+        "h1_title": "Silk",
+        "chunk_index": 4
+      },
+      "document": "* Defeating Elder Jinchi in the Secret: Ancient Guanyin Temple in Black Wind Mountain ( requires all three bells to be rung in Black Wind Mountain)\n  * Purchased from the Shrine Store within the Secret: Ancient Guanyin Temple area in Black Wind Mountain ( requires all three bells to be rung in Black Wind Mountain)\n  * Randomly dropped from Yaoguai Kings, Chiefs, and enemies\n  * Defeat Rat enemies and Spearbones in Yellow Wind Ridge and onwards"
+    },
+    {
+      "fused_score": 0.2652106316626596,
+      "bm25_score": 0.8840354388755322,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "180.Old_Rattle-Drum.md",
+        "h1_title": "Old Rattle-Drum",
+        "h2_title": "Where To Use The Old Rattle-Drum in Black Myth: Wukong",
+        "chunk_index": 6
+      },
+      "document": "The Old-Rattle Drum can be used in the following spots:"
+    },
+    {
+      "fused_score": 0.22719245329501192,
+      "bm25_score": 0.7573081776500398,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 2 Secrets",
+        "h2_title": "The Mad Tiger in the Well",
+        "h3_title": "Relevant Guide Pages",
+        "chunk_index": 41
+      },
+      "document": "* Tiger's Acolyte Boss Guide\n  * Old Rattle-Drum Questline\n  * Mad Tiger Boss Guide"
+    },
+    {
+      "fused_score": 0.22189107306680353,
+      "bm25_score": 0.7396369102226784,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "47.Side_Questlines.md",
+        "h1_title": "Side Questlines",
+        "h2_title": "Chapter 2 Side Questlines",
+        "chunk_index": 4
+      },
+      "document": "* Xu Dog Questline\n  * Man-in-Stone Questline\n  * Drunken Boar Questline\n  * Old Rattle-Drum Questline"
+    },
+    {
+      "fused_score": 0.21985773518857119,
+      "bm25_score": 0.7328591172952373,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "82.Mad_Tiger.md",
+        "h1_title": "Mad Tiger",
+        "chunk_index": 1
+      },
+      "document": "The Mad Tiger is an optional secret Yaoguai Chief miniboss that you can encounter deep in a well in Chapter 2 of Black Myth Wukong. Not to be confused with his brother, the Tiger Vanguard of the Crouching Tiger Temple, you can only reach this boss by following the trail of a ghostly boy using the Old Rattle-Drum Key Item."
+    },
+    {
+      "fused_score": 0.21683145952890376,
+      "bm25_score": 0.7227715317630126,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "79.Tiger's Acolyte.md",
+        "h1_title": "Tiger's Acolyte",
+        "chunk_index": 2
+      },
+      "document": "* Rewards: Tiger's Acolyte Spirit, Old-Rattle Drum, Silk x2, Yarn x2, 758 Experience, 779 Will"
+    },
+    {
+      "fused_score": 0.20294842345263217,
+      "bm25_score": 0.6764947448421073,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "All Hidden Trophies and Achievements in Black Myth: Wukong",
+        "h3_title": "Buried in the Sand",
+        "chunk_index": 106
+      },
+      "document": "**Defeat the Tiger's Acolyte and follow the Old-Rattle Drum questline to uncover three spots. This will reveal a well, where you can drop down and defeat the Mad Tiger.**"
+    },
+    {
+      "fused_score": 0.18698562209568012,
+      "bm25_score": 0.6232854069856004,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "h2_title": "Side Quests",
+        "chunk_index": 13
+      },
+      "document": "* **Side Questlines**\n    * Shen Monkey Questline\n    * Xu Dog Questline\n    * Man-in-Stone Questline\n    * Drunken Boar Questline\n    * Old Rattle-Drum Questline\n    * Snow Fox Questline"
+    },
+    {
+      "fused_score": 0.18698562209568012,
+      "bm25_score": 0.6232854069856004,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "329.Plaguebane_Gourd.md",
+        "h1_title": "Plaguebane Gourd",
+        "h2_title": "Black Myth: Wukong Plaguebane Gourd Location",
+        "chunk_index": 3
+      },
+      "document": "The Plaguebane Gourd can be found in in the chest after defeating the Mad Tiger boss in Yellow Wind Ridge. It requires you to defeat the Tiger Acolyte and obtain the Old Rattle-Drum Key Item."
+    },
+    {
+      "fused_score": 0.18337971340206666,
+      "bm25_score": 0.6112657113402222,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "167.Secret_Bosses_in_Black_Myth_Wukong.md",
+        "h1_title": "Secret Bosses in Chapter 2",
+        "chunk_index": 6
+      },
+      "document": "Chapter 2 features a variety of secret bosses, with a few requiring Key Items to summon them. The Buddha's Eyeballs, Old-Rattle Drum, and Loong Scales are all important finds if you want to battle each hidden boss."
+    },
+    {
+      "fused_score": 0.16436196540677667,
+      "bm25_score": 0.5478732180225889,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "476.Mad_Tiger_Spirit.md",
+        "h1_title": "Mad Tiger Spirit",
+        "h2_title": "Mad Tiger Location",
+        "chunk_index": 3
+      },
+      "document": "The Mad Tiger is waiting at the bottom of a well in Yellow Wind Ridge, but reaching it is quite the process. To begin the Mad Tiger quest, you must first defeat the Tiger's Acolyte and collect his Spirit along with an item called the Old Rattle Drum."
+    },
+    {
+      "fused_score": 0.16156932221071046,
+      "bm25_score": 0.5385644073690349,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "274.Glazed_Reliquary.md",
+        "h1_title": "Glazed Reliquary",
+        "h2_title": "Black Myth: Wukong Glazed Reliquary Location",
+        "chunk_index": 4
+      },
+      "document": "The Glazed Reliquary can be found in a box by a statue, within the Windrest Hamelet area of the Yellow Sand Formation in Yellow Wind Ridge. As you make your way through this area, you will fight the Tiger Acolyte, obtain the Old Rattle-Drum, and be able to continue onwards into a cave."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6339291632175446,
+      "bm25_score": 1.0,
+      "dense_score": 0.47704166173934937,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.6198717135845866,
+      "bm25_score": 0.9329604369598119,
+      "dense_score": 0.4856908321380615,
+      "metadata": {
+        "source_file": "169.Key_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/72/Old_Rattle-Drum.jpg",
+        "alt_text": "Old Rattle-Drum.jpg"
+      },
+      "document": "A close-up photograph shows a traditional pellet drum, also known as a rattle drum, standing upright on a dark surface. The instrument has a red handle, a dark frame with small studs, and a light-colored drum head decorated with a faint floral pattern. Two small beads on strings are attached to the sides of the drum."
+    },
+    {
+      "fused_score": 0.5612481812529748,
+      "bm25_score": 0.4668571087694782,
+      "dense_score": 0.6017014980316162,
+      "metadata": {
+        "source_file": "180.Old_Rattle-Drum.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a0/Old_Rattle-Drum_2.jpg",
+        "alt_text": "Old Rattle-Drum 2.jpg"
+      },
+      "document": "This is a screenshot of a video game's inventory screen, displaying information about a selected item. The item is a \"Legendary\" key item called \"Old Rattle-Drum.\" Its description states, \"Though this rattle-drum is somewhat worn and tattered, when shaken, it still makes a lively clatter.\" A 3D model of the drum is shown, along with the quote, \"The love for their parents is natural to children from birth.\""
+    },
+    {
+      "fused_score": 0.3984983411990452,
+      "bm25_score": 0.22815729100268692,
+      "dense_score": 0.4715016484260559,
+      "metadata": {
+        "source_file": "206.How_to_Claim_Deluxe_Edition_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/69/How_To_Claim_Deluxe_Edition_Items_%283%29.png",
+        "alt_text": "How To Claim Deluxe Edition Items \\(3\\).png"
+      },
+      "document": "This is a screenshot from a video game's equipment menu, showing a close-up view of an old, dark metal bell. The bell has engravings that appear to be Asian characters and a damaged or stylized lower rim. The game's user interface is visible, with menu options at the top and control prompts at the bottom."
+    },
+    {
+      "fused_score": 0.34269738793373106,
+      "bm25_score": 0.0,
+      "dense_score": 0.48956769704818726,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "alt_text": "Wukong Yellow 50.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/69/Wukong_Yellow_50.jpg"
+      },
+      "document": "This is a screenshot from a video game, set in a rocky, cavernous area with large, weathered statues carved into the cliffside. An elderly man with white hair and a yellow robe, carrying gourds on his back, is speaking to a warrior in ornate armor who is seen from behind. Subtitles at the bottom of the screen indicate they are discussing a hidden treasure: \"a scale shed by the Old Loong King of Jing River upon his beheading.\""
+    },
+    {
+      "fused_score": 0.3249553263187408,
+      "bm25_score": 0.0,
+      "dense_score": 0.46422189474105835,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/ff/Wukong_Sandgate_28.jpg",
+        "alt_text": "Wukong Sandgate 28.jpg",
+        "source_file": "14.Sandgate_Village_Walkthrough.md"
+      },
+      "document": "This is a third-person screenshot from a video game set in a rocky, outdoor environment. The player character, armed with a staff, stands on a wooden platform before a large, seated Buddha statue. To the right, a small table holds a turtle-shaped object, which is highlighted by a red dashed circle, alongside an on-screen prompt for an item called \"Shock-Quelling Powder.\""
+    },
+    {
+      "fused_score": 0.31671477556228633,
+      "bm25_score": 0.0,
+      "dense_score": 0.4524496793746948,
+      "metadata": {
+        "alt_text": "Wukong Bamboo 25.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/29/Wukong_Bamboo_25.jpg",
+        "source_file": "63.Guangmou.md"
+      },
+      "document": "This is a screenshot from a third-person video game set in a lush bamboo forest. The player character, a monkey-like figure with a tail and a staff on their back, is in a combat stance facing an enemy named \"Guangmou\" and a shadowy creature. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.31662486195564266,
+      "bm25_score": 0.0,
+      "dense_score": 0.45232123136520386,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f1/Wukong_LowerHollow_50.jpg",
+        "alt_text": "Wukong LowerHollow 50.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a dramatic boss battle. A heavily armored character is in combat with a large, monstrous, pig-like creature identified by a health bar as \"Zhu Bajie.\" Their weapons are clashing, creating a bright explosion of fire and sparks in a dark, murky environment."
+    },
+    {
+      "fused_score": 0.31541538834571836,
+      "bm25_score": 0.0,
+      "dense_score": 0.45059341192245483,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/ef/Wukong_LowerHollow_55.jpg",
+        "alt_text": "Wukong LowerHollow 55.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, capturing a combat scene in a bleak, swamp-like environment. The player's character, wielding a large mace, is in the middle of an explosion of dark liquid while facing a boss named \"Zhu Bajie\" and other spiky creatures emerging from the murky water. The game's user interface, including health bars and ability icons, is visible on screen."
+    },
+    {
+      "fused_score": 0.31524987220764156,
+      "bm25_score": 0.0,
+      "dense_score": 0.45035696029663086,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8a/Wukong_LowerHollow_53.jpg",
+        "alt_text": "Wukong LowerHollow 53.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game depicting a battle in a dark, surreal landscape. A large, boar-headed humanoid figure, identified by a health bar as \"Zhu Bajie,\" is mid-swing with a large, glowing orange rake, attacking a smaller, armored character. The ground is covered in a black, viscous substance, and large, dark, branching tendrils float in the air above the combatants."
+    },
+    {
+      "fused_score": 0.31477372646331786,
+      "bm25_score": 0.0,
+      "dense_score": 0.4496767520904541,
+      "metadata": {
+        "alt_text": "Wukong Yellow 35.jpg",
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Yellow_35.jpg"
+      },
+      "document": "This is a screenshot from a video game, set within the weathered stone courtyard of a temple or ruin. In the center, a warrior with monkey-like features, clad in ornate armor and holding a staff, stands ready. To the right, a large, anthropomorphic pig-like creature sits on the ground. The background is dominated by a massive, carved statue and walls filled with smaller figures in niches. Subtitles at the bottom read, \"It's the right time now. I'm taking it to the right place to give it a try.\""
+    },
+    {
+      "fused_score": 0.31302902698516843,
+      "bm25_score": 0.0,
+      "dense_score": 0.44718432426452637,
+      "metadata": {
+        "source_file": "200.How_to_Unlock_the_Chapter_1_Secret_Area.md",
+        "alt_text": "Chapter One Secret Area \\(2\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1d/Chapter_One_Secret_Area_%282%29.png"
+      },
+      "document": "This is a screenshot from a video game, showing a character from a third-person perspective. The character stands on a weathered wooden platform before a large, traditional East Asian bell housed within an ornate wooden belfry. Set in a lush, forested environment, a user interface prompt on the screen reads, \"[E] Ring the Bell,\" indicating an interactive option."
+    },
+    {
+      "fused_score": 0.31302602291107173,
+      "bm25_score": 0.0,
+      "dense_score": 0.44718003273010254,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7a/Wukong_BlackWind_11.jpg",
+        "alt_text": "Wukong BlackWind 11.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a dark, outdoor environment at night. In the center, a monkey-like warrior is drinking from a gourd, surrounded by a faint green glow and smoke. The game's user interface is visible, including a large health bar for an enemy named \"Black Wind King,\" indicating a boss battle is in progress."
+    },
+    {
+      "fused_score": 0.3130188465118408,
+      "bm25_score": 0.0,
+      "dense_score": 0.44716978073120117,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/89/Secrets_Wukong_%282%29.png",
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "alt_text": "Secrets Wukong \\(2\\).png"
+      },
+      "document": "This is a screenshot from a video game, showing a warrior character confronting a large, monstrous boss named \"Black Loong.\" The battle takes place in a desolate, rocky landscape with a stone lantern in the background. The boss is a crouched, reptilian creature holding a large, spiked mace, while the player character is seen from behind, ready for combat."
+    },
+    {
+      "fused_score": 0.3128127336502075,
+      "bm25_score": 0.0,
+      "dense_score": 0.44687533378601074,
+      "metadata": {
+        "source_file": "421.Celestial_Taiyi_Pill_Locations.md",
+        "alt_text": "Black Mountain Taiyi.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/42/Black_Mountain_Taiyi.jpg"
+      },
+      "document": "This is a video game screenshot depicting a monkey-like character holding an ornate staff. The character stands on a weathered wooden platform next to a table holding two golden bowls. The setting is a dark, lush grotto with a stone pagoda, a waterfall cascading down a mossy cliff, and bamboo plants in the background. Fallen leaves are scattered across the platform and float in the air."
+    },
+    {
+      "fused_score": 0.31262610554695125,
+      "bm25_score": 0.0,
+      "dense_score": 0.4466087222099304,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e0/Wukong_LowerHollow_40.jpg",
+        "alt_text": "Wukong LowerHollow 40.jpg"
+      },
+      "document": "This is a screenshot from a video game showing an intense combat scene in a courtyard with cherry blossom trees. A monkey-like warrior, presumably the player character, is in a low stance facing a large, pig-like enemy named Zhu Bajie. The enemy is surrounded by a cloud of blue energy and flying debris, suggesting a powerful attack or impact. Subtitles at the bottom of the screen show Zhu Bajie saying, \"Darn it! Did you see all of that? You think I'm a bad joke, don't you?\". The image includes various user interface elements, such as health bars and ability icons."
+    },
+    {
+      "fused_score": 0.31176531314849854,
+      "bm25_score": 0.0,
+      "dense_score": 0.44537901878356934,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 46.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.31107984185218807,
+      "bm25_score": 0.0,
+      "dense_score": 0.44439977407455444,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fb/Wukong_Guanyin_11.jpg",
+        "alt_text": "Wukong Guanyin 11.jpg",
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game, showing a player character in a boss battle. The character, wielding a staff, is facing a large, golden, monk-like creature identified by a health bar as \"Elder Jinchi.\" The fight is taking place in a dark, gloomy courtyard with traditional East Asian-style buildings in the background, and rocks are levitating in the air."
+    },
+    {
+      "fused_score": 0.31105101108551025,
+      "bm25_score": 0.0,
+      "dense_score": 0.44435858726501465,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_LowerHollow_63.jpg",
+        "alt_text": "Wukong LowerHollow 63.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a curved sword, is facing a large, black, boar-like creature with glowing eyes named \"Zhu Bajie\" in a dark, rocky, and wet environment. The user interface displays a tutorial for light and heavy attacks, along with the boss's health bar at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3096637964248657,
+      "bm25_score": 0.0,
+      "dense_score": 0.44237685203552246,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 54.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9e/Wukong_LowerHollow_54.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person perspective video game set in a dark, rocky cavern. The player's character, wearing ornate armor, stands on ground covered in a thick, black, viscous liquid. In the distance, a large, shiny, monstrous creature named \"Zhu Bajie\" emerges from the liquid, appearing to be a boss enemy. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.11394708452055712,
+      "bm25_score": 0.37982361506852375,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "325.Gourds.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6e/Trailblazers_Scarlet_Gourd_.jpg",
+        "alt_text": "Trailblazers Scarlet Gourd .jpg"
+      },
+      "document": "A close-up shot shows a hand with long, black, pointed fingernails holding an ornate, red, gourd-shaped flask. The flask is decorated with gold patterns and has a blue cord tied around its neck. In the dark background, a garment adorned with old, round coins with square holes is partially visible."
+    },
+    {
+      "fused_score": 0.1124627685398691,
+      "bm25_score": 0.374875895132897,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "325.Gourds.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/31/Black-myth-wukong-qing-tian-gourd.jpg",
+        "alt_text": "Black-myth-wukong-qing-tian-gourd.jpg"
+      },
+      "document": "A close-up image displays a hand with long, pointed, black fingernails. The hand is holding a greenish-blue gourd with a pink ribbon tied to its stem, as well as another spherical object encased in a rope net. The wrist is covered by a thick, reddish-brown cuff, and a pile of old coins is visible in the dark background."
+    },
+    {
+      "fused_score": 0.08262354921027137,
+      "bm25_score": 0.2754118307009046,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "349.Soaks.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/ea/Black-myth-wukong-tender-jade-lotus.jpg",
+        "alt_text": "Black-myth-wukong-tender-jade-lotus.jpg"
+      },
+      "document": "A segmented, worm-like figurine made of a translucent, greenish stone rests on top of a thick, old book with a dark, textured cover. The scene is dimly lit against a dark background."
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.07226213300076414,
+      "bm25_score": 0.24087377666921383,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "377.Crafting_Materials.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5f/Small_Piece_of_Gold_.jpg",
+        "alt_text": "Small Piece of Gold .jpg"
+      },
+      "document": "A close-up shot displays a fragmented, mask-like object made of a weathered, yellowish material. The most prominent feature is a single, stylized eye with a heavy upper lid. The object appears old and incomplete, with jagged, broken edges, and is set against a dark, indistinct background."
+    },
+    {
+      "fused_score": 0.07126907664516625,
+      "bm25_score": 0.23756358881722084,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "325.Gourds.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/85/Black-myth-wukong-multi-glazed-gourd.jpg",
+        "alt_text": "Black-myth-wukong-multi-glazed-gourd.jpg"
+      },
+      "document": "A close-up image shows a hand with long, dark, pointed fingernails holding an ornate, gourd-shaped bottle. The bottle appears to be made of carved green stone with floral and leaf motifs. In the dimly lit background, a pile of old coins with square holes is visible."
+    },
+    {
+      "fused_score": 0.07030294427772696,
+      "bm25_score": 0.2343431475924232,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "326.Old_Gourd.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b7/Old_Gourd.jpg",
+        "alt_text": "Old Gourd.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game. The selected item is the \"Old Gourd,\" a common item containing Coconut Wine. The description states that each sip restores 33% of the character's maximum health. On the right, a monkey-like character is shown holding the gourd."
+    },
+    {
+      "fused_score": 0.06702394420116595,
+      "bm25_score": 0.22341314733721981,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Black-myth-wukong-celestial-nonary-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-nonary-pill.jpg"
+      },
+      "document": "A decorative object is shown against a solid black background. It features a textured, golden sphere that appears to be floating above a bowl shaped like a lotus flower. The lotus bowl has layered petals with a rustic, multi-toned finish in shades of dark blue, black, and bronze."
+    },
+    {
+      "fused_score": 0.06420988463106779,
+      "bm25_score": 0.21403294877022597,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2a/Wukong_Karma_11.jpg",
+        "alt_text": "Wukong Karma 11.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a combat scene in a snowy, rocky landscape. A character is in mid-air, lunging with a glowing orange spear towards a large, plant-like monster. The monster, identified by a health bar as \"Old Ginseng Guai,\" is being struck and is splintering from the impact. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.06420988463106779,
+      "bm25_score": 0.21403294877022597,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "269.Wind_Chime.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Wukong_Wolves_8.jpg",
+        "alt_text": "Wukong Wolves 8.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game set in a dark, mossy forest. The player's character is running on a dirt path towards a hostile, humanoid enemy. In the background, an old, overgrown Japanese-style gate stands between the rocky cliffs. The game's user interface is visible, showing health bars, item counts, and ability icons."
+    },
+    {
+      "fused_score": 0.06411708281500741,
+      "bm25_score": 0.21372360938335805,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "377.Crafting_Materials.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/31/Black-myth-wukong-celestial-ribbon.jpg",
+        "alt_text": "Black-myth-wukong-celestial-ribbon.jpg"
+      },
+      "document": "This is a digital illustration of a mat with a blue and purple gradient, partially rolled up against a solid black background."
+    },
+    {
+      "fused_score": 0.06342460979651021,
+      "bm25_score": 0.21141536598836738,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ac/Wukong_Karma_15.jpg",
+        "alt_text": "Wukong Karma 15.jpg"
+      },
+      "document": "This is a screenshot from a video game, depicting a combat encounter in a snowy forest. A player character is on the ground, holding a polearm and facing a large, glowing, plant-like humanoid creature identified by a health bar as \"Old Ginseng Guai.\" The game's user interface, showing health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.06342460979651021,
+      "bm25_score": 0.21141536598836738,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "22.Pagoda_Realm_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/94/Wukong_Pagoda_119.jpg",
+        "alt_text": "Wukong Pagoda 119.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a snowy, cobblestone courtyard. In the foreground, a muscular, tailed humanoid figure with a sword is seen from behind. In the background, another character sits at a small table, encircled by a trail of fire on the ground. Subtitles at the bottom read: \"Well, well! Refreshing winds and an old friend. I couldn't be happier.\""
+    },
+    {
+      "fused_score": 0.0621877679581444,
+      "bm25_score": 0.20729255986048134,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d5/Wukong_BlackWind_10.jpg",
+        "alt_text": "Wukong BlackWind 10.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game, set in a dark, leaf-strewn clearing at night. The player's character is confronting a swirling vortex of dark energy and white light particles. An on-screen health bar identifies this entity as the \"Black Wind King,\" with a line of dialogue below it that reads, \"I am the Black Wind!\"."
+    },
+    {
+      "fused_score": 0.06191030693442968,
+      "bm25_score": 0.20636768978143227,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3f/Wukong_Karma_17.jpg",
+        "alt_text": "Wukong Karma 17.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a snowy, rocky forest. The player's character, wielding a glowing staff, is in combat with an enemy identified by a health bar as \"Old Ginseng Guai.\" Both figures are standing on a large patch of dark, tangled roots that contrasts with the snow-covered ground. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.06191030693442968,
+      "bm25_score": 0.20636768978143227,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/80/Wukong_Karma_12.jpg",
+        "alt_text": "Wukong Karma 12.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game, showing a combat scene in a snowy forest. A player character, wearing red and silver armor and wielding a long sword, is fighting a large, monstrous, plant-like creature identified by a health bar as \"Old Ginseng Guai.\" The creature is standing in a shallow body of water, and there are visual effects on the ground indicating an attack."
+    }
+  ]
+}

@@ -1,0 +1,780 @@
+{
+  "question": "Where is the Earth Wolf located in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "gpt-5-2025-08-07"
+  },
+  "filename": "72.Earth_Wolf-2.md",
+  "difficulty": "1",
+  "doc_difficulty": "2",
+  "text_results": [
+    {
+      "fused_score": 0.8392349302768707,
+      "bm25_score": 1.0,
+      "dense_score": 0.7703356146812439,
+      "metadata": {
+        "source_file": "429.Earth_Wolf_Spirit.md",
+        "h1_title": "Earth Wolf Spirit",
+        "chunk_index": 1
+      },
+      "document": "The **Earth Wolf** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Earth Wolf offers up its Spirit that you can absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about the Earth Wolf, including where to find it, how to defeat it, and what power its Spirit gives you."
+    },
+    {
+      "fused_score": 0.778842507568395,
+      "bm25_score": 0.8216513950539825,
+      "dense_score": 0.7604958415031433,
+      "metadata": {
+        "source_file": "72.Earth_Wolf.md",
+        "h1_title": "Earth Wolf",
+        "chunk_index": 1
+      },
+      "document": "The Earth Wolf is an optional Yaoguai Chief miniboss that you can encounter in Chapter 2 of Black Myth Wukong. As an optional foe, you can seek out this enemy to gain their Spirit power by defeating them inside the Sandgate Village."
+    },
+    {
+      "fused_score": 0.7507263169781426,
+      "bm25_score": 0.886283293729378,
+      "dense_score": 0.6926304697990417,
+      "metadata": {
+        "source_file": "429.Earth_Wolf_Spirit.md",
+        "h1_title": "Earth Wolf Spirit",
+        "chunk_index": 2
+      },
+      "document": "* Earth Wolf Location\n* Earth Wolf Fight\n* Earth Wolf Spirit"
+    },
+    {
+      "fused_score": 0.7118241707986009,
+      "bm25_score": 0.7115418250380002,
+      "dense_score": 0.7119451761245728,
+      "metadata": {
+        "source_file": "72.Earth_Wolf.md",
+        "h1_title": "Earth Wolf",
+        "h2_title": "Where to Find the Earth Wolf",
+        "chunk_index": 3
+      },
+      "document": "The Earth Wolf is located early in Chapter 2's Yellow Wind Ridge, once you enter the Sandgate Village and pass the Village Entrance Shrine. The miniboss is located behind a large gate guarded by many archers, forcing you to take the long way around."
+    },
+    {
+      "fused_score": 0.676108849314259,
+      "bm25_score": 0.6034177947951905,
+      "dense_score": 0.7072621583938599,
+      "metadata": {
+        "source_file": "429.Earth_Wolf_Spirit.md",
+        "h1_title": "Earth Wolf Spirit",
+        "h2_title": "Earth Wolf Location",
+        "chunk_index": 3
+      },
+      "document": "The Earth Wolf is in Sandgate Village in Yellow Wind Ridge. Follow the path from the Sandgate Village Keeper's Shrine and work your way around to the left, taking out the archers and other enemies as you go. You will eventually circle around to the Earth Wolf's arena, where you can fight for his Spirit."
+    },
+    {
+      "fused_score": 0.4558311522006988,
+      "bm25_score": 0.0,
+      "dense_score": 0.6511873602867126,
+      "metadata": {
+        "h1_title": "Wandering Wight",
+        "chunk_index": 4,
+        "source_file": "60.Wandering_Wight.md",
+        "h2_title": "Where to Find the Wandering Wight"
+      },
+      "document": "You can find him in the Forest of Wolves area by proceeding straight from the Outside the Forest Shrine, and past an axe-wielding Wolf Guai across a small bridge to a large clearing where the hulking giant patrols back and forth. Due to his staggering size, he’s hard to miss!"
+    },
+    {
+      "fused_score": 0.44721300601959224,
+      "bm25_score": 0.0,
+      "dense_score": 0.6388757228851318,
+      "metadata": {
+        "chunk_index": 3,
+        "h1_title": "Snowhill Path Walkthrough",
+        "source_file": "21.Snowhill_Path_Walkthrough.md"
+      },
+      "document": "In Black Myth Wukong's third chapter, the Destined One will travel far from the arid deserts to the snowy mountaintops of The New West, where you'll spy an odd character masquerading as a statue."
+    },
+    {
+      "fused_score": 0.4461207330226898,
+      "bm25_score": 0.0,
+      "dense_score": 0.6373153328895569,
+      "metadata": {
+        "chunk_index": 3,
+        "source_file": "59.Guangzhi.md",
+        "h1_title": "Guangzhi",
+        "h2_title": "Where to Find Guangzhi"
+      },
+      "document": "The Wolf Guai named Guangzhi is located partway through the Forest of Wolves, after you have defeated the Bullguard and reached the Outside the Forest Shrine."
+    },
+    {
+      "fused_score": 0.44515429735183715,
+      "bm25_score": 0.0,
+      "dense_score": 0.6359347105026245,
+      "metadata": {
+        "h2_title": "Village Entrance",
+        "h3_title": "Yaoguai Chief Mini-Boss Fight - Earth Wolf",
+        "chunk_index": 51,
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "h1_title": "Sandgate Village Walkthrough"
+      },
+      "document": "With enough damage dealt, the Earth Wolf will fall, revealing its Spirit to be claimed by you. You can look around the arena to harvest some Jade Lotus in the pond, or check the back of the houses to find other materials like Aged Ginseng."
+    },
+    {
+      "fused_score": 0.44052076339721674,
+      "bm25_score": 0.0,
+      "dense_score": 0.6293153762817383,
+      "metadata": {
+        "h1_title": "Chapter 3 - White Snow, Ice Cold",
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md",
+        "chunk_index": 2,
+        "h2_title": "Chapter 3 Walkthrough Sections"
+      },
+      "document": "Chapter 3 of Black Myth: Wukong takes place in the frigid mountains of The New West, where the devious Yellowbrow has taken control of one of the Great Sage's six senses for his own ends."
+    },
+    {
+      "fused_score": 0.43749862313270566,
+      "bm25_score": 0.0,
+      "dense_score": 0.6249980330467224,
+      "metadata": {
+        "h2_title": "Chapter 5 Walkthrough Sections",
+        "source_file": "35.Chapter_5_-_Golden_Child,_Crimson_Blood.md",
+        "chunk_index": 2,
+        "h1_title": "Chapter 5 - Golden Child, Crimson Blood"
+      },
+      "document": "Chapter 5 of Black Myth: Wukong takes place in The Flaming Mountains, where lava flows and the paths are covered in ash. With the help of familiar faces, the Destined One treads the treacherous path to come face to face with the Bull King."
+    },
+    {
+      "fused_score": 0.43598611354827876,
+      "bm25_score": 0.0,
+      "dense_score": 0.6228373050689697,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Foothills Walkthrough",
+        "source_file": "42.Foothills_Walkthrough.md"
+      },
+      "document": "Chapter 6 of Black Myth: Wukong begins in the Foothills of Mount Huago with Zhu Bajie and the Destined One starting their ascent up the mountain after acquiring five of the Great Sage's relics. Below, you'll find a Walkthrough of the first major area of Mount Huaguo as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.43419309854507443,
+      "bm25_score": 0.0,
+      "dense_score": 0.6202758550643921,
+      "metadata": {
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "h1_title": "Walkthrough",
+        "source_file": "5.Walkthrough.md",
+        "chunk_index": 6
+      },
+      "document": "Chapter 1 of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.4337037682533264,
+      "bm25_score": 0.0,
+      "dense_score": 0.6195768117904663,
+      "metadata": {
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "h1_title": "Woods of Ember Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "Chapter 5 of Black Myth: Wukong begins in the Woods of Ember, with The Destined One and Zhu Bajie jumping straight into a fight. Below, you'll find a Walkthrough for the first major area of The Flaming Mountains called Woods of Ember, as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.4331925749778747,
+      "bm25_score": 0.0,
+      "dense_score": 0.6188465356826782,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "146.Bishui_Golden-Eyed_Beast.md",
+        "h1_title": "Bishui Golden-Eyed Beast"
+      },
+      "document": "Bishui Golden-Eyed Beast is a secret Yaoguai King boss hidden in Chapter 5 of Chapter 5 in Black Myth: Wukong. You can find this ferocious beast at the end of the hidden area, with its two types of elemental attacks making it a difficult fight."
+    },
+    {
+      "fused_score": 0.43092983961105347,
+      "bm25_score": 0.0,
+      "dense_score": 0.6156140565872192,
+      "metadata": {
+        "chunk_index": 2,
+        "h1_title": "Chapter 2 Walkthrough Sections",
+        "source_file": "13.Chapter_2_-_Yellow_Sand,_Desolate_Dusk.md"
+      },
+      "document": "Chapter 2 of Black Myth: Wukong takes place in the arid badlands of the Yellow Wind Ridge, where a mysterious Rat Sage has taken control of the region with his Yaoguai army."
+    },
+    {
+      "fused_score": 0.42896880507469176,
+      "bm25_score": 0.0,
+      "dense_score": 0.6128125786781311,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Black Wind Cave Walkthrough"
+      },
+      "document": "The Black Wind Cave is the final region of Chapter 2's Black Wind Mountain in Black Myth: Wukong. Though it is a short area, it will prove to be a challenging one as you go up against the greedy King of the Mountain. Below you'll find a guide to the progressing through the cave to the mountaintop, as well as how to defeat the boss of this area in his two forms, the Black Wind King and the Black Bear Guai."
+    },
+    {
+      "fused_score": 0.4285139799118042,
+      "bm25_score": 0.0,
+      "dense_score": 0.6121628284454346,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "chunk_index": 8,
+        "h2_title": "Walkthrough",
+        "h1_title": "Black Myth: Wukong Wiki Sections"
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.4284237325191498,
+      "bm25_score": 0.0,
+      "dense_score": 0.6120339035987854,
+      "metadata": {
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Forest of Wolves Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.4260339915752411,
+      "bm25_score": 0.0,
+      "dense_score": 0.6086199879646301,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "h1_title": "Crouching Tiger Temple Walkthrough",
+        "chunk_index": 3
+      },
+      "document": "The Crouching Tiger Temple is one of the two sub-regions you’ll need to explore in Chapter 2 of Black Myth Wukong in order to unlock the large sealed doors that lead to the end of the chapter. You can first reach this area by heading through the Sandgate Village and defeating the King of Flowing Sands and Second Rat Prince, taking the left path through the Valley of Despair and through a crack in the wall leading to a small canyon."
+    },
+    {
+      "fused_score": 0.2207210968808528,
+      "bm25_score": 0.7357369896028427,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "61.Lingxuzi.md",
+        "h1_title": "Lingxuzi",
+        "chunk_index": 1
+      },
+      "document": "Lingxuzi is a required Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located at the end of the Forest of Wolves, this towering Wolf Guai will be your first true test for taking on very strong and very large boss enemies."
+    },
+    {
+      "fused_score": 0.21540038266465378,
+      "bm25_score": 0.718001275548846,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "72.Earth_Wolf.md",
+        "h1_title": "Earth Wolf",
+        "chunk_index": 2
+      },
+      "document": "* Rewards: Earth Wolf Spirit"
+    },
+    {
+      "fused_score": 0.2152978017439006,
+      "bm25_score": 0.7176593391463353,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "429.Earth_Wolf_Spirit.md",
+        "h1_title": "Earth Wolf Spirit",
+        "h2_title": "Earth Wolf Fight",
+        "chunk_index": 4
+      },
+      "document": "The Earth Wolf fight is a challenging one. The Wolf is large, and it hits hard, not to mention it catches fire at some points throughout the battle. Here are the attacks you can expect to see when tussling with the Earth Wolf:"
+    },
+    {
+      "fused_score": 0.20330899784630266,
+      "bm25_score": 0.6776966594876755,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "475.Earth_Rakshasa_Spirit.md",
+        "h1_title": "Earth Rakshasa Spirit",
+        "chunk_index": 1
+      },
+      "document": "**Earth Rakshasa** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Earth Rakshasa offers up its Spirit for you to absorb, allowing you to use some of its powers for a short time. On this page, we will go over everything you need to know about Earth Rakshasa, including where to find it, how to defeat it, and what power its Spirit gives you."
+    },
+    {
+      "fused_score": 0.19138546680060803,
+      "bm25_score": 0.6379515560020268,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "345.Sunset_of_the_Nine_Skies.md",
+        "h1_title": "Sunset of the Nine Skies",
+        "chunk_index": 1
+      },
+      "document": "Sunset of the Nine Skies is one of the Drinks in Black Myth: Wukong. It is one of the trickier ones to find, located towards the end of The Webbed Hollow."
+    },
+    {
+      "fused_score": 0.18943222932347778,
+      "bm25_score": 0.6314407644115926,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "h1_title": "Yellow Sand Formation Walkthrough",
+        "h2_title": "Windseal Gate",
+        "chunk_index": 62
+      },
+      "document": "There are many small wells that dot the Yellow Sand Ridge area, but the one you need to seek out is located back in Sandgate Village. Head back to the area where you fought the Earth Wolf and rescued the Horse Guai who was tied up by the large statue."
+    },
+    {
+      "fused_score": 0.18943222932347778,
+      "bm25_score": 0.6314407644115926,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "h1_title": "Old Rattle-Drum Questline",
+        "h2_title": "Third Location - Sandgate Village",
+        "chunk_index": 9
+      },
+      "document": "There are many small wells that dot the Yellow Sand Ridge area, but the one you need to seek out is located back in Sandgate Village. Head back to the area where you fought the Earth Wolf and **rescued the Horse Guai** who was tied up by the large statue."
+    },
+    {
+      "fused_score": 0.18896838228846138,
+      "bm25_score": 0.6298946076282046,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "263.Earth_Spirit_Cap.md",
+        "h1_title": "Earth Spirit Cap",
+        "chunk_index": 1
+      },
+      "document": "The Earth Spirit Cap is a unique piece of Armor and Gear in Black Myth: Wukong. It comes with some basic defense, high Poison Resistance, and a unique ability that no other piece of armor has."
+    },
+    {
+      "fused_score": 0.18738621685407764,
+      "bm25_score": 0.6246207228469255,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "272.Back_Scratcher.md",
+        "h1_title": "Back Scratcher",
+        "chunk_index": 1
+      },
+      "document": "The Back Scratcher is one of the Curios items you can easily miss in Black Myth: Wukong, especially as it is actually located in a chapter you have already completed by the time you have access to it."
+    },
+    {
+      "fused_score": 0.18689919968542815,
+      "bm25_score": 0.6229973322847605,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "427.Wolf_Assassin_Spirit.md",
+        "h1_title": "Wolf Assassin Spirit",
+        "chunk_index": 1
+      },
+      "document": "**The Wolf Assassin** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Wolf Assassin offers up his Spirit that you can absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about the Wolf Assassin, including where to find him, how to defeat him, and what power his Spirit gives you."
+    },
+    {
+      "fused_score": 0.18494636775950216,
+      "bm25_score": 0.6164878925316739,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "242.Gray_Wolf_Mask.md",
+        "h1_title": "Gray Wolf Mask",
+        "chunk_index": 1
+      },
+      "document": "The Gray Wolf Mask is a unique piece of Armor and Gear in Black Myth: Wukong It comes with some basic defense, and a rather unique ability that no other piece of armor has."
+    },
+    {
+      "fused_score": 0.18283889202519638,
+      "bm25_score": 0.6094629734173213,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "475.Earth_Rakshasa_Spirit.md",
+        "h1_title": "Earth Rakshasa Spirit",
+        "h2_title": "Earth Rakshasa Fight",
+        "chunk_index": 4
+      },
+      "document": "Earth Rakshasa enemies are one of the more difficult overworld enemies in Black Myth: Wukong. They are armed with giant, metal shields akin to those of Spearbones and use them to perform a similar charge move. Unlike Spearbones, however, the Earth Rakshasa can also create an explosion of fire to damage you even further."
+    },
+    {
+      "fused_score": 0.1798690194569011,
+      "bm25_score": 0.5995633981896703,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "343.Pinebrew.md",
+        "h1_title": "Pinebrew",
+        "chunk_index": 1
+      },
+      "document": "Pinebrew is one of the Drinks in Black Myth: Wukong that you can find in the latter half of the game. Located after The New West, it has one of the more unique effects out of the entire collection of Drinks available."
+    },
+    {
+      "fused_score": 0.17788662262858937,
+      "bm25_score": 0.5929554087619646,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "h1_title": "Sandgate Village Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong's Chapter 2 begins at the outskirts of a Village in the Yellow Wind Ridge, which spreads out to reach multiple areas. Below you'll find a guide for the first major area of Yellow Wind Ridge: Sandgate Village, as well as how to defeat its many bosses that include Lang-Li-Guhh-Baw, the Earth Wolf, the King of Flowing Sands and his First and Second Rat Princes."
+    },
+    {
+      "fused_score": 0.17572668881975556,
+      "bm25_score": 0.5857556293991852,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "428.Rat_Archer_Spirit.md",
+        "h1_title": "Rat Archer Spirit",
+        "h2_title": "Rat Archer Location",
+        "chunk_index": 4
+      },
+      "document": "You will eventually find yourself in the Earth Wolf's arena. Take down the wolf and open the door to continue onward. As soon as you open the door, the Rat Archer and his minions will jump down and ambush you."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6676886558532715,
+      "bm25_score": 1.0,
+      "dense_score": 0.5252695083618164,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.5461303983836826,
+      "bm25_score": 0.4192855473059604,
+      "dense_score": 0.6004924774169922,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a9/Wukong_Sandgate_40.jpg",
+        "alt_text": "Wukong Sandgate 40.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a combat scene in a bleak, misty landscape. A large, monstrous creature labeled \"Earth Wolf\" stands over a player character who is on the ground amidst tall grass. In the background are leafless trees and the silhouettes of traditional East Asian-style buildings. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.5373622089716927,
+      "bm25_score": 0.46187022331460875,
+      "dense_score": 0.5697159171104431,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3f/Wukong_Sandgate_39.jpg",
+        "alt_text": "Wukong Sandgate 39.jpg"
+      },
+      "document": "This is a screenshot from a video game, capturing an intense combat scene. A warrior, seen from behind, is facing a large, monstrous creature labeled \"Earth Wolf\" that is leaping through the air to attack. The battle takes place in a bleak, outdoor environment with bare, gnarled trees and a traditional East Asian-style building in the background."
+    },
+    {
+      "fused_score": 0.5245252315831601,
+      "bm25_score": 0.4291781599761447,
+      "dense_score": 0.5653882622718811,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/13/Wukong_Sandgate_41.jpg",
+        "alt_text": "Wukong Sandgate 41.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game showing a combat scene. A player character is fighting a large, monstrous creature labeled \"Earth Wolf\" in a bleak, grassy landscape. In the background, there are gnarled, leafless trees and a traditional East Asian-style building under an overcast sky. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.5068684105706632,
+      "bm25_score": 0.4291781599761447,
+      "dense_score": 0.5401642322540283,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d0/Wukong_Sandgate_43.jpg",
+        "alt_text": "Wukong Sandgate 43.jpg"
+      },
+      "document": "This is a motion-blurred screenshot from a video game, capturing an intense combat scene. A warrior-like character on the right is facing a large, monstrous creature on the left that has a fiery, molten-rock appearance. A health bar at the bottom of the screen identifies the creature as \"Earth Wolf.\" The setting is a desolate landscape with gnarled, leafless trees and traditional East Asian-style buildings in the background under an overcast sky."
+    },
+    {
+      "fused_score": 0.48390093740126544,
+      "bm25_score": 0.40080818521648837,
+      "dense_score": 0.5195121169090271,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/22/Wukong_Sandgate_44.jpg",
+        "alt_text": "Wukong Sandgate 44.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat scene in a bleak, desolate landscape. The player's character is fighting a large, monstrous creature identified by a health bar as \"Earth Wolf.\" The setting features tall, dry grass, gnarled leafless trees, and traditional-style buildings under an overcast sky. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.47630204013287897,
+      "bm25_score": 0.3838906305134256,
+      "dense_score": 0.5159069299697876,
+      "metadata": {
+        "source_file": "409.Blood_of_the_Iron_Bull.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fb/Earth_Wolf_Pic.jpg",
+        "alt_text": "Earth Wolf Pic.jpg"
+      },
+      "document": "This video game screenshot captures an intense battle in a desolate, rocky landscape. A large, monstrous creature named \"Earth Wolf,\" which has a rock-like body with glowing orange fissures, is shown lunging forward in mid-attack. The motion blur and sparks flying from an impact on the creature's body indicate fast-paced action. The game's user interface, including the monster's health bar and player ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.37455129623413086,
+      "bm25_score": 0.0,
+      "dense_score": 0.5350732803344727,
+      "metadata": {
+        "alt_text": "Non Void Location.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/85/Non_Void_Location.jpg",
+        "source_file": "447.Non-Void_Spirit.md"
+      },
+      "document": "This is a video game screenshot depicting a snowy, atmospheric scene at an East Asian-style temple. In the foreground, a white, wolf-like creature with red markings on its fur stands on icy ground, facing a wide, snow-dusted stone staircase. The stairs lead up to a large building flanked by snow-covered bamboo trees, and a figure can be seen kneeling near a stone lantern to the right."
+    },
+    {
+      "fused_score": 0.360516345500946,
+      "bm25_score": 0.0,
+      "dense_score": 0.5150233507156372,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 46.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3587637603282928,
+      "bm25_score": 0.0,
+      "dense_score": 0.5125196576118469,
+      "metadata": {
+        "source_file": "61.Lingxuzi.md",
+        "alt_text": "Wukong Wolves 54.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bc/Wukong_Wolves_54.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle. A human character is in a low stance, facing a massive, horned monster covered in shaggy, greyish-white fur. The fight takes place on a stone-paved ground in a dark, forested area with traditional East Asian architecture in the background. The monster, identified by a health bar as \"Lingxuzi,\" has a glowing red weak point on its shoulder, and a streak of light suggests a fast-paced attack is in progress."
+    },
+    {
+      "fused_score": 0.3457814037799835,
+      "bm25_score": 0.0,
+      "dense_score": 0.49397343397140503,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/88/Wukong_BlackWind_38.jpg",
+        "alt_text": "Wukong BlackWind 38.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle in a dark, fiery setting. A player character in the foreground faces a colossal, monstrous black bear named \"Black Bear Guai,\" which is wreathed in flames. The battle takes place on rocky ground with a burning, temple-like building and gnarled trees in the background, all under a dark sky. The game's user interface, showing health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3429093837738037,
+      "bm25_score": 0.0,
+      "dense_score": 0.489870548248291,
+      "metadata": {
+        "source_file": "200.How_to_Unlock_the_Chapter_1_Secret_Area.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/00/Chapter_One_Secret_Area_%281%29.png",
+        "alt_text": "Chapter One Secret Area \\(1\\).png"
+      },
+      "document": "This is a screenshot from a video game set in a dark, misty forest clearing. A character, seen from behind and holding a staff, stands on a stone path looking up at a gnarled tree. The tree holds a statue-like figure of a robed, wolf-headed being. To the left is a traditional East Asian-style building, and an on-screen prompt reads \"Examine\"."
+    },
+    {
+      "fused_score": 0.3425433456897735,
+      "bm25_score": 0.0,
+      "dense_score": 0.4893476366996765,
+      "metadata": {
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "alt_text": "Wukong Bitter 56.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fc/Wukong_Bitter_56.jpg"
+      },
+      "document": "This computer-generated image depicts a scene in a snowy, mountainous location with traditional architecture in the background. In the foreground, a young, bald figure with elongated earlobes, dressed in a blue robe and a beaded necklace, holds up his hand. Behind him stand two other characters: an anthropomorphic pig-like creature with red eyes holding a weapon, and a more distant figure resembling a monkey warrior. A subtitle at the bottom reads, \"Buddha? Where is it?\"."
+    },
+    {
+      "fused_score": 0.3420538067817688,
+      "bm25_score": 0.0,
+      "dense_score": 0.48864829540252686,
+      "metadata": {
+        "alt_text": "Rat Governor.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a1/Rat_Governor.jpg",
+        "source_file": "434.Rat_Governor_Spirit.md"
+      },
+      "document": "This is a screenshot from a third-person action video game set in a desolate, rocky landscape. The player character, seen from behind, is confronting a large, wolf-like humanoid enemy that is holding an ornate staff. The environment features gnarled, leafless trees, a seated statue, and distant ruins, with the game's user interface visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.34181364774703976,
+      "bm25_score": 0.0,
+      "dense_score": 0.4883052110671997,
+      "metadata": {
+        "alt_text": "Wukong Wolves 50.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/49/Wukong_Wolves_50.jpg",
+        "source_file": "410.Mind_Core.md"
+      },
+      "document": "This is a screenshot from a video game, capturing a dynamic combat scene. A player character is engaged in a fight with a massive, grey-furred, wolf-like monster that has glowing red eyes. The confrontation takes place in a dimly lit, ruined courtyard with East Asian-style architecture. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.34027781486511227,
+      "bm25_score": 0.0,
+      "dense_score": 0.4861111640930176,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b4/Wukong_Bitter_67.jpg",
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "alt_text": "Wukong Bitter 67.jpg"
+      },
+      "document": "A warrior with monkey-like features, wearing ornate armor and holding a staff, stands in a snowy, mountainous landscape. The scene is dominated by massive stone sculptures carved into the rock, including a giant, laughing face and numerous seated figures. A traditional, snow-covered building is also visible, nestled into the mountainside."
+    },
+    {
+      "fused_score": 0.33982390761375425,
+      "bm25_score": 0.0,
+      "dense_score": 0.4854627251625061,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/85/Wukong_LowerHollow_56.jpg",
+        "alt_text": "Wukong LowerHollow 56.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle. In a dark and cavernous environment, a large, demonic boar-like monster with glowing red eyes and tusks lunges forward. The creature is identified by a health bar at the bottom of the screen as \"Zhu Bajie.\" The game's user interface, showing health, items, and abilities, is also visible."
+    },
+    {
+      "fused_score": 0.33898489475250243,
+      "bm25_score": 0.0,
+      "dense_score": 0.4842641353607178,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 63.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_LowerHollow_63.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a curved sword, is facing a large, black, boar-like creature with glowing eyes named \"Zhu Bajie\" in a dark, rocky, and wet environment. The user interface displays a tutorial for light and heavy attacks, along with the boss's health bar at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3389087915420532,
+      "bm25_score": 0.0,
+      "dense_score": 0.48415541648864746,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 54.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9e/Wukong_LowerHollow_54.jpg"
+      },
+      "document": "This is a screenshot from a third-person perspective video game set in a dark, rocky cavern. The player's character, wearing ornate armor, stands on ground covered in a thick, black, viscous liquid. In the distance, a large, shiny, monstrous creature named \"Zhu Bajie\" emerges from the liquid, appearing to be a boss enemy. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.33868807554244995,
+      "bm25_score": 0.0,
+      "dense_score": 0.48384010791778564,
+      "metadata": {
+        "source_file": "61.Lingxuzi.md",
+        "alt_text": "Wukong Wolves 47.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a1/Wukong_Wolves_47.jpg"
+      },
+      "document": "This video game screenshot captures a confrontation between a player character and a large, bipedal beast covered in shaggy white fur. The character, seen from behind, wields a staff and is running on a stone path in an environment with East Asian architecture, including a pagoda and bamboo trees. The game's user interface, displaying health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.12856231359082668,
+      "bm25_score": 0.4285410453027556,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Death.jpg",
+        "alt_text": "Wukong Death.jpg"
+      },
+      "document": "A figure with light-colored hair, dressed in black and gold attire, lies on their back in a dimly lit, rocky environment with reddish-brown earth. Small, white particles are floating around the figure's upper body."
+    },
+    {
+      "fused_score": 0.1257856641917881,
+      "bm25_score": 0.4192855473059604,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ac/Wukong_Sandgate_42.jpg",
+        "alt_text": "Wukong Sandgate 42.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a bleak, grassy landscape. A character, blurred by motion, stands over a large, defeated creature lying on the ground, which is identified by a health bar as \"Earth Wolf.\" Subtitles at the bottom of the screen show the creature pleading, \"Please, this is not necessary! Could you please untie me?\". The image includes a user interface with various icons and button prompts."
+    },
+    {
+      "fused_score": 0.1105030111148997,
+      "bm25_score": 0.368343370382999,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "429.Earth_Wolf_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f5/Earth_wolf_power.jpg",
+        "alt_text": "Earth wolf power.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, specifically showing the \"Spirits\" section. The player has selected an \"Epic\" spirit named \"Earth Wolf.\" The description indicates that its ability, \"Wild Rapture,\" is a high-cost charge attack. It also has a passive equipped effect that grants additional \"Focus on hit.\" The menu provides options to equip the spirit or watch a demo of the ability, while the player's character stats are displayed on the right."
+    },
+    {
+      "fused_score": 0.10264681885513716,
+      "bm25_score": 0.3421560628504572,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/22/Wukong_Thunderclap_16.jpg",
+        "alt_text": "Wukong Thunderclap 16.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a snowy courtyard with East Asian-style architecture. A large, curved red arrow points from the player character, who is holding a spear, towards a small, ornate chest located in a shadowed alcove to the left."
+    },
+    {
+      "fused_score": 0.0997270097938338,
+      "bm25_score": 0.332423365979446,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "242.Gray_Wolf_Mask.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/13/Gray_Wolf_Mask.jpg",
+        "alt_text": "Gray Wolf Mask.jpg"
+      },
+      "document": "This is a screenshot of a video game's equipment menu, displaying a piece of headgear called the \"Grey Wolf Mask.\" The item is of \"Uncommon\" rarity, provides 10 Defense, and has a unique effect that inflicts a damage bonus on enemies at critical health. A character model on the right is shown wearing the equipped mask, which resembles a white, snarling wolf."
+    },
+    {
+      "fused_score": 0.09578240913955645,
+      "bm25_score": 0.31927469713185486,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "22.Pagoda_Realm_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/70/Wukong_Pagoda_125.jpg",
+        "alt_text": "Wukong Pagoda 125.jpg"
+      },
+      "document": "This is a screenshot from a third-person perspective video game set in a snowy, mountainous environment with East Asian-style architecture. The player character, armed with a staff, is running through the snow towards a treasure chest, which is highlighted by a red dashed circle. The chest is located on a stone platform next to a large building."
+    },
+    {
+      "fused_score": 0.09091834586961574,
+      "bm25_score": 0.30306115289871915,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "33.Chapter_4_Secret_-_Purple_Cloud_Mountain_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8c/Wukong_PurpleCloud_38.jpg",
+        "alt_text": "Wukong PurpleCloud 38.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in an East Asian-style environment. The player character, wearing a green tunic and wielding a large weapon with a red, glowing effect, stands on a cobblestone path. In front of them is a large, open-sided wooden building, and a red dashed circle highlights a wooden chest located in the shadows underneath it."
+    },
+    {
+      "fused_score": 0.088296628089579,
+      "bm25_score": 0.29432209363193,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "61.Lingxuzi.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8c/Wukong_Wolves_53.jpg",
+        "alt_text": "Wukong Wolves 53.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, capturing a dynamic combat scene in a dark forest. A player character is fighting a large, spectral white wolf with glowing orange eyes. The image, filled with motion blur, shows the character mid-attack with a fiery weapon. The user interface is visible, displaying combat moves like \"Light Attack 'Moon Dance'\" and \"Heavy Attack 'Moon Chase',\" and identifying the enemy wolf as \"Lingxuzi\" above its health bar."
+    },
+    {
+      "fused_score": 0.08631793260941285,
+      "bm25_score": 0.2877264420313762,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "427.Wolf_Assassin_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e7/Wolf_Assassin_Power.jpg",
+        "alt_text": "Wolf Assassin Power.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game. The player is in the \"Spirits\" section, viewing the details of a \"Rare\" spirit called \"Wolf Assassin.\"\n\nThe description states that its ability, \"Soul Reaper,\" allows the player to take the form of the Wolf Assassin and throw knives. It also has a passive equipped effect that slightly increases the Critical Hit Chance. A video demo of the ability is playing on the screen, and the player has the option to equip it. Character stats and resources are visible on the right side of the screen."
+    },
+    {
+      "fused_score": 0.07809891410609919,
+      "bm25_score": 0.2603297136869973,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "158.Son_of_Stones.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/47/Foothills_Walkthrough_%2872%29.png",
+        "alt_text": "Foothills Walkthrough \\(72\\).png"
+      },
+      "document": "In a gloomy, mountainous landscape, a lone armored warrior confronts a colossal monster made of dark rock and earth. The giant creature, which has trees growing from its back, is coursed with cracks of glowing turquoise energy."
+    },
+    {
+      "fused_score": 0.07727609088861116,
+      "bm25_score": 0.25758696962870387,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "53.Snow_Fox_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/dc/Snow_Fox_Questline_.png",
+        "alt_text": "Snow Fox Questline .png"
+      },
+      "document": "A white wolf with a red-tipped tail is viewed from behind as it walks along a snow-covered wooden path in a forest. Ahead, a person wearing winter clothes sits in the snow beside the path, holding a round, patterned object. The scene is dimly lit by torches mounted on wooden posts."
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.07058603926302266,
+      "bm25_score": 0.2352867975434089,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "158.Son_of_Stones.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b1/Foothills_Walkthrough_%2875%29.png",
+        "alt_text": "Foothills Walkthrough \\(75\\).png"
+      },
+      "document": "In a lush, mountainous landscape under a dark, cloudy sky, a figure in ornate armor stands in a grassy area, facing a colossal creature. The beast appears to be made of rock and earth, with glowing turquoise energy emanating from it, while a thin bolt of energy streaks down from the sky in the background."
+    }
+  ]
+}

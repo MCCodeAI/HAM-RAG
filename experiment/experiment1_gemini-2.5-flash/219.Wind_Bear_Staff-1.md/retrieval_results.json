@@ -1,0 +1,511 @@
+{
+  "question": "Can you give me an introduction to the Wind Bear Staff in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "219.Wind_Bear_Staff-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8395427644252778,
+      "bm25_score": 1.0,
+      "dense_score": 0.7707753777503967,
+      "metadata": {
+        "source_file": "219.Wind_Bear_Staff.md",
+        "h1_title": "Wind Bear Staff",
+        "chunk_index": 1
+      },
+      "document": "The Wind Bear Staff is a Rare weapon in Black Myth: Wukong. It comes with solid stats, especially for the point in the game where you earn it. It is one of the best Weapons in the early game."
+    },
+    {
+      "fused_score": 0.7861053557548013,
+      "bm25_score": 0.9486305420110911,
+      "dense_score": 0.7164517045021057,
+      "metadata": {
+        "source_file": "219.Wind_Bear_Staff.md",
+        "h1_title": "Wind Bear Staff",
+        "h2_title": "Black Myth: Wukong Wind Bear Staff Location",
+        "chunk_index": 3
+      },
+      "document": "The Wind Bear Staff can be found in Chapter 1 - Black Wind Mountain upon defeating Black Bear Guai in Black Wind Mountain. This is a mandatory boss at the end of the chapter, so you can't miss him. When you load into Chapter 2, you will be able to craft it at a Shrine."
+    },
+    {
+      "fused_score": 0.6338953888363607,
+      "bm25_score": 0.7714839100662096,
+      "dense_score": 0.574928879737854,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "h1_title": "Black Wind Cave Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "The Black Wind Cave is the final region of Chapter 2's Black Wind Mountain in Black Myth: Wukong. Though it is a short area, it will prove to be a challenging one as you go up against the greedy King of the Mountain. Below you'll find a guide to the progressing through the cave to the mountaintop, as well as how to defeat the boss of this area in his two forms, the Black Wind King and the Black Bear Guai."
+    },
+    {
+      "fused_score": 0.45432026982307433,
+      "bm25_score": 0.0,
+      "dense_score": 0.6490289568901062,
+      "metadata": {
+        "h1_title": "Bronze Cloud Staff",
+        "chunk_index": 1,
+        "source_file": "217.Bronze_Cloud_Staff.md"
+      },
+      "document": "The Bronze Cloud Staff is another basic weapon you get at the beginning of Black Myth: Wukong. However, it is exclusive to the Deluxe Edition of the game. It comes with slightly improved stats compared to the Willow Wood Staff. Despite that, before long you will want to switch to one of the other Weapons when you get them due to its low damage."
+    },
+    {
+      "fused_score": 0.44891397953033446,
+      "bm25_score": 0.0,
+      "dense_score": 0.641305685043335,
+      "metadata": {
+        "h1_title": "Willow Wood Staff",
+        "source_file": "216.Willow_Wood_Staff.md",
+        "chunk_index": 1
+      },
+      "document": "The Willow Wood Staff is the basic weapon you get at the beginning of Black Myth: Wukong. It comes with standard stats, little damage, and overall isn't much use beyond the initial opening moments of the game. Before long you will want to switch to one of the other Weapons."
+    },
+    {
+      "fused_score": 0.446623957157135,
+      "bm25_score": 0.0,
+      "dense_score": 0.6380342245101929,
+      "metadata": {
+        "source_file": "218.Twin_Serpents_Staff.md",
+        "chunk_index": 1,
+        "h1_title": "Twin Serpents Staff"
+      },
+      "document": "The Twin Serpents Staff is an Uncommon weapon in Black Myth: Wukong. It comes with slightly improved stats compared to the Willow Wood Staff you are given at the beginning of the game. This will likely be your weapon of choice for most of the early game before you switch out to one of the other Weapons in Chapter 2 and beyond."
+    },
+    {
+      "fused_score": 0.4345212936401367,
+      "bm25_score": 0.0,
+      "dense_score": 0.6207447052001953,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "222.Cloud-Patterned_Stone_Staff.md",
+        "h1_title": "Cloud-Patterned Stone Staff"
+      },
+      "document": "The Cloud-Patterned Stone Staff is a Rare weapon in Black Myth: Wukong. It comes with solid stats, damage, and a decent, albeit easily outbeaten unique effect compared to the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.43061115741729733,
+      "bm25_score": 0.0,
+      "dense_score": 0.6151587963104248,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "234Stormflash_Loong_Staff.md",
+        "h1_title": "Stormflash Loong Staff"
+      },
+      "document": "The Stormflash Loong Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.4301768600940704,
+      "bm25_score": 0.0,
+      "dense_score": 0.6145383715629578,
+      "metadata": {
+        "source_file": "220.Loongwreathe_Staff.md",
+        "chunk_index": 1,
+        "h1_title": "Loongwreathe Staff"
+      },
+      "document": "The Loongwreathe Staff is a Epic weapon in Black Myth: Wukong. It comes with great stats, damage, and a solid unique effect if you use the Pillar Stance. It is one of the best Weapons in the early-to-mid game."
+    },
+    {
+      "fused_score": 0.42838296890258787,
+      "bm25_score": 0.0,
+      "dense_score": 0.6119756698608398,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Bishui Beast Staff",
+        "source_file": "231.Bishui_Beast_Staff.md"
+      },
+      "document": "The Bishui Beast Staff is a weapon in Black Myth: Wukong. It comes with solid stats and high critical hit chance, like the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.4275530099868774,
+      "bm25_score": 0.0,
+      "dense_score": 0.6107900142669678,
+      "metadata": {
+        "source_file": "224.Golden_Loong_Staff.md",
+        "h1_title": "Golden Loong Staff",
+        "chunk_index": 1
+      },
+      "document": "The Golden Loong Staff is an Mythical weapon in Black Myth: Wukong. It comes with solid stats, damage, and a decent, albeit easily outbeaten unique effect compared to the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.42636185288429257,
+      "bm25_score": 0.0,
+      "dense_score": 0.6090883612632751,
+      "metadata": {
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "h1_title": "Forest of Wolves Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.4249433040618896,
+      "bm25_score": 0.0,
+      "dense_score": 0.6070618629455566,
+      "metadata": {
+        "h1_title": "Staff of Blazing Karma",
+        "chunk_index": 1,
+        "source_file": "230.Staff_of_Blazing_Karma.md"
+      },
+      "document": "The Staff of Blazing Karma is a weapon in Black Myth: Wukong. It comes with solid stats, excellent defense and resistance, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.41657240986824035,
+      "bm25_score": 0.0,
+      "dense_score": 0.5951034426689148,
+      "metadata": {
+        "source_file": "235.Dark_Iron_Staff.md",
+        "chunk_index": 1,
+        "h1_title": "Dark Iron Staff"
+      },
+      "document": "The Dark Iron Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.4117051839828491,
+      "bm25_score": 0.0,
+      "dense_score": 0.5881502628326416,
+      "metadata": {
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3,
+        "source_file": "423.Spirit_Locations.md"
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.4107771754264831,
+      "bm25_score": 0.0,
+      "dense_score": 0.5868245363235474,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "226.Spikeshaft_Staff.md",
+        "h1_title": "Spikeshaft Staff"
+      },
+      "document": "The Spikeshaft Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.4078913867473602,
+      "bm25_score": 0.0,
+      "dense_score": 0.5827019810676575,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "chunk_index": 3,
+        "h1_title": "Sandgate Village Walkthrough"
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.40613425374031065,
+      "bm25_score": 0.0,
+      "dense_score": 0.5801917910575867,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "227.Chitin_Staff.md",
+        "h1_title": "Chitin Staff"
+      },
+      "document": "The Chitin Staff is a weapon in Black Myth: Wukong. It comes with high stats, damage, and a unique effect like many of the other Weapons in the game."
+    },
+    {
+      "fused_score": 0.4032859325408935,
+      "bm25_score": 0.0,
+      "dense_score": 0.5761227607727051,
+      "metadata": {
+        "source_file": "5.Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Walkthrough"
+      },
+      "document": "IGN's Walkthrough for Black Myth: Wukong will guide you through the legendary adventure of the Destined One, following in the footsteps of Sun Wukong and his Journey to the West, and features and in-depth walkthrough for every main chapter and region within, where to find treasure and gear, and how to seek out and defeat the many Yaoguai Bosses."
+    },
+    {
+      "fused_score": 0.4031607210636139,
+      "bm25_score": 0.0,
+      "dense_score": 0.5759438872337341,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Spider Celestial Staff",
+        "source_file": "228.Spider_Celestial_Staff.md"
+      },
+      "document": "The Spider Celestial Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7992676854133606,
+      "bm25_score": 1.0,
+      "dense_score": 0.7132395505905151,
+      "metadata": {
+        "source_file": "219.Wind_Bear_Staff.md",
+        "h1_title": "Wind Bear Staff",
+        "h2_title": "Black Myth: Wukong Wind Bear Staff Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f8/Wukong_BlackWind_32.jpg",
+        "alt_text": "Wukong BlackWind 32.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text describes the \"Wind Bear Staff,\" a powerful early-game weapon in the game \"Black Myth: Wukong.\" It explains that this weapon becomes available to craft after the player defeats a mandatory boss named \"Black Bear Guai\" in Chapter 1 at Black Wind Mountain.\n\nImage Summary:\nThis image is a screenshot from the game, visually depicting the boss battle mentioned in the text. It shows a player character facing a large, monstrous bear-like creature identified by an on-screen health bar as \"Black Bear Guai.\" The fight takes place in a fiery, rocky area, illustrating the encounter required to unlock the Wind Bear Staff.\n\nFollowing Text Summary:\nThe following text provides the specific crafting recipe for the Wind Bear Staff. It lists the required materials (1 Flame Ebongold, 4 Yaoguai Core, 8 Stone Spirit) and the cost in \"Will\" (8,100) needed to create the weapon at an in-game Shrine."
+    },
+    {
+      "fused_score": 0.6471393444757305,
+      "bm25_score": 0.7885559329127744,
+      "dense_score": 0.5865322351455688,
+      "metadata": {
+        "source_file": "67.Black_Bear_Guai.md",
+        "h1_title": "Black Bear Guai",
+        "h2_title": "Black Bear Guai Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f8/Wukong_BlackWind_32.jpg",
+        "alt_text": "Wukong BlackWind 32.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces the \"Black Bear Guai,\" a mandatory boss from a game titled \"Black Myth Wukong.\" This boss is described as a giant, fire-wielding bear, which is the second form of the Black Wind King. The guide warns that the boss uses powerful, wide-swinging attacks and that the fighting arena is hazardous, with several areas on fire.\n\nImage Summary:\nThis image depicts the \"Black Bear Guai Boss Fight\" described in the guide. A player character, holding a staff, confronts the massive, dark bear-like creature in a rocky arena lit by scattered fires. The presence of a health bar at the bottom of the screen labeled \"Black Bear Guai\" confirms this is a gameplay screenshot of the boss encounter.\n\nFollowing Text Summary:\nThe following text provides a detailed strategy guide for defeating the Black Bear Guai. It describes the boss's various attacks, such as teleporting, swiping, and slamming. The guide highlights a critical phase change where the bear engulfs itself in fire, enhancing its attacks. It advises players on when to attack, how to dodge, and suggests using items like a \"Fireproof Mantle\" to mitigate fire damage, ultimately leading to the boss's defeat."
+    },
+    {
+      "fused_score": 0.6409402319366594,
+      "bm25_score": 0.7710740395966039,
+      "dense_score": 0.5851686000823975,
+      "metadata": {
+        "source_file": "390.Flame_Ebongold.md",
+        "h1_title": "Flame Ebongold",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b8/Flame_Ebongold.jpg",
+        "alt_text": "Flame Ebongold.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"Flame Ebongold\" as a unique crafting material from the game \"Black Myth: Wukong.\" It is used to craft special weapons and armor, such as the Wind Bear Staff, which become available after defeating a boss.\n\nImage Summary:\nThis image displays the \"Flame Ebongold\" item within the game's inventory screen. The item is highlighted, showing it is a \"Rare\" and \"Special Crafting Material\" used for making weapons. The player currently possesses one of this item, which is visually represented as an ornate, golden statuette on a dark, gnarled stand.\n\nFollowing Text Summary:\nThis text explains how to acquire the Flame Ebongold: the player must defeat a boss named \"Black Bear Guai\" in the Black Wind Cave. It also directs the reader to other game guides for finding more items, weapons, and gear."
+    },
+    {
+      "fused_score": 0.6137008850727355,
+      "bm25_score": 0.6998878137780146,
+      "dense_score": 0.5767636299133301,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "h1_title": "Sandgate Village Walkthrough",
+        "h2_title": "Village Entrance",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a2/Wukong_Sandgate_10.jpg",
+        "alt_text": "Wukong Sandgate 10.jpg"
+      },
+      "document": "**Preceding Text Summary:**\nThe text is from a walkthrough for the \"Village Entrance\" section of a game. It introduces the second chapter, set in Yellow Wind Ridge, and lists new items available for purchase at the area's shrines using a currency called \"Will\".\n\n**Image Summary:**\nThis image displays the in-game crafting menu for a \"Rare\" weapon called the \"Wind Bear Staff.\" It shows the staff's statistics, its unique effect, and the required crafting materials, which include \"Flame Ebongold,\" \"Yaoguai Core,\" \"Stone Spirit,\" and \"Will.\" The purpose is to visually present this new craftable weapon to the player.\n\n**Following Text Summary:**\nThe text confirms that the player can now craft the \"Wind Bear Staff\" shown in the image, using an ingredient from a previous boss. It then guides the player to explore the area beyond the shrine to find items and meet a character who gives them a new quest."
+    },
+    {
+      "fused_score": 0.6073136787826012,
+      "bm25_score": 0.6508163946251705,
+      "dense_score": 0.5886696577072144,
+      "metadata": {
+        "source_file": "67.Black_Bear_Guai.md",
+        "h1_title": "Black Bear Guai",
+        "h2_title": "Black Bear Guai Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Wukong_BlackWind_35.jpg",
+        "alt_text": "Wukong BlackWind 35.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Black Bear Guai,\" a mandatory boss in the game \"Black Myth Wukong.\" This giant bear is the second form of the Black Wind King and utilizes powerful physical attacks and fire magic. The guide details its attack patterns, such as wide swipes, foot slams, and teleporting charges. It advises players to attack during the boss's recovery periods and warns that at half health, the bear will engulf itself and the arena in flames, making the fight more dangerous.\n\nImage Summary:\nThis image is a screenshot from the \"Black Bear Guai\" boss fight. It depicts a player character engaged in close-quarters combat with the massive, dark-furred bear. The player is unleashing a bright, magical attack on the boss's leg. The setting is a rocky, outdoor arena littered with fires, and a large tree in the background is also burning, visually confirming the hazardous, fiery environment described in the guide. The health bar at the bottom explicitly identifies the boss as the \"Black Bear Guai.\"\n\nFollowing Text Summary:\nThe text continues the boss fight guide, providing advanced strategies for the bear's enraged, fiery phase. It suggests using specific abilities like \"Cloud Step\" to evade explosive attacks and \"Immobilize\" to interrupt combos. The guide also mentions that the player can use fire-based abilities against the boss. It emphasizes careful stamina management and positioning to avoid fire hazards. The text concludes by describing the boss's defeat and the acquisition of the \"Craving Eyes Relic.\""
+    },
+    {
+      "fused_score": 0.6065835901089653,
+      "bm25_score": 0.5848343597478817,
+      "dense_score": 0.615904688835144,
+      "metadata": {
+        "source_file": "221.Rat_Sage_Staff.md",
+        "h1_title": "Rat Sage Staff",
+        "h2_title": "Black Myth: Wukong Rat Sage Staff Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Wukong_Yellow_56.jpg",
+        "alt_text": "Wukong Yellow 56.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Rat Sage Staff,\" an Epic weapon in the game \"Black Myth: Wukong.\" It details the weapon's stats and unique sand-whirlwind effect. To acquire this staff, the player must defeat a mandatory boss named Yellow Wind Sage at the end of Chapter 2, located in Yellow Wind Ridge.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle against the \"Yellow Wind Sage,\" whose name is visible on the health bar. The player character is shown facing this large, imposing enemy in a sandy, cavernous environment. This visual illustrates the mandatory encounter that, according to the text, rewards the player with the Rat Sage Staff.\n\nFollowing Text Summary:\nThe text explains an alternative method for acquiring the Rat Sage Staff: crafting. It lists the specific materials and currency required for crafting the weapon at in-game Shrines. The section concludes by directing readers to other guides for finding different items within the game."
+    },
+    {
+      "fused_score": 0.5941327135600294,
+      "bm25_score": 0.6376963591700282,
+      "dense_score": 0.5754625797271729,
+      "metadata": {
+        "source_file": "67.Black_Bear_Guai.md",
+        "h1_title": "Black Bear Guai",
+        "h2_title": "Black Bear Guai Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d5/Wukong_BlackWind_34.jpg",
+        "alt_text": "Wukong BlackWind 34.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Black Bear Guai, a mandatory boss in the game \"Black Myth Wukong.\" This giant, fire-wielding bear is the second form of the Black Wind King. The guide begins by describing the boss's large size, powerful swings, and its ability to teleport. It details several of its close-range attacks, such as swipes, foot slams, and belly flops, warning the player that the fiery arena and the boss's size make the fight challenging.\n\nImage Summary:\nThis image captures a moment from the \"Black Bear Guai\" boss fight described in the text. A player character is seen facing the large, dark bear-like creature, which is in the middle of a powerful, sweeping attack, visualized by a large, arcing trail of orange fire and motion blur. The setting is a rocky, outdoor area with fires burning on the ground, consistent with the guide's description of the arena. The user interface at the bottom confirms the identity of the boss as \"Black Bear Guai.\"\n\nFollowing Text Summary:\nThe text continues the boss fight guide, offering strategies for defeating the Black Bear Guai. It advises on when to attack and describes a second phase where the boss engulfs itself in flames, making its attacks more dangerous and adding fire explosions to its slams. The guide suggests using specific items and abilities to counter the fire damage and evade attacks. It concludes by describing the boss's defeat and the reward the player receives."
+    },
+    {
+      "fused_score": 0.5822785551718596,
+      "bm25_score": 0.6054070179236344,
+      "dense_score": 0.5723663568496704,
+      "metadata": {
+        "source_file": "67.Black_Bear_Guai.md",
+        "h1_title": "Black Bear Guai",
+        "h2_title": "Black Bear Guai Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e6/Wukong_BlackWind_41.jpg",
+        "alt_text": "Wukong BlackWind 41.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Black Bear Guai, a mandatory boss in the game \"Black Myth Wukong.\" It is the second form of the Black Wind King, appearing as a giant bear that uses fire. The guide details the boss's initial attack patterns, which include large swings, teleportation, and various close-range combos. It advises players to attack during the boss's recovery periods after large slams and notes that at half health, the boss will roar and engulf itself in flames, starting a new phase of the fight.\n\nImage Summary:\nThis image is a screenshot from the \"Black Bear Guai\" boss fight. It depicts the moment the large, bear-like boss becomes engulfed in flames, as described in the text. The arena is fiery and chaotic, and the boss's health bar is visible at the bottom of the screen. This visual illustrates the transition into the second, more dangerous phase of the battle where the boss's attacks are enhanced with fire.\n\nFollowing Text Summary:\nThis text provides a guide for the second phase of the fight, after the Black Bear Guai is engulfed in flames. It recommends using a \"Fireproof Mantle\" for protection. The boss's attacks are now imbued with fire and create explosions, making dodging crucial. The guide suggests using specific abilities like \"Cloud Step\" and \"Red Waves\" to evade damage and counter-attack. The text concludes by describing the boss's defeat and the reward obtained."
+    },
+    {
+      "fused_score": 0.43433161973953244,
+      "bm25_score": 0.0,
+      "dense_score": 0.6204737424850464,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Willow_Wood_Staff.jpg",
+        "source_file": "216.Willow_Wood_Staff.md",
+        "h1_title": "Willow Wood Staff",
+        "alt_text": "Willow Wood Staff.jpg",
+        "h3_title": "",
+        "h2_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe Willow Wood Staff is the basic starting weapon in the game \"Black Myth: Wukong.\" It is described as having low damage (30), no critical hit bonus, and no unique effects, making it useful only for the very beginning of the game before being replaced.\n\nImage Summary:\nThis image displays the \"Willow Wood Staff\" within the game's \"Equipment\" menu. A monkey-like character is shown holding the staff, while an information panel confirms its name, \"Common\" rarity, and 30 attack power. An in-game description further reinforces that the weapon is not very powerful, aligning with the context that it is a basic starting item.\n\nFollowing Text Summary:\nThe staff is given to the player at the start of the game and cannot be crafted. However, it can be used as a material to craft a variety of other weapons at Shrines throughout the game, which requires \"Will\" and other crafting materials. The text also directs players to other guides for different in-game items."
+    },
+    {
+      "fused_score": 0.4219893395900726,
+      "bm25_score": 0.0,
+      "dense_score": 0.6028419137001038,
+      "metadata": {
+        "h1_title": "Loongwreathe Staff",
+        "h2_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/50/Loongwreathe_Staff.jpg",
+        "h3_title": "",
+        "source_file": "220.Loongwreathe_Staff.md",
+        "alt_text": "Loongwreathe Staff.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Loongwreathe Staff,\" an Epic weapon from the game *Black Myth: Wukong*. It is described as a powerful weapon for the early-to-mid game, featuring 70 damage and a unique effect that boosts the damage of attacks made while using the \"Pillar Stance.\"\n\nImage Summary:\nThis image displays the in-game crafting menu for the \"Loongwreathe Staff.\" It visually confirms the staff's \"Epic\" rarity and 70 attack power. The menu details the staff's unique effect, which \"moderately increases the Damage dealt by all Pillar Stance moves.\" It also shows the materials needed for crafting, indicating the player has \"Insufficient Materials.\" A character model wearing a mask is shown holding the ornate staff.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.4181894779205322,
+      "bm25_score": 0.0,
+      "dense_score": 0.5974135398864746,
+      "metadata": {
+        "source_file": "231.Bishui_Beast_Staff.md",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Bishui_Cave_Walkthrough_%2844%29.png",
+        "h2_title": "Black Myth: Wukong Bishui Beast Staff Location",
+        "alt_text": "Bishui Cave Walkthrough \\(44\\).png",
+        "h1_title": "Bishui Beast Staff"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces the Bishui Beast Staff, a weapon in the game \"Black Myth: Wukong\" with high damage and critical hit chance. It states that to acquire this staff, the player must go to the Bishui Cave in Chapter 5 and defeat the Bishui Golden-Eyed Beast.\n\nImage Summary:\nThis image visually depicts the boss battle described in the text. In a dark, icy cavern identified as the Bishui Cave, a large, monstrous creature, the Bishui Golden-Eyed Beast, lunges aggressively towards a smaller, player-controlled character. This encounter is the primary method for obtaining the Bishui Beast Staff.\n\nFollowing Text Summary:\nThe following text describes an alternative method for acquiring the Bishui Beast Staff: crafting. It lists the required materials, which include a \"Bishui Beast Bit\"—a component presumably obtained from defeating the beast shown in the image—along with other resources like Refined Iron Sand, Yaoguai Cores, and Will."
+    },
+    {
+      "fused_score": 0.4176439046859741,
+      "bm25_score": 0.0,
+      "dense_score": 0.5966341495513916,
+      "metadata": {
+        "h3_title": "",
+        "alt_text": "Loongwreathe Staff .jpg",
+        "h1_title": "Weapons",
+        "source_file": "215.Weapons.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d9/Loongwreathe_Staff_.jpg",
+        "h2_title": "Black Myth: Wukong Weapons Locations"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a guide on weapons in the game *Black Myth: Wukong*. It explains that players can unlock and craft new weapons by defeating bosses and gathering materials. The text then sets up a table that will list all the weapons from \"Chapter 1: Black Cloud, Red Fire Map,\" detailing their stats, effects, and unlock requirements.\n\nImage Summary:\nThis image is a screenshot from the game, displaying an ornate staff-like weapon with a dragon-like creature coiled around its top. In the background, a shadowy, monkey-like character is visible. To the right, a column of icons and numbers represents the weapon's in-game statistics. Given the context, this image serves as a visual example of a weapon and its stats, likely corresponding to the first entry in the weapon list introduced by the preceding text.\n\nFollowing Text Summary:\nThere is no following text, which indicates that this image is placed at the very beginning of the detailed weapon list, immediately after the table headers."
+    },
+    {
+      "fused_score": 0.41662710905075073,
+      "bm25_score": 0.0,
+      "dense_score": 0.5951815843582153,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_Bamboo_42.jpg",
+        "source_file": "218.Twin_Serpents_Staff.md",
+        "h3_title": "",
+        "h1_title": "Twin Serpents Staff",
+        "alt_text": "Wukong Bamboo 42.jpg",
+        "h2_title": "Black Myth: Wukong Twin Serpents Staff Location"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Twin Serpents Staff,\" an Uncommon weapon in the game \"Black Myth: Wukong.\" It is an early-game weapon with a special effect that increases the damage of light attack combo finishers, an effect that is enhanced when fighting in water. The text explicitly states that this staff is obtained by defeating a mandatory boss named \"Whiteclad Noble\" in Chapter 1.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle mentioned in the preceding text. The scene shows a character identified by a health bar as \"Whiteclad Noble\" partially submerged in turbulent water. This visual illustrates the location and the specific enemy that must be defeated to acquire the Twin Serpents Staff.\n\nFollowing Text Summary:\nThe text provides an alternative method for acquiring the Twin Serpents Staff: crafting. It lists the necessary materials (1 Jade Fang, 8 Stone Spirit) and the required amount of a resource called \"Will\" (2,700). The text concludes by directing readers to other guides for finding more items within the game."
+    },
+    {
+      "fused_score": 0.4033440113067627,
+      "bm25_score": 0.0,
+      "dense_score": 0.5762057304382324,
+      "metadata": {
+        "h1_title": "Black Wind King",
+        "h3_title": "",
+        "source_file": "66.Black_Wind_King.md",
+        "h2_title": "Black Wind King Boss Fight and Guide",
+        "alt_text": "Wukong BlackWind 17.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/df/Wukong_BlackWind_17.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide for the \"Black Wind King\" boss fight in the game \"Black Myth Wukong.\" It details the boss's various attacks, which include spear thrusts, flame-breathing, and transforming into a wisp of black wind. The guide offers strategies for dodging and countering these moves, advising the player on when to attack and when to use specific abilities like the \"Red Tides Spell\" as the fight progresses.\n\nImage Summary:\nThis image captures a moment from the described boss fight against the Black Wind King. A monkey-like character, rendered with a translucent, glowing effect, is shown in a dynamic, mid-air lunge, attacking another figure with a staff. This visual effect likely illustrates the use of a special spell or ability, such as the \"dash attack\" mentioned in the guide, as the player character battles the boss in a dark, cavernous environment.\n\nFollowing Text Summary:\nAfter the fight, the Black Wind King is defeated but not killed; he retreats while vowing to face the player again in his true form. In his retreat, he leaves behind some of his Black Wind, which is then given to the player as a new spell reward called \"Cloud Step.\""
+    },
+    {
+      "fused_score": 0.403333455324173,
+      "bm25_score": 0.0,
+      "dense_score": 0.5761906504631042,
+      "metadata": {
+        "h3_title": "",
+        "alt_text": "Wukong BlackWind 13.jpg",
+        "h1_title": "Black Wind King",
+        "source_file": "66.Black_Wind_King.md",
+        "h2_title": "Black Wind King Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/13/Wukong_BlackWind_13.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Black Wind King, a mandatory boss in Chapter 1 of \"Black Myth Wukong.\" It sets up the \"Black Wind King Boss Fight and Guide\" by describing his location in Black Wind Cave and his initial attacks. These moves include a jumping spear thrust powered by the \"Black Wind\" and a two-spin spear attack that leaves him vulnerable.\n\nImage Summary:\nThis image, from a guide for the Black Wind King boss fight, depicts a combat scene against the titular boss. The Black Wind King, a large muscular figure, is shown in the middle of an attack, while a powerful, swirling white visual effect, representing the \"Black Wind\" mentioned in the text, dominates the right side of the frame. This screenshot serves to visually illustrate one of the boss's signature wind-based abilities described in the guide.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, detailing the Black Wind King's advanced attacks. These include a three-slash combo with a wind-empowered spear, a close-range fire breath, a staggering kick, and transforming into a \"wisp-like\" form of the Black Wind to perform dash attacks. The guide provides strategies for countering these moves, especially as the boss becomes more aggressive, and explains that upon defeat, he retreats and grants the player the \"Cloud Step\" spell."
+    },
+    {
+      "fused_score": 0.402501368522644,
+      "bm25_score": 0.0,
+      "dense_score": 0.5750019550323486,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Cloud-Patterned Stone Staff Location",
+        "h3_title": "",
+        "h1_title": "Cloud-Patterned Stone Staff",
+        "alt_text": "Wukong Shigandang 2.jpg",
+        "source_file": "222.Cloud-Patterned_Stone_Staff.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/60/Wukong_Shigandang_2.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text describes a weapon called the \"Cloud-Patterned Stone Staff\" from the game \"Black Myth: Wukong.\" It details the weapon's statistics and unique effects. To acquire this staff, the text explains that a player must defeat a character named Shigandang at a location called Fright Cliff - Rock Clash Platform.\n\nImage Summary:\nThis image displays a large, aggressive-looking monster made of rock, set in a dry, mountainous landscape. The creature is identified by the name \"Shigandang\" in text at the bottom of the frame. Based on the context, this image shows the specific enemy that must be defeated to obtain the Cloud-Patterned Stone Staff, as described in the accompanying text.\n\nFollowing Text Summary:\nThe following text provides an alternative method for obtaining the Cloud-Patterned Stone Staff: crafting. It lists the specific materials and in-game currency required for this process. The text concludes by directing the reader to other guides for finding different items within the game."
+    },
+    {
+      "fused_score": 0.4021164715290069,
+      "bm25_score": 0.0,
+      "dense_score": 0.5744521021842957,
+      "metadata": {
+        "alt_text": "Wukong Turtle 35.jpg",
+        "h3_title": "",
+        "h2_title": "",
+        "source_file": "397.Mountain-Shaking_Claw.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9d/Wukong_Turtle_35.jpg",
+        "h1_title": "Mountain-Shaking Claw"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a unique crafting material in the game \"Black Myth: Wukong\" called the \"Mountain-Shaking Claw.\" To obtain this item, which is used to craft the Golden Loong Staff, the player must defeat a boss named Cyan Loong.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle described in the text. The player character is in the foreground, facing a large, dark, monstrous creature identified by its health bar as \"Cyan Loong.\" The fight takes place in a stormy, desolate landscape, and this encounter is necessary to acquire the \"Mountain-Shaking Claw\" material.\n\nFollowing Text Summary:\nThe text serves as a navigational guide, directing the reader to other resources and guides for \"Black Myth: Wukong,\" covering topics like weapons, armor, and various other in-game items."
+    },
+    {
+      "fused_score": 0.4017232298851013,
+      "bm25_score": 0.0,
+      "dense_score": 0.5738903284072876,
+      "metadata": {
+        "source_file": "66.Black_Wind_King.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d5/Wukong_BlackWind_10.jpg",
+        "h2_title": "Black Wind King Boss Fight and Guide",
+        "alt_text": "Wukong BlackWind 10.jpg",
+        "h3_title": "",
+        "h1_title": "Black Wind King"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Black Wind King, a mandatory boss in \"Black Myth Wukong.\" It serves as a guide for the first phase of the fight, detailing the boss's attacks in his human form. These attacks include a jumping spear thrust, spear spins, a three-slash combo, a close-range flame breath, and a staggering kick followed by a charge.\n\nImage Summary:\nThis image from the \"Black Wind King Boss Fight and Guide\" illustrates a specific attack phase. The boss, as indicated by the health bar and the dialogue \"I am the Black Wind!\", has transformed into a swirling vortex of black wind. This visual depicts the moment described in the text when the boss becomes a \"wisp-like thing that floats around the arena\" before launching an attack.\n\nFollowing Text Summary:\nThe text describes the more difficult phase of the boss fight. The Black Wind King transforms into a wisp of wind to perform quick dash attacks and can reappear in a large explosion. As his health lowers, he becomes more aggressive, disappearing and reappearing mid-combo. The guide suggests specific counters and spells to defeat him, after which he retreats, leaving behind the power for a new spell called \"Cloud Step.\""
+    },
+    {
+      "fused_score": 0.4003409385681152,
+      "bm25_score": 0.0,
+      "dense_score": 0.5719156265258789,
+      "metadata": {
+        "h1_title": "Cloud-Patterned Stone Staff",
+        "h3_title": "",
+        "source_file": "222.Cloud-Patterned_Stone_Staff.md",
+        "h2_title": "",
+        "alt_text": "Cloud-Patterned Stone Staff 2.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/65/Cloud-Patterned_Stone_Staff_2.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a \"Rare\" weapon from the game \"Black Myth: Wukong\" called the \"Cloud-Patterned Stone Staff.\" It details the weapon's statistics, including 60 damage and 30 defense, and its unique effect, which moderately increases the damage of charged heavy attacks.\n\nImage Summary:\nThis image is a screenshot from a video game's equipment menu, visually presenting the \"Cloud-Patterned Stone Staff\" mentioned in the document title and preceding text. The screen confirms the weapon's stats (60 Attack, 30 Defense) and its unique effect. A character model on the right is shown holding the staff, and a list of other weapons is visible on the left.\n\nFollowing Text Summary:\nThere is no following text to provide additional context."
+    },
+    {
+      "fused_score": 0.40028594732284545,
+      "bm25_score": 0.0,
+      "dense_score": 0.5718370676040649,
+      "metadata": {
+        "source_file": "66.Black_Wind_King.md",
+        "h2_title": "Black Wind King Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/ba/Wukong_BlackWind_15.jpg",
+        "h1_title": "Black Wind King",
+        "alt_text": "Wukong BlackWind 15.jpg",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Black Wind King, a mandatory boss in \"Black Myth Wukong.\" It provides a detailed guide for the first phase of the fight, where the player faces his powerful human form in the Black Wind Cave. The guide describes his various attacks, such as spear thrusts, flame breath, and wind-based moves, and advises on strategies to counter them, noting that the boss becomes more aggressive after losing half his health.\n\nImage Summary:\nThis image is a screenshot from the \"Black Wind King\" boss fight, illustrating the guide's content. It shows a player character in the foreground dodging an attack from the large, humanoid Black Wind King in a dark, cave-like setting. The boss's health bar is about half-depleted, a point in the fight the text identifies as a shift to more aggressive attacks. Dialogue from the boss, \"Burn, rob, and kill. Such are the deeds of you monkeys,\" is displayed at the bottom, capturing a moment of the intense combat described in the guide.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, detailing the Black Wind King's more complex combos in his aggressive phase. It recommends using specific spells to counter his teleportation attacks. The guide concludes by describing the boss's defeat, where he retreats to his true form, leaving behind the \"Cloud Step\" spell as a reward for the player."
+    }
+  ]
+}

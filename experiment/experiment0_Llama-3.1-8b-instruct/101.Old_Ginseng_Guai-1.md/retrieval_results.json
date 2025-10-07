@@ -1,0 +1,805 @@
+{
+  "question": "How do you defeat the boss Old Ginseng Guai in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "llama-3.1-8b-instruct"
+  },
+  "filename": "101.Old_Ginseng_Guai-1.md",
+  "difficulty": "2",
+  "doc_difficulty": "2",
+  "text_results": [
+    {
+      "fused_score": 0.8104279875755309,
+      "bm25_score": 1.0,
+      "dense_score": 0.7291828393936157,
+      "metadata": {
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "h1_title": "Old Ginseng Guai Spirit",
+        "chunk_index": 1
+      },
+      "document": "**Old Ginseng Guai** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Old Ginseng Guai offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about Old Ginseng Guai, including where to find him, how to defeat him, and what power his Spirit gives you."
+    },
+    {
+      "fused_score": 0.6919468537219919,
+      "bm25_score": 0.7400156310030349,
+      "dense_score": 0.6713459491729736,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "h1_title": "Old Ginseng Guai",
+        "chunk_index": 1
+      },
+      "document": "The Old Ginseng Guai is an optional miniboss fight that you can encounter in Chapter 3 of Black Myth Wukong. This Yaoguai Chief hides underground disguised as an innocent plant, and must be plucked in the Valley of Ecstasy."
+    },
+    {
+      "fused_score": 0.6569449705957977,
+      "bm25_score": 0.667269482572744,
+      "dense_score": 0.6525201797485352,
+      "metadata": {
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "h1_title": "Old Ginseng Guai Spirit",
+        "h2_title": "Old Ginseng Guai Fight",
+        "chunk_index": 4
+      },
+      "document": "The Old Ginseng Guai battles similarly to the regular Ginseng enemies you will have faced throughout your adventure so far. In addition to the swipes and poison damage, however, the Old Ginseng Guai has one other unique move up his sleeve. At multiple points throughout the battle, Old Ginseng Guai will thrust his hands into the ground, spreading roots over the battlefield. When he pulls his arms back out, several other Ginsenling enemies will rise from the ground as well."
+    },
+    {
+      "fused_score": 0.5951081306509853,
+      "bm25_score": 0.47734448339299423,
+      "dense_score": 0.6455782651901245,
+      "metadata": {
+        "source_file": "203.How_to_Defeat_the_Stone_Vanguard_With_Another_Boss.md",
+        "h1_title": "How to Defeat the Stone Vanguard With Another Boss",
+        "chunk_index": 1
+      },
+      "document": "Black Myth Wukong features a staggering amount of tough bosses to defeat, but often hides some secret weakpoints and strategies to defeat them. The Stone Vanguard boss in Chapter 2 in particular has one big weakness - the ability to summon a second boss to defeat him for you! This page contains information on how to summon the Shigandang Yaoguai King boss to defeat the Stone Vanguard for you."
+    },
+    {
+      "fused_score": 0.5887937027299399,
+      "bm25_score": 0.5117646714329703,
+      "dense_score": 0.6218061447143555,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "h1_title": "Old Ginseng Guai",
+        "h2_title": "Where to Find The Old Ginseng Guai",
+        "h3_title": "Old Ginseng Guai Miniboss Fight and Guide",
+        "chunk_index": 14
+      },
+      "document": "Stick to staying in safe spots to keep using Thrust Stance out of the range of his roots, or Pillar Stance above him, and look for his many openings when he tumbles to the ground to press the attack, and he'll fall before long, granting you both the **Old Ginseng Guai Spirit** , Millenium Ginseng Seeds to give to Chen Loong, and the **Ginseng Cape** to wear."
+    },
+    {
+      "fused_score": 0.46787035465240473,
+      "bm25_score": 0.0,
+      "dense_score": 0.6683862209320068,
+      "metadata": {
+        "chunk_index": 11,
+        "h2_title": "Mad Tiger Fight",
+        "h1_title": "Mad Tiger Spirit",
+        "source_file": "476.Mad_Tiger_Spirit.md"
+      },
+      "document": "Some bosses in Black Myth: Wukong can be handled with pure aggression, but this is not one of them. Choosing your moments wisely is imperative in this fight, and try not to get greedy. If you've got one hit left in your combo, but the boss is recovering, leave it. Retreat and attack again once the Mad Tiger is done with its next combo."
+    },
+    {
+      "fused_score": 0.4398727178573608,
+      "bm25_score": 0.0,
+      "dense_score": 0.6283895969390869,
+      "metadata": {
+        "h1_title": "Guangmou",
+        "chunk_index": 1,
+        "source_file": "63.Guangmou.md"
+      },
+      "document": "Guangmou is a required Yaoguai Chief miniboss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located along the main path through the Bamboo Grove, this boss is a ranged fighter who moves quickly to evade you while filling you with poison strikes."
+    },
+    {
+      "fused_score": 0.4391965508460998,
+      "bm25_score": 0.0,
+      "dense_score": 0.6274236440658569,
+      "metadata": {
+        "source_file": "55.Boss_List_and_Guides.md",
+        "h1_title": "Boss List and Guides",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong will have you retracing the journey of Sun Wukong, and along the way you'll face an overwhelming amount of deadly Yaoguai Bosses that are as dangerous as they are formidable. This page lists all known Yaoguai Chief and Yaoguai King Bosses found in Black Myth: Wukong, including where to find secret bosses and strategies to defeat them."
+    },
+    {
+      "fused_score": 0.4387925028800964,
+      "bm25_score": 0.0,
+      "dense_score": 0.626846432685852,
+      "metadata": {
+        "h1_title": "The Great Sage's Broken Shell",
+        "chunk_index": 1,
+        "source_file": "161.The_Great_Sage's_Broken_Shell.md"
+      },
+      "document": "The Great Sage's Broken Shell is one of the main and final bosses you'll fight in Chapter 6 of Black Myth: Wukong. You'll jump into this fight as soon as you finish against The Stone Monkey, and it's the final one needed to see the ending of the game."
+    },
+    {
+      "fused_score": 0.4385043621063232,
+      "bm25_score": 0.0,
+      "dense_score": 0.6264348030090332,
+      "metadata": {
+        "h1_title": "Nine-Capped Lingzhi Guai Spirit",
+        "source_file": "470.Nine-Capped_Lingzhi_Guai_Spirit.md",
+        "chunk_index": 1
+      },
+      "document": "**Nine-Capped Lingzhi Guai** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Nine-Capped Lingzhi Guai offers up its Spirit for you to absorb, allowing you to use some of its powers for a short time. On this page, we will go over everything you need to know about Nine-Capped Lingzhi Guai, including where to find it, how to defeat it, and what power its Spirit gives you."
+    },
+    {
+      "fused_score": 0.4347060441970825,
+      "bm25_score": 0.0,
+      "dense_score": 0.6210086345672607,
+      "metadata": {
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "h3_title": "The Stone Monkey Phase One",
+        "source_file": "160.The_Stone_Monkey.md",
+        "h1_title": "The Stone Monkey",
+        "chunk_index": 21
+      },
+      "document": "During the first phase of the fight, the Stone Monkey will generally try to attack with a combo of punches. These can be avoided but it's best to use dodges to build up your focus quickly. Speed is key for this first phase, to keep as many of your medicines and Gourd uses available for the second phase."
+    },
+    {
+      "fused_score": 0.43422939777374264,
+      "bm25_score": 0.0,
+      "dense_score": 0.6203277111053467,
+      "metadata": {
+        "h1_title": "Boss List and Guides",
+        "chunk_index": 6,
+        "source_file": "55.Boss_List_and_Guides.md",
+        "h2_title": "List of Bosses and Boss Locations"
+      },
+      "document": "Below you will find a list of all known Bosses in Black Myth Wukong, in the order they are listed, which is divided up by chapter. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them."
+    },
+    {
+      "fused_score": 0.4325015127658844,
+      "bm25_score": 0.0,
+      "dense_score": 0.6178593039512634,
+      "metadata": {
+        "h1_title": "Nine-Capped Lingzhi Guai",
+        "chunk_index": 1,
+        "source_file": "138.Nine-Capped_Lingzhi_Guai.md"
+      },
+      "document": "Nine-Capped Lingzhi Guai is untracked in the journal, but is a Yaoguai Chief you'll fight as head up the Flaming Mountains in Chapter 5 in Black Myth: Wukong. The optional boss has to be plucked from the ground and uses poisonous moves to attack."
+    },
+    {
+      "fused_score": 0.4314427852630615,
+      "bm25_score": 0.0,
+      "dense_score": 0.6163468360900879,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "59.Guangzhi.md",
+        "h1_title": "Guangzhi"
+      },
+      "document": "Guangzhi is an optional yet very important Yaoguai Chief miniboss fight that you can encounter in Chapter 1 of Black Myth Wukong. Though he is not found along the main path through the Black Wind Mountain, defeating him will earn you an extremely useful Transformation Spell that should not be missed."
+    },
+    {
+      "fused_score": 0.43040446043014524,
+      "bm25_score": 0.0,
+      "dense_score": 0.6148635149002075,
+      "metadata": {
+        "h1_title": "Black Bear Guai",
+        "chunk_index": 1,
+        "source_file": "67.Black_Bear_Guai.md"
+      },
+      "document": "The Black Bear Guai is a required Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located at the very end of Chapter 1 at the top of Black Wind Mountain, this is the second of two forms you'll fight the self-imposed King. Now in the form of a giant bear, he'll harness the power of fire to try and burn you alive."
+    },
+    {
+      "fused_score": 0.4273650050163269,
+      "bm25_score": 0.0,
+      "dense_score": 0.6105214357376099,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Quick as Fire, Fast as Wind",
+        "source_file": "133.Quick_as_Fire,_Fast_as_Wind.md"
+      },
+      "document": "Quick as Fire, Fast as Wind at Yoaguai Chiefs you'll go up against in Chapter 5 in Black Myth: Wukong. The pair of heads will attack using fire, and are the last bosses you'll fight as part of the Woods of Ember pathway."
+    },
+    {
+      "fused_score": 0.42733892798423767,
+      "bm25_score": 0.0,
+      "dense_score": 0.6104841828346252,
+      "metadata": {
+        "h3_title": "Guangmou Mini-Boss Fight and Guide",
+        "h2_title": "Where to Find Guangmou",
+        "chunk_index": 15,
+        "h1_title": "Guangmou",
+        "source_file": "63.Guangmou.md"
+      },
+      "document": "Once you’ve learned how to evade his projectiles, the rest of the fight will just boil down to chasing him down and stunning him however you can with Immobilize, your Spirit Attack, and other heavy hits. When he falls, you’ll gain Guangmou’s Spirit to add to your collection, allowing you to summon venomous snakes of your own!"
+    },
+    {
+      "fused_score": 0.42732833027839656,
+      "bm25_score": 0.0,
+      "dense_score": 0.6104690432548523,
+      "metadata": {
+        "h1_title": "Lingxuzi",
+        "chunk_index": 1,
+        "source_file": "61.Lingxuzi.md"
+      },
+      "document": "Lingxuzi is a required Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located at the end of the Forest of Wolves, this towering Wolf Guai will be your first true test for taking on very strong and very large boss enemies."
+    },
+    {
+      "fused_score": 0.4269435167312622,
+      "bm25_score": 0.0,
+      "dense_score": 0.6099193096160889,
+      "metadata": {
+        "h1_title": "The Great Sage's Broken Shell",
+        "h2_title": "The Great Sage's Broken Shell Boss Fight and Guide",
+        "chunk_index": 9,
+        "source_file": "161.The_Great_Sage's_Broken_Shell.md",
+        "h3_title": "The Great Sage's Broken Shell Phase One"
+      },
+      "document": "You'll see the Great Sage's Broken Shell's version of a heavy attack, as the staff glows gold and he jumps up with his staff to smash it down on you. These moves can also be evaded, to help build up your own focus for a counterattack. Again, you'll want to take advantage of Wukong's arm and staff in this fight, by using the fourth focus point for heavy attacks, and making use of the increased Critical Hit Chance."
+    },
+    {
+      "fused_score": 0.42659813165664673,
+      "bm25_score": 0.0,
+      "dense_score": 0.6094259023666382,
+      "metadata": {
+        "h1_title": "The Stone Monkey",
+        "source_file": "160.The_Stone_Monkey.md",
+        "chunk_index": 1
+      },
+      "document": "The Stone Monkey is one of the main and final bosses you'll fight Chapter 6 of Black Myth: Wukong. This multi-phase battle is a challenging fight that brings you toward the conclusion of the game."
+    },
+    {
+      "fused_score": 0.2665388766707765,
+      "bm25_score": 0.8884629222359218,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "h1_title": "Old Ginseng Guai Spirit",
+        "chunk_index": 2
+      },
+      "document": "* Old Ginseng Guai Location\n* Old Ginseng Guai Fight\n* Old Ginseng Guai Spirit"
+    },
+    {
+      "fused_score": 0.1908094200292412,
+      "bm25_score": 0.6360314000974707,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "h1_title": "Old Ginseng Guai Spirit",
+        "h2_title": "Old Ginseng Guai Location",
+        "chunk_index": 3
+      },
+      "document": "You can find Old Ginseng Guai in a clearing near the Towers of Karma Keeper's Shrine. From there, head left to find yourself in the small open area beneath a stone pagoda. The clearing is filled with Ginseng plants, but the one in the very center is the Old Ginseng Guai. Pluck the plant out of the frozen ground to draw the creature out."
+    },
+    {
+      "fused_score": 0.18851062114389844,
+      "bm25_score": 0.6283687371463281,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "254.Ginseng_Cape.md",
+        "h1_title": "Ginseng Cape",
+        "chunk_index": 4
+      },
+      "document": "The Ginseng Cape is obtained upon defeating Old Ginseng Guai in the Towers of Karma area in Valley of Ecstasy in Chapter 3 - The New West."
+    },
+    {
+      "fused_score": 0.1853008843602097,
+      "bm25_score": 0.6176696145340324,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "h1_title": "Old Ginseng Guai",
+        "chunk_index": 2
+      },
+      "document": "* **Rewards:** Old Ginseng Guai Spirit, Ginseng Cape, Millennium Ginseng Seeds, Blood of the Iron Bull, Cold Iron Leaves, Random Materials, 1562 Experience, 1477 Will"
+    },
+    {
+      "fused_score": 0.16775812593321454,
+      "bm25_score": 0.5591937531107152,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "h1_title": "Old Ginseng Guai",
+        "h2_title": "Where to Find The Old Ginseng Guai",
+        "h3_title": "Old Ginseng Guai Miniboss Fight and Guide",
+        "chunk_index": 6
+      },
+      "document": "Many of the Old Ginseng Guai's attacks are slow and hard-hitting, and the guai himself moves at a fairly slow pace, making him the perfect target for hit and run attacks as needed."
+    },
+    {
+      "fused_score": 0.15508901064633082,
+      "bm25_score": 0.5169633688211027,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "All Trophies and Achievements in Black Myth: Wukong",
+        "h3_title": "Seeds to Sow",
+        "chunk_index": 26
+      },
+      "document": "**Collect all 15 types of Seeds and give them to Chen Loong. 3 of these are dropped by bosses Old Ginseng Guai (Chapter 3), Fungiwoman (Chapter 4), and Nine-Capped Lingzhi (Chapter 5).**"
+    },
+    {
+      "fused_score": 0.15106090965620392,
+      "bm25_score": 0.5035363655206797,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "h1_title": "Black Wind Cave Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "The Black Wind Cave is the final region of Chapter 2's Black Wind Mountain in Black Myth: Wukong. Though it is a short area, it will prove to be a challenging one as you go up against the greedy King of the Mountain. Below you'll find a guide to the progressing through the cave to the mountaintop, as well as how to defeat the boss of this area in his two forms, the Black Wind King and the Black Bear Guai."
+    },
+    {
+      "fused_score": 0.150959098784313,
+      "bm25_score": 0.50319699594771,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "361.Steel_Ginseng.md",
+        "h1_title": "Steel Ginseng",
+        "chunk_index": 1
+      },
+      "document": "The Steel Ginseng is one of the Rare Soaks for your Gourds in Black Myth: Wukong. The Soak's ability is basic when compared to many of the Epic Soaks."
+    },
+    {
+      "fused_score": 0.15001991610471588,
+      "bm25_score": 0.5000663870157196,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "453.Centipede_Guai_Spirit.md",
+        "h1_title": "Centipede Guai Spirit",
+        "chunk_index": 1
+      },
+      "document": "The **Centipede Guai** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Centipede Guai offers up its Spirit for you to absorb, allowing you to use some of its powers for a short time. On this page, we will go over everything you need to know about the Centipede Guai, including where to find it, how to defeat it, and what power its Spirit gives you."
+    },
+    {
+      "fused_score": 0.15001991610471588,
+      "bm25_score": 0.5000663870157196,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "454.Dragonfly_Guai_Spirit.md",
+        "h1_title": "Dragonfly Guai Spirit",
+        "chunk_index": 1
+      },
+      "document": "The **Dragonfly Guai** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Dragonfly Guai offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about the Dragonfly Guai, including where to find him, how to defeat him, and what power his Spirit gives you."
+    },
+    {
+      "fused_score": 0.14773728675418077,
+      "bm25_score": 0.4924576225139359,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "254.Ginseng_Cape.md",
+        "h1_title": "Ginseng Cape",
+        "chunk_index": 1
+      },
+      "document": "The Ginseng Cape is a Epic unique piece of Armor and Gear in Black Myth: Wukong. It comes with decent defense, and a unique ability that no other piece of armor has."
+    },
+    {
+      "fused_score": 0.14585229998977148,
+      "bm25_score": 0.48617433329923826,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "180.Old_Rattle-Drum.md",
+        "h1_title": "Old Rattle-Drum",
+        "chunk_index": 1
+      },
+      "document": "The Old Rattle-Drum is one of the more well-hidden Key Items in Black Myth: Wukong. However, it is one of the more important optional ones, as it unlocks a secret area, a hidden boss, and one of the Gourds in the game."
+    },
+    {
+      "fused_score": 0.14426352333964573,
+      "bm25_score": 0.48087841113215246,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "All Hidden Trophies and Achievements in Black Myth: Wukong",
+        "h3_title": "Blazing Black Wind",
+        "chunk_index": 85
+      },
+      "document": "**Defeat** **Black Bear Guai.**"
+    },
+    {
+      "fused_score": 0.14389669701531854,
+      "bm25_score": 0.47965565671772853,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "326.Old_Gourd.md",
+        "h1_title": "Old Gourd",
+        "chunk_index": 1
+      },
+      "document": "The Old Gourd is the starting Gourd on offer in Black Myth: Wukong. It is by far the simplest Gourd in the game, focusing entirely on refilling your health. Unlike some of the other Gourds, the Old Gourd doesn't have any special effects or alterations."
+    },
+    {
+      "fused_score": 0.14062979845543774,
+      "bm25_score": 0.4687659948514592,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "h1_title": "Old Rattle-Drum Questline",
+        "chunk_index": 1
+      },
+      "document": "The Rattle-Drum Questline is a hidden side quest in Chapter 2 of Black Myth Wukong, and involves using a specific Old Rattle-Drum Key Item to communicate with the spirit of a boy, and unlock a hidden boss - the Mad Tiger."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.5479065354269919,
+      "bm25_score": 0.6155939286292186,
+      "dense_score": 0.5188976526260376,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3f/Wukong_Karma_17.jpg",
+        "alt_text": "Wukong Karma 17.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a snowy, rocky forest. The player's character, wielding a glowing staff, is in combat with an enemy identified by a health bar as \"Old Ginseng Guai.\" Both figures are standing on a large patch of dark, tangled roots that contrasts with the snow-covered ground. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.5464025378242262,
+      "bm25_score": 0.5943096478830204,
+      "dense_score": 0.5258709192276001,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/94/Wukong_Karma_18.jpg",
+        "alt_text": "Wukong Karma 18.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a snowy forest. The player appears to be controlling a large, rock-like monster identified as \"Old Ginseng Guai.\" The on-screen user interface displays the creature's health bar and its available combat moves: a light attack called \"Earth Shatter\" and a heavy attack named \"Mountain Splitter.\""
+    },
+    {
+      "fused_score": 0.5312553110293146,
+      "bm25_score": 0.5047457624049966,
+      "dense_score": 0.5426165461540222,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2f/Wukong_BlackWind_36.jpg",
+        "alt_text": "Wukong BlackWind 36.jpg"
+      },
+      "document": "This is a screenshot from a video game, capturing a boss battle against an enemy named \"Black Bear Guai.\" The fight takes place in a dark, fiery environment, with the boss in the center unleashing a massive explosion of flames. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.508227839904875,
+      "bm25_score": 0.4668491179342086,
+      "dense_score": 0.5259615778923035,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c6/Wukong_BlackWind_33.jpg",
+        "alt_text": "Wukong BlackWind 33.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a boss battle in a dark, wooded area with scattered fires. A massive, black, bear-like creature with glowing red eyes, identified by a health bar as \"Black Bear Guai,\" is in mid-air, seemingly performing a powerful downward attack on the player character below. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.4750415603038602,
+      "bm25_score": 0.37500309272505605,
+      "dense_score": 0.5179151892662048,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Wukong_BlackWind_35.jpg",
+        "alt_text": "Wukong BlackWind 35.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle. A player character is in close combat with a massive, dark-furred monster identified by a health bar as \"Black Bear Guai.\" The character is unleashing an attack that creates a bright, explosive flash of light and particles. The fight is set in a dark, rocky environment at dusk, with burning trees and scattered fires on the ground. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.39255663156509396,
+      "bm25_score": 0.0,
+      "dense_score": 0.5607951879501343,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 63.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_LowerHollow_63.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a curved sword, is facing a large, black, boar-like creature with glowing eyes named \"Zhu Bajie\" in a dark, rocky, and wet environment. The user interface displays a tutorial for light and heavy attacks, along with the boss's health bar at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.38727838993072505,
+      "bm25_score": 0.0,
+      "dense_score": 0.5532548427581787,
+      "metadata": {
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "alt_text": "Wukong Guanyin 12.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/77/Wukong_Guanyin_12.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a combat scene against a boss named \"Elder Jinchi.\" The enemy is a monstrous, humanoid creature with a large, cracked head, engulfed in flames and captured mid-air. The game's user interface is visible, displaying the boss's health bar and a list of the player's available attacks, such as \"Moon Dance\" and \"Moon Chase.\""
+    },
+    {
+      "fused_score": 0.3863949418067932,
+      "bm25_score": 0.0,
+      "dense_score": 0.5519927740097046,
+      "metadata": {
+        "source_file": "61.Lingxuzi.md",
+        "alt_text": "Wukong Wolves 54.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bc/Wukong_Wolves_54.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle. A human character is in a low stance, facing a massive, horned monster covered in shaggy, greyish-white fur. The fight takes place on a stone-paved ground in a dark, forested area with traditional East Asian architecture in the background. The monster, identified by a health bar as \"Lingxuzi,\" has a glowing red weak point on its shoulder, and a streak of light suggests a fast-paced attack is in progress."
+    },
+    {
+      "fused_score": 0.3758239388465881,
+      "bm25_score": 0.0,
+      "dense_score": 0.5368913412094116,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 50.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f1/Wukong_LowerHollow_50.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game depicting a dramatic boss battle. A heavily armored character is in combat with a large, monstrous, pig-like creature identified by a health bar as \"Zhu Bajie.\" Their weapons are clashing, creating a bright explosion of fire and sparks in a dark, murky environment."
+    },
+    {
+      "fused_score": 0.37249421477317807,
+      "bm25_score": 0.0,
+      "dense_score": 0.5321345925331116,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 42.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8a/Wukong_LowerHollow_42.jpg"
+      },
+      "document": "This is a screenshot from an action video game, capturing an intense combat scene. A player character is fighting a large, anthropomorphic pig-like boss named \"Zhu Bajie,\" who has glowing red eyes and is swinging a large, rake-like weapon. The battle takes place in a dimly lit, traditional-style setting with pink petals floating in the air, and the game's user interface is visible on the screen."
+    },
+    {
+      "fused_score": 0.372098970413208,
+      "bm25_score": 0.0,
+      "dense_score": 0.5315699577331543,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fb/Wukong_Guanyin_11.jpg",
+        "alt_text": "Wukong Guanyin 11.jpg",
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game, showing a player character in a boss battle. The character, wielding a staff, is facing a large, golden, monk-like creature identified by a health bar as \"Elder Jinchi.\" The fight is taking place in a dark, gloomy courtyard with traditional East Asian-style buildings in the background, and rocks are levitating in the air."
+    },
+    {
+      "fused_score": 0.3711937844753265,
+      "bm25_score": 0.0,
+      "dense_score": 0.5302768349647522,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 61.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/33/Wukong_LowerHollow_61.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character engaged in a boss fight. The character, wielding a large, ornate staff, is standing in a dark, rocky area filled with a viscous black liquid. They are facing a large, amorphous, black sludge-like creature identified by a health bar at the bottom of the screen as \"Zhu Bajie.\" The game's user interface, including health bars, ability icons, and button prompts, is visible around the edges of the screen."
+    },
+    {
+      "fused_score": 0.3703901946544647,
+      "bm25_score": 0.0,
+      "dense_score": 0.5291288495063782,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 46.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.36871041655540465,
+      "bm25_score": 0.0,
+      "dense_score": 0.526729166507721,
+      "metadata": {
+        "source_file": "63.Guangmou.md",
+        "alt_text": "Wukong Bamboo 25.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/29/Wukong_Bamboo_25.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a lush bamboo forest. The player character, a monkey-like figure with a tail and a staff on their back, is in a combat stance facing an enemy named \"Guangmou\" and a shadowy creature. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.36689754128456115,
+      "bm25_score": 0.0,
+      "dense_score": 0.5241393446922302,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/61/Wukong_YellowFlower_78.png",
+        "alt_text": "Wukong YellowFlower 78.png",
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle in a forest clearing filled with yellow flowers. A player character in armor is facing a large, monstrous enemy identified by a health bar as the \"Hundred-Eyed Daoist Master.\" The boss, which has a humanoid torso and a multi-legged, spider-like lower body, is in the midst of a powerful attack, creating a golden explosion surrounded by glowing, ethereal swords. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.36596435904502866,
+      "bm25_score": 0.0,
+      "dense_score": 0.5228062272071838,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/89/Secrets_Wukong_%282%29.png",
+        "alt_text": "Secrets Wukong \\(2\\).png",
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md"
+      },
+      "document": "This is a screenshot from a video game, showing a warrior character confronting a large, monstrous boss named \"Black Loong.\" The battle takes place in a desolate, rocky landscape with a stone lantern in the background. The boss is a crouched, reptilian creature holding a large, spiked mace, while the player character is seen from behind, ready for combat."
+    },
+    {
+      "fused_score": 0.36539976000785823,
+      "bm25_score": 0.0,
+      "dense_score": 0.5219996571540833,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 57.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9b/Wukong_LowerHollow_57.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, capturing a chaotic boss battle. An armored character wielding a glowing orange weapon is fighting a large creature named \"Zhu Bajie\" in a dark, rocky environment. Debris is scattered in the air, suggesting a recent impact or attack, and the game's user interface, including health bars and ability icons, is visible on screen."
+    },
+    {
+      "fused_score": 0.3652640342712402,
+      "bm25_score": 0.0,
+      "dense_score": 0.5218057632446289,
+      "metadata": {
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md",
+        "alt_text": "Wukong YellowFlower 79.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9d/Wukong_YellowFlower_79.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle. A character in the foreground faces an enemy named \"Hundred-Eyed Daoist Master,\" who is unleashing a powerful attack that fills the screen with blinding golden light. The boss's health bar and the dialogue \"None escapes the Dao's watch!\" are visible at the bottom, along with the player's user interface elements."
+    },
+    {
+      "fused_score": 0.3649767696857452,
+      "bm25_score": 0.0,
+      "dense_score": 0.5213953852653503,
+      "metadata": {
+        "alt_text": "Wukong YellowFlower 85.jpg",
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bb/Wukong_YellowFlower_85.jpg"
+      },
+      "document": "This is a dynamic action screenshot from a video game, capturing a boss fight in a forested area. A large, monstrous creature, identified by a health bar as the \"Hundred-Eyed Daoist Master,\" is being struck by a powerful burst of yellow energy and light. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.363422828912735,
+      "bm25_score": 0.0,
+      "dense_score": 0.5191754698753357,
+      "metadata": {
+        "alt_text": "Wukong YellowFlower 83.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/ee/Wukong_YellowFlower_83.jpg",
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md"
+      },
+      "document": "This is a screenshot of a video game, depicting a boss battle in a sunlit, grassy field with yellow flowers. A large, monstrous enemy named \"Hundred-Eyed Daoist Master,\" which is a hybrid of a muscular man and a multi-legged insectoid creature, is in an aggressive pose. The view is from the perspective of the player's character, who appears to be on the ground looking up at the boss. The game's user interface, including health bars, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3,
+      "bm25_score": 1.0,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.19153780894059477,
+      "bm25_score": 0.6384593631353159,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2a/Wukong_Karma_11.jpg",
+        "alt_text": "Wukong Karma 11.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a combat scene in a snowy, rocky landscape. A character is in mid-air, lunging with a glowing orange spear towards a large, plant-like monster. The monster, identified by a health bar as \"Old Ginseng Guai,\" is being struck and is splintering from the impact. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.1891953374957143,
+      "bm25_score": 0.6306511249857143,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ac/Wukong_Karma_15.jpg",
+        "alt_text": "Wukong Karma 15.jpg"
+      },
+      "document": "This is a screenshot from a video game, depicting a combat encounter in a snowy forest. A player character is on the ground, holding a polearm and facing a large, glowing, plant-like humanoid creature identified by a health bar as \"Old Ginseng Guai.\" The game's user interface, showing health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.18467817858876556,
+      "bm25_score": 0.6155939286292186,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/80/Wukong_Karma_12.jpg",
+        "alt_text": "Wukong Karma 12.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game, showing a combat scene in a snowy forest. A player character, wearing red and silver armor and wielding a long sword, is fighting a large, monstrous, plant-like creature identified by a health bar as \"Old Ginseng Guai.\" The creature is standing in a shallow body of water, and there are visual effects on the ground indicating an attack."
+    },
+    {
+      "fused_score": 0.18037168987573368,
+      "bm25_score": 0.6012389662524457,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8e/Wukong_Karma_13.jpg",
+        "alt_text": "Wukong Karma 13.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a combat encounter in a snowy forest. A player character, wearing a red robe and viewed from behind, is facing a large, plant-like monster identified by a health bar as \"Old Ginseng Guai.\" The scene takes place in a shallow stream, surrounded by snow-covered trees and rocks, with the game's user interface visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.18037168987573368,
+      "bm25_score": 0.6012389662524457,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/00/Old_Ginseng_Guai.jpg",
+        "alt_text": "Old Ginseng Guai.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a snowy, forested environment. In the center, a character with white, bushy hair, seen from behind, holds an ornate staff and faces a multi-tiered stone pagoda. A health bar at the bottom of the screen identifies the character as \"Old Ginseng Guai.\" The game's user interface, including health and ability icons, is visible at the bottom of the frame."
+    },
+    {
+      "fused_score": 0.16857850305404656,
+      "bm25_score": 0.5619283435134885,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/88/Wukong_Karma_16.jpg",
+        "alt_text": "Wukong Karma 16.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a snowy, wooded area. A player character, wearing ornate armor, is on the ground facing a large, monstrous creature identified by a health bar as \"Old Ginseng Guai.\" The monster is in mid-attack, surrounded by a large, blurry visual effect. The game's user interface, including health bars, ability icons, and resource counters, is visible on the screen."
+    },
+    {
+      "fused_score": 0.15823281546116183,
+      "bm25_score": 0.5274427182038728,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f6/Old_Gensing_Guai_Power.png",
+        "alt_text": "Old Gensing Guai Power.png"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, specifically the \"Spirits\" section. The player is viewing the details of an \"Epic\" rarity spirit called \"Old Ginseng Guai.\" According to the description, this spirit allows the player to summon \"Ginsenglings\" to attack foes and provides a passive effect that moderately increases the maximum health of summoned minions. The interface also shows various player stats and options to equip the spirit or watch a demonstration."
+    },
+    {
+      "fused_score": 0.13463852257999143,
+      "bm25_score": 0.4487950752666381,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/88/Wukong_BlackWind_38.jpg",
+        "alt_text": "Wukong BlackWind 38.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle in a dark, fiery setting. A player character in the foreground faces a colossal, monstrous black bear named \"Black Bear Guai,\" which is wreathed in flames. The battle takes place on rocky ground with a burning, temple-like building and gnarled trees in the background, all under a dark sky. The game's user interface, showing health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.11394708452055712,
+      "bm25_score": 0.37982361506852375,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "325.Gourds.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6e/Trailblazers_Scarlet_Gourd_.jpg",
+        "alt_text": "Trailblazers Scarlet Gourd .jpg"
+      },
+      "document": "A close-up shot shows a hand with long, black, pointed fingernails holding an ornate, red, gourd-shaped flask. The flask is decorated with gold patterns and has a blue cord tied around its neck. In the dark background, a garment adorned with old, round coins with square holes is partially visible."
+    },
+    {
+      "fused_score": 0.1124627685398691,
+      "bm25_score": 0.374875895132897,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "325.Gourds.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/31/Black-myth-wukong-qing-tian-gourd.jpg",
+        "alt_text": "Black-myth-wukong-qing-tian-gourd.jpg"
+      },
+      "document": "A close-up image displays a hand with long, pointed, black fingernails. The hand is holding a greenish-blue gourd with a pink ribbon tied to its stem, as well as another spherical object encased in a rope net. The wrist is covered by a thick, reddish-brown cuff, and a pile of old coins is visible in the dark background."
+    },
+    {
+      "fused_score": 0.09924920824558439,
+      "bm25_score": 0.330830694151948,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e1/Wukong_BlackWind_37.jpg",
+        "alt_text": "Wukong BlackWind 37.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a character in combat with a large, monstrous enemy identified as \"Black Bear Guai.\" The character is running across a rocky, wooded landscape at dusk as the enemy unleashes a large, fiery, and dark explosion. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.09573668325645242,
+      "bm25_score": 0.31912227752150807,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f8/Wukong_BlackWind_32.jpg",
+        "alt_text": "Wukong BlackWind 32.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a player character in combat with a large, monstrous creature. The beast, identified by a health bar as \"Black Bear Guai,\" is a massive, dark-furred animal with glowing red eyes, towering over the player. The battle takes place in a dimly lit, fiery clearing at dusk or night, with the game's user interface visible on the screen."
+    },
+    {
+      "fused_score": 0.09543780731066205,
+      "bm25_score": 0.3181260243688735,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "453.Centipede_Guai_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/30/Centipede_Guai_Pic.jpg",
+        "alt_text": "Centipede Guai Pic.jpg"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, showing a player character confronting a massive, pale, insect-like monster in a cavern. The ground is littered with skulls and bones. A health bar at the bottom of the screen identifies the large, spiky creature as \"Centipede Guai,\" indicating a boss battle is in progress."
+    },
+    {
+      "fused_score": 0.09421058610449196,
+      "bm25_score": 0.3140352870149732,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "114.Centipede_Guai.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a8/Wukong_MiddleHollow_41.jpg",
+        "alt_text": "Wukong MiddleHollow 41.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a boss battle in a dark, cavernous environment. An armored player character is attacking a giant, insect-like creature named \"Centipede Guai\" with a glowing weapon. The ground is covered in a massive pile of skulls and bones, and the game's user interface is visible on the screen."
+    }
+  ]
+}

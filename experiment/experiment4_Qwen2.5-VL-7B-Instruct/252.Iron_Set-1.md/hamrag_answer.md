@@ -1,0 +1,28 @@
+Q:
+Can you give me an introduction to the Iron Set in Black Myth: Wukong?
+
+A:
+# Introduction to the Iron Set in Black Myth: Wukong
+
+The Iron Set of Armor and Gear in Black Myth: Wukong consists of four Legendary pieces. It is high-end, early game gear with high stats and a Unique Effect. The Iron Set of Armor and Gear includes:
+
+* **Iron Horned Helm (headgear)** - 32 Defense
+* **Iron-Tough Armor (body)** - 65 Defense
+* **Iron-Tough Gauntlets (arms)** - 26 Defense, After a successful deflection with Rock Solid, significantly increases damage executed by the next attack within a brief moment
+* **Iron-Tough Greaves (legs)** - 39 Defense
+
+The Set Bonus for the Iron Set is:
+
+* **Iron Will** - Upon successful Rock Solid deflections, massively increases Focus gained by Nick of Time (2 pieces)
+* Upon successful Rock Solid deflections, considerably reduces its cooldown (4 pieces)
+
+The full Iron Set of Armor and Gear is located within Chapter 3 - The New West. It is craftable at any Shrine upon defeating Yin Tiger within the Zodiac Realm. You will need to fight Chen Loong and obtain the Special-made Bone-Strengthening Pellet from Xu Dog he requests to gain access to the realm. Once in the realm you can fight Yin Tiger by challenging him.
+
+The Iron Set of Armor and Gear can be crafted, as it is the only way to get it. To craft it you need the following:
+
+* 4 Cold Iron Leaves, 2 Fine Gold Thread, 1 The Duskveil's Horn, 6,400 Will - headgear
+* 5 Cold Iron Leaves, 2 Fine Gold Thread, 8,000 Will - body
+* 1 Cold Iron Leaves, 1 Fine Gold Thread, 4,800 Will - arms
+* 2 Silk, 1 Cold Iron Leaves, 4,500 Will - legs
+
+The armor can also be upgraded, with Fine Gold Thread and Celestial Ribbon once you reach Chen Loong and open the Zodiac Realm in The New West in Chapter 3.

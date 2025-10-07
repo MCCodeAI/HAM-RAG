@@ -1,0 +1,821 @@
+{
+  "question": "Can you give me an introduction to the Yin-Yang Daoist Robe in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "gpt-4o"
+  },
+  "filename": "262.Yin-Yang_Daoist_Robe-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8389068186283111,
+      "bm25_score": 1.0,
+      "dense_score": 0.7698668837547302,
+      "metadata": {
+        "source_file": "262.Yin-Yang_Daoist_Robe.md",
+        "h1_title": "Yin-Yang Daoist Robe",
+        "chunk_index": 1
+      },
+      "document": "The Yin-Yang Daoist Robe is a Legendary unique piece of Armor and Gear in Black Myth: Wukong. It comes with some solid defense, and a unique ability that no other piece of armor has."
+    },
+    {
+      "fused_score": 0.7069387050244367,
+      "bm25_score": 0.8338589376122276,
+      "dense_score": 0.6525443196296692,
+      "metadata": {
+        "source_file": "262.Yin-Yang_Daoist_Robe.md",
+        "h1_title": "Yin-Yang Daoist Robe",
+        "chunk_index": 4
+      },
+      "document": "The Yin-Yang Daoist Robe is obtained upon defeating the Keeper of Flaming Mountains in Furnace Valley in Chapter 5 - Flaming Mountains."
+    },
+    {
+      "fused_score": 0.5225993447782182,
+      "bm25_score": 0.42725922441535,
+      "dense_score": 0.5634593963623047,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "h1_title": "Things Black Myth Wukong Doesn't Tell You",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong comes with an in-game journal with some hints and tips but even if you read the know-how and wisdom sections, there’s plenty that the game lets you figure out on your own. To give you a helping hand, here are some things that Black Myth: Wukong doesn’t tell you."
+    },
+    {
+      "fused_score": 0.409167742729187,
+      "bm25_score": 0.0,
+      "dense_score": 0.5845253467559814,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong Guide",
+        "chunk_index": 3
+      },
+      "document": "Welcome to IGN's Guide to Black Myth: Wukong, an Action RPG by developer Game Science set in the ancient realm of the classic Chinese tale, Journey to the West. As a Monkey Warrior destined to follow in the footsteps of the legendary Sun Wukong, you'll journey across ancient China and face off against countless fearsome Yaoguai creatures."
+    },
+    {
+      "fused_score": 0.4079533457756042,
+      "bm25_score": 0.0,
+      "dense_score": 0.5827904939651489,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "chunk_index": 8,
+        "h2_title": "Walkthrough"
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.4077571213245392,
+      "bm25_score": 0.0,
+      "dense_score": 0.5825101733207703,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "265.Yaksha_Outrage_Set.md",
+        "h1_title": "Yaksha Outrage Set"
+      },
+      "document": "The Yaksha Outrage Set of Armor and Gear in Black Myth: Wukong consists of four Legendary pieces. It is high-end, end-game gear with powerful stats. The Yaksha Outrage Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.40612536668777466,
+      "bm25_score": 0.0,
+      "dense_score": 0.5801790952682495,
+      "metadata": {
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.4029661655426025,
+      "bm25_score": 0.0,
+      "dense_score": 0.5756659507751465,
+      "metadata": {
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Forest of Wolves Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.4006025433540344,
+      "bm25_score": 0.0,
+      "dense_score": 0.5722893476486206,
+      "metadata": {
+        "source_file": "5.Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Walkthrough"
+      },
+      "document": "IGN's Walkthrough for Black Myth: Wukong will guide you through the legendary adventure of the Destined One, following in the footsteps of Sun Wukong and his Journey to the West, and features and in-depth walkthrough for every main chapter and region within, where to find treasure and gear, and how to seek out and defeat the many Yaoguai Bosses."
+    },
+    {
+      "fused_score": 0.3944109797477722,
+      "bm25_score": 0.0,
+      "dense_score": 0.5634442567825317,
+      "metadata": {
+        "source_file": "238.Armor_and_Gear.md",
+        "h1_title": "Armor and Gear",
+        "chunk_index": 1
+      },
+      "document": "Armor and Gear form the core of your defence in Black Myth: Wukong. The defense buffs and extra buffs are vital for suvival as you progress through the game's chapters in our Walkthrough. Armor and Gear sets also come with set bonuses that are unlocked upon equipping several pieces of gear within the same set."
+    },
+    {
+      "fused_score": 0.39339284896850585,
+      "bm25_score": 0.0,
+      "dense_score": 0.5619897842407227,
+      "metadata": {
+        "h1_title": "Folk Set",
+        "chunk_index": 1,
+        "source_file": "240.Folk_Set.md"
+      },
+      "document": "The Folk set of Armor and Gear in Black Myth: Wukong consists of four Uncommon pieces. It is basic, with no special stats or unique effects, and is only available to those who have the Deluxe Edition of the game. The Folk Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.39278460741043086,
+      "bm25_score": 0.0,
+      "dense_score": 0.561120867729187,
+      "metadata": {
+        "source_file": "266.Monkey_King_Set.md",
+        "h1_title": "Monkey King Set",
+        "chunk_index": 1
+      },
+      "document": "The Monkey King Set of Armor and Gear in Black Myth: Wukong consists of four Mythical pieces. It is high-end, end-game gear and one of the most powerful sets in the game. The Monkey King Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.3921603858470917,
+      "bm25_score": 0.0,
+      "dense_score": 0.5602291226387024,
+      "metadata": {
+        "h1_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "h2_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "chunk_index": 12,
+        "h3_title": "How to Upgrade Health, Mana, and Stamina with Xu Dog",
+        "source_file": "198.How_to_Upgrade_Your_Health,_Magic,_and_Stamina.md"
+      },
+      "document": "In Chapter 2 of Black Myth: Wukong, you can explore the Crouching Tiger Temple. You can even enter the Crouching Tiger Temple Cellar if you use the Sterness of Stone and Keeness of Tiger Key Items to unlock it."
+    },
+    {
+      "fused_score": 0.3921114027500152,
+      "bm25_score": 0.0,
+      "dense_score": 0.5601591467857361,
+      "metadata": {
+        "chunk_index": 3,
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "h1_title": "Sandgate Village Walkthrough"
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.39079107046127315,
+      "bm25_score": 0.0,
+      "dense_score": 0.5582729578018188,
+      "metadata": {
+        "h1_title": "Default Set",
+        "source_file": "239.Default_Set.md",
+        "chunk_index": 1
+      },
+      "document": "The Default set of Armor and Gear in Black Myth: Wukong consists of three pieces. It is basic, with no special stats or unique effects. The Default Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.3891575217247009,
+      "bm25_score": 0.0,
+      "dense_score": 0.5559393167495728,
+      "metadata": {
+        "chunk_index": 2,
+        "h1_title": "Walkthrough",
+        "source_file": "5.Walkthrough.md"
+      },
+      "document": "In Black Myth: Wukong, you'll need to trek across deadly regions divided up by chapters that you can freely travel between once unlocking Shrines to rest at. Between these shrines you'll have to fight against deadly Yaoguai creatures, and uncover both optional and required Yaoguai Chief \"minibosses\" and Yaoguai King bosses at the end of each region. Every area is also home to many secrets, including treasures, characters and hidden questlines, and even secret bosses."
+    },
+    {
+      "fused_score": 0.38752251267433163,
+      "bm25_score": 0.0,
+      "dense_score": 0.5536035895347595,
+      "metadata": {
+        "h1_title": "Willow Wood Staff",
+        "source_file": "216.Willow_Wood_Staff.md",
+        "chunk_index": 5
+      },
+      "document": "For even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.3866526663303375,
+      "bm25_score": 0.0,
+      "dense_score": 0.5523609519004822,
+      "metadata": {
+        "chunk_index": 6,
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "h1_title": "Walkthrough",
+        "source_file": "5.Walkthrough.md"
+      },
+      "document": "Chapter 1 of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.38629543185234066,
+      "bm25_score": 0.0,
+      "dense_score": 0.5518506169319153,
+      "metadata": {
+        "h1_title": "Serpentscale Set",
+        "source_file": "243.Serpentscale_Set.md",
+        "chunk_index": 1
+      },
+      "document": "The Serpentscale Set of Armor and Gear in Black Myth: Wukong consists of three Uncommon pieces. It is slightly advanced with special stats and a Unique Effect. The Serpentscale Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.3855444550514221,
+      "bm25_score": 0.0,
+      "dense_score": 0.550777792930603,
+      "metadata": {
+        "h1_title": "Iron Set",
+        "chunk_index": 1,
+        "source_file": "252.Iron_Set.md"
+      },
+      "document": "The Iron Set of Armor and Gear in Black Myth: Wukong consists of four Legendary pieces. It is high-end, early game gear with high stats and a Unique Effect. The Iron Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.21804715563776342,
+      "bm25_score": 0.7268238521258781,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "136.Keeper_of_the_Flaming_Mountains_and_Yin-Yang_Fish.md",
+        "h1_title": "Keeper of the Flaming Mountains and Yin-Yang Fish",
+        "chunk_index": 1
+      },
+      "document": "The Keeper of the Flaming Mountains is a Character boss, while the Yin-Yang Fish is a Yaoguai King you'll fight at the start of The Emerald Hall in Chapter 5 in Black Myth: Wukong. The Keeper of the Flaming Mountains is a master of deception and uses his Yin-Yang ability to produce more than just the Yin-Yang Fish in this showdown."
+    },
+    {
+      "fused_score": 0.16361471667448657,
+      "bm25_score": 0.5453823889149553,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "All Hidden Trophies and Achievements in Black Myth: Wukong",
+        "h3_title": "The Furnace Boy",
+        "chunk_index": 205
+      },
+      "document": "**Defeat the Yin-Yang Fish in Chapter 5.**"
+    },
+    {
+      "fused_score": 0.14539004555244828,
+      "bm25_score": 0.4846334851748276,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "137.Crimson-Silver_Cart.md",
+        "h1_title": "Crimson-Silver Cart",
+        "chunk_index": 1
+      },
+      "document": "Crimson-Silver Cart is a Yaoguai Chief boss fight that you'll go up against after defeating the Keeper of the Flaming Mountains and the Yin-Yang Fish in The Emerald Hall during Chapter 5 in Black Myth: Wukong. Blocking the pathway from top of the mountain, the cart is just one of the Five Element Carts you'll need to fight in this Chapter."
+    },
+    {
+      "fused_score": 0.14308864466165624,
+      "bm25_score": 0.4769621488721875,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "37.Furnace_Valley_Walkthrough.md",
+        "h1_title": "Furnace Valley Walkthrough",
+        "h2_title": "The Emerald Hall",
+        "h3_title": "Missable Transformation Spell",
+        "chunk_index": 75
+      },
+      "document": "Once you've beaten the Keeper of the Flaming Mountains and the Yin-Yang Fish, you'll be returned to The Emerald Hall."
+    },
+    {
+      "fused_score": 0.13845224398230643,
+      "bm25_score": 0.4615074799410214,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "All Trophies and Achievements in Black Myth: Wukong",
+        "h3_title": "Mantled with Might",
+        "chunk_index": 58
+      },
+      "document": "Shoes on feet, hat on head, embroidered shirt, Daoist robe--free as can be, doing as you please!"
+    },
+    {
+      "fused_score": 0.1266597834852526,
+      "bm25_score": 0.42219927828417536,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "477.Baw-Baw-Lang-Lang_Spirit.md",
+        "h1_title": "Baw-Baw-Lang-Lang Spirit",
+        "h2_title": "How to Get the Baw-Baw-Lang-Lang Spirit",
+        "chunk_index": 5
+      },
+      "document": "Defeating Baw-Li-Guh-Yang will provide you with his Spirit and an item called a **Tadpole**. Unlike the other Spirits that cost Will and eventually a Knot of Voidness to upgrade, Baw-Li-Guhh-Yang requires Tadpoles. There are six frog bosses in Black Myth: Wukong, and each one yields a Tadpole when defeated."
+    },
+    {
+      "fused_score": 0.12223574998464291,
+      "bm25_score": 0.4074524999488097,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "h1_title": "How to Unlock the Zodiac Village and Upgrade Armor",
+        "h2_title": "How to Upgrade Armor",
+        "chunk_index": 12
+      },
+      "document": "Crafting with Yin Tiger not only offers the usual ability to craft Weapons and Armor but also has the Upgrade Armor option, meaning you**can finally improve your armor in Black Myth: Wukong!**"
+    },
+    {
+      "fused_score": 0.12223574998464291,
+      "bm25_score": 0.4074524999488097,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "289.Cuo_Jin-Yin_Belt_Hook.md",
+        "h1_title": "Cuo Jin-Yin Belt Hook",
+        "chunk_index": 1
+      },
+      "document": "The Cuo Jin-Yin Belt Hook is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    },
+    {
+      "fused_score": 0.12155161756329991,
+      "bm25_score": 0.405172058544333,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "124.Daoist_Mi.md",
+        "h1_title": "Daoist Mi",
+        "chunk_index": 1
+      },
+      "document": "The Daoist Mi is an optional Yaoguai Chief boss fight that you can find during Chapter 4 of Black Myth Wukong. Located in the secret area of the Purple Cloud Mountain, the Daoist Mi will have a quest for you before you can face him in battle."
+    },
+    {
+      "fused_score": 0.11916844783256604,
+      "bm25_score": 0.39722815944188683,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "38.Field_of_Fire_Walkthrough.md",
+        "h1_title": "Field of Fire Walkthrough",
+        "chunk_index": 3
+      },
+      "document": "After defeating the Keeper of the Flaming Mountains, the Yin-Yang Fish, and the Crimson-Silver Cart, you'll have climbed to the top of the Flaming Mountains and be closer to finding out where the Bull King is."
+    },
+    {
+      "fused_score": 0.11832386859132409,
+      "bm25_score": 0.39441289530441365,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "321.Wind_Tamer.md",
+        "h1_title": "Wind Tamer",
+        "chunk_index": 1
+      },
+      "document": "The Wind Tamer is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.11832386859132409,
+      "bm25_score": 0.39441289530441365,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "322.Weaver's_Needle.md",
+        "h1_title": "Weaver's Needle",
+        "chunk_index": 1
+      },
+      "document": "Weaver's Needle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.11832386859132409,
+      "bm25_score": 0.39441289530441365,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "323.Plantain_Fan.md",
+        "h1_title": "Plantain Fan",
+        "chunk_index": 1
+      },
+      "document": "Plantain Fan is one of the Vessels you can find in Black Myth: Wukong. Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.11348002273669124,
+      "bm25_score": 0.37826674245563746,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "303.Daoist's Basket of Fire and Water.md",
+        "h1_title": "Daoist's Basket of Fire and Water",
+        "chunk_index": 1
+      },
+      "document": "The Daoist's Basket of Fire and Water is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    },
+    {
+      "fused_score": 0.11276366487722594,
+      "bm25_score": 0.3758788829240865,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "436.Gore-Eye_Daoist_Spirit.md",
+        "h1_title": "Gore-Eye Daoist Spirit",
+        "chunk_index": 1
+      },
+      "document": "**Gore-Eye Daoist** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Gore-Eye Daoist offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about Gore-Eye Daoist, including where to find him, how to defeat him, and what power his Spirit gives you."
+    },
+    {
+      "fused_score": 0.10901716702657784,
+      "bm25_score": 0.36339055675525944,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "122.Venom_Daoist.md",
+        "h1_title": "Venom Daoist",
+        "chunk_index": 1
+      },
+      "document": "The Venom Daoist is an enemy character who you will encounter during Chapter 4 of Black Myth Wukong, and will need to defeat twice both in the Webbed Hollow and the Temple of Yellow Flowers. By doing so, you can unlock a secret area to explore."
+    },
+    {
+      "fused_score": 0.10901716702657784,
+      "bm25_score": 0.36339055675525944,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "320.Fireproof_Mantle.md",
+        "h1_title": "Fireproof Mantle",
+        "chunk_index": 1
+      },
+      "document": "The Fireproof Mantle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you powerful, active abilities that completely change combat for a brief moment, enhancing your power, defense, and more."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.692736667394638,
+      "bm25_score": 1.0,
+      "dense_score": 0.5610523819923401,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.4475446127703929,
+      "bm25_score": 0.30648367366894885,
+      "dense_score": 0.5079993009567261,
+      "metadata": {
+        "source_file": "124.Daoist_Mi.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/33/Wukong_PurpleCloud_48.jpg",
+        "alt_text": "Wukong PurpleCloud 48.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a character in dark robes with a large, black, wing-like appendage on their back. This character is standing over a defeated opponent in green attire, identified by a health bar as \"Daoist Mi,\" who is lying on a cobblestone path scattered with autumn leaves. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.43015926199432636,
+      "bm25_score": 0.38394809819845443,
+      "dense_score": 0.4499640464782715,
+      "metadata": {
+        "source_file": "124.Daoist_Mi.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/aa/Wukong_PurpleCloud_47.jpg",
+        "alt_text": "Wukong PurpleCloud 47.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a combat scene in a rocky, autumnal forest. A character in a grey robe is in mid-air, bringing a sword down on an enemy named \"Daoist Mi,\" who is lying on the ground. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.383414939564512,
+      "bm25_score": 0.21286214564259123,
+      "dense_score": 0.456508994102478,
+      "metadata": {
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d9/Wukong_Snowhill_35.jpg",
+        "alt_text": "Wukong Snowhill 35.jpg"
+      },
+      "document": "A figure viewed from behind, wearing a yellow robe and carrying a staff, stands in a vast, snow-covered landscape. The figure looks out across a body of water towards a traditional East Asian-style building on a rocky outcrop, with towering, snow-capped mountains in the background."
+    },
+    {
+      "fused_score": 0.38206356909649963,
+      "bm25_score": 0.2222853550241192,
+      "dense_score": 0.4505399465560913,
+      "metadata": {
+        "source_file": "22.Pagoda_Realm_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/33/Wukong_Pagoda_124.jpg",
+        "alt_text": "Wukong Pagoda 124.jpg"
+      },
+      "document": "A figure in a yellow robe stands in a snowy landscape in front of a traditional building, enveloped in a powerful burst of flames. A caption at the bottom of the image reads, \"It shall help you in need, be it injury, weariness, or frostbite.\""
+    },
+    {
+      "fused_score": 0.34833374023437497,
+      "bm25_score": 0.0,
+      "dense_score": 0.49761962890625,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4c/Zodiac_Village_%289%29.png",
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "alt_text": "Zodiac Village \\(9\\).png"
+      },
+      "document": "A character with monkey-like features, dressed in ornate armor and a red and blue robe, stands on a snowy beach next to a turbulent sea. They are holding and looking at a large, unrolled scroll. The scene is viewed from over the shoulder of another character. Subtitles at the bottom read: \"The Painted Realm. A peaceful haven I built with my fellow deities.\""
+    },
+    {
+      "fused_score": 0.3330277323722839,
+      "bm25_score": 0.0,
+      "dense_score": 0.47575390338897705,
+      "metadata": {
+        "alt_text": "Wukong Yellow 50.jpg",
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/69/Wukong_Yellow_50.jpg"
+      },
+      "document": "This is a screenshot from a video game, set in a rocky, cavernous area with large, weathered statues carved into the cliffside. An elderly man with white hair and a yellow robe, carrying gourds on his back, is speaking to a warrior in ornate armor who is seen from behind. Subtitles at the bottom of the screen indicate they are discussing a hidden treasure: \"a scale shed by the Old Loong King of Jing River upon his beheading.\""
+    },
+    {
+      "fused_score": 0.3296728491783142,
+      "bm25_score": 0.0,
+      "dense_score": 0.47096121311187744,
+      "metadata": {
+        "source_file": "212.How_to_Find_the_Five_Skandhas_and_Unlock_a_Secret_Boss_.md",
+        "alt_text": "Five Skandhas .png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2e/Five_Skandhas_.png"
+      },
+      "document": "This is a screenshot from a video game showing a player character in ornate armor interacting with an anthropomorphic dog-like NPC named Xu Dog in a forest. An on-screen menu presents several interaction options, including \"Request Medicine,\" \"Make Medicines,\" and \"Store.\" Dialogue from Xu Dog is displayed at the bottom, reading, \"'Mine eyes doth see the Dao from the confines of my abode.' Greetings, brave one!\""
+    },
+    {
+      "fused_score": 0.3224404990673065,
+      "bm25_score": 0.0,
+      "dense_score": 0.46062928438186646,
+      "metadata": {
+        "alt_text": "How To Ring The Three Bells \\(4\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4a/How_To_Ring_The_Three_Bells_%284%29.png",
+        "source_file": "199.How_to_Ring_the_Three_Bells_in_Chapter_1.md"
+      },
+      "document": "In a dark and foggy scene, a character wearing a wide-brimmed hat and robes wades through murky water while holding a staff. In the background, there is a traditional East Asian-style building with lit torches and a large, seated Buddha statue nestled in the forested hillside. A red arrow points to a small waterfall on the left side of the image."
+    },
+    {
+      "fused_score": 0.3212061583995819,
+      "bm25_score": 0.0,
+      "dense_score": 0.4588659405708313,
+      "metadata": {
+        "source_file": "122.Venom_Daoist.md",
+        "alt_text": "Wukong UpperHollow XX.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/af/Wukong_UpperHollow_XX.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game set at night. A character wearing a shaggy cloak and wielding a staff with fiery ends confronts a spectral, beast-like enemy identified by a health bar as \"Venom Daoist.\" The scene takes place in a dark courtyard in front of a traditional East Asian-style building, with the ground littered with skeletal remains. Game interface elements, including health bars and ability icons, are visible on the screen."
+    },
+    {
+      "fused_score": 0.3191187024116516,
+      "bm25_score": 0.0,
+      "dense_score": 0.45588386058807373,
+      "metadata": {
+        "alt_text": "Wukong YellowFlower 16.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/74/Wukong_YellowFlower_16.jpg",
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md"
+      },
+      "document": "From an over-the-shoulder perspective, a character wearing ornate armor with a glowing artifact on their back stands in a forested area. In a clearing ahead, in front of traditional East Asian-style buildings, several figures in dark attire are scattered on the ground, while a few others remain standing in combat stances."
+    },
+    {
+      "fused_score": 0.31867493391036983,
+      "bm25_score": 0.0,
+      "dense_score": 0.4552499055862427,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ad/Best_Spirits_%282%29.png",
+        "alt_text": "Best Spirits \\(2\\).png",
+        "source_file": "478.Best_Spirits_to_Use.md"
+      },
+      "document": "This is a screenshot from a video game's equipment menu, displaying a character model. The character wears a dark, demonic-style mask with white markings, a thick straw cloak over dark robes, and has a small white snake coiled at their waist. They are holding a large, dark folding fan in one hand. The user interface shows menu options at the top and control prompts at the bottom."
+    },
+    {
+      "fused_score": 0.3179823279380798,
+      "bm25_score": 0.0,
+      "dense_score": 0.4542604684829712,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg",
+        "alt_text": "Wukong LowerHollow 46.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3140804529190063,
+      "bm25_score": 0.0,
+      "dense_score": 0.4486863613128662,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 40.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e0/Wukong_LowerHollow_40.jpg"
+      },
+      "document": "This is a screenshot from a video game showing an intense combat scene in a courtyard with cherry blossom trees. A monkey-like warrior, presumably the player character, is in a low stance facing a large, pig-like enemy named Zhu Bajie. The enemy is surrounded by a cloud of blue energy and flying debris, suggesting a powerful attack or impact. Subtitles at the bottom of the screen show Zhu Bajie saying, \"Darn it! Did you see all of that? You think I'm a bad joke, don't you?\". The image includes various user interface elements, such as health bars and ability icons."
+    },
+    {
+      "fused_score": 0.31369643211364745,
+      "bm25_score": 0.0,
+      "dense_score": 0.4481377601623535,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 43.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c2/Wukong_LowerHollow_43.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game, showing a nighttime combat scene in a traditional East Asian-style courtyard. A character, enveloped in golden, fiery energy, is fighting a large, demonic-looking boss identified as \"Zhu Bajie.\" The boss is unleashing a burst of red and black energy from its shadowy form, which has glowing red eyes. The scene is lit by lanterns on the surrounding buildings, and pink petals are floating in the air. The game's user interface, including health bars and ability icons, is visible on screen."
+    },
+    {
+      "fused_score": 0.31320680975914,
+      "bm25_score": 0.0,
+      "dense_score": 0.4474382996559143,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/71/Wukong_Thunderclap_14.jpg",
+        "alt_text": "Wukong Thunderclap 14.jpg",
+        "source_file": "105.Monk_from_the_Sea.md"
+      },
+      "document": "This is a screenshot from a third-person video game set in a snowy courtyard with East Asian-style architecture. The player character, seen from behind, wears a shaggy cloak and wields a long spear with a glowing orange tip. In front of them, five shirtless figures kneel in the snow before a large, ornate censer. The game's user interface, showing health bars, abilities, and other stats, is visible on the screen."
+    },
+    {
+      "fused_score": 0.31211165785789485,
+      "bm25_score": 0.0,
+      "dense_score": 0.44587379693984985,
+      "metadata": {
+        "alt_text": "Wukong Bamboo 25.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/29/Wukong_Bamboo_25.jpg",
+        "source_file": "63.Guangmou.md"
+      },
+      "document": "This is a screenshot from a third-person video game set in a lush bamboo forest. The player character, a monkey-like figure with a tail and a staff on their back, is in a combat stance facing an enemy named \"Guangmou\" and a shadowy creature. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.31182631254196164,
+      "bm25_score": 0.0,
+      "dense_score": 0.44546616077423096,
+      "metadata": {
+        "source_file": "105.Monk_from_the_Sea.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/54/Wukong_Thunderclap_19.jpg",
+        "alt_text": "Wukong Thunderclap 19.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a combat scene in a snowy, mountainous landscape with East Asian-style architecture in the background. In the foreground, a dark, cloaked character faces an enemy labeled \"Monk from the Sea.\" The enemy, wearing green and yellow robes, is levitating in mid-air in an attack pose, with long, tendril-like appendages trailing from its body. The game's user interface, including health bars and ability icons, is visible on screen."
+    },
+    {
+      "fused_score": 0.3113582611083984,
+      "bm25_score": 0.0,
+      "dense_score": 0.4447975158691406,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 63.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_LowerHollow_63.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a curved sword, is facing a large, black, boar-like creature with glowing eyes named \"Zhu Bajie\" in a dark, rocky, and wet environment. The user interface displays a tutorial for light and heavy attacks, along with the boss's health bar at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3110505104064941,
+      "bm25_score": 0.0,
+      "dense_score": 0.44435787200927734,
+      "metadata": {
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0c/Wukong_YellowFlower_59.jpg",
+        "alt_text": "Wukong YellowFlower 59.jpg"
+      },
+      "document": "A warrior-like figure, seen from behind, stands in the courtyard of an East Asian temple, facing a large, imposing being with massive, feathered wings. The winged figure is adorned in ornate gold and red armor and stands before the temple's entrance, which features a sign with Chinese characters."
+    },
+    {
+      "fused_score": 0.1175568055091223,
+      "bm25_score": 0.391856018363741,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "207.How_to_Open_the_Purple_Seal_Prison_Doors_in_the_Pagoda_Realm.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0a/How_to_Unlock_Purple_Magic_Seals_%2817%29.png",
+        "alt_text": "How to Unlock Purple Magic Seals \\(17\\).png"
+      },
+      "document": "A character in a yellow robe and a wide-brimmed hat stands in a reddish-brown cavern, facing a large, ornate, black metal gate. To the left, a pale, robed figure leans against the gate, next to a glowing purple, wreath-like object."
+    },
+    {
+      "fused_score": 0.09181465808659126,
+      "bm25_score": 0.30604886028863754,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "246.Ebongold_Set.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/61/Ebongold_Silk_Robe.jpg",
+        "alt_text": "Ebongold Silk Robe.jpg"
+      },
+      "document": "This is a screenshot of an armor crafting menu from a video game. The player is viewing the \"Ebongold Silk Robe,\" a rare chest piece with a special ability called \"Dance of the Black Wind.\" The menu displays the item's stats and the required crafting materials, indicating the player has enough resources to create it. On the right, a character model is shown alongside their current stats."
+    },
+    {
+      "fused_score": 0.08902656501947873,
+      "bm25_score": 0.2967552167315958,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/66/Wukong_Bitter_22.jpg",
+        "alt_text": "Wukong Bitter 22.jpg"
+      },
+      "document": "This is a screenshot of a video game menu for a character named \"Yin Tiger,\" an anthropomorphic tiger warrior wearing armor and holding a large weapon. The player has navigated to the \"Craft\" section and has highlighted the \"Upgrade Armor\" option. Other visible menu choices include \"Craft Weapons,\" \"Craft Armor,\" \"Store,\" and \"Challenge.\""
+    },
+    {
+      "fused_score": 0.08674405711197342,
+      "bm25_score": 0.2891468570399114,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/62/Wukong_Bamboo_35.jpg",
+        "alt_text": "Wukong Bamboo 35.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a dark, forested environment. The player's character, armed with a staff, is on a rickety wooden bridge and is confronting a hostile, beast-like creature further ahead. The game's user interface, including health bars and ability icons, is visible, along with subtitles at the bottom that read, \"Come, come! Help a big brother and give them a drubbing!\""
+    },
+    {
+      "fused_score": 0.081484413057489,
+      "bm25_score": 0.27161471019163,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "478.Best_Spirits_to_Use.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a3/Best_Spirits_%281%29.png",
+        "alt_text": "Best Spirits \\(1\\).png"
+      },
+      "document": "This is a screenshot from a video game's \"Equipment\" menu. The central focus is a character model of a bald, goblin-like creature with pointed ears, a white goatee, and black tattoos on its upper body. The character is wearing a tattered yellow robe and is holding a sword. The user interface at the top includes tabs for \"Self-Advance,\" \"Relics,\" \"Inventory,\" \"Journal,\" and \"Settings,\" with in-game currency displayed in the top-right corner."
+    },
+    {
+      "fused_score": 0.07942136568258167,
+      "bm25_score": 0.26473788560860556,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Yellow_35.jpg",
+        "alt_text": "Wukong Yellow 35.jpg"
+      },
+      "document": "This is a screenshot from a video game, set within the weathered stone courtyard of a temple or ruin. In the center, a warrior with monkey-like features, clad in ornate armor and holding a staff, stands ready. To the right, a large, anthropomorphic pig-like creature sits on the ground. The background is dominated by a massive, carved statue and walls filled with smaller figures in niches. Subtitles at the bottom read, \"It's the right time now. I'm taking it to the right place to give it a try.\""
+    },
+    {
+      "fused_score": 0.07689824851519762,
+      "bm25_score": 0.25632749505065877,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/cc/Wukong_Sandgate_2.jpg",
+        "alt_text": "Wukong Sandgate 2.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game, showing a character from behind wading through dark water in a rocky canyon. The character, dressed in a purple robe and"
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.06702394420116595,
+      "bm25_score": 0.22341314733721981,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Black-myth-wukong-celestial-nonary-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-nonary-pill.jpg"
+      },
+      "document": "A decorative object is shown against a solid black background. It features a textured, golden sphere that appears to be floating above a bowl shaped like a lotus flower. The lotus bowl has layered petals with a rustic, multi-toned finish in shades of dark blue, black, and bronze."
+    },
+    {
+      "fused_score": 0.06477395141603545,
+      "bm25_score": 0.21591317138678487,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/27/Wukong_Sandgate_23.jpg",
+        "alt_text": "Wukong Sandgate 23.jpg"
+      },
+      "document": "A side profile of a figure wearing a headdress fashioned from an animal's head, with its snout and teeth visible. The figure is clad in a worn, dark robe with a blue and red belt, and appears to be using a fur-covered tool within a small pot."
+    },
+    {
+      "fused_score": 0.06411708281500741,
+      "bm25_score": 0.21372360938335805,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "377.Crafting_Materials.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/31/Black-myth-wukong-celestial-ribbon.jpg",
+        "alt_text": "Black-myth-wukong-celestial-ribbon.jpg"
+      },
+      "document": "This is a digital illustration of a mat with a blue and purple gradient, partially rolled up against a solid black background."
+    },
+    {
+      "fused_score": 0.06296884358641841,
+      "bm25_score": 0.20989614528806136,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/92/Wukong_Wolves_12.jpg",
+        "alt_text": "Wukong Wolves 12.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a dark, lush forest. In the foreground, a character wearing a robe and a fur pelt holds a staff and reaches for a glowing plant with white flowers. In the background, a large, ape-like creature is partially visible among the trees and rocks."
+    },
+    {
+      "fused_score": 0.0621877679581444,
+      "bm25_score": 0.20729255986048134,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d5/Wukong_BlackWind_10.jpg",
+        "alt_text": "Wukong BlackWind 10.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game, set in a dark, leaf-strewn clearing at night. The player's character is confronting a swirling vortex of dark energy and white light particles. An on-screen health bar identifies this entity as the \"Black Wind King,\" with a line of dialogue below it that reads, \"I am the Black Wind!\"."
+    },
+    {
+      "fused_score": 0.062103499488044216,
+      "bm25_score": 0.2070116649601474,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "125.The_Duskveil.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ae/Wukong_PurpleCloud_70.jpg",
+        "alt_text": "Wukong PurpleCloud 70.jpg"
+      },
+      "document": "A close-up, side-profile view shows a woman with long, dark hair wearing a red robe. The entire scene is bathed in a dramatic red light, casting the blurry background of what appears to be a desolate landscape in shadow. The woman is looking down, and her neck has a pale, textured appearance."
+    },
+    {
+      "fused_score": 0.062103499488044216,
+      "bm25_score": 0.2070116649601474,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f5/Wukong_Turtle_19X.jpg",
+        "alt_text": "Wukong Turtle 19X.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game set in a snowy, mountainous environment. The player character, wearing a red robe and carrying a staff, stands on a rocky outcrop overlooking a path below. Further along the path, a small, golden, East Asian-style shrine is highlighted by a red circle."
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "question": "Can you give me an introduction to the Flame Ebongold in Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "390.Flame_Ebongold-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8018753886222838,
+      "bm25_score": 1.0,
+      "dense_score": 0.716964840888977,
+      "metadata": {
+        "source_file": "390.Flame_Ebongold.md",
+        "h1_title": "Flame Ebongold",
+        "chunk_index": 1
+      },
+      "document": "Flame Ebongold is one of the unique materials in Black Myth: Wukong. It is used for weapon and armor crafting to craft unique gear unlocked upon defeating a boss."
+    },
+    {
+      "fused_score": 0.6785811120592019,
+      "bm25_score": 0.8883565645490956,
+      "dense_score": 0.5886773467063904,
+      "metadata": {
+        "source_file": "390.Flame_Ebongold.md",
+        "h1_title": "Flame Ebongold",
+        "chunk_index": 3
+      },
+      "document": "To obtain the Flame Ebongold, you need to defeat Black Bear Guai in Black Wind Cave in Black Wind Mountain."
+    },
+    {
+      "fused_score": 0.6537319519525177,
+      "bm25_score": 0.8259594368952535,
+      "dense_score": 0.5799201726913452,
+      "metadata": {
+        "source_file": "371.Flame_Mediator.md",
+        "h1_title": "Flame Mediator",
+        "chunk_index": 1
+      },
+      "document": "The Flame Mediator is one of the Uncommon Soaks for your Gourds in Black Myth: Wukong."
+    },
+    {
+      "fused_score": 0.6458061538073023,
+      "bm25_score": 0.8200023048230676,
+      "dense_score": 0.5711506605148315,
+      "metadata": {
+        "source_file": "246.Ebongold_Set.md",
+        "h1_title": "Ebongold Set",
+        "chunk_index": 1
+      },
+      "document": "The Ebongold Set of Armor and Gear in Black Myth: Wukong consists of three Rare pieces. It is advanced, with a special stat, and a Unique Effect too. The Ebongold Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6011747668640492,
+      "bm25_score": 0.6849365467683071,
+      "dense_score": 0.5652768611907959,
+      "metadata": {
+        "source_file": "302.Flame_Orb.md",
+        "h1_title": "Flame Orb",
+        "chunk_index": 1
+      },
+      "document": "The Flame Orb is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    },
+    {
+      "fused_score": 0.5658087333499272,
+      "bm25_score": 0.5378045507467057,
+      "dense_score": 0.577810525894165,
+      "metadata": {
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.4324783980846405,
+      "bm25_score": 0.0,
+      "dense_score": 0.6178262829780579,
+      "metadata": {
+        "h1_title": "Woods of Ember Walkthrough",
+        "source_file": "36.Woods_of_Ember_Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "Chapter 5 of Black Myth: Wukong begins in the Woods of Ember, with The Destined One and Zhu Bajie jumping straight into a fight. Below, you'll find a Walkthrough for the first major area of The Flaming Mountains called Woods of Ember, as well as information on the bosses you'll encounter along the way and items of interest."
+    },
+    {
+      "fused_score": 0.4317418575286865,
+      "bm25_score": 0.0,
+      "dense_score": 0.6167740821838379,
+      "metadata": {
+        "h2_title": "Chapter 5 Walkthrough Sections",
+        "chunk_index": 2,
+        "h1_title": "Chapter 5 - Golden Child, Crimson Blood",
+        "source_file": "35.Chapter_5_-_Golden_Child,_Crimson_Blood.md"
+      },
+      "document": "Chapter 5 of Black Myth: Wukong takes place in The Flaming Mountains, where lava flows and the paths are covered in ash. With the help of familiar faces, the Destined One treads the treacherous path to come face to face with the Bull King."
+    },
+    {
+      "fused_score": 0.41444973945617675,
+      "bm25_score": 0.0,
+      "dense_score": 0.5920710563659668,
+      "metadata": {
+        "source_file": "140.Mother_of_Flamlings.md",
+        "h1_title": "Mother of Flamlings",
+        "chunk_index": 1
+      },
+      "document": "Mother of Flamlings one of the optional Yaoguai Chief boss fights Chapter 5 in Black Myth: Wukong. You'll need to summon her with Fire Ore to make her appear, then you're in for a fight against her and her Flamlings."
+    },
+    {
+      "fused_score": 0.41428927183151243,
+      "bm25_score": 0.0,
+      "dense_score": 0.5918418169021606,
+      "metadata": {
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "h1_title": "Forest of Wolves Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.41014636158943174,
+      "bm25_score": 0.0,
+      "dense_score": 0.5859233736991882,
+      "metadata": {
+        "source_file": "310.Ebon_Flow.md",
+        "chunk_index": 1,
+        "h1_title": "Ebon Flow"
+      },
+      "document": "Ebon Flow is one of the Transformation Spells you can find in Black Myth: Wukong. Focused on dodging and deflecting attacks to then follow those actions up with powerful attacks, Ebon Flow can easily be missed within The New West as it is a part of a long quest chain."
+    },
+    {
+      "fused_score": 0.4073339223861694,
+      "bm25_score": 0.0,
+      "dense_score": 0.5819056034088135,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Mother of Flamlings Spirit",
+        "source_file": "472.Mother_of_Flamlings_Spirit.md"
+      },
+      "document": "The **Mother of Flamlings** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Mother of Flamlings offers up her Spirit for you to absorb, allowing you to use some of her powers for a short time. On this page, we will go over everything you need to know about the Mother of Flamlings, including where to find her, how to defeat her, and what power her Spirit gives you."
+    },
+    {
+      "fused_score": 0.4023403167724609,
+      "bm25_score": 0.0,
+      "dense_score": 0.5747718811035156,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Guide",
+        "chunk_index": 3,
+        "source_file": "1.black-myth-wukong.md"
+      },
+      "document": "Welcome to IGN's Guide to Black Myth: Wukong, an Action RPG by developer Game Science set in the ancient realm of the classic Chinese tale, Journey to the West. As a Monkey Warrior destined to follow in the footsteps of the legendary Sun Wukong, you'll journey across ancient China and face off against countless fearsome Yaoguai creatures."
+    },
+    {
+      "fused_score": 0.399311625957489,
+      "bm25_score": 0.0,
+      "dense_score": 0.57044517993927,
+      "metadata": {
+        "chunk_index": 8,
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "h2_title": "Walkthrough"
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.39660011529922484,
+      "bm25_score": 0.0,
+      "dense_score": 0.5665715932846069,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Walkthrough",
+        "source_file": "5.Walkthrough.md"
+      },
+      "document": "IGN's Walkthrough for Black Myth: Wukong will guide you through the legendary adventure of the Destined One, following in the footsteps of Sun Wukong and his Journey to the West, and features and in-depth walkthrough for every main chapter and region within, where to find treasure and gear, and how to seek out and defeat the many Yaoguai Bosses."
+    },
+    {
+      "fused_score": 0.39496402144432063,
+      "bm25_score": 0.0,
+      "dense_score": 0.5642343163490295,
+      "metadata": {
+        "source_file": "471.Flint_Vanguard_Spirit.md",
+        "h1_title": "Flint Vanguard Spirit",
+        "chunk_index": 1
+      },
+      "document": "The **Flint Vanguard** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Flint Vanguard offers up its Spirit for you to absorb, allowing you to use some of its powers for a short time. On this page, we will go over everything you need to know about the Flint Vanguard, including where to find it, how to defeat it, and what power its Spirit gives you."
+    },
+    {
+      "fused_score": 0.3948074758052826,
+      "bm25_score": 0.0,
+      "dense_score": 0.5640106797218323,
+      "metadata": {
+        "source_file": "330.Fiery_Gourd.md",
+        "h1_title": "Fiery Gourd",
+        "chunk_index": 3,
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location"
+      },
+      "document": "The Fiery Gourd in Black Myth: Wukong can be found in Mindfulness Cliff in the Valley of Ecstasy in The New West. From the Shrine, drop down into the area below and continue through the caves and cliffs."
+    },
+    {
+      "fused_score": 0.3932198643684387,
+      "bm25_score": 0.0,
+      "dense_score": 0.5617426633834839,
+      "metadata": {
+        "h1_title": "Keeper of the Flaming Mountains and Yin-Yang Fish",
+        "source_file": "136.Keeper_of_the_Flaming_Mountains_and_Yin-Yang_Fish.md",
+        "chunk_index": 1
+      },
+      "document": "The Keeper of the Flaming Mountains is a Character boss, while the Yin-Yang Fish is a Yaoguai King you'll fight at the start of The Emerald Hall in Chapter 5 in Black Myth: Wukong. The Keeper of the Flaming Mountains is a master of deception and uses his Yin-Yang ability to produce more than just the Yin-Yang Fish in this showdown."
+    },
+    {
+      "fused_score": 0.3912113070487976,
+      "bm25_score": 0.0,
+      "dense_score": 0.5588732957839966,
+      "metadata": {
+        "chunk_index": 6,
+        "h1_title": "Walkthrough",
+        "source_file": "5.Walkthrough.md",
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire"
+      },
+      "document": "Chapter 1 of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.39108096361160277,
+      "bm25_score": 0.0,
+      "dense_score": 0.5586870908737183,
+      "metadata": {
+        "h1_title": "Sandgate Village Walkthrough",
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "chunk_index": 3
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7733892560005188,
+      "bm25_score": 1.0,
+      "dense_score": 0.6762703657150269,
+      "metadata": {
+        "source_file": "390.Flame_Ebongold.md",
+        "h1_title": "Flame Ebongold",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b8/Flame_Ebongold.jpg",
+        "alt_text": "Flame Ebongold.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"Flame Ebongold\" as a unique crafting material from the game \"Black Myth: Wukong.\" It is used to craft special weapons and armor, such as the Wind Bear Staff, which become available after defeating a boss.\n\nImage Summary:\nThis image displays the \"Flame Ebongold\" item within the game's inventory screen. The item is highlighted, showing it is a \"Rare\" and \"Special Crafting Material\" used for making weapons. The player currently possesses one of this item, which is visually represented as an ornate, golden statuette on a dark, gnarled stand.\n\nFollowing Text Summary:\nThis text explains how to acquire the Flame Ebongold: the player must defeat a boss named \"Black Bear Guai\" in the Black Wind Cave. It also directs the reader to other game guides for finding more items, weapons, and gear."
+    },
+    {
+      "fused_score": 0.5723625578035149,
+      "bm25_score": 0.6369959439003579,
+      "dense_score": 0.5446625351905823,
+      "metadata": {
+        "source_file": "219.Wind_Bear_Staff.md",
+        "h1_title": "Wind Bear Staff",
+        "h2_title": "Black Myth: Wukong Wind Bear Staff Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f8/Wukong_BlackWind_32.jpg",
+        "alt_text": "Wukong BlackWind 32.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text describes the \"Wind Bear Staff,\" a powerful early-game weapon in the game \"Black Myth: Wukong.\" It explains that this weapon becomes available to craft after the player defeats a mandatory boss named \"Black Bear Guai\" in Chapter 1 at Black Wind Mountain.\n\nImage Summary:\nThis image is a screenshot from the game, visually depicting the boss battle mentioned in the text. It shows a player character facing a large, monstrous bear-like creature identified by an on-screen health bar as \"Black Bear Guai.\" The fight takes place in a fiery, rocky area, illustrating the encounter required to unlock the Wind Bear Staff.\n\nFollowing Text Summary:\nThe following text provides the specific crafting recipe for the Wind Bear Staff. It lists the required materials (1 Flame Ebongold, 4 Yaoguai Core, 8 Stone Spirit) and the cost in \"Will\" (8,100) needed to create the weapon at an in-game Shrine."
+    },
+    {
+      "fused_score": 0.40432313084602356,
+      "bm25_score": 0.0,
+      "dense_score": 0.5776044726371765,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2a/Wukong_Sandgate_12.jpg",
+        "h1_title": "Ebon Flow",
+        "source_file": "310.Ebon_Flow.md",
+        "h2_title": "**Black Myth: Wukong Ebon Flow Location**",
+        "h3_title": "",
+        "alt_text": "Wukong Sandgate 12.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a spell called \"Ebon Flow\" from the game \"Black Myth: Wukong,\" detailing its combat abilities. It then begins a guide on how to find this spell, explaining that it's part of a long quest. The first step mentioned is to save a character named Xu Dog, who is located in a cave in Sandgate Village.\n\nImage Summary:\nThis in-game screenshot from \"Black Myth: Wukong\" shows a player character in a rocky, arid canyon. A large red arrow points from the player's position up towards a large, humanoid figure on a ledge. Based on the surrounding text, this image visually guides the player to the location of the character Xu Dog, marking the start of the quest to obtain the Ebon Flow spell.\n\nFollowing Text Summary:\nThe text continues the guide, instructing the player to defeat an enemy located beneath Xu Dog. After this, Xu Dog will relocate. The guide then outlines the rest of the multi-step quest, which involves defeating several other bosses, traveling to new regions, and eventually dueling a character named Yin Tiger in the Zodiac Village to finally acquire the Ebon Flow spell."
+    },
+    {
+      "fused_score": 0.39737433195114136,
+      "bm25_score": 0.0,
+      "dense_score": 0.5676776170730591,
+      "metadata": {
+        "source_file": "310.Ebon_Flow.md",
+        "alt_text": "Wukong Yin 1.jpg",
+        "h3_title": "",
+        "h2_title": "**Black Myth: Wukong Ebon Flow Location**",
+        "h1_title": "Ebon Flow",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/03/Wukong_Yin_1.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Ebon Flow\" Transformation Spell in the game \"Black Myth: Wukong\" and provides a detailed, multi-step guide on how to acquire it. The quest involves saving characters, defeating bosses, and traveling across various locations, ultimately leading the player to a place called the Zodiac Village to find a blacksmith named Yin Tiger.\n\nImage Summary:\nBased on the context, this image shows the player's character encountering the blacksmith, Yin Tiger, in the Zodiac Village. The large, anthropomorphic tiger figure is depicted at his forge, holding a massive sword over an anvil, while the player character, seen from behind, stands before him. This scene illustrates the culmination of the quest steps described in the preceding text.\n\nFollowing Text Summary:\nThe text explains that after speaking with Yin Tiger, the player can challenge him to a duel. This initiates a boss battle, and upon successfully defeating Yin Tiger, the player is rewarded with the Ebon Flow Transformation."
+    },
+    {
+      "fused_score": 0.3970245242118835,
+      "bm25_score": 0.0,
+      "dense_score": 0.5671778917312622,
+      "metadata": {
+        "h1_title": "Mother of Flamlings Spirit",
+        "h3_title": "",
+        "alt_text": "Mother of Flamlings.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/56/Mother_of_Flamlings.jpg",
+        "source_file": "472.Mother_of_Flamlings_Spirit.md",
+        "h2_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a foe named the \"Mother of Flamlings\" from the game \"Black Myth: Wukong.\" It explains that players can fight this enemy and, upon defeating it, absorb its \"Spirit\" to gain temporary powers. The text serves as an introduction to a guide detailing the foe's location, fight strategy, and the abilities its Spirit provides.\n\nImage Summary:\nThis image is a screenshot from the game, visually depicting the \"Mother of Flamlings Fight\" mentioned in the text. It shows a player character in combat with the large, monstrous \"Mother of Flamlings\" in a dark, volcanic landscape with lava. The enemy's name and health bar are visible at the bottom of the screen, confirming its identity.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.3922603130340576,
+      "bm25_score": 0.0,
+      "dense_score": 0.5603718757629395,
+      "metadata": {
+        "h3_title": "",
+        "h1_title": "Flint Vanguard",
+        "alt_text": "Field Fire Walkthrough \\(24\\).png",
+        "source_file": "139.Flint_Vanguard.md",
+        "h2_title": "Flint Vanguard Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f3/Field_Fire_Walkthrough_%2824%29.png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for an optional boss fight against the \"Flint Vanguard\" in the game \"Black Myth: Wukong.\" It advises players to first clear out smaller fire-based enemies. The guide then details the Flint Vanguard's primary attacks: close-range punches that create lava pools, combo punches, and ranged fireball attacks.\n\nImage Summary:\nThis image displays the \"Flint Vanguard\" boss in its combat environment. The creature is a large, formidable being made of rock and engulfed in bright flames, set against a dark, ashen landscape. The image visually represents the enemy described in the guide, highlighting its fiery and rocky nature, which corresponds to its described attacks like creating lava pools and shooting fireballs.\n\nFollowing Text Summary:\nThis text continues the boss fight strategy, describing the Flint Vanguard's \"enraged\" state where it unleashes a barrage of fireballs. The guide recommends staying close to dodge its punches and using heavy attacks to knock it down, leaving it vulnerable. After its defeat, players can collect a \"Flint Vanguard Spirit\" and a green Wisp."
+    },
+    {
+      "fused_score": 0.3911009073257446,
+      "bm25_score": 0.0,
+      "dense_score": 0.5587155818939209,
+      "metadata": {
+        "source_file": "116.Yellow_Loong.md",
+        "alt_text": "Wukong YellowLoong 3.jpg",
+        "h1_title": "Yellow Loong",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/04/Wukong_YellowLoong_3.jpg",
+        "h2_title": "Yellow Loong Boss Fight and Guide",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Yellow Loong, a challenging optional boss in Chapter 4 of \"Black Myth Wukong.\" It advises players to be well-prepared with upgraded gear and consumables before facing him. The guide then begins to detail Yellow Loong's initial moveset, which includes a dashing glaive thrust followed by a spinning strike that deals electric damage.\n\nImage Summary:\nThis image is a gameplay screenshot from the \"Yellow Loong Boss Fight.\" It depicts the player's character in close combat with the boss, Yellow Loong, who is a large, horned figure glowing with golden energy and wielding a polearm. The scene is filled with bright, radiating streaks of light, visually representing one of the powerful, likely electric, attacks described in the accompanying guide.\n\nFollowing Text Summary:\nThe text continues the detailed guide for defeating Yellow Loong. It describes more of his complex melee attacks, including sweeps that create electric waves and a dangerous unblockable grab. The guide outlines a strategy for the fight's two phases, explaining how to counter the boss's increasingly deadly attacks, such as his electrified dive-bombs in the second phase. Finally, it details the rewards for defeating him, which include a transformation spell and ultimate weapon crafting materials."
+    },
+    {
+      "fused_score": 0.39056655764579773,
+      "bm25_score": 0.0,
+      "dense_score": 0.5579522252082825,
+      "metadata": {
+        "h2_title": "Flint Vanguard Boss Fight and Guide",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3c/Field_Fire_Walkthrough_%2822%29.png",
+        "source_file": "139.Flint_Vanguard.md",
+        "alt_text": "Field Fire Walkthrough \\(22\\).png",
+        "h1_title": "Flint Vanguard"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Flint Vanguard,\" an optional boss from Chapter 5 of \"Black Myth: Wukong.\" It explains that the fight is not a one-on-one encounter, as the main boss is accompanied by smaller \"Searing and Scorching-Fire\" enemies. The guide suggests a strategy of first luring out and defeating these smaller creatures before engaging the Flint Vanguard.\n\nImage Summary:\nThis image visually depicts the \"Flint Vanguard\" boss fight described in the text. In a dark, rocky landscape, a player character is shown facing the main boss—a large creature made of dark rock with glowing lava at its core. In the background, several smaller, fiery enemies, identified as \"Searing and Scorching-Fire\" creatures, are also present, illustrating the multi-enemy encounter mentioned in the guide.\n\nFollowing Text Summary:\nThis text provides a detailed guide on how to defeat the Flint Vanguard. It describes the boss's attacks, which include punches that create lava pools, close-range combos, and ranged fireballs. The guide recommends strategies such as using fire-resistant items, dodging attacks, staying close to build up focus for heavy attacks, and taking advantage of moments when the boss is knocked down and vulnerable."
+    },
+    {
+      "fused_score": 0.3899237275123596,
+      "bm25_score": 0.0,
+      "dense_score": 0.557033896446228,
+      "metadata": {
+        "source_file": "67.Black_Bear_Guai.md",
+        "h1_title": "Black Bear Guai",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e6/Wukong_BlackWind_41.jpg",
+        "h3_title": "",
+        "h2_title": "Black Bear Guai Boss Fight and Guide",
+        "alt_text": "Wukong BlackWind 41.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Black Bear Guai, a mandatory boss in the game \"Black Myth Wukong.\" It is the second form of the Black Wind King, appearing as a giant bear that uses fire. The guide details the boss's initial attack patterns, which include large swings, teleportation, and various close-range combos. It advises players to attack during the boss's recovery periods after large slams and notes that at half health, the boss will roar and engulf itself in flames, starting a new phase of the fight.\n\nImage Summary:\nThis image is a screenshot from the \"Black Bear Guai\" boss fight. It depicts the moment the large, bear-like boss becomes engulfed in flames, as described in the text. The arena is fiery and chaotic, and the boss's health bar is visible at the bottom of the screen. This visual illustrates the transition into the second, more dangerous phase of the battle where the boss's attacks are enhanced with fire.\n\nFollowing Text Summary:\nThis text provides a guide for the second phase of the fight, after the Black Bear Guai is engulfed in flames. It recommends using a \"Fireproof Mantle\" for protection. The boss's attacks are now imbued with fire and create explosions, making dodging crucial. The guide suggests using specific abilities like \"Cloud Step\" and \"Red Waves\" to evade damage and counter-attack. The text concludes by describing the boss's defeat and the reward obtained."
+    },
+    {
+      "fused_score": 0.3896992146968841,
+      "bm25_score": 0.0,
+      "dense_score": 0.5567131638526917,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0b/Flint_Vanguard_Spirit.jpg",
+        "h3_title": "",
+        "h1_title": "Flint Vanguard Spirit",
+        "source_file": "471.Flint_Vanguard_Spirit.md",
+        "alt_text": "Flint Vanguard Spirit.jpg",
+        "h2_title": "Flint Vanguard Spirit"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Flint Vanguard,\" a foe from the game \"Black Myth: Wukong.\" It explains that upon defeating this enemy, players can absorb its \"Spirit\" to temporarily use its powers. The text serves as an introduction to a section detailing the Flint Vanguard Spirit.\n\nImage Summary:\nThis image displays an in-game equipment menu, focusing on the \"Flint Vanguard Spirit.\" The selected item is described as an \"Epic\" spirit that allows the player to transform into the Flint Vanguard. Its ability, \"Flaming Flint,\" involves pummeling foes with stone fists to inflict burn-related damage. The spirit also provides a passive \"Equipped Effect\" that increases Scorch Damage and Burn Resistance.\n\nFollowing Text Summary:\nThe text summarizes the abilities of the Flint Vanguard Spirit shown in the image. It describes the transformation into a \"rocky beast\" that smashes its fists into the ground. It also reiterates the equipped effect of increased Scorch Damage and Burn Resistance, suggesting it is a useful spirit for exploring an area called the \"Flaming Mountains.\""
+    },
+    {
+      "fused_score": 0.38877829909324646,
+      "bm25_score": 0.0,
+      "dense_score": 0.5553975701332092,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "alt_text": "WukongHeader.jpg",
+        "h1_title": "Black Myth: Wukong",
+        "h2_title": "",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is the main heading for the document, identifying the subject as \"Black Myth: Wukong\".\n\nImage Summary:\nThis image serves as a title banner for a \"Wiki Guide\" about the game \"Black Myth: Wukong.\" It features a character with monkey-like features wearing ornate, dark armor with gold embellishments. Based on the context, this character is the \"Monkey Warrior\" protagonist of the game.\n\nFollowing Text Summary:\nThe following text introduces the guide for \"Black Myth: Wukong,\" an action RPG releasing on August 20, 2024. It explains that players will control a Monkey Warrior in a world based on the Chinese tale \"Journey to the West,\" fighting creatures called Yaoguai and collecting relics."
+    },
+    {
+      "fused_score": 0.38759869933128355,
+      "bm25_score": 0.0,
+      "dense_score": 0.5537124276161194,
+      "metadata": {
+        "h3_title": "",
+        "alt_text": "Wukong BlackWind 15.jpg",
+        "h2_title": "Black Wind King Boss Fight and Guide",
+        "h1_title": "Black Wind King",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/ba/Wukong_BlackWind_15.jpg",
+        "source_file": "66.Black_Wind_King.md"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Black Wind King, a mandatory boss in \"Black Myth Wukong.\" It provides a detailed guide for the first phase of the fight, where the player faces his powerful human form in the Black Wind Cave. The guide describes his various attacks, such as spear thrusts, flame breath, and wind-based moves, and advises on strategies to counter them, noting that the boss becomes more aggressive after losing half his health.\n\nImage Summary:\nThis image is a screenshot from the \"Black Wind King\" boss fight, illustrating the guide's content. It shows a player character in the foreground dodging an attack from the large, humanoid Black Wind King in a dark, cave-like setting. The boss's health bar is about half-depleted, a point in the fight the text identifies as a shift to more aggressive attacks. Dialogue from the boss, \"Burn, rob, and kill. Such are the deeds of you monkeys,\" is displayed at the bottom, capturing a moment of the intense combat described in the guide.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, detailing the Black Wind King's more complex combos in his aggressive phase. It recommends using specific spells to counter his teleportation attacks. The guide concludes by describing the boss's defeat, where he retreats to his true form, leaving behind the \"Cloud Step\" spell as a reward for the player."
+    },
+    {
+      "fused_score": 0.38634600043296813,
+      "bm25_score": 0.0,
+      "dense_score": 0.5519228577613831,
+      "metadata": {
+        "h3_title": "",
+        "source_file": "450.Clay_Vajra_Spirit.md",
+        "h2_title": "Clay Vajra Spirit",
+        "alt_text": "Clay Vajra Power 2.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/61/Clay_Vajra_Power_2.jpg",
+        "h1_title": "Clay Vajra Spirit"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Clay Vajra Spirit\" as a power the player can acquire in the game \"Black Myth: Wukong\" after defeating a foe named Clay Vajra. Absorbing this spirit allows the player to temporarily use some of the foe's abilities.\n\nImage Summary:\nThis image displays the in-game \"Equipment\" menu, detailing the \"Clay Vajra Spirit.\" The spirit is described as \"Rare\" and grants an ability called \"Flames of Doom,\" which lets the player take Clay Vajra's form to burn surrounding foes with flames from their knees. Equipping it also moderately increases the player's \"Burn Resistance,\" as shown by the +10 bonus to the stat on the right side of the screen. A small video demonstrates the ability in action.\n\nFollowing Text Summary:\nThe text further explains the \"Clay Vajra Spirit\" power. It confirms the \"Flames of Doom\" ability is a signature flaming knee move that damages enemies on all sides. It also highlights the strategic value of the passive burn resistance bonus, noting its usefulness in specific areas like the \"Flaming Mountains.\""
+    },
+    {
+      "fused_score": 0.3860347032546997,
+      "bm25_score": 0.0,
+      "dense_score": 0.5514781475067139,
+      "metadata": {
+        "h1_title": "Guangzhi",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2f/Wukong_Wolves_37.jpg",
+        "h3_title": "Guangzhi Mini-Boss Fight and Guide",
+        "alt_text": "Wukong Wolves 37.jpg",
+        "source_file": "59.Guangzhi.md",
+        "h2_title": "Where to Find Guangzhi"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Guangzhi, an optional mini-boss in a game called \"Black Myth Wukong.\" It explains where to find his lair and begins a detailed guide on how to fight him. The guide describes Guangzhi's intimidating appearance, his fiery twinblade, and several of his attack patterns, such as a charging combo, a spinning blade move, and a pogo jump attack, advising the player on when to dodge.\n\nImage Summary:\nThis image captures a moment from the mini-boss fight against Guangzhi, as described in the guide. In a dark, forested clearing, the boss Guangzhi stands in the background holding his signature fiery weapon. The player's character is in the foreground, mid-motion on the ground, seemingly dodging or recovering from an attack. A health bar at the bottom of the screen explicitly labels the boss as \"Guangzhi,\" illustrating the combat encounter detailed in the text.\n\nFollowing Text Summary:\nThe text continues the fight guide, detailing more of Guangzhi's attacks, including a high-speed dash and a powerful leaping slam. It offers further strategies for defeating him, emphasizing the use of an \"Immobilize\" spell. Upon victory, the player can pick up Guangzhi's weapon to learn the \"Red Tides\" Transformation Spell, which allows the player to transform into Guangzhi and use his abilities in future combat."
+    },
+    {
+      "fused_score": 0.38387473225593566,
+      "bm25_score": 0.0,
+      "dense_score": 0.5483924746513367,
+      "metadata": {
+        "source_file": "67.Black_Bear_Guai.md",
+        "h3_title": "",
+        "h2_title": "Black Bear Guai Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/ef/Wukong_BlackWind_39.jpg",
+        "h1_title": "Black Bear Guai",
+        "alt_text": "Wukong BlackWind 39.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the Black Bear Guai, a mandatory boss from the game \"Black Myth Wukong.\" It is described as a giant, fire-wielding bear that uses its size and power to attack. The guide details its initial moves, which include large swings, teleportation charges, swipes, foot slams, and belly flops, all within a partially burning arena.\n\nImage Summary:\nThis image is a screenshot from the \"Black Bear Guai Boss Fight and Guide,\" visually depicting the described combat. It shows a player character facing the large, dark Black Bear Guai boss, which is in the middle of a powerful, downward attack. The setting is a rocky, outdoor area with fires scattered on the ground, illustrating the dangerous environment of the fight. The on-screen interface confirms the boss's identity and health status.\n\nFollowing Text Summary:\nThe text continues the guide by describing the second phase of the fight, which begins when the boss has less than half its health. The Black Bear Guai engulfs itself in flames, enhancing all its attacks with fire and creating explosions. The guide provides strategies for this phase, recommending specific items and abilities to mitigate fire damage, evade attacks, and ultimately defeat the boss to obtain the Craving Eyes Relic."
+    },
+    {
+      "fused_score": 0.3831010162830353,
+      "bm25_score": 0.0,
+      "dense_score": 0.5472871661186218,
+      "metadata": {
+        "source_file": "134.Flint_Chief.md",
+        "h1_title": "Flint Chief",
+        "h3_title": "",
+        "h2_title": "Flint Chief Boss Fight and Guide",
+        "alt_text": "Furnace Valley Walkthrough \\(41\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/44/Furnace_Valley_Walkthrough_%2841%29.png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional boss named the Flint Chief, found in a lava stream in the Furnace Valley area of the game \"Black Myth: Wukong.\" This rock-based boss uses powerful sweeping attacks and fist slams that create lava ripples, and it is recommended to use a Fireproof Mantle for protection.\n\nImage Summary:\nThis image visually depicts the \"Flint Chief Boss Fight\" described in the guide. It shows a player character, seen from behind, standing on a shore of molten rock and facing the Flint Chief. The boss is a large, imposing creature made of dark, jagged rocks with a fiery, glowing core, set within a dark, cavernous environment filled with lava.\n\nFollowing Text Summary:\nThe text provides a strategy for defeating the Flint Chief, advising the player to focus attacks on its two breakable hands. Breaking the hands will make the boss unsteady. After its defeat, the player can collect a \"Flint Chief Spirit\" and a \"Fire Date\" from a nearby tree."
+    },
+    {
+      "fused_score": 0.38176036477088926,
+      "bm25_score": 0.0,
+      "dense_score": 0.545371949672699,
+      "metadata": {
+        "h2_title": "",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9d/Wukong_Turtle_35.jpg",
+        "h1_title": "Mountain-Shaking Claw",
+        "source_file": "397.Mountain-Shaking_Claw.md",
+        "alt_text": "Wukong Turtle 35.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a unique crafting material in the game \"Black Myth: Wukong\" called the \"Mountain-Shaking Claw.\" To obtain this item, which is used to craft the Golden Loong Staff, the player must defeat a boss named Cyan Loong.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle described in the text. The player character is in the foreground, facing a large, dark, monstrous creature identified by its health bar as \"Cyan Loong.\" The fight takes place in a stormy, desolate landscape, and this encounter is necessary to acquire the \"Mountain-Shaking Claw\" material.\n\nFollowing Text Summary:\nThe text serves as a navigational guide, directing the reader to other resources and guides for \"Black Myth: Wukong,\" covering topics like weapons, armor, and various other in-game items."
+    },
+    {
+      "fused_score": 0.38172452449798583,
+      "bm25_score": 0.0,
+      "dense_score": 0.5453207492828369,
+      "metadata": {
+        "h1_title": "Baw-Li-Guhh-Lang Spirit",
+        "h2_title": "",
+        "source_file": "425.Baw-Li-Guhh-Lang_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/df/Baw-Li-Guhh-Lang.jpg",
+        "h3_title": "",
+        "alt_text": "Baw-Li-Guhh-Lang.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a guide for the video game \"Black Myth: Wukong\". It describes a character named Baw-Li-Guhh-Lang, a large frog Spirit that players will encounter. The guide promises to detail the spirit's location, how to defeat it in a fight, and the powers it grants upon defeat.\n\nImage Summary:\nThis image is a screenshot from the video game, illustrating the fight against the \"Baw-Li-Guhh-Lang\" spirit mentioned in the text. It shows the large, green, frog-like creature in a dark, fiery environment. On-screen text displays player combat options, such as a \"Light Attack 'Moon Dance'\" and a \"Heavy Attack 'Moon Chase'\", while a health bar at the bottom identifies the creature by name.\n\nFollowing Text Summary:\nThere is no following text to provide additional context."
+    },
+    {
+      "fused_score": 0.381679630279541,
+      "bm25_score": 0.0,
+      "dense_score": 0.5452566146850586,
+      "metadata": {
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f6/Wukong_YellowLoong_13.jpg",
+        "source_file": "116.Yellow_Loong.md",
+        "h2_title": "Yellow Loong Boss Fight and Guide",
+        "h1_title": "Yellow Loong",
+        "alt_text": "Wukong YellowLoong 13.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces Yellow Loong as a challenging, optional secret boss from Chapter 4 of \"Black Myth Wukong.\" It serves as a guide for the first phase of the fight, detailing Yellow Loong's fast, lightning-imbued glaive attacks. The guide advises players to prepare with specific items like \"Shock-Quelling Powder\" and to counter the boss's moves using abilities such as \"Rock Solid\" and \"Immobilize.\""
+    },
+    {
+      "fused_score": 0.38074277639389037,
+      "bm25_score": 0.0,
+      "dense_score": 0.543918251991272,
+      "metadata": {
+        "alt_text": "Wukong BlackWind 35.jpg",
+        "h1_title": "Black Bear Guai",
+        "source_file": "67.Black_Bear_Guai.md",
+        "h2_title": "Black Bear Guai Boss Fight and Guide",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Wukong_BlackWind_35.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Black Bear Guai,\" a mandatory boss in the game \"Black Myth Wukong.\" This giant bear is the second form of the Black Wind King and utilizes powerful physical attacks and fire magic. The guide details its attack patterns, such as wide swipes, foot slams, and teleporting charges. It advises players to attack during the boss's recovery periods and warns that at half health, the bear will engulf itself and the arena in flames, making the fight more dangerous.\n\nImage Summary:\nThis image is a screenshot from the \"Black Bear Guai\" boss fight. It depicts a player character engaged in close-quarters combat with the massive, dark-furred bear. The player is unleashing a bright, magical attack on the boss's leg. The setting is a rocky, outdoor arena littered with fires, and a large tree in the background is also burning, visually confirming the hazardous, fiery environment described in the guide. The health bar at the bottom explicitly identifies the boss as the \"Black Bear Guai.\"\n\nFollowing Text Summary:\nThe text continues the boss fight guide, providing advanced strategies for the bear's enraged, fiery phase. It suggests using specific abilities like \"Cloud Step\" to evade explosive attacks and \"Immobilize\" to interrupt combos. The guide also mentions that the player can use fire-based abilities against the boss. It emphasizes careful stamina management and positioning to avoid fire hazards. The text concludes by describing the boss's defeat and the acquisition of the \"Craving Eyes Relic.\""
+    }
+  ]
+}

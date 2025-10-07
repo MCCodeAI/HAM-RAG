@@ -1,0 +1,803 @@
+{
+  "question": "Can you give me an introduction to the Supreme Gourd in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "gemini-2.5-pro"
+  },
+  "filename": "334.Supreme_Gourd-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "2",
+  "text_results": [
+    {
+      "fused_score": 0.7722009360790252,
+      "bm25_score": 1.0,
+      "dense_score": 0.674572765827179,
+      "metadata": {
+        "source_file": "334.Supreme_Gourd.md",
+        "h1_title": "Supreme Gourd",
+        "chunk_index": 1
+      },
+      "document": "The Supreme Gourd is the final, upgraded form of the Old Gourd in Black Myth: Wukong. It is the most powerful Gourd in the game and only available upon levelling the Old Gourd to its previous maximum of 9 uses at the Shen Monkey Vendor. This upgrade gives the Gourd a tenth use."
+    },
+    {
+      "fused_score": 0.6568541832541226,
+      "bm25_score": 0.7145021583553154,
+      "dense_score": 0.6321479082107544,
+      "metadata": {
+        "source_file": "336.Qing-Tian_Gourd.md",
+        "h1_title": "Qing-Tian Gourd",
+        "chunk_index": 1
+      },
+      "document": "The Qian-Tian Gourd is the most unique Gourd in Black Myth: Wukong, with an ability unlike any of the other Gourds. It's strength and one-of-a-kind nature mean it can't be upgraded at all at the Shen Monkey Vendor."
+    },
+    {
+      "fused_score": 0.6563519627276426,
+      "bm25_score": 0.7533993623069146,
+      "dense_score": 0.6147602200508118,
+      "metadata": {
+        "source_file": "326.Old_Gourd.md",
+        "h1_title": "Old Gourd",
+        "chunk_index": 1
+      },
+      "document": "The Old Gourd is the starting Gourd on offer in Black Myth: Wukong. It is by far the simplest Gourd in the game, focusing entirely on refilling your health. Unlike some of the other Gourds, the Old Gourd doesn't have any special effects or alterations."
+    },
+    {
+      "fused_score": 0.6544697828863859,
+      "bm25_score": 0.7145021583553154,
+      "dense_score": 0.6287416219711304,
+      "metadata": {
+        "source_file": "328.Jade_Lotus_Gourd.md",
+        "h1_title": "Jade Lotus Gourd",
+        "chunk_index": 1
+      },
+      "document": "The Jade Lotus Gourd will likely be the first high-level Gourd you find in Black Myth: Wukong. It is of an Epic variety, and it comes with one of the more unique effects when compared with other Gourds."
+    },
+    {
+      "fused_score": 0.6539341881502496,
+      "bm25_score": 0.8105345019462464,
+      "dense_score": 0.5868197679519653,
+      "metadata": {
+        "source_file": "349.Soaks.md",
+        "h1_title": "Soaks",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong has a selection of Gourd Soaks you can equip that offers an additional buff to your Gourd. This buff can change how you use it, offering a boost to your attack, elemental resistance, as well as providing boosts to your overall health. Additionally, some of the Soaks have the ability to give your spells extra damage."
+    },
+    {
+      "fused_score": 0.6271268692216448,
+      "bm25_score": 0.6788141815533814,
+      "dense_score": 0.604975163936615,
+      "metadata": {
+        "source_file": "333.Immortal_Blessing_Gourd.md",
+        "h1_title": "Immortal Blessing Gourd",
+        "chunk_index": 1
+      },
+      "document": "The Immortal Blessing Gourd is one of the strongest Gourds in Black Myth: Wukong, with one of the most unique abilities out of the entire range of them. Due to its strength, and the fact it has 8 uses by default, the Immortal Blessing Gourd can't be upgraded."
+    },
+    {
+      "fused_score": 0.6249825070879488,
+      "bm25_score": 0.6977184449903266,
+      "dense_score": 0.593809962272644,
+      "metadata": {
+        "source_file": "149.Supreme_Celestial_Inspector_.md",
+        "h1_title": "Supreme Celestial Inspector",
+        "chunk_index": 1
+      },
+      "document": "Supreme Inspector is one of the main Character Bosses you'll need to fight in Chapter 6 of Black Myth: Wukong. The winged creature is the first boss you'll encounter in the Chapter, as The Destined One makes the climb to the top of the mountain."
+    },
+    {
+      "fused_score": 0.43920335173606867,
+      "bm25_score": 0.0,
+      "dense_score": 0.6274333596229553,
+      "metadata": {
+        "source_file": "330.Fiery_Gourd.md",
+        "chunk_index": 3,
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location",
+        "h1_title": "Fiery Gourd"
+      },
+      "document": "The Fiery Gourd in Black Myth: Wukong can be found in Mindfulness Cliff in the Valley of Ecstasy in The New West. From the Shrine, drop down into the area below and continue through the caves and cliffs."
+    },
+    {
+      "fused_score": 0.435595166683197,
+      "bm25_score": 0.0,
+      "dense_score": 0.6222788095474243,
+      "metadata": {
+        "h1_title": "Supreme Gourd",
+        "h2_title": "Black Myth: Wukong Supreme Gourd Location",
+        "source_file": "334.Supreme_Gourd.md",
+        "chunk_index": 3
+      },
+      "document": "The Supreme Gourd can be obtained from Rakshasa Palace within the Flaming Mountains. Upon talking with the NPC here, you can interact with the fire to upgrade your Gourd (it will replace your Old Gourd in your inventory). As mentioned, you will need to have upgraded that Gourd at the Shen Monkey Vendor to its previous maximum of 9 uses using Luojia Fragrant Vines to be able to do this."
+    },
+    {
+      "fused_score": 0.4343496859073639,
+      "bm25_score": 0.0,
+      "dense_score": 0.6204995512962341,
+      "metadata": {
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md",
+        "chunk_index": 1,
+        "h1_title": "How to Increase Gourd Uses and Healing Amount"
+      },
+      "document": "In Black Myth: Wukong the Gourd serves as a multi-purpose item. Not only does it enable you to absorb Spirits and gain larger amounts of Will, but it also acts as your health potion. As you progress through the story, you’ll be able to increase the Gourd’s uses and the healing amount with the help of an NPC. Here’s our guide on how to improve your Gourd and replenish your health faster and more effectively in no time."
+    },
+    {
+      "fused_score": 0.4310645222663879,
+      "bm25_score": 0.0,
+      "dense_score": 0.6158064603805542,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Forest of Wolves Walkthrough",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.4262838304042816,
+      "bm25_score": 0.0,
+      "dense_score": 0.6089769005775452,
+      "metadata": {
+        "chunk_index": 8,
+        "source_file": "1.black-myth-wukong.md",
+        "h2_title": "Walkthrough",
+        "h1_title": "Black Myth: Wukong Wiki Sections"
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.4228872239589691,
+      "bm25_score": 0.0,
+      "dense_score": 0.6041246056556702,
+      "metadata": {
+        "h1_title": "Xiang River Goddess Gourd",
+        "chunk_index": 1,
+        "source_file": "331.Xiang_River_Goddess_Gourd.md"
+      },
+      "document": "The Xiang River Goddess Gourd is a Legendary Gourd in Black Myth: Wukong, located in The Webbed Hollow. It is one of the Gourds in the game that has the most uses by default: 8 to be exact. Unfortunately, it can't be upgraded beyond this at the Shen Monkey Vendor, but it is still incredibly strong late in the game."
+    },
+    {
+      "fused_score": 0.41926485300064087,
+      "bm25_score": 0.0,
+      "dense_score": 0.5989497900009155,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Guide",
+        "source_file": "1.black-myth-wukong.md",
+        "chunk_index": 3
+      },
+      "document": "Welcome to IGN's Guide to Black Myth: Wukong, an Action RPG by developer Game Science set in the ancient realm of the classic Chinese tale, Journey to the West. As a Monkey Warrior destined to follow in the footsteps of the legendary Sun Wukong, you'll journey across ancient China and face off against countless fearsome Yaoguai creatures."
+    },
+    {
+      "fused_score": 0.4093480288982391,
+      "bm25_score": 0.0,
+      "dense_score": 0.5847828984260559,
+      "metadata": {
+        "h1_title": "Walkthrough",
+        "source_file": "5.Walkthrough.md",
+        "chunk_index": 1
+      },
+      "document": "IGN's Walkthrough for Black Myth: Wukong will guide you through the legendary adventure of the Destined One, following in the footsteps of Sun Wukong and his Journey to the West, and features and in-depth walkthrough for every main chapter and region within, where to find treasure and gear, and how to seek out and defeat the many Yaoguai Bosses."
+    },
+    {
+      "fused_score": 0.4089227437973022,
+      "bm25_score": 0.0,
+      "dense_score": 0.5841753482818604,
+      "metadata": {
+        "h1_title": "Gourds",
+        "source_file": "325.Gourds.md",
+        "chunk_index": 1
+      },
+      "document": "Gourds are your main source of health regeneration in Black Myth: Wukong. They can be used several times each life to restore a chunk of your health, alongside some other buffs for a brief period, as you upgrade each Gourd."
+    },
+    {
+      "fused_score": 0.4067402005195617,
+      "bm25_score": 0.0,
+      "dense_score": 0.5810574293136597,
+      "metadata": {
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "5.Walkthrough.md",
+        "chunk_index": 6,
+        "h1_title": "Walkthrough"
+      },
+      "document": "Chapter 1 of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.40609570145606994,
+      "bm25_score": 0.0,
+      "dense_score": 0.5801367163658142,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "h1_title": "Shen Monkey Questline",
+        "chunk_index": 1
+      },
+      "document": "The Shen Monkey is a friendly character and merchant you can meet in Chapter 1 of Black Myth Wukong. After being rescued, he will offer a variety of services to improve your healing Gourd, as well as selling new items as you progress through the game."
+    },
+    {
+      "fused_score": 0.40517148971557615,
+      "bm25_score": 0.0,
+      "dense_score": 0.5788164138793945,
+      "metadata": {
+        "chunk_index": 3,
+        "h1_title": "Spirit Locations",
+        "source_file": "423.Spirit_Locations.md"
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.40478020906448364,
+      "bm25_score": 0.0,
+      "dense_score": 0.5782574415206909,
+      "metadata": {
+        "chunk_index": 4,
+        "h2_title": "Black Myth: Wukong Celestial Lotus Seeds Location",
+        "source_file": "351.Celestial_Lotus_Seeds.md",
+        "h1_title": "Celestial Lotus Seeds"
+      },
+      "document": "The Celestial Lotus Seeds Soak in Black Myth: Wukong can be found in Bamboo Grove \\- Marsh of White Mist Shrine in Black Wind Mountain after talking to the Shen Monkey Vendor upon freeing him from the enemy attacking him."
+    },
+    {
+      "fused_score": 0.2382115683892641,
+      "bm25_score": 0.794038561297547,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "326.Old_Gourd.md",
+        "h1_title": "Old Gourd",
+        "chunk_index": 5
+      },
+      "document": "* Old Gourd\n  * Medicine Gourd\n  * Healing Gourd\n  * Medicine Sage Gourd\n  * Medicine Master Gourd\n  * Supreme Gourd"
+    },
+    {
+      "fused_score": 0.23737068788319066,
+      "bm25_score": 0.7912356262773023,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "415.Luojia_Fragrant_Vine_Locations.md",
+        "h1_title": "Luojia Fragrant Vine Locations",
+        "chunk_index": 1
+      },
+      "document": "**Luojia Fragrant Vines** are an item in Black Myth: Wukong that you can collect to increase the number of times you can use your Gourd before needing to refill it. More Gourd uses means more health in Black Myth: Wukong, so you will want to get your hands on each and every one of these vines."
+    },
+    {
+      "fused_score": 0.23555906651368907,
+      "bm25_score": 0.7851968883789636,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "294.Tablet_of_the_Three_Supreme.md",
+        "h1_title": "Tablet of the Three Supreme",
+        "chunk_index": 1
+      },
+      "document": "The Tablet of the Three Supreme is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    },
+    {
+      "fused_score": 0.23439357527770543,
+      "bm25_score": 0.7813119175923515,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "h1_title": "Things Black Myth Wukong Doesn't Tell You",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong comes with an in-game journal with some hints and tips but even if you read the know-how and wisdom sections, there’s plenty that the game lets you figure out on your own. To give you a helping hand, here are some things that Black Myth: Wukong doesn’t tell you."
+    },
+    {
+      "fused_score": 0.2217295160568427,
+      "bm25_score": 0.7390983868561424,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "416.Awaken_Wine_Worm_Locations.md",
+        "h1_title": "Awaken Wine Worm Locations",
+        "chunk_index": 1
+      },
+      "document": "**Awaken Wine Worms** are an item you can collect in Black Myth: Wukong that increases the healing effectiveness of your Gourd. Combat in Black Myth: Wukong can be quite the challenge, so picking up all of the Awaken Wine Worms to get the most out of your healing is essential."
+    },
+    {
+      "fused_score": 0.2163741433377734,
+      "bm25_score": 0.7212471444592448,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "321.Wind_Tamer.md",
+        "h1_title": "Wind Tamer",
+        "chunk_index": 1
+      },
+      "document": "The Wind Tamer is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.2163741433377734,
+      "bm25_score": 0.7212471444592448,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "322.Weaver's_Needle.md",
+        "h1_title": "Weaver's Needle",
+        "chunk_index": 1
+      },
+      "document": "Weaver's Needle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.2163741433377734,
+      "bm25_score": 0.7212471444592448,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "323.Plantain_Fan.md",
+        "h1_title": "Plantain Fan",
+        "chunk_index": 1
+      },
+      "document": "Plantain Fan is one of the Vessels you can find in Black Myth: Wukong. Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.2106554377602231,
+      "bm25_score": 0.7021847925340771,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "335.Multi-Glazed_Gourd.md",
+        "h1_title": "Multi-Glazed Gourd",
+        "chunk_index": 1
+      },
+      "document": "The Multi-Glazed Gourd is one of the final Gourds you can obtain in Black Myth: Wukong during a first playthrough. It comes with 6 uses and can't be upgraded, making it the Mythical Gourd with the lowest amount of uses."
+    },
+    {
+      "fused_score": 0.20799467408019656,
+      "bm25_score": 0.6933155802673219,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "329.Plaguebane_Gourd.md",
+        "h1_title": "Plaguebane Gourd",
+        "chunk_index": 1
+      },
+      "document": "The Plaguebane Gourd is a unique Gourd in Black Myth: Wukong in that it offers an effect focused entirely around not refilling your health. The Rare Gourd comes with the bonus of halving your health recovery when using it, but your attack is increased for a short duration."
+    },
+    {
+      "fused_score": 0.20466225015436923,
+      "bm25_score": 0.6822075005145641,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "414.Collectibles.md",
+        "h1_title": "Collectibles",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong is full of collectibles that you can seek out to empower yourself or your Gourd. These collectibles can be tricky to get your hands on, especially if you want all of them. In this Black Myth Collectibles Hub, we will have directions to each and every collectible in the game so you can take down any foe necessary."
+    },
+    {
+      "fused_score": 0.20156296599153364,
+      "bm25_score": 0.6718765533051122,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "366.Bee_Mountain_Stone.md",
+        "h1_title": "Bee Mountain Stone",
+        "chunk_index": 2
+      },
+      "document": "With the Bee Mountain Stone Soak equipped, using the gourd grants a considerable chance to take a sip without consuming a gourd use. This works great with the Supreme Gourd or the Qing-Tian Gourd"
+    },
+    {
+      "fused_score": 0.20031524247962704,
+      "bm25_score": 0.6677174749320901,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "351.Celestial_Lotus_Seeds.md",
+        "h1_title": "Celestial Lotus Seeds",
+        "chunk_index": 1
+      },
+      "document": "The Celestial Lotus Seeds are one of the many Soaks you will find for your Gourds in Black Myth: Wukong. They provide an extra healing boost on top of your Gourd if you have them equipped, allowing you to heal beyond what your Drink and Gourd allows."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6910382390022278,
+      "bm25_score": 1.0,
+      "dense_score": 0.5586260557174683,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.4376236818196012,
+      "bm25_score": 0.37726836137030995,
+      "dense_score": 0.46349024772644043,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7a/Wukong_BlackWind_11.jpg",
+        "alt_text": "Wukong BlackWind 11.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a dark, outdoor environment at night. In the center, a monkey-like warrior is drinking from a gourd, surrounded by a faint green glow and smoke. The game's user interface is visible, including a large health bar for an enemy named \"Black Wind King,\" indicating a boss battle is in progress."
+    },
+    {
+      "fused_score": 0.3608456254005432,
+      "bm25_score": 0.0,
+      "dense_score": 0.5154937505722046,
+      "metadata": {
+        "alt_text": "Wukong Yellow 50.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/69/Wukong_Yellow_50.jpg",
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game, set in a rocky, cavernous area with large, weathered statues carved into the cliffside. An elderly man with white hair and a yellow robe, carrying gourds on his back, is speaking to a warrior in ornate armor who is seen from behind. Subtitles at the bottom of the screen indicate they are discussing a hidden treasure: \"a scale shed by the Old Loong King of Jing River upon his beheading.\""
+    },
+    {
+      "fused_score": 0.3458515405654907,
+      "bm25_score": 0.0,
+      "dense_score": 0.49407362937927246,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4c/Zodiac_Village_%289%29.png",
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "alt_text": "Zodiac Village \\(9\\).png"
+      },
+      "document": "A character with monkey-like features, dressed in ornate armor and a red and blue robe, stands on a snowy beach next to a turbulent sea. They are holding and looking at a large, unrolled scroll. The scene is viewed from over the shoulder of another character. Subtitles at the bottom read: \"The Painted Realm. A peaceful haven I built with my fellow deities.\""
+    },
+    {
+      "fused_score": 0.34509701728820796,
+      "bm25_score": 0.0,
+      "dense_score": 0.4929957389831543,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 40.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e0/Wukong_LowerHollow_40.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game showing an intense combat scene in a courtyard with cherry blossom trees. A monkey-like warrior, presumably the player character, is in a low stance facing a large, pig-like enemy named Zhu Bajie. The enemy is surrounded by a cloud of blue energy and flying debris, suggesting a powerful attack or impact. Subtitles at the bottom of the screen show Zhu Bajie saying, \"Darn it! Did you see all of that? You think I'm a bad joke, don't you?\". The image includes various user interface elements, such as health bars and ability icons."
+    },
+    {
+      "fused_score": 0.3446987688541412,
+      "bm25_score": 0.0,
+      "dense_score": 0.4924268126487732,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/76/Wukong_LowerHollow_59.jpg",
+        "alt_text": "Wukong LowerHollow 59.jpg"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, capturing a boss battle in a gloomy, cavernous setting. A large, black, amorphous monster named \"Zhu Bajie\" hovers menacingly over the player character. The game's user interface, showing health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.34133741855621336,
+      "bm25_score": 0.0,
+      "dense_score": 0.4876248836517334,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_LowerHollow_63.jpg",
+        "alt_text": "Wukong LowerHollow 63.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a curved sword, is facing a large, black, boar-like creature with glowing eyes named \"Zhu Bajie\" in a dark, rocky, and wet environment. The user interface displays a tutorial for light and heavy attacks, along with the boss's health bar at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.33739064931869506,
+      "bm25_score": 0.0,
+      "dense_score": 0.4819866418838501,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/58/Tips_and_Tricks_%285%29.png",
+        "source_file": "2.Essential_Tips_and_Tricks-1.md",
+        "alt_text": "Tips and Tricks \\(5\\).png"
+      },
+      "document": "This is a screenshot from a video game, showing an interaction menu with a character named \"Shen Monkey.\" The menu provides several options: \"Upgrade Gourds,\" \"Upgrade Drinks,\" \"Brew,\" \"Store,\" and \"Leave.\" In the background, a large, dark-furred, monkey-like creature is sitting on a mat in a dimly lit setting next to several large jars."
+    },
+    {
+      "fused_score": 0.33564753532409664,
+      "bm25_score": 0.0,
+      "dense_score": 0.47949647903442383,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/29/Wukong_Bamboo_25.jpg",
+        "source_file": "63.Guangmou.md",
+        "alt_text": "Wukong Bamboo 25.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a lush bamboo forest. The player character, a monkey-like figure with a tail and a staff on their back, is in a combat stance facing an enemy named \"Guangmou\" and a shadowy creature. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3354027450084686,
+      "bm25_score": 0.0,
+      "dense_score": 0.4791467785835266,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9e/Wukong_LowerHollow_54.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 54.jpg"
+      },
+      "document": "This is a screenshot from a third-person perspective video game set in a dark, rocky cavern. The player's character, wearing ornate armor, stands on ground covered in a thick, black, viscous liquid. In the distance, a large, shiny, monstrous creature named \"Zhu Bajie\" emerges from the liquid, appearing to be a boss enemy. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.33521569967269893,
+      "bm25_score": 0.0,
+      "dense_score": 0.47887957096099854,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 46.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3348556280136108,
+      "bm25_score": 0.0,
+      "dense_score": 0.4783651828765869,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/01/Wukong_LowerHollow_60.jpg",
+        "alt_text": "Wukong LowerHollow 60.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, showing a player character confronting a boss in a gloomy, cavernous setting. The player character, viewed from behind, is armed with a long weapon and stands in a dark, viscous liquid. In front of them is a large, amorphous boss identified by a health bar as \"Zhu Bajie,\" which is emerging from the liquid and has a glowing spot. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.32990791797637936,
+      "bm25_score": 0.0,
+      "dense_score": 0.471297025680542,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/85/Wukong_LowerHollow_56.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 56.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle. In a dark and cavernous environment, a large, demonic boar-like monster with glowing red eyes and tusks lunges forward. The creature is identified by a health bar at the bottom of the screen as \"Zhu Bajie.\" The game's user interface, showing health, items, and abilities, is also visible."
+    },
+    {
+      "fused_score": 0.3266058981418609,
+      "bm25_score": 0.0,
+      "dense_score": 0.4665798544883728,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/33/Wukong_LowerHollow_61.jpg",
+        "alt_text": "Wukong LowerHollow 61.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character engaged in a boss fight. The character, wielding a large, ornate staff, is standing in a dark, rocky area filled with a viscous black liquid. They are facing a large, amorphous, black sludge-like creature identified by a health bar at the bottom of the screen as \"Zhu Bajie.\" The game's user interface, including health bars, ability icons, and button prompts, is visible around the edges of the screen."
+    },
+    {
+      "fused_score": 0.3262791633605957,
+      "bm25_score": 0.0,
+      "dense_score": 0.4661130905151367,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c0/Wukong_Sahali_12.jpg",
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "alt_text": "Wukong Sahali 12.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a desolate, rocky landscape with ruined East Asian-style architecture. A character, seen from behind, confronts a large, anthropomorphic guard wielding a sword under a dilapidated stone gateway. According to the subtitles, the guard is speaking, saying, \"I am the vanguard of the Yellow Wind King. I patrol this land by royal decree.\" In the distant background, a pagoda and a large Buddha statue are visible."
+    },
+    {
+      "fused_score": 0.32620322704315186,
+      "bm25_score": 0.0,
+      "dense_score": 0.4660046100616455,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 43.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c2/Wukong_LowerHollow_43.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game, showing a nighttime combat scene in a traditional East Asian-style courtyard. A character, enveloped in golden, fiery energy, is fighting a large, demonic-looking boss identified as \"Zhu Bajie.\" The boss is unleashing a burst of red and black energy from its shadowy form, which has glowing red eyes. The scene is lit by lanterns on the surrounding buildings, and pink petals are floating in the air. The game's user interface, including health bars and ability icons, is visible on screen."
+    },
+    {
+      "fused_score": 0.3256148874759674,
+      "bm25_score": 0.0,
+      "dense_score": 0.4651641249656677,
+      "metadata": {
+        "source_file": "409.Blood_of_the_Iron_Bull.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c8/Guangmo.jpg",
+        "alt_text": "Guangmo.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a dark, misty forest. A large, dark-skinned humanoid character named Guangmou, holding a bow, is shown speaking. Subtitles display his dialogue: \"please pass this message to my master:\". His name is also written in Chinese characters (广谋) on the screen."
+    },
+    {
+      "fused_score": 0.3248039960861206,
+      "bm25_score": 0.0,
+      "dense_score": 0.464005708694458,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/89/Secrets_Wukong_%282%29.png",
+        "alt_text": "Secrets Wukong \\(2\\).png"
+      },
+      "document": "This is a screenshot from a video game, showing a warrior character confronting a large, monstrous boss named \"Black Loong.\" The battle takes place in a desolate, rocky landscape with a stone lantern in the background. The boss is a crouched, reptilian creature holding a large, spiked mace, while the player character is seen from behind, ready for combat."
+    },
+    {
+      "fused_score": 0.32259441614150997,
+      "bm25_score": 0.0,
+      "dense_score": 0.46084916591644287,
+      "metadata": {
+        "alt_text": "Wukong NewShop.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c3/Wukong_NewShop.jpg",
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md"
+      },
+      "document": "This is a screenshot from a video game, showing an interaction with a character named \"Shen Monkey.\" The monkey-like creature is sitting in a dimly lit, rustic environment next to large pots. A menu on the left provides several options: \"Upgrade Gourds,\" \"Upgrade Drinks,\" \"Brew,\" \"Store,\" and \"Leave,\" with the \"Brew\" option currently highlighted."
+    },
+    {
+      "fused_score": 0.32036793828010557,
+      "bm25_score": 0.0,
+      "dense_score": 0.4576684832572937,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 53.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8a/Wukong_LowerHollow_53.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a battle in a dark, surreal landscape. A large, boar-headed humanoid figure, identified by a health bar as \"Zhu Bajie,\" is mid-swing with a large, glowing orange rake, attacking a smaller, armored character. The ground is covered in a black, viscous substance, and large, dark, branching tendrils float in the air above the combatants."
+    },
+    {
+      "fused_score": 0.11907782954199651,
+      "bm25_score": 0.3969260984733217,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "325.Gourds.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/31/Black-myth-wukong-qing-tian-gourd.jpg",
+        "alt_text": "Black-myth-wukong-qing-tian-gourd.jpg"
+      },
+      "document": "A close-up image displays a hand with long, pointed, black fingernails. The hand is holding a greenish-blue gourd with a pink ribbon tied to its stem, as well as another spherical object encased in a rope net. The wrist is covered by a thick, reddish-brown cuff, and a pile of old coins is visible in the dark background."
+    },
+    {
+      "fused_score": 0.11517813009101315,
+      "bm25_score": 0.3839271003033772,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "9.Bamboo_Grove_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1b/Wukong_Bamboo_37.jpg",
+        "alt_text": "Wukong Bamboo 37.jpg"
+      },
+      "document": "This is a screenshot of a video game's upgrade menu. A character on the right is holding a glowing gourd, which has just been upgraded. The on-screen text indicates that a \"Medicine Gourd\" has been improved, increasing its number of uses from five to six."
+    },
+    {
+      "fused_score": 0.10858842488277956,
+      "bm25_score": 0.36196141627593187,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "326.Old_Gourd.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b7/Old_Gourd.jpg",
+        "alt_text": "Old Gourd.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game. The selected item is the \"Old Gourd,\" a common item containing Coconut Wine. The description states that each sip restores 33% of the character's maximum health. On the right, a monkey-like character is shown holding the gourd."
+    },
+    {
+      "fused_score": 0.09208745196315689,
+      "bm25_score": 0.306958173210523,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/22/Wukong_YellowFlower_60.jpg",
+        "alt_text": "Wukong YellowFlower 60.jpg"
+      },
+      "document": "This is a video game screenshot depicting a boss battle in a forested courtyard with East Asian-style architecture in the background. A player character is in close combat with a large, winged, bird-like boss monster, identified by its health bar as the \"Supreme Inspector.\" The character is executing an attack that creates a burst of fire and sparks."
+    },
+    {
+      "fused_score": 0.08977855265414854,
+      "bm25_score": 0.2992618421804951,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/cd/Wukong_YellowFlower_62.jpg",
+        "alt_text": "Wukong YellowFlower 62.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game set in a sunlit forest. A player character, surrounded by fiery and dark particle effects, is in combat with a large, winged enemy identified by a health bar as the \"Supreme Inspector\". The game's user interface, showing health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.08836569988177448,
+      "bm25_score": 0.29455233293924826,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "329.Plaguebane_Gourd.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/58/Plaguebane_Gourd.jpg",
+        "alt_text": "Plaguebane Gourd.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, focusing on a \"Rare\" item called the \"Plaguebane Gourd.\" The item's description indicates it has 5 uses and provides a temporary attack increase at the cost of halving health recovery. The gourd contains \"10-Year-Old Coconut Wine,\" which recovers 43% of maximum health, and can be used with \"Laurel Buds\" to increase damage reduction. The character's stats, including level 55, are displayed on the right."
+    },
+    {
+      "fused_score": 0.08768528839692581,
+      "bm25_score": 0.29228429465641936,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "249.Snout_Mask.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c4/Snout_Mask.jpg",
+        "alt_text": "Snout Mask.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game. The player is viewing a piece of headgear called the \"Snout Mask,\" which is of \"Rare\" quality and resembles a stylized boar's head. The item's description indicates it provides 17 Defense and has a unique effect: it temporarily increases the user's attack after using a \"gourd\" but reduces attack if the gourd is not used for a prolonged period. A character model wearing the mask is shown on the right, alongside their current stats."
+    },
+    {
+      "fused_score": 0.08674405711197342,
+      "bm25_score": 0.2891468570399114,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/62/Wukong_Bamboo_35.jpg",
+        "alt_text": "Wukong Bamboo 35.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a dark, forested environment. The player's character, armed with a staff, is on a rickety wooden bridge and is confronting a hostile, beast-like creature further ahead. The game's user interface, including health bars and ability icons, is visible, along with subtitles at the bottom that read, \"Come, come! Help a big brother and give them a drubbing!\""
+    },
+    {
+      "fused_score": 0.08443457817859827,
+      "bm25_score": 0.2814485939286609,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "328.Jade_Lotus_Gourd.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/25/Jade_Lotus_Gourd_2.jpg",
+        "alt_text": "Jade Lotus Gourd 2.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, showing the details of an equipped item called the \"Jade Lotus Gourd.\"\n\nThe item is of \"Epic\" rarity and has 6 uses. According to its description, it contains \"5-Year-Old Coconut Wine\" that recovers 40% of maximum health per sip and is soaked in \"Celestial Lotus Seeds\" for a slow, secondary health recovery. Using the gourd also heals nearby \"Duplicates.\" The player character's stats are visible on the right side of the screen."
+    },
+    {
+      "fused_score": 0.08253562685752097,
+      "bm25_score": 0.2751187561917366,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/db/Wukong_YellowFlower_61.jpg",
+        "alt_text": "Wukong YellowFlower 61.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a confrontation in a dense forest with stone ruins. A player character, viewed from a third-person perspective, is facing a large, winged creature identified by a health bar as the \"Supreme Inspector.\" The creature is airborne among the trees and has a glowing, fiery core. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.07942136568258167,
+      "bm25_score": 0.26473788560860556,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Yellow_35.jpg",
+        "alt_text": "Wukong Yellow 35.jpg"
+      },
+      "document": "This is a screenshot from a video game, set within the weathered stone courtyard of a temple or ruin. In the center, a warrior with monkey-like features, clad in ornate armor and holding a staff, stands ready. To the right, a large, anthropomorphic pig-like creature sits on the ground. The background is dominated by a massive, carved statue and walls filled with smaller figures in niches. Subtitles at the bottom read, \"It's the right time now. I'm taking it to the right place to give it a try.\""
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.07321688085767017,
+      "bm25_score": 0.24405626952556722,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "357.Thunderbolt_Horn.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fc/Thunderbolt_Horn_2.jpg",
+        "alt_text": "Thunderbolt Horn 2.jpg"
+      },
+      "document": "This is a screenshot of a video game's inventory screen. The player is viewing the details of an item called \"Thunderbolt Horn.\" It is an uncommon \"Soak\" item, and the player holds one out of a possible three. According to its description, using it with a gourd moderately increases Shock Resistance for a short duration."
+    },
+    {
+      "fused_score": 0.06879383039706338,
+      "bm25_score": 0.2293127679902113,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "351.Celestial_Lotus_Seeds.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/02/Celestial_Lotus_Seeds.jpg",
+        "alt_text": "Celestial Lotus Seeds.jpg"
+      },
+      "document": "This is a screenshot of a video game's inventory screen, showing the details of a \"Rare\" consumable item called \"Celestial Lotus Seeds.\" According to the description, this item slowly recovers a small amount of health for a brief period after the player uses their gourd. The player currently holds one of these items, with a maximum capacity of three."
+    },
+    {
+      "fused_score": 0.06717071049085803,
+      "bm25_score": 0.22390236830286012,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "356.Goat_Skull.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2d/Goat_Skull_3.jpg",
+        "alt_text": "Goat Skull 3.jpg"
+      },
+      "document": "This is a screenshot of an inventory screen from a video game. The player has selected a \"Rare\" item called \"Goat Skull,\" which is categorized as a \"Soak.\" The item's description states that \"Using the gourd moderately increases Maximum Health for a short duration.\" The player currently possesses one of these items, with a maximum capacity of three."
+    },
+    {
+      "fused_score": 0.06702394420116595,
+      "bm25_score": 0.22341314733721981,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Black-myth-wukong-celestial-nonary-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-nonary-pill.jpg"
+      },
+      "document": "A decorative object is shown against a solid black background. It features a textured, golden sphere that appears to be floating above a bowl shaped like a lotus flower. The lotus bowl has layered petals with a rustic, multi-toned finish in shades of dark blue, black, and bronze."
+    },
+    {
+      "fused_score": 0.06562241683653022,
+      "bm25_score": 0.21874138945510077,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "353.Copper_Pill.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/30/Copper_Pill_2.jpg",
+        "alt_text": "Copper Pill 2.jpg"
+      },
+      "document": "This is a screenshot of a video game's inventory screen, showing the details of an item called \"Copper Pill\". The item is of \"Epic\" rarity and is categorized as a \"Soak\". According to its description, \"After using the gourd, the next Rock Solid costs no Mana for a short duration.\" The screen also displays a piece of flavor text related to the item."
+    },
+    {
+      "fused_score": 0.06411708281500741,
+      "bm25_score": 0.21372360938335805,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "377.Crafting_Materials.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/31/Black-myth-wukong-celestial-ribbon.jpg",
+        "alt_text": "Black-myth-wukong-celestial-ribbon.jpg"
+      },
+      "document": "This is a digital illustration of a mat with a blue and purple gradient, partially rolled up against a solid black background."
+    }
+  ]
+}

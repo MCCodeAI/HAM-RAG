@@ -1,0 +1,51 @@
+Q:
+Where are the Awaken Wine Worm Locations in Black Myth: Wukong?
+
+A:
+# Awaken Wine Worm Locations in Black Myth: Wukong
+
+Awaken Wine Worms are collectible items in Black Myth: Wukong that increase the healing effectiveness of your Gourd. They are always contained in pots with a golden glow spilling out from underneath the lid. Here are all the locations where you can find them:
+
+## Black Wind Cave Awaken Wine Worm
+After defeating the Black Wind King boss, head to the left side of the temple and break the pots to uncover your first Awaken Wine Worm.
+
+![Awaken Wine Worm Yellow Wind Ridge.jpg](https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/88/Awaken_Wine_Worm_Yellow_Wind_Ridge.jpg)
+
+## Yellow Wind Ridge Awaken Wine Worm
+In Chapter 2, look for a small shack just above the area where you fight the First Prince of Flowing Sands. You can see the glowing vase from outside the shack, but you'll need to drop down and follow the path to the left to get behind the wall and smash the vase.
+
+## Marsh of the White Mist Awaken Wine Worms
+Once you reach Chapter 3, you can revisit the Monkey at his cave in the Marsh of the White Mist and purchase more Awaken Wine Worms from him.
+
+![Monkey Shop.jpg](https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c7/Monkey_Shop.jpg)
+
+## Outside the Pagoda Awaken Wine Worm
+Head back toward the Pagoda after activating the Outside the Pagoda Keeper's Shrine and take a right. Run to the end of the area on the right to open the chest and drop off the side of the cliff to the floor below. Turn left and fight your way to a small alcove, where you'll encounter the Blade Monk Spirit. Defeat the Spirit and break the barrel it was guarding to collect the Awaken Wine Worm.
+
+![Awaken Wine Worm Pagoda.jpg](https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9d/Awaken_Wine_Worm_Pagoda.jpg)
+
+## Longevity Road Awaken Wine Worm
+Head through the gate beside the Longevity Road Keeper's Shrine and into the stone-paved clearing. Turn left and follow the path downhill and to the right, where you'll encounter the Turtle Treasure Yaoguai. Defeat it and break the barrel it was guarding to collect the next Awaken Wine Worm.
+
+![Awaken Wine Worm Longevity Road.jpg](https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6d/Awaken_Wine_Worm_Longevity_Road.jpg)
+
+## The Estate of the Zhu Awaken Wine Worm
+Upon starting Chapter 4, explore one of the shacks to the right of the Second Sister fight arena to find the next Awaken Wine Worm.
+
+![Awaken Wine Worm Zhu Estate.jpg](https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7c/Awaken_Wine_Worm_Zhu_Estate.jpg)
+
+## Temple of the Yellow Flowers Awaken Wine Worm
+Head through the door on the right when you enter the Temple of Yellow Flowers. Run up the stairs, defeat the Snake Shriff Spirit, and go through the door it was guarding to find the Awaken Wine Worm in a barrel underneath a large tree.
+
+![Awaken Wine Worm Temple of Yellow Flowers.jpg](https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d9/Awaken_Wine_Worm_Temple_of_Yellow_Flowers.jpg)
+
+## Purple Cloud Mountain Awaken Wine Worm
+Make your way to Petalfall Hamlet in Purple Cloud Mountain and run up the path until you reach a large stone gateway. Pass through the gate and turn left immediately upon entering to find a small stone staircase. Go up the stairs to find the Awaken Wine Worm.
+
+## Rakshasa Palace Awaken Wine Worm
+Make your way to the edge of the lava lake in Rakshasa Palace and turn left to find a large temple carved into the cliff face. The Awaken Wine Worm is inside the temple along the back wall.
+
+![Flaming Mountains Awaken Wine Worm.jpg](https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1b/Flaming_Mountains_Awaken_Wine_Worm.jpg)
+
+## Bishui Cave Awaken Wine Worm
+There is a small staircase covered in ice in the Corridor of Ice and Fire in Bishui Cave. Travel up the stairs and turn left to find the Awaken Wine Worm barrel hiding around the corner.

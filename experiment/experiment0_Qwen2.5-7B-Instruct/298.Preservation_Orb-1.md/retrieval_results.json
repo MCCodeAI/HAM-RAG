@@ -1,0 +1,748 @@
+{
+  "question": "Can you give me an introduction to the Preservation Orb in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "Qwen2.5-7B-Instruct-Local"
+  },
+  "filename": "298.Preservation_Orb-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8244142472743987,
+      "bm25_score": 1.0,
+      "dense_score": 0.7491632103919983,
+      "metadata": {
+        "source_file": "298.Preservation_Orb.md",
+        "h1_title": "Preservation Orb",
+        "chunk_index": 1
+      },
+      "document": "The Preservation Orb is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    },
+    {
+      "fused_score": 0.6227784714480297,
+      "bm25_score": 0.6496739656991616,
+      "dense_score": 0.6112518310546875,
+      "metadata": {
+        "source_file": "298.Preservation_Orb.md",
+        "h1_title": "Preservation Orb",
+        "h2_title": "Black Myth: Wukong Preservation Orb Location",
+        "chunk_index": 4
+      },
+      "document": "The Preservation Orb can be found in The Webbed Hollow, in a box at the start of the Purple Cloud Mountain Secret area. This is only accessible after completing Chapter 4, providing you haven't finished the area."
+    },
+    {
+      "fused_score": 0.5961726210504881,
+      "bm25_score": 0.6208601070742181,
+      "dense_score": 0.5855922698974609,
+      "metadata": {
+        "source_file": "282.Maitreya's_Orb.md",
+        "h1_title": "Maitreya's Orb",
+        "chunk_index": 1
+      },
+      "document": "Maitreya's Orb is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    },
+    {
+      "fused_score": 0.5759158156305662,
+      "bm25_score": 0.6208601070742181,
+      "dense_score": 0.5566539764404297,
+      "metadata": {
+        "source_file": "304.Waterward_Orb.md",
+        "h1_title": "Waterward Orb",
+        "chunk_index": 1
+      },
+      "document": "The Waterward Orb is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    },
+    {
+      "fused_score": 0.5735763929277768,
+      "bm25_score": 0.6208601070742181,
+      "dense_score": 0.5533119440078735,
+      "metadata": {
+        "source_file": "302.Flame_Orb.md",
+        "h1_title": "Flame Orb",
+        "chunk_index": 1
+      },
+      "document": "The Flame Orb is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    },
+    {
+      "fused_score": 0.52830515152877,
+      "bm25_score": 0.5881544631939936,
+      "dense_score": 0.5026554465293884,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "h1_title": "Things Black Myth Wukong Doesn't Tell You",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong comes with an in-game journal with some hints and tips but even if you read the know-how and wisdom sections, there’s plenty that the game lets you figure out on your own. To give you a helping hand, here are some things that Black Myth: Wukong doesn’t tell you."
+    },
+    {
+      "fused_score": 0.4937325887604659,
+      "bm25_score": 0.4180338557309923,
+      "dense_score": 0.5261749029159546,
+      "metadata": {
+        "source_file": "349.Soaks.md",
+        "h1_title": "Soaks",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong has a selection of Gourd Soaks you can equip that offers an additional buff to your Gourd. This buff can change how you use it, offering a boost to your attack, elemental resistance, as well as providing boosts to your overall health. Additionally, some of the Soaks have the ability to give your spells extra damage."
+    },
+    {
+      "fused_score": 0.4920949779307366,
+      "bm25_score": 0.46565686409854906,
+      "dense_score": 0.5034255981445312,
+      "metadata": {
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations",
+        "chunk_index": 3
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.3805441319942474,
+      "bm25_score": 0.0,
+      "dense_score": 0.5436344742774963,
+      "metadata": {
+        "h1_title": "How to Increase Gourd Uses and Healing Amount",
+        "chunk_index": 1,
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md"
+      },
+      "document": "In Black Myth: Wukong the Gourd serves as a multi-purpose item. Not only does it enable you to absorb Spirits and gain larger amounts of Will, but it also acts as your health potion. As you progress through the story, you’ll be able to increase the Gourd’s uses and the healing amount with the help of an NPC. Here’s our guide on how to improve your Gourd and replenish your health faster and more effectively in no time."
+    },
+    {
+      "fused_score": 0.3709464907646179,
+      "bm25_score": 0.0,
+      "dense_score": 0.5299235582351685,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "h1_title": "Curios",
+        "chunk_index": 1
+      },
+      "document": "Curios in Black Myth: Wukong act as accessories, equipment you can equip to boost your stats or unlock new buffs. Most of these can be found in boxes throughout the game's chapters. However, some are dropped by bosses or unlocked in other, more unique ways."
+    },
+    {
+      "fused_score": 0.3641727209091186,
+      "bm25_score": 0.0,
+      "dense_score": 0.5202467441558838,
+      "metadata": {
+        "h1_title": "Mani Bead",
+        "source_file": "278.Mani_Bead.md",
+        "chunk_index": 3
+      },
+      "document": "Curios items in Black Myth: Wukong can't be upgraded, so you can't increase their power or potency. Therefore, the Mani Bead will stay at its current power throughout the game. If you want a better buff or something else to fit your build, you will need to switch it out."
+    },
+    {
+      "fused_score": 0.36321642398834225,
+      "bm25_score": 0.0,
+      "dense_score": 0.5188806056976318,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "chunk_index": 18,
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "h2_title": "Gourds, Gear, and Key Items"
+      },
+      "document": "There is much treasure to find in Black Myth: Wukong, and much of it can improve your abilities. Find or craft new armor and weapons, upgrade and swap between Gourd Soaks and Drinks, and harness the power of mysterious Key Items with our guides."
+    },
+    {
+      "fused_score": 0.36217129826545713,
+      "bm25_score": 0.0,
+      "dense_score": 0.5173875689506531,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Immortal Blessing Gourd",
+        "source_file": "333.Immortal_Blessing_Gourd.md"
+      },
+      "document": "The Immortal Blessing Gourd is one of the strongest Gourds in Black Myth: Wukong, with one of the most unique abilities out of the entire range of them. Due to its strength, and the fact it has 8 uses by default, the Immortal Blessing Gourd can't be upgraded."
+    },
+    {
+      "fused_score": 0.36182954311370846,
+      "bm25_score": 0.0,
+      "dense_score": 0.5168993473052979,
+      "metadata": {
+        "source_file": "325.Gourds.md",
+        "chunk_index": 1,
+        "h1_title": "Gourds"
+      },
+      "document": "Gourds are your main source of health regeneration in Black Myth: Wukong. They can be used several times each life to restore a chunk of your health, alongside some other buffs for a brief period, as you upgrade each Gourd."
+    },
+    {
+      "fused_score": 0.35929443836212155,
+      "bm25_score": 0.0,
+      "dense_score": 0.5132777690887451,
+      "metadata": {
+        "h1_title": "Collectibles",
+        "chunk_index": 1,
+        "source_file": "414.Collectibles.md"
+      },
+      "document": "Black Myth: Wukong is full of collectibles that you can seek out to empower yourself or your Gourd. These collectibles can be tricky to get your hands on, especially if you want all of them. In this Black Myth Collectibles Hub, we will have directions to each and every collectible in the game so you can take down any foe necessary."
+    },
+    {
+      "fused_score": 0.35211541056632994,
+      "bm25_score": 0.0,
+      "dense_score": 0.5030220150947571,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "207.How_to_Open_the_Purple_Seal_Prison_Doors_in_the_Pagoda_Realm.md",
+        "h1_title": "How to Open the Purple Seal Prison Doors in the Pagoda Realm"
+      },
+      "document": "In Chapter 3 of Black Myth: Wukong, you’ll awaken in a prison cell in the Pagoda Realm. A purple magic seal can be found on the next cell along, and as you explore the area, you’ll start to see more of them. With NPCs and items to find behind these locked doors, it’s worth spending the time finding how to unlock them. On this page, we’ll break down how to find the boss you need to get the item that will allow you to do so."
+    },
+    {
+      "fused_score": 0.3515966236591339,
+      "bm25_score": 0.0,
+      "dense_score": 0.5022808909416199,
+      "metadata": {
+        "h1_title": "How to Find All Purple Talisman Altars in Chapter 4",
+        "chunk_index": 1,
+        "source_file": "210.How_to_Find_All_Purple_Talisman_Altars_in_Chapter_4.md"
+      },
+      "document": "Chapter 4 of Black Myth: Wukong has plenty of secrets to discover and one of these involves collecting the purple talismans you can find hanging from altars in the Webbed Hollow and Temple of the Yellow Flowers. Collecting them all will prompt cutscenes and a meeting with a hidden boss, so here's everything you need to do to uncover this extra content."
+    },
+    {
+      "fused_score": 0.3505774080753326,
+      "bm25_score": 0.0,
+      "dense_score": 0.5008248686790466,
+      "metadata": {
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "source_file": "1.black-myth-wukong.md",
+        "chunk_index": 8,
+        "h2_title": "Walkthrough"
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.35055871605873107,
+      "bm25_score": 0.0,
+      "dense_score": 0.5007981657981873,
+      "metadata": {
+        "chunk_index": 3,
+        "source_file": "277.Goldflora_Hairpin.md",
+        "h1_title": "Goldflora Hairpin"
+      },
+      "document": "Curios items in Black Myth: Wukong can't be upgraded, so you can't increase their power or potency. Therefore, the item will stay at its current power throughout the game. If you want a better buff or something else to fit your build, you will need to switch it out."
+    },
+    {
+      "fused_score": 0.3500057995319366,
+      "bm25_score": 0.0,
+      "dense_score": 0.5000082850456238,
+      "metadata": {
+        "source_file": "415.Luojia_Fragrant_Vine_Locations.md",
+        "chunk_index": 1,
+        "h1_title": "Luojia Fragrant Vine Locations"
+      },
+      "document": "**Luojia Fragrant Vines** are an item in Black Myth: Wukong that you can collect to increase the number of times you can use your Gourd before needing to refill it. More Gourd uses means more health in Black Myth: Wukong, so you will want to get your hands on each and every one of these vines."
+    },
+    {
+      "fused_score": 0.21764173497140582,
+      "bm25_score": 0.7254724499046861,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "298.Preservation_Orb.md",
+        "h1_title": "Preservation Orb",
+        "chunk_index": 2
+      },
+      "document": "With the Preservation Orb equipped upon resurrection in a battle, your maximum health mana, and stamina will be increased for a long duration."
+    },
+    {
+      "fused_score": 0.1628817060874359,
+      "bm25_score": 0.542939020291453,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "321.Wind_Tamer.md",
+        "h1_title": "Wind Tamer",
+        "chunk_index": 1
+      },
+      "document": "The Wind Tamer is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.1628817060874359,
+      "bm25_score": 0.542939020291453,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "322.Weaver's_Needle.md",
+        "h1_title": "Weaver's Needle",
+        "chunk_index": 1
+      },
+      "document": "Weaver's Needle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.1628817060874359,
+      "bm25_score": 0.542939020291453,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "323.Plantain_Fan.md",
+        "h1_title": "Plantain Fan",
+        "chunk_index": 1
+      },
+      "document": "Plantain Fan is one of the Vessels you can find in Black Myth: Wukong. Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.15007033128233901,
+      "bm25_score": 0.5002344376077967,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "320.Fireproof_Mantle.md",
+        "h1_title": "Fireproof Mantle",
+        "chunk_index": 1
+      },
+      "document": "The Fireproof Mantle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you powerful, active abilities that completely change combat for a brief moment, enhancing your power, defense, and more."
+    },
+    {
+      "fused_score": 0.1456009603255184,
+      "bm25_score": 0.48533653441839464,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "chunk_index": 4
+      },
+      "document": "| Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Black Wind Mountain | Yellow Wind Ridge | The New West |\n| The Webbed Hollow | Flaming Mountains |                                                              |"
+    },
+    {
+      "fused_score": 0.1396970592295647,
+      "bm25_score": 0.46565686409854906,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "414.Collectibles.md",
+        "h1_title": "Collectibles",
+        "chunk_index": 3
+      },
+      "document": "Black Myth Wukong Collectibles"
+    },
+    {
+      "fused_score": 0.13737700656372587,
+      "bm25_score": 0.45792335521241956,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "List of Achievements and Trophies in Black Myth: Wukong",
+        "chunk_index": 7
+      },
+      "document": "| All PS5 Exclusive Trophies and Achievements in Black Myth: Wukong | All PS5 Exclusive Trophies and Achievements in Black Myth: Wukong | All PS5 Exclusive Trophies and Achievements in Black Myth: Wukong |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| A Spark of Thought (Bronze) | The Sire and Sons (Bronze) | Fickle Forms (Silver) |"
+    },
+    {
+      "fused_score": 0.13663649212733528,
+      "bm25_score": 0.45545497375778426,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "h1_title": "Medicine Ingredients",
+        "chunk_index": 1
+      },
+      "document": "Medicine Ingredients are one of the most plentiful resources in Black Myth: Wukong. The game is filled with them across the different areas and chapters They are vital for crafting new Consumable Items or stockpiling them to give you an edge in boss battles and tough fights."
+    },
+    {
+      "fused_score": 0.13605963690841735,
+      "bm25_score": 0.4535321230280579,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "418.Celestial_Pill_Locations.md",
+        "h1_title": "Celestial Pill Locations",
+        "chunk_index": 4
+      },
+      "document": "| **Black Myth Wukong Celestial Pill Locations**               | **Black Myth Wukong Celestial Pill Locations**               | **Black Myth Wukong Celestial Pill Locations**               |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Celestial Jade Lotus Pill Locations | Celestial Nonary Pill Locations | Celestial Taiyi Pill Locations |"
+    },
+    {
+      "fused_score": 0.13190479964494284,
+      "bm25_score": 0.4396826654831428,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "177.Buddha's_Eyeball_Locations.md",
+        "h1_title": "Buddha's Eyeball Locations",
+        "h2_title": "Where to Use the Buddha's Eyeball in Black Myth: Wukong",
+        "chunk_index": 17
+      },
+      "document": "**For more Black Myth: Wukong game help, check out:**"
+    },
+    {
+      "fused_score": 0.12865713169422596,
+      "bm25_score": 0.4288571056474199,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "414.Collectibles.md",
+        "h1_title": "Collectibles",
+        "chunk_index": 4
+      },
+      "document": "| Black Myth Wukong Collectibles                               | Black Myth Wukong Collectibles                               | Black Myth Wukong Collectibles                               |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Spirit Locations | Meditation Spots | Luojia Fragrant Vine Locations |\n| Awaken Wine Worm Locations | Celestial Jade Lotus Pill Locations | Celestial Nonary Pill Locations |\n| Celestial Taiyi Pill Locations |                                                              |                                                              |"
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6254209160804749,
+      "bm25_score": 1.0,
+      "dense_score": 0.46488702297210693,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.4941296495346748,
+      "bm25_score": 0.5589667284980495,
+      "dense_score": 0.46634232997894287,
+      "metadata": {
+        "source_file": "377.Crafting_Materials.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7a/Black-myth-wukong-golden-glowing-eye.jpg",
+        "alt_text": "Black-myth-wukong-golden-glowing-eye.jpg"
+      },
+      "document": "A glossy black orb with golden, crack-like patterns rests on an ornate, dark pedestal. The orb features a large, glowing yellow eye with a vertical slit pupil at its center."
+    },
+    {
+      "fused_score": 0.4492171649204397,
+      "bm25_score": 0.5145128581479868,
+      "dense_score": 0.42123329639434814,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c4/Black-myth-wukong-preservation-orb.jpg",
+        "alt_text": "Black-myth-wukong-preservation-orb.jpg"
+      },
+      "document": "A close-up shot shows a vibrant green, translucent orb with a marbled or veined pattern inside. The orb rests on an ornate, dark-colored pedestal that is intricately detailed with raised, circular patterns. The entire object is set against a solid black background."
+    },
+    {
+      "fused_score": 0.3765721618087925,
+      "bm25_score": 0.24582880700688817,
+      "dense_score": 0.4326050281524658,
+      "metadata": {
+        "source_file": "9.Bamboo_Grove_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/94/Wukong_Bamboo_38.jpg",
+        "alt_text": "Wukong Bamboo 38.jpg"
+      },
+      "document": "In a dark, rocky cavern, a robed figure holding a staff stands on a dilapidated wooden platform. The character holds a glowing blue orb, while two green, glowing wisps float in the air before a massive, ancient stone statue carved into the rock face."
+    },
+    {
+      "fused_score": 0.374959212963084,
+      "bm25_score": 0.26473788560860556,
+      "dense_score": 0.4221969246864319,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Yellow_35.jpg",
+        "alt_text": "Wukong Yellow 35.jpg"
+      },
+      "document": "This is a screenshot from a video game, set within the weathered stone courtyard of a temple or ruin. In the center, a warrior with monkey-like features, clad in ornate armor and holding a staff, stands ready. To the right, a large, anthropomorphic pig-like creature sits on the ground. The background is dominated by a massive, carved statue and walls filled with smaller figures in niches. Subtitles at the bottom read, \"It's the right time now. I'm taking it to the right place to give it a try.\""
+    },
+    {
+      "fused_score": 0.35972847032539473,
+      "bm25_score": 0.2268623407679277,
+      "dense_score": 0.41667109727859497,
+      "metadata": {
+        "source_file": "419.Celestial_Jade_Lotus_Pill_Locations.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ac/Jade_Lotus_Pill_Location.jpg",
+        "alt_text": "Jade Lotus Pill Location.jpg"
+      },
+      "document": "A character with monkey-like features and a tail stands holding a staff inside a dimly lit, stone-walled temple. Before them is an ornate altar illuminated by lit candles and a glowing golden orb. The altar features several smaller statues and intricate carvings, and is positioned in front of a massive, seated statue that looms in the dark background."
+    },
+    {
+      "fused_score": 0.31147955060005184,
+      "bm25_score": 0.0,
+      "dense_score": 0.4449707865715027,
+      "metadata": {
+        "alt_text": "Wukong Lanxi 8.jpg",
+        "source_file": "28.Village_of_Lanxi_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Wukong_Lanxi_8.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game set in a dark, atmospheric environment with East Asian-style buildings. The player character, in the foreground, wields a spear with a glowing red tip and is facing a masked enemy holding a staff. Several glowing green orbs are scattered around the scene, with an on-screen prompt near one indicating it can be \"Absorbed.\""
+    },
+    {
+      "fused_score": 0.30821745991706845,
+      "bm25_score": 0.0,
+      "dense_score": 0.44031065702438354,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/70/The_Spirit_of_Captain_Lotus-Vision_2.jpg",
+        "source_file": "181.The_Spirit_of_Captain_Lotus-Vision.md",
+        "alt_text": "The Spirit of Captain Lotus-Vision 2.jpg"
+      },
+      "document": "This is a screenshot of a video game's inventory screen, showing the \"Key Items\" section. The player has highlighted an \"Epic\" rarity item called \"The Spirit of Captain Lotus-Vision.\" The item's description calls it a \"unique cluster of will that cannot be cultivated\" and suggests exploring its potential. A detailed 3D model of the item, which appears to be an ornate censer, is displayed on the right."
+    },
+    {
+      "fused_score": 0.30640792250633236,
+      "bm25_score": 0.0,
+      "dense_score": 0.43772560358047485,
+      "metadata": {
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4c/Zodiac_Village_%289%29.png",
+        "alt_text": "Zodiac Village \\(9\\).png"
+      },
+      "document": "A character with monkey-like features, dressed in ornate armor and a red and blue robe, stands on a snowy beach next to a turbulent sea. They are holding and looking at a large, unrolled scroll. The scene is viewed from over the shoulder of another character. Subtitles at the bottom read: \"The Painted Realm. A peaceful haven I built with my fellow deities.\""
+    },
+    {
+      "fused_score": 0.3021108031272888,
+      "bm25_score": 0.0,
+      "dense_score": 0.4315868616104126,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/69/Wukong_Yellow_50.jpg",
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "alt_text": "Wukong Yellow 50.jpg"
+      },
+      "document": "This is a screenshot from a video game, set in a rocky, cavernous area with large, weathered statues carved into the cliffside. An elderly man with white hair and a yellow robe, carrying gourds on his back, is speaking to a warrior in ornate armor who is seen from behind. Subtitles at the bottom of the screen indicate they are discussing a hidden treasure: \"a scale shed by the Old Loong King of Jing River upon his beheading.\""
+    },
+    {
+      "fused_score": 0.3009393811225891,
+      "bm25_score": 0.0,
+      "dense_score": 0.42991340160369873,
+      "metadata": {
+        "alt_text": "Wukong Bamboo 8.jpg",
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c7/Wukong_Bamboo_8.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a menu titled \"Retrieve Lost Spirits.\" In the menu, an item named \"Wandering Wight\" is available for selection. The player is prompted to \"Hold to Retrieve\" the item. The background depicts a dark, atmospheric setting with a gnarled, blossoming tree and an ornate incense burner on a small table."
+    },
+    {
+      "fused_score": 0.2990957140922546,
+      "bm25_score": 0.0,
+      "dense_score": 0.42727959156036377,
+      "metadata": {
+        "source_file": "182.The_Spirit_of_Captain_Wise-Voice.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/76/The_Spirit_of_Captain_Wise_Voice.jpg",
+        "alt_text": "The Spirit of Captain Wise Voice.jpg"
+      },
+      "document": "This is a screenshot of a video game's inventory screen, showing the details of a selected item. The item is an \"Epic\" quality \"Key Item\" called \"The Spirit of Captain Wise-Voice.\" Its description reads, \"A unique cluster of will that cannot be cultivated. Why not gather it and explore its potential elsewhere?\" A 3D model of the item, an ornate censer, is displayed on the right."
+    },
+    {
+      "fused_score": 0.29720039367675777,
+      "bm25_score": 0.0,
+      "dense_score": 0.4245719909667969,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/97/Wukong_Thunderclap_12.jpg",
+        "source_file": "25.New_Thunderclap_Temple_Walkthrough.md",
+        "alt_text": "Wukong Thunderclap 12.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a snowy courtyard with traditional East Asian architecture. The player character, wearing shaggy armor and holding a polearm, is in the foreground. In the background, a red dashed circle highlights a small, glowing, box-like item at the base of a stone monument."
+    },
+    {
+      "fused_score": 0.2958348751068115,
+      "bm25_score": 0.0,
+      "dense_score": 0.4226212501525879,
+      "metadata": {
+        "alt_text": "Boshan Censer 2.jpg",
+        "source_file": "276.Boshan_Censer.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5a/Boshan_Censer_2.jpg"
+      },
+      "document": "This is a screenshot of the \"Equipment\" menu from a video game, showing the player's inventory of \"Curios.\" The \"Boshan Censer\" is highlighted, a \"Rare\" item that grants considerable damage reduction when the player's \"Gourd Use\" is depleted. The right side of the screen displays a 3D model of the item, its flavor text, and the player's character statistics."
+    },
+    {
+      "fused_score": 0.295344877243042,
+      "bm25_score": 0.0,
+      "dense_score": 0.4219212532043457,
+      "metadata": {
+        "alt_text": "Celestial Lotus Seeds.jpg",
+        "source_file": "351.Celestial_Lotus_Seeds.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/02/Celestial_Lotus_Seeds.jpg"
+      },
+      "document": "This is a screenshot of a video game's inventory screen, showing the details of a \"Rare\" consumable item called \"Celestial Lotus Seeds.\" According to the description, this item slowly recovers a small amount of health for a brief period after the player uses their gourd. The player currently holds one of these items, with a maximum capacity of three."
+    },
+    {
+      "fused_score": 0.2952520430088043,
+      "bm25_score": 0.0,
+      "dense_score": 0.42178863286972046,
+      "metadata": {
+        "source_file": "22.Pagoda_Realm_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ad/Wukong_Pagoda_77.jpg",
+        "alt_text": "Wukong Pagoda 77.jpg"
+      },
+      "document": "This is a screenshot from a dark fantasy video game set in a gloomy, cavernous environment. A player character, holding a staff with a glowing end, stands before a towering, robed figure. The game's user interface is visible, with on-screen text indicating the acquisition of an item called \"Auspicious Lantern.\""
+    },
+    {
+      "fused_score": 0.2938809752464294,
+      "bm25_score": 0.0,
+      "dense_score": 0.41982996463775635,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/af/Bishui_Cave_Walkthrough_%2822%29.png",
+        "alt_text": "Bishui Cave Walkthrough \\(22\\).png",
+        "source_file": "145.Top_Takes_Bottom,_Bottom_Takes_Top.md"
+      },
+      "document": "A short, clear, and informative English summary of the image:\n\nIn a dimly lit, cavernous environment, a character wearing a conical hat and holding a large staff stands on dark, rocky ground. Before the character is a massive, ornate golden sphere covered in intricate patterns and large spikes. Sparks and a faint glow emanate from the base of the sphere. In the background, stone structures and a red, fiery glow are visible in the darkness."
+    },
+    {
+      "fused_score": 0.29349228143692013,
+      "bm25_score": 0.0,
+      "dense_score": 0.4192746877670288,
+      "metadata": {
+        "alt_text": "How To Claim Deluxe Edition Items \\(2\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/66/How_To_Claim_Deluxe_Edition_Items_%282%29.png",
+        "source_file": "206.How_to_Claim_Deluxe_Edition_Items.md"
+      },
+      "document": "A dimly lit scene in a rocky, moss-covered area showcases an ornate, East Asian-style shrine. The shrine is surrounded by swirling white wisps of energy and mist on the ground. A small flame burns to the left, and subtitles at the bottom ask, \"What are you waiting for?\"."
+    },
+    {
+      "fused_score": 0.29218642711639403,
+      "bm25_score": 0.0,
+      "dense_score": 0.41740918159484863,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/ff/Wukong_Sandgate_28.jpg",
+        "alt_text": "Wukong Sandgate 28.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game set in a rocky, outdoor environment. The player character, armed with a staff, stands on a wooden platform before a large, seated Buddha statue. To the right, a small table holds a turtle-shaped object, which is highlighted by a red dashed circle, alongside an on-screen prompt for an item called \"Shock-Quelling Powder.\""
+    },
+    {
+      "fused_score": 0.2919955849647522,
+      "bm25_score": 0.0,
+      "dense_score": 0.417136549949646,
+      "metadata": {
+        "source_file": "170.Skandha_of_Form.md",
+        "alt_text": "Skanda of Form 3.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8f/Skanda_of_Form_3.jpg"
+      },
+      "document": "This is a screenshot of a video game's inventory screen, displaying a key item called \"Skandha of Form.\" The item is described as uncommon, and its description states it was once hidden inside a Buddha's head and has a secret yet to be revealed. A 3D model of the item, a white sphere with red swirling patterns, is shown on the right."
+    },
+    {
+      "fused_score": 0.10391083081278397,
+      "bm25_score": 0.3463694360426133,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f6/Black-myth-wukong-waterward-orb.jpg",
+        "alt_text": "Black-myth-wukong-waterward-orb.jpg"
+      },
+      "document": "A close-up image displays a blue, marbled orb with swirling white and light blue patterns. The orb rests on an ornate, dark-colored stand featuring a base decorated with a texture of small, raised spheres. The object is set against a solid dark background."
+    },
+    {
+      "fused_score": 0.10093829712753576,
+      "bm25_score": 0.3364609904251192,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a8/Wukong_Thunderclap_86.jpg",
+        "alt_text": "Wukong Thunderclap 86.jpg"
+      },
+      "document": "A low-angle shot captures a dark, cavernous scene bathed in an intense red light emanating from a fiery, floating orb near the ceiling. A gaunt figure with white hair is visible on the left, reaching up towards the orb, while a large, dark, spiky silhouette dominates the foreground."
+    },
+    {
+      "fused_score": 0.08674405711197342,
+      "bm25_score": 0.2891468570399114,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/62/Wukong_Bamboo_35.jpg",
+        "alt_text": "Wukong Bamboo 35.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a dark, forested environment. The player's character, armed with a staff, is on a rickety wooden bridge and is confronting a hostile, beast-like creature further ahead. The game's user interface, including health bars and ability icons, is visible, along with subtitles at the bottom that read, \"Come, come! Help a big brother and give them a drubbing!\""
+    },
+    {
+      "fused_score": 0.08300084777472638,
+      "bm25_score": 0.2766694925824213,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/71/Wukong_Prologue_7.jpg",
+        "alt_text": "Wukong Prologue 7.jpg"
+      },
+      "document": "A large, armored creature is depicted in mid-air against a dark, cloudy sky. The creature appears to be moving towards a bright orb of energy on the right, from which several bolts of white lightning are erupting."
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.07479076938039561,
+      "bm25_score": 0.2493025646013187,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "22.Pagoda_Realm_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6c/Wukong_Pagoda_43.jpg",
+        "alt_text": "Wukong Pagoda 43.jpg"
+      },
+      "document": "A character, viewed from behind, stands in a large, dimly lit hall with ornate architecture. In front of them, a magical effect is taking place, featuring a glowing blue orb suspended in the air and a burst of yellow flame and smoke erupting from the stone floor."
+    },
+    {
+      "fused_score": 0.07174915077866272,
+      "bm25_score": 0.23916383592887575,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "135.Cloudy_Mist,_Misty_Cloud.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5c/Furnace_Valley_Walkthrough_%2853%29.png",
+        "alt_text": "Furnace Valley Walkthrough \\(53\\).png"
+      },
+      "document": "In a dark and desolate rocky landscape, three figures are gathered. In the center, a being in light-colored armor holds a glowing orange orb of fire. It faces a smaller, cloaked figure on the left. In the background, a large, hunched, one-eyed creature leans on an ornate golden staff, observing the scene."
+    },
+    {
+      "fused_score": 0.07078951934890591,
+      "bm25_score": 0.23596506449635304,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0b/Wukong_Mindcliff_26.jpg",
+        "alt_text": "Wukong Mindcliff 26.jpg"
+      },
+      "document": "This is a third-person screenshot from a fantasy video game. The player character, seen from behind and holding a long staff, stands on a snow-dusted, stone-paved ground at the base of a rocky cliff. In front of the character, a reddish-orange orb floats in the air, and a small item on the ground is highlighted by a red dashed circle."
+    },
+    {
+      "fused_score": 0.06985521890264262,
+      "bm25_score": 0.2328507296754754,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "131.Father_of_Stones.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ab/Woods_Ember_Walkthrough_%2876%29.png",
+        "alt_text": "Woods Ember Walkthrough \\(76\\).png"
+      },
+      "document": "A character, viewed from behind, stands on a cracked stone path in a dark and desolate landscape shrouded in fog. The area is filled with bare, gnarled trees and rocky ground. A glowing blue orb floats on the path ahead of the character, with traditional-style buildings and a stone pagoda visible in the misty distance."
+    },
+    {
+      "fused_score": 0.06894525952818449,
+      "bm25_score": 0.22981753176061498,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "139.Flint_Vanguard.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/32/B1_19_09_2024_16_00_13_copy.png",
+        "alt_text": "B1 19 09 2024 16 00 13 copy.png"
+      },
+      "document": "This is a video game screenshot showing a character in East Asian-style attire standing in a bleak, rocky, and desolate landscape under a dark, misty sky. The character is facing a large, dark structure, next to which is a patch of glowing lava and a floating blue orb highlighted by a red circular user interface element."
+    },
+    {
+      "fused_score": 0.0671946556985243,
+      "bm25_score": 0.22398218566174768,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/49/Wukong_Bamboo_11.jpg",
+        "alt_text": "Wukong Bamboo 11.jpg"
+      },
+      "document": "This is a third-person video game screenshot set in a lush, rocky canyon. The player character, seen from behind, stands on a path and holds a glowing orb, appearing to absorb a stream of green magical energy from the surrounding foliage. The game's user interface, showing health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.06702394420116595,
+      "bm25_score": 0.22341314733721981,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Black-myth-wukong-celestial-nonary-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-nonary-pill.jpg"
+      },
+      "document": "A decorative object is shown against a solid black background. It features a textured, golden sphere that appears to be floating above a bowl shaped like a lotus flower. The lotus bowl has layered petals with a rustic, multi-toned finish in shades of dark blue, black, and bronze."
+    },
+    {
+      "fused_score": 0.06472932162542983,
+      "bm25_score": 0.21576440541809944,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "68.Red_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f8/Wukong_RedLoong_13.jpg",
+        "alt_text": "Wukong RedLoong 13.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character facing a massive, serpentine creature in a dark, foggy environment. The player character is holding a glowing orb of energy, while the large creature, identified by a health bar as \"Red Loong,\" lies on the ground with its health nearly depleted, suggesting the end of a boss battle."
+    },
+    {
+      "fused_score": 0.06411708281500741,
+      "bm25_score": 0.21372360938335805,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "377.Crafting_Materials.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/31/Black-myth-wukong-celestial-ribbon.jpg",
+        "alt_text": "Black-myth-wukong-celestial-ribbon.jpg"
+      },
+      "document": "This is a digital illustration of a mat with a blue and purple gradient, partially rolled up against a solid black background."
+    }
+  ]
+}

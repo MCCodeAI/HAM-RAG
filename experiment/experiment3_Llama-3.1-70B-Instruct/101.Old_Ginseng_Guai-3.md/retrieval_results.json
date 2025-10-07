@@ -1,0 +1,751 @@
+{
+  "question": "Can you give a introduction to Old Ginseng Guai in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "Llama-3.1-70B-Instruct"
+  },
+  "filename": "101.Old_Ginseng_Guai-3.md",
+  "difficulty": "3",
+  "doc_difficulty": "2",
+  "text_results": [
+    {
+      "fused_score": 0.8435809075832366,
+      "bm25_score": 1.0,
+      "dense_score": 0.7765441536903381,
+      "metadata": {
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "h1_title": "Old Ginseng Guai Spirit",
+        "chunk_index": 1
+      },
+      "document": "**Old Ginseng Guai** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Old Ginseng Guai offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about Old Ginseng Guai, including where to find him, how to defeat him, and what power his Spirit gives you. \n\n  * Old Ginseng Guai Location\n* Old Ginseng Guai Fight\n* Old Ginseng Guai Spirit"
+    },
+    {
+      "fused_score": 0.7779839851245931,
+      "bm25_score": 0.8850596672249009,
+      "dense_score": 0.732094407081604,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "h1_title": "Old Ginseng Guai",
+        "chunk_index": 1
+      },
+      "document": "The Old Ginseng Guai is an optional miniboss fight that you can encounter in Chapter 3 of Black Myth Wukong. This Yaoguai Chief hides underground disguised as an innocent plant, and must be plucked in the Valley of Ecstasy. \n\n  * **Rewards:** Old Ginseng Guai Spirit, Ginseng Cape, Millennium Ginseng Seeds, Blood of the Iron Bull, Cold Iron Leaves, Random Materials, 1562 Experience, 1477 Will"
+    },
+    {
+      "fused_score": 0.7238350730319838,
+      "bm25_score": 0.8627871808674671,
+      "dense_score": 0.6642841696739197,
+      "metadata": {
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "h1_title": "Old Ginseng Guai Spirit",
+        "h1_content": "**Old Ginseng Guai** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Old Ginseng Guai offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about Old Ginseng Guai, including where to find him, how to defeat him, and what power his Spirit gives you.\n* Old Ginseng Guai Location\n* Old Ginseng Guai Fight\n* Old Ginseng Guai Spirit",
+        "h2_title": "Old Ginseng Guai Fight",
+        "chunk_index": 3
+      },
+      "document": "The Old Ginseng Guai battles similarly to the regular Ginseng enemies you will have faced throughout your adventure so far. In addition to the swipes and poison damage, however, the Old Ginseng Guai has one other unique move up his sleeve. At multiple points throughout the battle, Old Ginseng Guai will thrust his hands into the ground, spreading roots over the battlefield. When he pulls his arms back out, several other Ginsenling enemies will rise from the ground as well."
+    },
+    {
+      "fused_score": 0.7018705528712248,
+      "bm25_score": 0.8255553582429808,
+      "dense_score": 0.6488627791404724,
+      "metadata": {
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "h1_title": "Old Ginseng Guai Spirit",
+        "h1_content": "**Old Ginseng Guai** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Old Ginseng Guai offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about Old Ginseng Guai, including where to find him, how to defeat him, and what power his Spirit gives you.\n* Old Ginseng Guai Location\n* Old Ginseng Guai Fight\n* Old Ginseng Guai Spirit",
+        "h2_title": "Old Ginseng Guai Location",
+        "chunk_index": 2
+      },
+      "document": "You can find Old Ginseng Guai in a clearing near the Towers of Karma Keeper's Shrine. From there, head left to find yourself in the small open area beneath a stone pagoda. The clearing is filled with Ginseng plants, but the one in the very center is the Old Ginseng Guai. Pluck the plant out of the frozen ground to draw the creature out."
+    },
+    {
+      "fused_score": 0.659309229185747,
+      "bm25_score": 0.7085806824451252,
+      "dense_score": 0.638192892074585,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "h1_title": "Old Ginseng Guai",
+        "h1_content": "The Old Ginseng Guai is an optional miniboss fight that you can encounter in Chapter 3 of Black Myth Wukong. This Yaoguai Chief hides underground disguised as an innocent plant, and must be plucked in the Valley of Ecstasy.\n* **Rewards:** Old Ginseng Guai Spirit, Ginseng Cape, Millennium Ginseng Seeds, Blood of the Iron Bull, Cold Iron Leaves, Random Materials, 1562 Experience, 1477 Will",
+        "h2_title": "Where to Find The Old Ginseng Guai",
+        "chunk_index": 2
+      },
+      "document": "The Old Ginseng Guai hides within the large Valley of Ecstasy region that you can reach after exploring past the Bitter Lake in The New West area. You'll need to stick to the main road through the Forest of Felicity to find a high ridge path, and take one of several exits on the left to enter the Towers of Karma area.\nIn the forested fields of the Towers of Karma, head to the back wall to find the titular stone monuments, and follow the path past the Shrine to the far corner of this area where a large monument is located in a muddy field surrounded by Aged Ginseng plants. Pluck them all, and you'll find the one in the center is actually a boss!\n### Old Ginseng Guai Miniboss Fight and Guide\nThis hulking brute isn't as deadly as the Non-Able boss fight, but he does has a few tricks up his sleeve. As you might expect, he can deal a lot of damage with poisonous roots much like the lesser Ginsengling, so having antimiasma medicine on hand is a good strategy.\nMany of the Old Ginseng Guai's attacks are slow and hard-hitting, and the guai himself moves at a fairly slow pace, making him the perfect target for hit and run attacks as needed.\nHe can perform a variety of lurching stomp attacks, many of which will create a small area of poisonous roots. Like the ice frog, you'll want to take back control of the battlefield by reorienting yourself, and use the Thrust Stance to hit him with charged strikes while staying out of the poison.\nIf he winds up his hand to slam it down into the ground, he'll sneakily send roots your way, which he can use to lock you down and make you unable to flee from his next attack or if you're already stuck in some poison -- but using the Pillar Stance can help you evade his binds.\nEven with his slow speed, he's capable of using his stumbling lurches to lunge at you, so be ready for him to attack with an elbow drop with surprising reach, or a flailing kick that sends him staggering toward you.\nMany times, he'll end his flailing by spinning around and then falling backward right on top of you. He'll have his own version of Rock Solid when he does this and flash yellow, so it's better to just evade him entirely.\nBy far his biggest and most threatening move comes when he plants his hand in the ground to grow an increase area of poison roots all around him. The range on this is fairly big, and he'll continue to grow it for some time, giving you a few options: stay well away and heal up, or climb onto your staff (with a full stamina bar) and wait it out.\nAfter he's done creating the root system, he'll finally tear the whole thing up in a massive burst (at which point you can slam down from your Pillar Stance), however in doing so he'll summon a small group of mini Ginsenglings to attack you.\nThey behave much in the same way as regular Ginsenglings do, moving slightly faster than the boss, which can help you lure them away from his attacks. Prioritize taking them out first so you don't get blindsided later, and try the Ashen Slumber transformation spell to detonate yourself near them, or use Spirit Attacks with wide reaches.\nStick to staying in safe spots to keep using Thrust Stance out of the range of his roots, or Pillar Stance above him, and look for his many openings when he tumbles to the ground to press the attack, and he'll fall before long, granting you both the **Old Ginseng Guai Spirit** , Millenium Ginseng Seeds to give to Chen Loong, and the **Ginseng Cape** to wear.\nWith the Yaoguai Chief defeated, be sure to check around behind the large stone monument near where you fought the miniboss. On a small snow-covered table, you can find the **Jade Essence** \\- a new Gourd Drink that allows you to recover mana as well as health!"
+    },
+    {
+      "fused_score": 0.6240147921050383,
+      "bm25_score": 0.6826947836759336,
+      "dense_score": 0.5988662242889404,
+      "metadata": {
+        "source_file": "254.Ginseng_Cape.md",
+        "h1_title": "Ginseng Cape",
+        "chunk_index": 1
+      },
+      "document": "The Ginseng Cape is a Epic unique piece of Armor and Gear in Black Myth: Wukong. It comes with decent defense, and a unique ability that no other piece of armor has. \n\nIt has 48 Defense and the following Unique Effect: \n\n  * For a short duration after using the gourd, moderately increases Maximum Stamina\n\nThe Ginseng Cape is obtained upon defeating Old Ginseng Guai in the Towers of Karma area in Valley of Ecstasy in Chapter 3 - The New West. \n\n\n\nArmor can be upgraded, with Silk once you reach Chen Loong and open the Zodiac Realm in The New West in Chapter 3. \n\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Weapons locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.5114116253750707,
+      "bm25_score": 0.38623676773481397,
+      "dense_score": 0.5650579929351807,
+      "metadata": {
+        "source_file": "361.Steel_Ginseng.md",
+        "h1_title": "Steel Ginseng",
+        "h1_content": "The Steel Ginseng is one of the Rare Soaks for your Gourds in Black Myth: Wukong. The Soak's ability is basic when compared to many of the Epic Soaks.\nWith the Steel Ginseng equipped, using the gourd instantly grants you a moderate amount of Focus.\nSoaks can't be upgraded in the game, unlike the Drinks and the Gourd. This buff you get will stay as it is and can't be increased. Therefore, if you want to switch to a different Soak, head back to the Shen Monkey vendor.",
+        "h2_title": "Black Myth: Wukong Steel Ginseng Location",
+        "chunk_index": 2
+      },
+      "document": "The Steel Ginseng can be obtained randomly from any Aged Ginseng plant throughout the game.\nSoaks are far more plentiful than the drinks for your gourds. They are scattered throughout the game, across each chapter. For even more guides on these areas, check out our full Black Myth: Wukong walkthrough. You can also keep track of the Awaken Wine Worm locations and Luoija Fragrant Vine locations, which are key to upgrading your healing potential and Gourd."
+    },
+    {
+      "fused_score": 0.4261291205883026,
+      "bm25_score": 0.0,
+      "dense_score": 0.608755886554718,
+      "metadata": {
+        "h1_title": "Old Gourd",
+        "source_file": "326.Old_Gourd.md",
+        "chunk_index": 1
+      },
+      "document": "The Old Gourd is the starting Gourd on offer in Black Myth: Wukong. It is by far the simplest Gourd in the game, focusing entirely on refilling your health. Unlike some of the other Gourds, the Old Gourd doesn't have any special effects or alterations. \n\nEach sip from the Gourd will restore 33% of your maximum health by default with the Coconut Wine, and the Gourd has four uses by default. \n\n\n\nThe Gourd can be upgraded at the Shen Monkey Vendor in Bamboo Grove in Black Wind Mountain, upping the uses and effectiveness. Doing this turns it into the Medicine Gourd, Healing Gourd, Medicine Sage Gourd, and Medicine Master Gourd with each upgrade. \n\nThe upgrades for this Gourd are: \n\n  * Old Gourd\n  * Medicine Gourd\n  * Healing Gourd\n  * Medicine Sage Gourd\n  * Medicine Master Gourd\n  * Supreme Gourd\n\nThat final Gourd upgrade requires you to have already levelled up your Gourd to 9 Healing Charges. You can then interact with the NPC at Furnace Valley - Rakshasa Palace in Flaming Mountains to get the final upgrade. \n\nHowever, you will likely move onto using a different Gourd as you reach Chapters 2 and 3, to get the better healing effects and unique effects. \n\nAs mentioned, you can't find the Old Gourd. It is given to you by default at the start of Chapter 1. It is provided alongside the default starting weapon in the game, as well as the basic equipment and gear set. \n\nFor even more guides and tips on finding all the Gourd customisation items, be sure to check out our other guides. These include a breakdown of the Drinks locations, Soaks locations, Awaken Wine Worm locations, and Luoija Fragrant Vine locations."
+    },
+    {
+      "fused_score": 0.42578185796737666,
+      "bm25_score": 0.0,
+      "dense_score": 0.6082597970962524,
+      "metadata": {
+        "h1_title": "Nine-Capped Lingzhi Guai Spirit",
+        "chunk_index": 1,
+        "source_file": "470.Nine-Capped_Lingzhi_Guai_Spirit.md"
+      },
+      "document": "**Nine-Capped Lingzhi Guai** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Nine-Capped Lingzhi Guai offers up its Spirit for you to absorb, allowing you to use some of its powers for a short time. On this page, we will go over everything you need to know about Nine-Capped Lingzhi Guai, including where to find it, how to defeat it, and what power its Spirit gives you. \n\n* Nine-Capped Lingzhi Guai Location\n* Nine-Capped Lingzhi Guai Fight\n* Nine-Capped Lingzhi Guai Spirit"
+    },
+    {
+      "fused_score": 0.42395696640014646,
+      "bm25_score": 0.0,
+      "dense_score": 0.6056528091430664,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "h1_title": "Shen Monkey Questline",
+        "chunk_index": 1
+      },
+      "document": "The Shen Monkey is a friendly character and merchant you can meet in Chapter 1 of Black Myth Wukong. After being rescued, he will offer a variety of services to improve your healing Gourd, as well as selling new items as you progress through the game."
+    },
+    {
+      "fused_score": 0.4143648326396942,
+      "bm25_score": 0.0,
+      "dense_score": 0.5919497609138489,
+      "metadata": {
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Forest of Wolves Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi. \n\n  * **Jump to A Section:**\n* **Front Hills**\n  - Yaoguai Chief - Bullguard\n* **Outside the Forest**\n  - Yaoguai Chief - Guangzhi\n* **Guanyin Temple**\n  - Yaoguai King - Lingxuzi"
+    },
+    {
+      "fused_score": 0.4132873296737671,
+      "bm25_score": 0.0,
+      "dense_score": 0.5904104709625244,
+      "metadata": {
+        "source_file": "138.Nine-Capped_Lingzhi_Guai.md",
+        "chunk_index": 1,
+        "h1_title": "Nine-Capped Lingzhi Guai"
+      },
+      "document": "Nine-Capped Lingzhi Guai is untracked in the journal, but is a Yaoguai Chief you'll fight as head up the Flaming Mountains in Chapter 5 in Black Myth: Wukong. The optional boss has to be plucked from the ground and uses poisonous moves to attack."
+    },
+    {
+      "fused_score": 0.4021206438541412,
+      "bm25_score": 0.0,
+      "dense_score": 0.5744580626487732,
+      "metadata": {
+        "source_file": "65.Elder_Jinchi.md",
+        "h1_title": "Elder Jinchi",
+        "chunk_index": 1
+      },
+      "document": "Elder Jinchi is an optional secret Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located in a secret realm locked away in the past, you'll need to activate three bells in order to locate and defeat him. \n\n  * **Rewards:** Fireproof Mantle, 2,000 Will"
+    },
+    {
+      "fused_score": 0.400664085149765,
+      "bm25_score": 0.0,
+      "dense_score": 0.5723772644996643,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Centipede Guai Spirit",
+        "source_file": "453.Centipede_Guai_Spirit.md"
+      },
+      "document": "The **Centipede Guai** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Centipede Guai offers up its Spirit for you to absorb, allowing you to use some of its powers for a short time. On this page, we will go over everything you need to know about the Centipede Guai, including where to find it, how to defeat it, and what power its Spirit gives you. \n\n  * Centipede Guai Location\n* Centipede Guai Fight\n* Centipede Guai Spirit"
+    },
+    {
+      "fused_score": 0.40027551651000975,
+      "bm25_score": 0.0,
+      "dense_score": 0.5718221664428711,
+      "metadata": {
+        "chunk_index": 3,
+        "h1_title": "The Forest of Wolves",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md"
+      },
+      "document": "While he may not be Sun Wukong, the Destined One is not above a bit of trickery and foolishness — as evidenced by luring some lesser Wolf Guais into trying to take a bite out of him disguised as a peach. \n\n\n\nThese basic enemies, the Wolf Scout and Wolf Swornsword, are perfect for getting a feel for some real combat. They tend to attack fairly slowly and draw out their sword slices giving you ample time to dodge even while using light combo attacks. \n\n\n\nSince the Destined One can dodge mid-attack, you should press your offense while dealing with these foes, and watch their movements to find the right time to leap out of the way. Your light combo attack comes in four sustained attacks, culminating in a strong overhead slam when performed uninterrupted. \n\nDefeating each of them will earn you a fair bit of Experience - seen by the yellow bar in the top right corner, as well as a bit of “**Will** ”, which serves as a form of currency. Given that you’ll need both to succeed in your adventure, it’s usually best to take on enemies you encounter rather than running past them. \n\n\n\nA voice will call out as you defeat the first two enemies, and we’ll be meeting the owner of this voice soon enough. For now, head straight up the woodland path, and you should spot a red plant to the right. Pluck it to gain some **Aged Ginseng** \\- a crafting material that we won’t be able to make use of until Chapter 2, but there’s no reason you can’t start stocking up on them now! \n\n\n\nWhen you reach the next Wolf Scout, you’ll be prompted to perform a Heavy Attack. Heavy Attacks work a bit differently here than in most other games: The more you land hits, the more your Focus bar in the bottom right corner grows. When it fills, you’ll gain a Focus Point, which allows you to add a Heavy Attack into your Light Attack Combos for massive damage. While you can still perform a Heavy Attack on its own, it will lack added punch without that Focus Point, and can’t be included in a combo attack without it. \n\nAlternatively, you can simply hold the Heavy Attack button to begin charging up your Focus, and letting go of the button will unleash the attack, which can be devastating on slow or unsuspecting enemies. It’s important to note that Focus won’t decay from performing light attacks, but you can’t keep the Focus from charging up, so knowing when to use which type of heavy attack can prove useful. \n\nHead up the stone stairway into a narrow path full of boulders, where the path splits in two: \n\n\n\nThe route on the left leads down to a Wolf Scout guarding a small gold chest, which contains 5 **Tiny Piece of Gold** \\- an item that can be sold at shops to earn more Will. \n\n\n\nTaking the path to the right leads to a stronger Wolf Stalwart. armed with a large axe. He’s built a bit tougher than the others, and has some hard-hitting and long reaching swings with his axe, as well as a quick shove attack that’s hard to anticipate and dodge before he follows it with a chop. \n\nIf you take a few hits, remember that you have a gourd of healing drink that you can use (LB/L1) to replenish a bit of your health, but it can only be used a few times. \n\n\n\nWith both enemies dead, you should start to notice a trail of gold leading you down the main path toward a shrine in a small rocky ravine. \n\nThese Shrines are your checkpoints, and offering incense at them will allow you to rest up, refill your healing gourd, travel to other shrines, and much more (some enemies — but not all — will respawn as well). You’ll also meet the owner of the voice on the wind - the Keeper of Black Wind Mountain. \n\nThis friendly guy will be your guide and mentor for this part of the world, and will bid you to set out in search of Guanyin Temple, which burned down long ago but has since been rebuilt - but not by human hands. As the Keeper departs, he’ll bestow you with the Incense Trail Talisman, which can let you warp back to the last Shrine you rested at."
+    },
+    {
+      "fused_score": 0.3966801822185516,
+      "bm25_score": 0.0,
+      "dense_score": 0.5666859745979309,
+      "metadata": {
+        "source_file": "454.Dragonfly_Guai_Spirit.md",
+        "chunk_index": 1,
+        "h1_title": "Dragonfly Guai Spirit"
+      },
+      "document": "The **Dragonfly Guai** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Dragonfly Guai offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about the Dragonfly Guai, including where to find him, how to defeat him, and what power his Spirit gives you. \n\n  * Dragonfly Guai Location\n* Dragonfly Guai Fight\n* Dragonfly Guai Spirit"
+    },
+    {
+      "fused_score": 0.38986681699752807,
+      "bm25_score": 0.0,
+      "dense_score": 0.5569525957107544,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Chapter 1 Secret - Ancient Guanyin Temple Walkthrough",
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md"
+      },
+      "document": "The Ancient Guanyin Temple is a Secret Area found in Chapter 1's Black Wind Mountain of Black Myth Wukong. Below you'll find a guide to accessing the temple with all three bell locations, and how to defeat the secret Yaoguai King boss, Elder Jinchi. \n\nThis Chapter 1 Secret can only be accessed by ringing three large bells found around Black Wind Mountain, and will transport you to a different location to fight the secret boss that possess a magical item that is instrumental in defeating the Black Wind King."
+    },
+    {
+      "fused_score": 0.388766074180603,
+      "bm25_score": 0.0,
+      "dense_score": 0.55538010597229,
+      "metadata": {
+        "source_file": "67.Black_Bear_Guai.md",
+        "chunk_index": 1,
+        "h1_title": "Black Bear Guai"
+      },
+      "document": "The Black Bear Guai is a required Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located at the very end of Chapter 1 at the top of Black Wind Mountain, this is the second of two forms you'll fight the self-imposed King. Now in the form of a giant bear, he'll harness the power of fire to try and burn you alive. \n\n  * **Rewards:** Craving Eyes Relic, Flame Ebongold, Yarn x5, Silk x2, Spirit Stone x1, Yaoguai Core x1, Mind Core x1, 1641 Experience, 990 Will"
+    },
+    {
+      "fused_score": 0.38763220310211177,
+      "bm25_score": 0.0,
+      "dense_score": 0.553760290145874,
+      "metadata": {
+        "chunk_index": 2,
+        "h2_title": "Black Myth: Wukong Fiery Gourd Location",
+        "h1_content": "The Fiery Gourd is one of the Epic Gourds within Black Myth: Wukong. It has a high number of uses and is incredibly useful against ice-damage bosses and in The New West.\nWith 7 uses, using the Gourd grants Chill immunity, ensuring you can't be slowed by ice damage. Additionally, when using it, your maximum stamina is increased for a short duration, adding a nice boon to your overall stats in the middle of a fight. Unfortunately, the Fiery Gourd can't be upgraded at the Shen Monkey Vendor in Bamboo Grove in Black Wind Mountain.",
+        "source_file": "330.Fiery_Gourd.md",
+        "h1_title": "Fiery Gourd"
+      },
+      "document": "The Fiery Gourd in Black Myth: Wukong can be found in Mindfulness Cliff in the Valley of Ecstasy in The New West. From the Shrine, drop down into the area below and continue through the caves and cliffs.\nAlong the path, you will find a chest which holds the Fiery Gourd. Continue along the path to also find the Skandha of Thought, one of the Key Items you need to find a secret boss in the game's sixth chapter.\nFor even more guides and tips on finding all the Gourd customisation items, be sure to check out our other guides. These include a breakdown of the Drinks locations, Soaks locations, Awaken Wine Worm locations, and Luoija Fragrant Vine locations."
+    },
+    {
+      "fused_score": 0.3874449074268341,
+      "bm25_score": 0.0,
+      "dense_score": 0.5534927248954773,
+      "metadata": {
+        "h1_title": "Guangzhi",
+        "chunk_index": 1,
+        "source_file": "59.Guangzhi.md"
+      },
+      "document": "Guangzhi is an optional yet very important Yaoguai Chief miniboss fight that you can encounter in Chapter 1 of Black Myth Wukong. Though he is not found along the main path through the Black Wind Mountain, defeating him will earn you an extremely useful Transformation Spell that should not be missed. \n\n  * **Rewards:** Red Tide Transformation Spell, Stone Spirit x1, 700 Experience, 528 Will"
+    },
+    {
+      "fused_score": 0.2074129028182561,
+      "bm25_score": 0.6913763427275204,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "h1_title": "Old Ginseng Guai Spirit",
+        "h1_content": "**Old Ginseng Guai** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Old Ginseng Guai offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about Old Ginseng Guai, including where to find him, how to defeat him, and what power his Spirit gives you.\n* Old Ginseng Guai Location\n* Old Ginseng Guai Fight\n* Old Ginseng Guai Spirit",
+        "h2_title": "Old Ginseng Guai Spirit",
+        "chunk_index": 4
+      },
+      "document": "* **Ginseng Roots**\n* Equipped Effect: Moderately increases the Maximum Health of summoned minions.\nOld Ginseng Guai's Spirit Power allows you to take his form and summon a few Ginsenlings to fight alongside you. These Ginsenlings deal more damage to the enemy while also providing a welcome distraction to take some heat off you. The equipped effect makes the Ginsenlings even stronger."
+    },
+    {
+      "fused_score": 0.17458419471306974,
+      "bm25_score": 0.5819473157102325,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "20.Chapter_3_-_White_Snow,_Ice_Cold.md",
+        "h1_title": "Chapter 3 - White Snow, Ice Cold",
+        "h1_content": "White Snow, Ice Cold is the third Chapter of Black Myth Wukong, taking place in The New West where the Destined One must outwit the dangerous lord of the land, Yellowbrow, and escape his pagoda realm prison. This Walkthrough is divided up by the major regions in this chapter within marked by Shrines, and includes guides to help you through each area, where to find important treasures and key items, and how to defeat the many required and optional bosses you'll find along the way.",
+        "h2_title": "List of Chapter 3 Bosses",
+        "chunk_index": 3
+      },
+      "document": "Below you will find a list of all known Bosses in Chapter 3 of Black Myth Wukong, in the order they are listed in the journal. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them.\nName | Location | Reward | Checkbox\n---|---|---|---\n**Yaoguai Chief Boss List** | **Yaoguai Chief Boss List** | **Yaoguai Chief Boss List** | **Yaoguai Chief Boss List**\nCaptain Lotus-Vision |Pagoda Realm (Upper Pagoda)|Spirit of Captain Lotus-Vision Frostsprout Twig Mind Core|**Captain Lotus-Vision**\nCaptain Void-Illusion |Valley of Ecstasy (Longevity Road)|Spirit of Captain Void-Illusion|**Captain Void-Illusion**\nCaptain Kalpa-Wave |Valley of Ecstasy (Longevity Road)|Spirit of Captain Kalpa-Wave|**Captain Kalpa-Wave**\nApramana Bat |Bitter Lake (North Shore of the Bitter Lake)|Apramana Bat Spirit (After Completing Chapter 3)|**Apramana Bat**\nLang-Li-Guhh-Lang |Valley of Ecstasy (Forest of Felicity)|Tadpole|**Lang-Li-Guhh-Lang**\nOld Ginseng Guai |Valley of Ecstasy (Towers of Karma)|Old Ginseng Guai Spirit Ginseng Cape Millennium Ginseng Seeds|**Old Ginseng Guai**\nNon-White |Valley of Ecstasy (Mindfulness Cliff)|Non-White Spirit|**Non-White**\nNon-Pure |New Thunderclap Temple|Non-Pure Spirit|**Non-Pure**\nNon-Able |Valley of Ecstasy (Brook of Bliss)|Non-Able Spirit|**Non-Able**\nNon-Void |New Thunderclap Temple|Non-Void Spirit|**Non-Void**\nMonk from the Sea |New Thunderclap Temple|Hoarfrost Transformation Spell|**Monk from the Sea**\nMacaque Chief |Snowhill Path (First Encounter) Warding Temple (Second Encounter) Mahavira Hall (Third Encounter)|Will, Circle of Fire Spell|**Macaque Chief (Snowhill Path)** **Macaque Chief (Warding Temple)** **Macaque Chief (Mahavira Hall)**\nYaoguai King List |Yaoguai King List|Yaoguai King List|Yaoguai King List\nKang-Jin Loong |Snowhill Path (Mirrormere)|Starlit Cloud-Bidden Antler|**Kang-Jin Loong**\nKang-Jin Star |Bitter Lake (Turtle Island)|Loong Pearl Mind Core|**Kang-Jing Star**\nCaptain Wise-Voice |Pagoda Realm (Mani Wheel)|Spirit of Captain Wise-Voice Mind Core|**Captain Wise-Voice**\nCyan Loong |Bitter Lake (Turtle Island)|Breath of Fire Mountain-Shaking Claw Loong Pearl Mind Core|**Cyan Loong**\nYellowbrow |New Thunderclap Temple|Cosmo Radiance Cold Iron Leaves x3 Fine Gold Thread x2 Gold Tree Core Refined Iron Sand x2 Mind Core|**Yellowbrow**\nCharacter Boss List |Character Boss List|Character Boss List|Character Boss List\nChen Loong |Bitter Lake (North Shore of the Bitter Lake)|Ruyi Scroll|**Chen Loong**\nGreen-Capped Martialist |Valley of Ecstasy (Melon Field)|Spell-Binder Spell|**Green-Capped Martialist**"
+    },
+    {
+      "fused_score": 0.1491835437301991,
+      "bm25_score": 0.49727847910066364,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "h1_title": "Valley of Ecstasy Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "The Valley of Ecstasy is the fourth main region of Chapter 3 in The New West in Black Myth: Wukong. Below you'll find a guide for the Valley of Ecstasy Region, including how to reach the valley itself by defeating Non-White, and exploring the different parts of the valley to uncover several Yaoguai Chiefs on the path to the New Thunderclap Temple, and completing the Treasure Hunter's Quest and the Pagoda Realm Prisoner's Quest by defeating the final Captain. \n\n- **Jump to a Section:**\n- **Mindfulness Cliff**\n  - Yaoguai Chief - Non-White\n  - Yaoguai Chief - Non-White (Round Two)\n- **Forest of Felicity**\n  - Yaoguai Chief - Lang-Li-Guhh-Lang\n- **Brook of Bliss**\n  - Yaoguai Chief - Non-Able\n- **Towers of Karma**\n  - Yauoguai Chief - Old Ginseng Guai\n- **Longevity Road**\n  - Yaoguai Chief - Captain Kalpa-Wave\n\nAfter you solved the monk's riddle by praying at four Buddha Statues in the Precept Corridor, you'll split up from Zhu Bajie and make your way into the belly button of a large Buddha statue along the cliffs, taking you up a narrow pathway and into the Mindfulness Cliff."
+    },
+    {
+      "fused_score": 0.14108998938511927,
+      "bm25_score": 0.47029996461706425,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong allows you to absorb the **Spirits** of some enemies. This power can then be channeled for a small amount of time to perform a move to assist in battle. Each chapter is filled with Spirits to collect, and many of them can be tricky to find. Here, you will find the locations of each and every spirit in the game, including notes on how to defeat them and what powers they share with you. \n\nClick the links below to find out more information on each Spirit. \n\nBlack Myth: Wukong Spirits   \n\n| Black Myth: Wukong Spirits                                   |                                                              |                                                              |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Wandering Wight Spirit | Baw-Li-Guhh-Lang Spirit | Guangmou Spirit |\n| Wolf Assassin Spirit | Rat Archer Spirit | Earth Wolf Spirit |\n| Rat Imperial Guard Spirit | Tiger's Acolyte Spirit | Spearbone Spirit |\n| Poisestone Spirit | Rat Governor Spirit | Civet Sergeant Spirit |\n| Gore-Eye Daoist Spirit | Swift Bat Spirit | Fungiman Spirit |\n| Falcon Hermit Spirit | Red-Haired Yaksha Spirit | Mountain Patroller Spirit |\n| Crow Diviner Spirit | Enslaved Yaksha Spirit | Non-White Spirit |\n| Non-Pure Spirit | Non-Able Spirit | Non-Void Spirit |\n| Blade Monk Spirit | Old Ginseng Guai Spirit | Clay Vajra Spirit |\n| Apramana Bat Spirit | Scorpion Prince Spirit | Centipede Guai Spirit |\n| Dragonfly Guai Spirit | Commander Beetle Spirit | Snake Sheriff Spirit |\n| Snake Herbalist Spirit | Fungiwoman Spirit | Verdant Glow Spirit |\n| Beetle Captain Spirit | Lantern Holder Spirit | Elder Armourworm Spirit |\n| Puppet Spider Spirit | Puppet Tick Spirit | Father of Stones Spirit |\n| Charface Spirit | Turtle Treasure Spirit | Flint Chief Spirit |\n| Misty Cloud, Cloudy Mist Spirit | Nine-Capped Linzhi Guai Spirit | Flint Vanguard Spirit |\n| Mother of Flamlings Spirit | Top Takes Bottom, Bottom Takes Top Spirit | Bull Governor Spirit |\n| Earth Rakshasa Spirit | Mad Tiger Spirit | Baw-Baw-Lang-Lang Spirit |"
+    },
+    {
+      "fused_score": 0.13819643923090683,
+      "bm25_score": 0.46065479743635607,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "h1_title": "Valley of Ecstasy Walkthrough",
+        "h1_content": "The Valley of Ecstasy is the fourth main region of Chapter 3 in The New West in Black Myth: Wukong. Below you'll find a guide for the Valley of Ecstasy Region, including how to reach the valley itself by defeating Non-White, and exploring the different parts of the valley to uncover several Yaoguai Chiefs on the path to the New Thunderclap Temple, and completing the Treasure Hunter's Quest and the Pagoda Realm Prisoner's Quest by defeating the final Captain.\n- **Jump to a Section:**\n- **Mindfulness Cliff**\n- Yaoguai Chief - Non-White\n- Yaoguai Chief - Non-White (Round Two)\n- **Forest of Felicity**\n- Yaoguai Chief - Lang-Li-Guhh-Lang\n- **Brook of Bliss**\n- Yaoguai Chief - Non-Able\n- **Towers of Karma**\n- Yauoguai Chief - Old Ginseng Guai\n- **Longevity Road**\n- Yaoguai Chief - Captain Kalpa-Wave\nAfter you solved the monk's riddle by praying at four Buddha Statues in the Precept Corridor, you'll split up from Zhu Bajie and make your way into the belly button of a large Buddha statue along the cliffs, taking you up a narrow pathway and into the Mindfulness Cliff.",
+        "h2_title": "Towers of Karma",
+        "chunk_index": 9
+      },
+      "document": "The large forested field beyond the Forest of Felicity's canyon is fairly wide open, and as you exit the canyon you'll find a few small trails leading to the right, left and straight ahead.\nTake the left path first, and past a Monk Supporter enemy you'll be able to find the top of a stream, similar to the Brook of Bliss, that hugs that wraps around the far side of this region.\nThis area has its own Crow Diviner, and while not as durable as the one who dropped the Spirit, he can still employ their new Cloud Step-like abilities to turn almost invisible and attack with chilling force.\nAfter defeating this foe, you can grab a green Wisp on a rock, and then head downstream gathering Jade Lotus Plants as you go. Be ready to be ambushed by a few Croaky enemies after hopping down the falls or taking the nearby stairs, and continue on until the stream ends.\nTo the right of the water, you'll spot the assorted stone monuments that are the titular Towers of Karma, giving the place a cemetery-like quality. A path winds through these small stone pillars, and is guarded by an assortment of Frozen Corpses, Monk Supporters, and a new enemy.\nThis Circus Monkey will use its gong to rally the troops and alert any Frozen Corpses nearby to rise and ambush you. Luckily, he's not too strong on his own and can be taken out quickly before focusing on the others.\n### The Treasure Hunter's Quest - Continued\nJust down the road from the group of enemies, you can spot the strange treasure hunting man sitting on the large roots of a gnarled tree (provided you met him along the Bitter Coast and saved him from the lesser Apramana Bats). Grab the green Wisp nearby, and try to speak to him, only to learn he's apparently freezing to death.\nLuckily, you have a spell to deal with this very predicament: Ring of Fire. If you don't have it currently equipped, just continue on the path going straight to find the Towers of Karma Shrine guarded by another Circus Monkey and his cohorts, and change your spells there after defeating them.\nWhen you cast the Ring of Fire Spell, the man will gratefully hop into the center, the Treasure Hunter will relay a story about a Melon Garden supposedly hidden nearby, and a chubby boy jumping from a cliff. Putting two and two together, you may realize he's talking about the cliff at the edge of the Brook of Bliss, where we found a cave below it. You can now head to this location, but you'll have to fight a very dangerous foe. It's well worth doing, as you'll gain a very important spell for doing so!\nBack at the Towers of Karma Shrine, look ahead to find a large series of statues carved into a wall with a new enemy standing in front of them. This fearsome foe is a Dual-Blade Monk, and has a lot of health and damaging moves (but thankfully won't respawn).\nBe ready for him to toss his blades at you as they boomerang back to him, and then dart up close to attack low with sweeping cuts from his blades. Though he can perform long combos that end in powerful uppercuts, he's not immune to being greatly staggered from a well time Rock Solid, so wait for a good moment to upset his attacks and punish him.\nJust past this Dual-Blade Monk, you can follow the rest of the trail to arrive at a small muddy field with a lone stone monument. The field is full of Aged Ginseng to harvest (and a few Ginsenglings), but one of them in the middle of the field is much more than it seems: A Yaoguai Chief.\n### Yaoguai Chief Miniboss Battle - Old Ginseng Guai\nThis hulking brute isn't as deadly as the Non-Able boss fight, but he does has a few tricks up his sleeve. As you might expect, he can deal a lot of damage with poisonous roots much like the lesser Ginsengling, so having antimiasma medicine on hand is a good strategy.\nMany of the Old Ginseng Guai's attacks are slow and hard-hitting, and the guai himself moves at a fairly slow pace, making him the perfect target for hit and run attacks as needed.\nHe can perform a variety of lurching stomp attacks, many of which will create a small area of poisonous roots. Like the ice frog, you'll want to take back control of the battlefield by reorienting yourself, and use the Thrust Stance to hit him with charged strikes while staying out of the poison.\nIf he winds up his hand to slam it down into the ground, he'll sneakily send roots your way, which he can use to lock you down and make you unable to flee from his next attack or if you're already stuck in some poison -- but using the Pillar Stance can help you evade his binds.\nEven with his slow speed, he's capable of using his stumbling lurches to lunge at you, so be ready for him to attack with an elbow drop with surprising reach, or a flailing kick that sends him staggering toward you.\nMany times, he'll end his flailing by spinning around and then falling backward right on top of you. He'll have his own version of Rock Solid when he does this and flash yellow, so it's better to just evade him entirely.\nBy far his biggest and most threatening move comes when he plants his hand in the ground to grow an increase area of poison roots all around him. The range on this is fairly big, and he'll continue to grow it for some time, giving you a few options: stay well away and heal up, or climb onto your staff (with a full stamina bar) and wait it out.\nAfter he's done creating the root system, he'll finally tear the whole thing up in a massive burst (at which point you can slam down from your Pillar Stance), however in doing so he'll summon a small group of mini Ginsenglings to attack you.\nThey behave much in the same way as regular Ginsenglings do, moving slightly faster than the boss, which can help you lure them away from his attacks. Prioritize taking them out first so you don't get blindsided later, and try the Ashen Slumber transformation spell to detonate yourself near them, or use Spirit Attacks with wide reaches.\nStick to staying in safe spots to keep using Thrust Stance out of the range of his roots, or Pillar Stance above him, and look for his many openings when he tumbles to the ground to press the attack, and he'll fall before long, granting you both the **Old Ginseng Guai Spirit** , Millenium Ginseng Seeds to give to Chen Loong, and the **Ginseng Cape** to wear.\nWith the Yaoguai Chief defeated, be sure to check around behind the large stone monument near where you fought the miniboss. On a small snow-covered table, you can find the **Jade Essence** \\- a new Gourd Drink that allows you to recover mana as well as health!\nFrom the boss area, you can find another path leading back up past a small wooden arch to the upper field of this region. There's a few wandering enemies to put down around here, including a Crow Diviner standing in a field looking over a Ginsengling hiding in the ground, and a green Wisp to absorb nearby.\nYou can also find a higher path leading back to the main road through the valley, and fend off the various Frozen Corpses along the ridgeline path.\nNearing a large gate in the distance, look for a clearing on the left near a large tree and small stone monument where you can find a **Treasure Chest** with materials in it. Just beware of a Lesser Apramana Bat lurking in the bushes nearby that will try to pounce on you.\nEventually you'll come to a much larger gate manned by two Wolf Guardians who will jump down to stop you from entering. Their attacks can come fast and overwhelming on both sides, so try to isolate one with Immobilize and focus fire the other down to take them on one at a time.\nBeyond this large gate lies the final sub-region leading to the New Thunderclap Temple."
+    },
+    {
+      "fused_score": 0.13519530052416487,
+      "bm25_score": 0.4506510017472163,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h1_content": "Black Myth: Wukong has a total of **81 trophies to unlock on PC and 36 on PS5**. As well as having a Platinum trophy, some achievements are exclusive to the PS5 version of the game. On this page, you'll find a list of all available trophies, as well as information on how to unlock them given that the descriptions are riddles or quotes that need to be solved.\n* **List of Achievements and Trophies in Black Myth: Wukong**\n- All Trophies and Achievements\n- All Hidden PC Trophies and Achievements\n- All PS5 Exclusive Trophies and Achievements",
+        "h2_title": "All Trophies and Achievements in Black Myth: Wukong",
+        "chunk_index": 3
+      },
+      "document": "### Home is Behind\nHome is Behind\nThe old monkey has told his tale. Onward you must go.\n**Complete the** **Prologue.**\n### Hammer and Hew\nHammer and Hew\nArmed head to doe, dread not the foe.\n**Craft your first piece of** **Armor.**\n### Brew of Bravery\nBrew of Bravery\nFresh brew in an old cask. May it stir a great task!\n**Equip your first Gourd** **Soak.**\n### Handy and Hardy\nHandy and Hardy\nA good match calls for a good weapon.\n**Craft your first** **Weapon.**\nHandy and Hardy\n### Creative Concoction\nCreative Concoction\nTonics are well and good, but not to be wolfed like food!\n**Craft your first** **Medicine.**\n### Seeds to Sow\nSeeds to Sow\nTake more as fruit as your plants take root.\n**Collect all 15 types of Seeds and give them to Chen Loong. 3 of these are dropped by bosses Old Ginseng Guai (Chapter 3), Fungiwoman (Chapter 4), and Nine-Capped Lingzhi (Chapter 5).**\n### Scenic Seeker\nScenic Seeker\nThe most marvelous places for meditation have all met your gaze.\n**Find all 24** **Meditation Spots.**\n### Full of Forms\nFull of Forms\nEach guise grants a new horizon.\n**Obtain all** **Transformation Spells.**\n### Brews and Barrels\nBrews and Barrels\nNow you can sate yourself with all the drinks.\n**Obtain all** **Drinks.**\n### A Curious Collection\nA Curious Collection\nEvery rare wonder the world can offer, collected and kept.\n**Obtain all** **Curios.**\n### Medicine Meal\nMedicine Meal\n\"Here, have it, have it all.\"\n**Collect all** **Celestial Jade Lotus Pills,** **Celestial Nonary Pills, and** **Celestial Taiyi Pills.**\n### Portraits Perfected\nPortraits Perfected\nhumans, beasts, yaoguais, and the Bodhisattvas. All recorded and noted.\n**Complete Journal entries for all 90 Lesser Yaoguais, 26 Yaoguai Kings, 55 Yaoguai Chiefs, and 32 Characters.**\n### Master of Magic\nMaster of Magic\nAll spells we know are derived from the same source.\n**Unlock all Spells. Note that while most are unlocked through the story Spell Binder is obtained through completing The Treasure Hunter side quest and Life-Saving Strand becomes available in NG+.**\n### Gourds Gathered\nGourds Gathered\nRare is not the gourd but a friend to drink with.\n**Obtain all** **Gourds.**\n### Page Preserver\nPage Preserver\n\"All the tattered pages can now be compiled in full.\"\n**Obtain all formulas for creating medicines.**\n### Brewer's Bounty\nBrewer's Bounty\nA blend for every brew to bring out the best.\n**Obtain all** **Soaks.**\n### Mantled with Might\nMantled with Might\nShoes on feet, hat on head, embroidered shirt, Daoist robe--free as can be, doing as you please!\n**Collect all** **Armor and Gear.**\n### Staffs and Spears\nStaffs and Spears\nA walking vault of arms you have become!\n**Craft every** **Weapon.**\n### Final Fulfillment\nFinal Fulfillment\nEach ordeal paves your path to what you are meant to be.\n**Unlock all other trophies.**"
+    },
+    {
+      "fused_score": 0.1278362551589016,
+      "bm25_score": 0.42612085052967197,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "h1_title": "Medicine Ingredients",
+        "h1_content": "Medicine Ingredients are one of the most plentiful resources in Black Myth: Wukong. The game is filled with them across the different areas and chapters They are vital for crafting new Consumable Items or stockpiling them to give you an edge in boss battles and tough fights.\nIn addition to ingredients, you can also find formulas to craft new consumable items and seeds to grow materials. Both of these types of Medicine Ingredients are rarer, so you will have to hunt them down using this guide and our walkthrough.",
+        "h2_title": "Black Myth: Wukong Medicine Ingredients Locations",
+        "chunk_index": 2
+      },
+      "document": "Below you can find a breakdown of all the Medicine Ingredients in Black Myth: Wukong and where they can be found.\nImage | Medicine Ingredient | Rarity | Type | Location\n---|---|---|---|---\n| Purple Lingzhi | Uncommon | Ingredient | Found in Black Wind Mountain and onwards Bought from the Shrine store after saving the Shen Monkey Vendor in Black Wind Mountain\n| Nine-Capped Lingzhi | Rare | Ingredient | Randomly obtained from Purple Lingzhi plants Defeat Lingzhiling enemies\n| Gentian | Uncommon | Ingredient | Found in Black Wind Mountain and onwards Bought from the Shrine store after saving the Shen Monkey Vendor in Black Wind Mountain\n| Jade Lotus | Uncommon | Ingredient | Found in Black Wind Mountain and onwards Bought from the Shrine store after saving the Shen Monkey Vendor in Black Wind Mountain\n| Aged Ginseng | Uncommon | Ingredient | Found in Black Wind Mountain and onwards (is a small thin plant) Bought from the Shrine store after saving the Shen Monkey Vendor in Black Wind Mountain\n| Millenium Ginseng | Rare | Ingredient | Randomly obtained from collecting Aged Ginseng\n| Licorice | Uncommon | Ingredient | Found in Yellow Wind Ridge and onwards\n| Fragrant Jade Flower | Uncommon | Ingredient | Found in Yellow Wind Ridge and onwards\n| Snake-Head Mushroom | Uncommon | Ingredient | Found in Black Wind Mountain and onwards Bought from the Shrine store after saving the Shen Monkey Vendor in Black Wind Mountain\n| Monkey-Head Fungus | Rare | Ingredient | Randomly obtained from Snake-Head Mushrooms\n| Fire Bellflower | Uncommon | Ingredient | Found in Sandgate Village - Valley of Despair and in Yellow Wind Ridge, and onwards\n| Celestial Pear | Rare | Ingredient | Found in Snowhill Path - Mirrormere from Celestial Pear trees in The New West and onwards\n| Tree Pearl | Uncommon | Ingredient | Found in Pagoda Realm - Outside The Wheel in The New West and onwards\n| Golden Lotus | Uncommon | Ingredient | Found From Golden Lotus Guai in Bitter Lake - Turtle Island in The New West and onwards\n| Withered Silkworm | Uncommon | Ingredient | Found From Golden Lotus Guai in Bitter Lake - Turtle Island in The New West and onwards\n| Fire Date | Uncommon | Ingredient | Found in The Webbed Hollow and onwards\n| Flame Ore | Uncommon | Ingredient | Found in the Flaming Mountains from defeating Flamlings Purchased from the Shrine Store\n| Evil Repelling Medicament | Uncommon | Formula | Formula bought from the Shrine store after saving the Shen Monkey Vendor in Black Wind Mountain from Lan-Li-Guhh-Baw\n| Longevity Decoction | Rare | Formula | Formula bought from Xu Dog in the Crouching Tiger Temple - Cellar after finishing Chapter 1 - Black Wind Mountain\n| Tonifying Decoction | Rare | Formula | Formula bought from Xu Dog in the Crouching Tiger Temple - Cellar after finishing Chapter 2 - Yellow Wind Ridge\n| Enhanced Tiger Subduing Pellets | Epic | Formula | Formula found in Bitter Lake in The New West by The Percept Corridor Shrine, straight ahead in the box on the table\n| Fortifying Medicament | Rare | Formula | Formula found during Chen Loong's questline after beating him and talking with Xu Dog upon being requested to by Chen Loong\n| Body-Fleeting Powder | Epic | Formula | Formula found in Temple Entrance in New Thunderclap Temple in The New West past a small wooden bridge in a box in the building ahead from the Shrine\n| Essence Decoction | Rare | Formula | Formula bought from Xu Dog in the Crouching Tiger Temple - Cellar after finishing Chapter 3 - The New West\n| Enhanced Ginseng Pellets | Legendary | Formula | Formula found in The Webbed Hollow at The Verdure Bridge Shrine, towards the lanters and in the room to the right (inside the chests)\n| Mirage Pill | Epic | Formula | Formula found in The Verdure Bridge in The Webbed Hollow, past the Scorpion Prince and up the hill inside a golden box\n| Life-Saving Pill | Epic | Formula | Formula found in Petalfall Hamlet in Purple Cloud Mountain in The Webbed Hollow across the stone bridge in a container in the house\n| Loong Aura Amplification Pellets | Legendary | Formula | Formula bought from Xu Dog in the Crouching Tiger Temple - Cellar after finishing Chapter 4 - The Webbed Hollow\n| Septenary Heartfire Pill | Legendary | Formula | Formula obtained from Bishui Cave in Flaming Mountains in a large chest to the right of the second group of bulls\n| Ascension Powder | Legendary | Formula | Formula obtained from defeating Supreme Celestial Inspector in Mount Huaguo\n| Soul Remigration Pill | Mythical | Formula | Formula bought from Xu Dog in the Crouching Tiger Temple - Cellar in New Game Plus\n| Gentian Seeds | Uncommon | Seed | Randomly obtained from collecting Gentian\n| Jade Lotus Seeds | Uncommon | Seed | Randomly obtained from collecting Jade Lotus\n| Licorice Seeds | Uncommon | Seed | Randomly obtained from collecting Licorice\n| Fragrant Jade Flower Seeds | Uncommon | Seed | Randomly obtained from collecting a Fragrant Jade Flower\n| Fire Bellflower Seeds | Uncommon | Seed | Randomly obtained from collecting a Fire Bellflower\n| Celestial Pear Seeds | Rare | Seed | Randomly obtained from collecting Celestial Pears\n| Pearl Tree Seeds | Uncommon | Seed | Randomly obtained from collecting Tree Pearls\n| Golden Lotus Seeds | Uncommon | Seed | Randomly obtained while defeating Golden Lotus Guai\n| Fire Date Seeds | Rare | Seed | Randomly obtained from collecting Fire Dates\n| Millennium Ginseng Seeds | Rare | Seed | Obtained upon defeating Old Ginseng Guai\n| Monkey-Head Fungus Seeds | Rare | Seed | Obtained upon defeating Fungiworm\n| Nine-Capped Lingzhi Seeds | Rare | Seed | Obtained upon defeating Nine-Capped Lingzhi Guai"
+    },
+    {
+      "fused_score": 0.11564969900390998,
+      "bm25_score": 0.38549899667969995,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "30.Webbed_Hollow_-_Middle_Hollow_Walkthrough.md",
+        "h1_title": "Webbed Hollow - Middle Hollow Walkthrough",
+        "h1_content": "The Webbed Hollow is the second main area of Black Myth: Wukong's Chapter 4, continuing with the middle portion of the large underground cave system. Below you'll find a guide for the second middle area of The Webbed Hollow, including where to find an optional encounter against the Elder Amourworm, and how to get past the Centipede Guai and Right Hand of Buddha to reach the Lower Hollow.\n* **Jump to a Section**\n* ** **Verdure Bridge\n- Yaoguai Chief - Elder Amourworm\n* **Middle Hollow**\n* **Bonevault**\n- Yaoguai Chief - Centipede Guai\n* **Cliff of Oblivion**\n- Yaoguai Chief - Buddha's Right Hand\nDue to the length, complexity, and number of bosses scattered throughout the Webbed Hollow section of Chapter 4, this particular region walkthrough will be split up into three parts with each section largely covering a major floor level of the hollow.",
+        "h2_title": "Cliff of Oblivion",
+        "chunk_index": 7
+      },
+      "document": "Look for a tunnel passage on the far side of this arena to find a way forward, and be on the lookout for a few Skeletal Snakes in hiding.\nOnce you drop down a ledge, you can find a series of ledges along the cliff to the right with a green Wisp at the edge, and can even see an ominous bridge in the distance.\nHead back up the ledges to find an end to the tunnel where a grassy path is filled with cocoons all over the place.\nOne particularly large cocoon seems to be grunting, but it's not the return of the Venom Daoist. Instead, give it a wack to find your old pal the Horse Guai on the next part of his adventure!\nOnce again he'll thank you for your part in helping along his quest, and will hope to cross your path again at the Flaming Mountains, so look forward to that!\nTalk to the Horse Guai some more to learn more of his story, and then head through the rest of the cocoon field, dealing with a few more Amourworms as you go.\nAfter climbing the path and leaving the cocoon field and Amourworms behind, you'll find another cave-like tunnel with the Cliff of Oblivion Shrine ahead.\nBe sure to turn around before you reach the shrine, and you'll find another Purple Talisman Altar, so be sure to collect a second talisman by interacting with it.\nJust past the altar, you can find a small house with a **Treasure Chest** in the front that holds materials like a Blood of the Iron Bull, and two Wasp Guais hiding around the sides.\nRest up at the shrine, and then head into the narrow passage to encounter a very disturbing sight: A very large hand holding a mirror."
+    },
+    {
+      "fused_score": 0.11508727271296589,
+      "bm25_score": 0.38362424237655296,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "361.Steel_Ginseng.md",
+        "h1_title": "Steel Ginseng",
+        "chunk_index": 1
+      },
+      "document": "The Steel Ginseng is one of the Rare Soaks for your Gourds in Black Myth: Wukong. The Soak's ability is basic when compared to many of the Epic Soaks. \n\nWith the Steel Ginseng equipped, using the gourd instantly grants you a moderate amount of Focus. \n\nSoaks can't be upgraded in the game, unlike the Drinks and the Gourd. This buff you get will stay as it is and can't be increased. Therefore, if you want to switch to a different Soak, head back to the Shen Monkey vendor."
+    },
+    {
+      "fused_score": 0.10982224737191575,
+      "bm25_score": 0.3660741579063858,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "49.Xu_Dog_Questline.md",
+        "h1_title": "Xu Dog Questline",
+        "h1_content": "The Xu Dog is a friendly character and merchant you can meet in Chapter 2 of Black Myth Wukong. This character will teach you the art of crafting consumable medicine, and eventually allow you to invest in passive buffs.",
+        "h2_title": "Helping Chen Loong Restore the Zodiac Village",
+        "chunk_index": 4
+      },
+      "document": "During Chapter 3, once you arrive at the North Shore of the Bitter Lake, you can fight an old dragon along the shore known as Chen Loong, who will then complain that his old bones are in need of medicine.\nTravel back to the Xu Dog in the Cellar below the Crouching Tiger Temple, and talk to him to receive the medicine that Chen Loong needs.\nAs a reward, Chen Loong will give you a special scroll to visit the Zodiac Village, where several merchants will now permanently reside, including the Xu Dog. You can now return to him periodically to request free medicine, and he'll give you a handful of random consumables each time.\nIn addition, the Xu Dog will restock his store as you advance further in your adventure, so be sure to visit him each Chapter both to spend more Mind Cores, and buy new recipes and wares:\n| Xu Dog's Store - Chapter 2 Stock        | Xu Dog's Store - Chapter 2 Stock                  | Xu Dog's Store - Chapter 2 Stock |\n| --------------------------------------- | ------------------------------------------------- | -------------------------------- |\n| Longevity Decoction Formula - 2700 Will |                                                   |                                  |\n| Chapter 3 Stock                         | Chapter 3 Stock                                   | Chapter 3 Stock                  |\n| Mirage Pill (x3) - 720 Will             | Enhanced Tiger Subduing Pellets (x3) - 900 Will   |                                  |\n| Tonifying Decoction Formula - 2700 Will |                                                   |                                  |\n| Chapter 4 Stock                         | Chapter 4 Stock                                   | Chapter 4 Stock                  |\n| Body Fleeting Powder (x3) - 540 Will    | Loong Aura Amplification Pellets (x3) - 1080 Will | Ascension Powder (x3) - 900 Will |\n| Essence Decoction Formula - 2700 Will   |                                                   |                                  |"
+    },
+    {
+      "fused_score": 0.1008963489574644,
+      "bm25_score": 0.336321163191548,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "h1_title": "Shen Monkey Questline",
+        "h1_content": "The Shen Monkey is a friendly character and merchant you can meet in Chapter 1 of Black Myth Wukong. After being rescued, he will offer a variety of services to improve your healing Gourd, as well as selling new items as you progress through the game.",
+        "h2_title": "In the the Zodiac Village",
+        "chunk_index": 4
+      },
+      "document": "During Chapter 3, once you arrive at the North Shore of the Bitter Lake, you can fight an old dragon along the shore known as Chen Loong, who will then complain that his old bones are in need of medicine.\nTravel back to the Xu Dog in the Cellar below the Crouching Tiger Temple, and talk to him to receive the medicine that Chen Loong needs.\nAs a reward, Chen Loong will give you a special scroll to visit the Zodiac Village, where several merchants will now permanently reside, including the Shen Monkey. Since he stays at this location, be sure to visit him often to keep on top of upgrades and new purchases:\nChapter 1 Stock\n| Chapter 1 Stock                          | Chapter 1 Stock              | Chapter 1 Stock                  | Chapter 1 Stock                     |\n| ---------------------------------------- | ---------------------------- | -------------------------------- | ----------------------------------- |\n| Celestial Lotus Seeds (Soak) - 2400 Will |                              |                                  |                                     |\n| Chapter 3 Stock                          | Chapter 3 Stock              | Chapter 3 Stock                  | Chapter 3 Stock                     |\n| Jade Lotus Gourd - 7200 Will             | Awaken Wine Worm - 1500 Will | Luojia Fragrant Vine - 2000 Will | Thunderbolt Horn (Soak) - 3600 Will |\n| Chapter 4 Stock                          | Chapter 4 Stock              | Chapter 4 Stock                  | Chapter 4 Stock                     |\n| Pinebrew (Drink) - 6000 Will             | Awaken Wine Worm - 2500 Will | Luojia Fragrant Vine - 3000 Will |                                     |"
+    },
+    {
+      "fused_score": 0.09553491793907198,
+      "bm25_score": 0.3184497264635733,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "334.Supreme_Gourd.md",
+        "h1_title": "Supreme Gourd",
+        "chunk_index": 1
+      },
+      "document": "The Supreme Gourd is the final, upgraded form of the Old Gourd in Black Myth: Wukong. It is the most powerful Gourd in the game and only available upon levelling the Old Gourd to its previous maximum of 9 uses at the Shen Monkey Vendor. This upgrade gives the Gourd a tenth use. \n\nIt is one of the only Mythical Gourds in the game. Additionally, as it is an upgrade of the basic Gourd you get in Black Wind Mountain, it doesn't have a unique effect, providing the basic healing rate displayed alongside your Drinks and Soaks of choice."
+    },
+    {
+      "fused_score": 0.08961953530033993,
+      "bm25_score": 0.29873178433446645,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "55.Boss_List_and_Guides.md",
+        "h1_title": "Boss List and Guides",
+        "h1_content": "Black Myth: Wukong will have you retracing the journey of Sun Wukong, and along the way you'll face an overwhelming amount of deadly Yaoguai Bosses that are as dangerous as they are formidable. This page lists all known Yaoguai Chief and Yaoguai King Bosses found in Black Myth: Wukong, including where to find secret bosses and strategies to defeat them.",
+        "h2_title": "List of Bosses and Boss Locations",
+        "chunk_index": 3
+      },
+      "document": "Below you will find a list of all known Bosses in Black Myth Wukong, in the order they are listed, which is divided up by chapter. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them.\nNote that the map below has every boss location -- you'll need to select the map and boss type you are after or use the search function to find the specific boss you are after.\n### Yaoguai Chief Boss List\nName | Location | Reward | Checkbox\n---|---|---|---\nChapter 1 - Black Wind Mountain Yaoguai Chiefs   |||\nBullguard | Forest of Wolves (Front Hills) | Immobilize Spell                                             | **Bullguard**\nGuangzhi | Forest of Wolves (Outside the Forest)                        | Red Tide Spell                                               | **Guangzhi**\nWandering Wight (Not Tracked in Journal) | Forest of Wolves (Outside the Forest)                        | Wandering Wight Spirit Cat's Eye Beads                       | **Wandering Wight**\nGuangmou | Bamboo Grove (Snake Trail) | Guangmou Spirit Blood of the Iron Bull                       | **Guangmou**\nBaw-Li-Guhh-Lang | Bamboo Grove (Snake Trail)                                   | Baw-Li-Guhh-Lang Spirit Tadpole                              |**Baw-Li-Guhh-Lang**\n**Chapter 2 - Yellow Wind Ridge Yaoguai Chiefs**             |                                                              |                                                              |\nLang-Li-Guhh-Baw | Sandgate Village (Village Entrance) | Evil Repelling Medicament Formula Tadpole                    |**Lang-Li-Guhh-Baw**\nEarth Wolf | Sandgate Village (Village Entrance)                          | Earth Wolf Spirit                                            |**Earth Wolf**\nKing of Flowing Sands and Second Rat Prince | Sandgate Village (Village Entrance)                          | Second Rat Prince Spirit* Pungent Flesh Chunk* Blood of the Iron Bull x2 |**King of Flowing Sands and Second Rat Prince**\nFirst Prince of Flowing Sands | Sandgate Village (Valley of Despair)                         | Arhat Gold Piece                                             |**First Prince of Flowing Sands**\nMother of Stones | Fright Cliff (Squall Hideout) | Stone Essence                                                |**Mother of Stones**\nTiger's Acolyte | Yellow Sand Formation (Windrest Hamlet) | Tiger's Acolyte Spirit Old Rattle-Drum Blood of the Iron Bull |**Tiger's Acolyte**\nGore-Eye Daoist | Yellow Sand Formation (Windseal Gate)                        | Gore-Eye Daoist Spirit                                       |**Gore-Eye Daoist**\nMad Tiger | Sandgate Village (Bottom of the Well)                        | Mad Tiger Spirit Blood of the Iron Bull                      |**Mad Tiger**\n\"Tiger Vanguard\" | Kingdom of Sahali (Sandgate Pass) | Tiger Tally                                                  |**Tiger Vanguard (Kingdom of Sahali)**\n**Chapter 3 - The New West Yaoguai Chiefs**                  |                                                              |                                                              |\nCaptain Lotus-Vision | Pagoda Realm (Upper Pagoda) | Spirit of Captain Lotus-Vision Frostsprout Twig Mind Core    |**Captain Lotus-Vision**\nCaptain Void-Illusion | Valley of Ecstasy (Longevity Road) | Spirit of Captain Void-Illusion                              |**Captain Void-Illusion**\nCaptain Kalpa-Wave | Valley of Ecstasy (Longevity Road)                           | Spirit of Captain Kalpa-Wave                                 |**Captain Kalpa-Wave**\nApramana Bat | Bitter Lake (North Shore of the Bitter Lake) | Apramana Bat Spirit (After Completing Chapter 3)             |**Apramana Bat**\nLang-Li-Guhh-Lang | Valley of Ecstasy (Forest of Felicity)                       | Tadpole                                                      |**Lang-Li-Guhh-Lang**\nOld Ginseng Guai | Valley of Ecstasy (Towers of Karma)                          | Old Ginseng Guai Spirit Ginseng Cape Millennium Ginseng Seeds |**Old Ginseng Guai**\nNon-White | Valley of Ecstasy (Mindfulness Cliff)                        | Non-White Spirit                                             |**Non-White**\nNon-Pure | New Thunderclap Temple | Non-Pure Spirit                                              |**Non-Pure**\nNon-Able | Valley of Ecstasy (Brook of Bliss)                           | Non-Able Spirit                                              |**Non-Able**\nNon-Void | New Thunderclap Temple                                       | Non-Void Spirit                                              |**Non-Void**\nMonk from the Sea | New Thunderclap Temple                                       | Hoarfrost Transformation Spell                               |**Monk from the Sea**\nMacaque Chief | Snowhill Path (First Encounter) Warding Temple (Second Encounter) Mahavira Hall (Third Encounter) | Will, Circle of Fire Spell                                   |**Macaque Chief (Snowhill Path)** **Macaque Chief (Warding Temple)** **Macaque Chief (Mahavira Hall)**\n**Chapter 4 - Webbed Hollow Yaoguai Chiefs**                 |                                                              |                                                              |\nThe Sixth Sister                                             | N/A                                                          | N/A                                                          |**The Sixth Sister**\nThe Fifth Sister                                             | N/A                                                          | N/A                                                          |**The Fifth Sister**\nThe Fourth Sister                                            | N/A                                                          | N/A                                                          |**The Fourth Sister**\nThe Third Sister                                             | N/A                                                          | N/A                                                          |**The Third Sister**\nThe Second Sister | Village of Lanxi (Zhu Estate) | Venomous Hair Gold Tree Core                                 |**The Second Sister**\nThe First Sister                                             | N/A                                                          | N/A                                                          |**The First Sister**\nElder Amourworm | Webbed Hollow (Middle) (Vedure Bridge) | Proto-Amourworm                                              |**Elder Amourworm**\nCentipede Guai | Webbed Hollow (Middle) (The Bonevault)                       | Centipede Guai Spirit Knot of Voidness Gold Tree Core        |**Centipede Guai**\nBuddha's Right Hand | Webbed Hollow (Middle) (Cliff of Oblivion)                   | Buddha's Right Hand (Material)                               |**Buddha's Right Hand**\nBaw-Li-Guhh-Baw | Webbed Hollow (Lower) (Lower Hollow) | Buddha's Left Hand (Material)                                |**Baw-Li-Guhh-Baw**\nCommander Beetle | Temple of Yellow Flowers(Forest of Ferocity) | Commander Beetle Spirit                                      |**Commander Beetle**\nFungiwoman (Not Tracked in Journal) | Temple of Yellow Flowers (Temple Entrance)                   | Fungiwoman Spirit Monkey-Head Fungus Seed Knot of Voidness   |**Fungiwoman**\nDaoist Mi | Purple Cloud Mountain(Petalfall Village) | Violet Hail Transformation Spell                             |**Daoist Mi**\n**Chapter 5 - The Flaming Mountains Yaoguai Chiefs**         |                                                              |                                                              |\nBrown-Iron Cart (in the journal as Five Element Carts) | Woods of Ember (Ashen Pass I)                                | Refined Iron Sand                                            |**Brown-Iron Cart**\nGray-Bronze Cart (in the journal as Five Element Carts) | Woods of Ember (Height of Ember)                             | Silk Cold Iron Leaves                                        |**Gray-Bronze Cart**\nCrimson Silver-Cart (in the journal as Five Element Carts) | Furnace Valley (The Emerald Hall)                            | Refined Iron Sand                                            |**Crimson Silver-Cart**\nRusty-Gold Cart (in the journal as Five Element Carts) | Field of Fire (Cooling Slope)                                | Flame Orb Cold Iron Leaves Fine Gold Thread Mind Core        |**Rusty-Gold Cart**\nFather of Stones | Woods of Ember (Height of Ember)                             | Refined Iron Sand Knot of Voidness Father of Stones Spirit   |**Father of Stones**\nQuick as Fire, Fast as Wind | Woods of Ember (Height of Ember)                             | Refined Iron Sand Gold Tree Core                             |**Quick as Fire, Fast as Wind**\nCloudy Mist, Misty Cloud | Furnace Valley (Valley Entrance)                             | Knot of Voidness Cold Iron Leaves Fine Gold Thread           |**Cloudy Mist, Misty Cloud**\nTop Takes Bottom, Bottom Takes Top | Bishui Cave (Purge Pit)                                      | Gold Tree Core Refined Iron Sand                             |**Top Takes Bottom, Bottom Takes Top**\nFlint Chief | Furnace Valley (Valley Entrance)                             | Samadhi Fire Crystal Knot of Voidness Flint Chief Spirit     |**Flint Chief**\nFlint Vanguard | Field of Fire (Cooling Slope)                                | Samadhi Fire Crystal Knot of Voidness Silk Cold Iron Leaves Flint Vanguard Spirit |**Flint Vanguard**\nMother of Flamings | Field of Fire (Cooling Slope)                                | Samadhi Fire Crystal Silk Cold Iron Leaves Knot of Voidness Mother of Flamlings Spirit |**Mother of Flamlings**\nBaw-Lang-Lang | Field of Fire/ Entrance to Bishui Cave (Cooling Slope)       | Tadpole Silk Cold Iron Leaves                                |**Baw-Lang-Lang**\nNine-Capped Lingzhi Guai (not tracked in the journal) | Field of Fire (Ashen Pass III)                               | Earth Spirit Cap Silk Cold Iron Leaves Knot of Voidness Nine-Capped Lingzhi Seed |**Nine-Capped Lingzhi Guai**\nChapter 6 - Mount Huaguo Yaoguai Chiefs                      |                                                              |                                                              |\nSon of Stones | Foothills                                                    | Mind Core Cold Iron Leaves Fine Gold Thread                  |**Son of Stones**\nPoison Chief 1 (marked in journal just once) | Foothills                                                    | Mind Core Cold Iron Leaves Fine Gold Thread                  |**Poison Chief 1**\nPoison Chief 2 (marked in journal just once) | Foothills                                                    | Mind Core Cold Iron Leaves Fine Gold Thread                  |**Poison Chief 2**\nPoison Chief 3 (marked in journal just once) | Foothills                                                    | Mind Core Cold Iron Leaves Fine Gold Thread                  |**Poison Chief 3**\nPoison Chief 4 (marked in journal just once) | Foothills                                                    | Mind Core Cold Iron Leaves Fine Gold Thread                  |**Poison Chief 4**\nWater-Wood Beast | Foothills                                                    | Mind Core Refined Iron Sand                                  |**Water-Wood Beast**\nJiao-Loong of Waves | Foothills                                                    | Mind Core Waterward Orb Fine Gold Thread Cold Iron Leaves    |**Jiao-Loong of Waves**\nLang-Baw-Baw | Foothills                                                    | Celestial Birthstone Fragment Fine Gold Thread Cold Iron Leaves Tadpole |**Lang-Baw-Baw**\nGold Armored Rhino | Foothills                                                    | Gold Suozi Armor Mind Core Fine Gold Thread Cold Iron Leaves |**Gold Armored Rhino**\nCloudtreading Deer | Foothills                                                    | Lotus Silk Cloudtreaders Mind Core                           |**Cloudtreading Deer**\nFeng-Tail General | Foothills                                                    | Golden Feng-Tail Crown                                       |**Feng-Tail General**\nEmerald-Armed Mantis | Foothills                                                    | Dian-Cui Loong-Soaring Bracers Refined Iron Sand Mind Core   |**Emerald-Armed Mantis**\n### Yaoguai King List\nName | Location | Reward | Checkbox\n---|---|---|---\nChapter 1 - Black Wind Mountain Yaoguai Kings   |||\nLingxuzi |Forest of Wolves (Guanyin Temple)|Grey Wolf Mask|**Lingxuzi**\nRed Loong* |Forest of Wolves (Loong Claw Grove)|Boshan Censer Thunder Tail Loong Pearl x1 Mind Core x1|**Red Loong**\nElder Jinchi | Ancient Guanyin Temple|Fireproof Mantle|**Elder Jinchi**\nBlack Wind King | Black Wind Cave (Cave Interior)|Cloud Step Spell|**Black Wind King**\nBlack Bear Guai |Black Wind Cave (Bodhi Peak)|Craving Eyes Relic Flame Ebongold Mind Core x1|**Black Bear Guai**\nChapter 2 - Yellow Wind Ridge Yaoguai Kings |||\nTiger Vanguard |Crouching Tiger Temple (Temple Entrance)|Rock Solid Spell Keeness of Tiger Mind Core x1|**Tiger Vanguard**\nStone Vanguard |Fright Cliff (Rockrest Flat)|Sterness of Stone|**Stone Vanguard**\nShigandang |Fright Cliff (Rockrest Flat)|Heart of Stone Skhanda of Feeling Mind Core x1|**Shigandang**\nBlack Loong |Fright Cliff (Hidden Loong Cavern)|Tridacna Pendant Thunderbone Loong Pearl x1 Mind Core x1|**Black Loong**\nFuban |Kingdom of Sahali (Sandgate Bound)|Wind Tamer Sky-Piercing Horn|**Fuban**\nYellow Wind Sage |Yellow Wind Formation (Windseal Gate)|Samahdi Wind Agate Mind Core x1|**Yellow Wind Sage**\nChapter 3 - The New West Yaoguai Kings |||\nKang-Jin Loong |Snowhill Path (Mirrormere)|Starlit Cloud-Bidden Antler|**Kang-Jin Loong**\nKang-Jin Star |Bitter Lake (Turtle Island)|Loong Pearl Mind Core|**Kang-Jing Star**\nCaptain Wise-Voice |Pagoda Realm (Mani Wheel)|Spirit of Captain Wise-Voice Mind Core|**Captain Wise-Voice**\nCyan Loong |Bitter Lake (Turtle Island)|Breath of Fire Mountain-Shaking Claw Loong Pearl Mind Core|**Cyan Loong**\nYellowbrow |New Thunderclap Temple|Cosmo Radiance Cold Iron Leaves x3 Fine Gold Thread x2 Gold Tree Core Refined Iron Sand x2 Mind Core|**Yellowbrow**\nChapter 4 - Webbed Hollow Yaoguai Kings |||\nViolet Spider |Webbed Hollow (Lower) (Gathering Cave)|Spider Leg Gold Tree Core|**Violet Spider**\nYellow Loong |Webbed Hollow (Lower) (Relief of the Fallen Loong)|Golden Lining Transformation Spell Sea-Supporting Tendon Golden Carp Curio Kun Steel Loong Pearl|**Yellow Loong**\nThe Scorpionlord |Purple Cloud Mountain (Bounds of Deity's Abode)|Deathstinger (Material) Stained Jade Gourd Sky-Piercing Horn|**The Scorpionlord**\nThe Duskveil |Purple Cloud Mountain (Cloudnest Peak)|Weaver's Needle Vessel The Duskveil's Horn Kun Steel Double-Combed Rooster Blood|**The Duskveil**\nHundred-Eyed Daoist Master |Temple of Yellow Flowers (Court of Illumination)|Golden Glowing Eye Celestial Ribbon Kun Steel Sky-Piercing Horn|**Hundred-Eyed Daoist Master**\nChapter 5 - The Flaming Mountains Yaoguai Kings |||\nYin-Yang Fish |Furnace Valley (The Emerald Hall)|Celestial Ribbon Fine Gold Thread x 2 Yin-Yang Daoist Robe|**Yin-Yang Fish**\nBishui Golden-Eyed Beast |Bishui Cave (Corridor of Fire and Ice)|Bull King's Horn x 3 Bishui Beast Bit Celestial Ribbon Fine Gold Thread Mind Core Daoist's Basket of Fire and Water|**Bishui Golden-Eyed Beast**\nRed Boy |Field of Fire (Fallen Furnace Crater)|N/A|**Red Boy**\nYaksha King |Field of Fire (Fallen Furnace Crater)|Plantain Fan Find Gold Thread Celestial Ribbon Kun Steel 2x Gold Tree Core Mind Core|**Yaksha King**\nChapter 6 - Mount Huaguo Yaoguai King |||\nGiant Shigandang |Foothills|Skandha of Consciousness|**Giant Shigandang**\n* Despite appearing in Chapter 1, Red Loong cannot be unlocked until you have obtained a Key Item in Chapter 2.\n### Character Boss List\nName | Location | Reward | Checkbox\n---|---|---|---\nWhiteclad Noble | Bamboo Grove (Marsh of the White Mist) | Jade Fang | **Whiteclad Noble**\nMan-in-Stone | Fright Cliff (Squall Hideout) | Azure Dust Spell Merchant Shop | **Man-in-Stone**\nYellow-Robed Squire | Fright Cliff (Rockrest Flat) | Snout Mask | **Yellow-Robed Squire**\nChen Loong | Bitter Lake (North Shore of the Bitter Lake) | Ruyi Scroll | **Chen Loong**\nGreen-Capped Martialist | Valley of Ecstasy (Melon Field) | Spell-Binder Spell | **Green-Capped Martialist**\nYin Tiger | Zodiac Village | Ebon Flow Transformation Spell Extra Curio Slot | **Yin Tiger**\nZhu Bajie | Webbed Hollow (Lower) (Hut of Immortality) | Blood Stained Needle Jade Moon Rabbit | **Zhu Bajie**\nVenom Daoist | Webbed Hollow (Upper) (Pools of Shattered Jade Temple of Yellow Flowers (Temple Entrance) | Gold Tree Core | **Venom Daoist (Webbed Hollow)**\n**Venom Daoist (Temple of Yellow Flowers)** |  |  |\nKeeper of the Flaming Mountains | Furnace Valley (The Emerald Hall) | Celestial Ribbon Fine Gold Thread x 2 Yin-Yang Daoist Robe | **Keeper of the Flaming Mountains**\nPale-Axe Stalwart | Woods of Ember (Ashen Pass I) | N/A | **Pale-Axe Stalwart**\nSupreme Celestial Inspector | Foothills | Somersault Cloud Spell Celestial Ribbon Ascension Powder Formula Fine Gold Thread x 2 Gold Tree Core x 2 Mind Core | **Supreme Celestial Inspector**\nThe Stone Monkey (not tracked in the journal) | Water Curtain Cave | TBA | **The Stone Monkey**\nThe Great Sage's Broken Shell (doesn't appear in journal until NG+) | Water Curtain Cave | TBA | **The Great Sage's Broken Shell**\nErlang, The Sacred Divinity | Mount Mei | N/A | **Erlang, The Sacred Divinity**\nThe Four Heavenly Kings (not tracked in journal) | Mount Mei | N/A | **The Four Heavenly Kings**\nErlang Shen (not tracked in journal) | Mount Mei | Azure Dome Celestial Ribbon x 2 Kun Steel Tri-Point Double-Edged Spear | **Erlang Shen**"
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7808532149789923,
+      "bm25_score": 0.9952328507099529,
+      "dense_score": 0.6889762282371521,
+      "metadata": {
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "h1_title": "Old Ginseng Guai Spirit",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/00/Old_Ginseng_Guai.jpg",
+        "alt_text": "Old Ginseng Guai.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a foe named \"Old Ginseng Guai\" from the game \"Black Myth: Wukong.\" It explains that this guide will cover the foe's location, how to defeat it, and the powers its spirit grants to the player upon defeat.\n\nImage Summary:\nThis image is a screenshot from the game, depicting the player's confrontation with the foe, \"Old Ginseng Guai,\" whose name is displayed above a health bar. The scene is set in a snowy, wooded area in front of a stone pagoda, visually representing the \"Old Ginseng Guai Fight\" mentioned in the preceding text.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.7557203467809395,
+      "bm25_score": 0.9765165236669238,
+      "dense_score": 0.6610934138298035,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "h1_title": "Old Ginseng Guai",
+        "h2_title": "Where to Find The Old Ginseng Guai",
+        "h3_title": "Old Ginseng Guai Miniboss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2a/Wukong_Karma_11.jpg",
+        "alt_text": "Wukong Karma 11.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Old Ginseng Guai,\" an optional miniboss found in the Valley of Ecstasy in *Black Myth Wukong*. To initiate the fight, the player must pluck a specific plant in a muddy field. The guide begins by explaining that the boss is a slow, hulking brute that uses powerful, poisonous root attacks, making hit-and-run tactics a good strategy.\n\nImage Summary:\nThis image depicts the \"Old Ginseng Guai Miniboss Fight\" described in the text. A player character, wielding a staff with a glowing red tip, is shown in mid-air attacking the large, plant-like boss. The boss, identified by a health bar as the \"Old Ginseng Guai,\" is a hulking creature made of roots and is recoiling from the hit. The fight takes place in a muddy, partially snow-covered clearing, consistent with the location described in the guide.\n\nFollowing Text Summary:\nThe text continues the guide, detailing the Old Ginseng Guai's specific attacks, which include stomps, root binds, lunges, and a powerful move that creates a large poison area and summons smaller \"Ginsengling\" enemies. It offers strategies to counter these attacks, such as using different stances and prioritizing the smaller foes. After defeating the boss, the player is rewarded with items like the Old Ginseng Guai Spirit and the Ginseng Cape."
+    },
+    {
+      "fused_score": 0.7454245108309848,
+      "bm25_score": 0.9324384192438467,
+      "dense_score": 0.6652756929397583,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "h1_title": "Old Ginseng Guai",
+        "h2_title": "Where to Find The Old Ginseng Guai",
+        "h3_title": "Old Ginseng Guai Miniboss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6e/Wukong_Karma_14.jpg",
+        "alt_text": "Wukong Karma 14.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Old Ginseng Guai,\" an optional miniboss in \"Black Myth Wukong.\" It explains where to find this boss in the Towers of Karma area and how to initiate the fight. The guide then details the boss's slow, hard-hitting attacks, many of which create poisonous roots on the ground, and suggests strategies like using hit-and-run tactics and specific stances to evade its moves.\n\nImage Summary:\nThis image illustrates the \"Old Ginseng Guai Miniboss Fight,\" as described in the guide. It shows the player's character facing the large, plant-like boss, labeled \"Old Ginseng Guai,\" in a snowy, forested area. The ground between them is covered in a dense mat of brown roots, visually representing the poisonous root attacks mentioned in the text that the player must navigate.\n\nFollowing Text Summary:\nThe text continues the fight guide, describing the boss's most dangerous move: creating a large, expanding area of poison roots and then summoning smaller \"Ginsenglings.\" It advises players on how to counter this attack, defeat the boss, and collect the subsequent rewards, which include the \"Old Ginseng Guai Spirit,\" \"Ginseng Cape,\" and a \"Jade Essence\" found nearby after the battle."
+    },
+    {
+      "fused_score": 0.7258685171604156,
+      "bm25_score": 1.0,
+      "dense_score": 0.6083835959434509,
+      "metadata": {
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "h1_title": "Old Ginseng Guai Spirit",
+        "h2_title": "Old Ginseng Guai Spirit",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f6/Old_Gensing_Guai_Power.png",
+        "alt_text": "Old Gensing Guai Power.png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a foe from the game \"Black Myth: Wukong\" called the \"Old Ginseng Guai.\" It explains that upon defeating this enemy, the player can absorb its Spirit to gain access to its powers. This section is dedicated to describing the abilities of the \"Old Ginseng Guai Spirit.\"\n\nImage Summary:\nThis image displays the \"Old Ginseng Guai Spirit\" in the game's equipment menu. The spirit is of \"Epic\" rarity and has a high \"Qi Cost.\" Its primary ability, \"Ginseng Roots,\" allows the player to take the form of the Old Ginseng Guai and summon \"Ginsenlings\" to attack foes. The spirit also provides a passive \"Equipped Effect\" that moderately increases the maximum health of summoned minions.\n\nFollowing Text Summary:\nThis text elaborates on the \"Old Ginseng Guai's Spirit Power\" shown in the image. It confirms that the ability allows the player to transform and summon \"Ginsenlings\" to fight alongside them, which serve as both attackers and distractions. The text also clarifies that the equipped effect makes these summoned minions stronger by increasing their health."
+    },
+    {
+      "fused_score": 0.703793362392465,
+      "bm25_score": 0.8316424807359107,
+      "dense_score": 0.649000883102417,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "h1_title": "Old Ginseng Guai",
+        "h2_title": "Where to Find The Old Ginseng Guai",
+        "h3_title": "Old Ginseng Guai Miniboss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ac/Wukong_Karma_15.jpg",
+        "alt_text": "Wukong Karma 15.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Old Ginseng Guai,\" an optional miniboss in \"Black Myth Wukong.\" It explains how to find this boss in the Towers of Karma area by plucking plants in a muddy field. The guide begins by describing the boss as a slow but powerful creature that uses poisonous root attacks, stomps, and lunges, recommending hit-and-run tactics and specific stances to counter its moves.\n\nImage Summary:\nThis image illustrates the \"Old Ginseng Guai Miniboss Fight\" described in the guide. It depicts a player character who has been knocked to the ground in a snowy, forested environment. The large, plant-like boss, Old Ginseng Guai, stands over the player, glowing and seemingly in the middle of an attack. The image serves as a visual aid for the guide, showing the boss's appearance and the combat scenario.\n\nFollowing Text Summary:\nThe text continues the fight guide, detailing more of the boss's attacks, including a backward fall and a powerful move where it creates a large poisonous area and summons smaller \"Ginsenglings.\" It advises players on how to handle these threats, such as evading or using a specific stance to wait out the attack before focusing on the smaller enemies. Finally, it lists the rewards for defeating the boss and mentions an additional collectible that can be found in the area afterward."
+    },
+    {
+      "fused_score": 0.6927201606577341,
+      "bm25_score": 0.860782079479994,
+      "dense_score": 0.6206936240196228,
+      "metadata": {
+        "source_file": "449.Old_Ginseng_Guai_Spirit.md",
+        "h1_title": "Old Ginseng Guai Spirit",
+        "h2_title": "Old Ginseng Guai Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3a/Old_Gensing_Guai_Location_3.png",
+        "alt_text": "Old Gensing Guai Location 3.png"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text provides instructions on how to find a foe named \"Old Ginseng Guai\" in the game \"Black Myth: Wukong\". It directs the player to a clearing near the \"Towers of Karma Keeper's Shrine,\" located in a small open area beneath a stone pagoda. The clearing is described as being filled with ginseng plants on frozen ground, with the foe being the plant in the very center.\n\nImage Summary:\nThis image visually illustrates the location described in the text. It shows a character in a snowy, forested clearing, which corresponds to the \"frozen ground\" and \"open area\" mentioned. In the background, a stone pagoda is visible through the trees, matching the description of the landmark. The image serves as a visual guide to help the player identify the correct location to find the Old Ginseng Guai.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.6882773506813449,
+      "bm25_score": 0.9113442858633737,
+      "dense_score": 0.5926772356033325,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "h1_title": "Old Ginseng Guai",
+        "h2_title": "Where to Find The Old Ginseng Guai",
+        "h3_title": "Old Ginseng Guai Miniboss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8e/Wukong_Karma_13.jpg",
+        "alt_text": "Wukong Karma 13.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional miniboss called the \"Old Ginseng Guai,\" found in the Towers of Karma area. To initiate the fight, the player must pluck several ginseng plants in a muddy field, which reveals the boss. The guide begins by explaining that the boss is a slow, hulking creature that uses poisonous root attacks, making it susceptible to hit-and-run tactics and charged strikes.\n\nImage Summary:\nThis image depicts the \"Old Ginseng Guai Miniboss Fight\" described in the text. A character in a red robe is engaged in combat with a large, plant-like monster in a snowy, wooded area near a stream. A health bar at the bottom of the screen identifies the creature as the \"Old Ginseng Guai,\" visually representing the encounter detailed in the guide.\n\nFollowing Text Summary:\nThe text continues the guide for fighting the Old Ginseng Guai, detailing its specific attacks, such as a ground slam that sends out roots and a move where it summons smaller \"Ginsenglings.\" It advises players on how to evade these attacks and when to press their advantage. Upon defeating the boss, the player is rewarded with items including the \"Old Ginseng Guai Spirit\" and the \"Ginseng Cape.\""
+    },
+    {
+      "fused_score": 0.682801659916979,
+      "bm25_score": 0.8845260607373117,
+      "dense_score": 0.5963483452796936,
+      "metadata": {
+        "source_file": "254.Ginseng_Cape.md",
+        "h1_title": "Ginseng Cape",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2a/Wukong_Karma_11.jpg",
+        "alt_text": "Wukong Karma 11.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a unique piece of armor called the \"Ginseng Cape\" from the game \"Black Myth: Wukong.\" It details the cape's defensive stats and its special ability to increase stamina. The text explicitly states that this item is obtained by defeating an enemy named \"Old Ginseng Guai\" in a specific area of the game.\n\nImage Summary:\nThis image is a gameplay screenshot that visually depicts the event described in the preceding text. It shows a character in combat, striking a large, root-like creature with a glowing staff in a snowy, rocky environment. A health bar at the bottom of the screen identifies the creature as \"Old Ginseng Guai,\" confirming this is the battle a player must win to acquire the \"Ginseng Cape.\"\n\nFollowing Text Summary:\nThe following text provides additional context, explaining that armor can be upgraded within the game. It also directs the reader to other guides for \"Black Myth: Wukong,\" covering a variety of in-game items and mechanics, which establishes the image and its surrounding text as part of a comprehensive game guide."
+    },
+    {
+      "fused_score": 0.6621715608319828,
+      "bm25_score": 0.8299407969187329,
+      "dense_score": 0.590270459651947,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "h1_title": "Old Ginseng Guai",
+        "h2_title": "Where to Find The Old Ginseng Guai",
+        "h3_title": "Old Ginseng Guai Miniboss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/94/Wukong_Karma_18.jpg",
+        "alt_text": "Wukong Karma 18.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional miniboss, the Old Ginseng Guai, found in the Valley of Ecstasy. It provides a guide on how to locate and fight this creature, describing it as a slow, hulking brute that uses powerful, poisonous root-based attacks. The guide suggests strategies like using hit-and-run tactics and specific stances to counter its moves, such as a binding root attack and a large area-of-effect poison attack.\n\nImage Summary:\nThis image is a screenshot from the \"Old Ginseng Guai Miniboss Fight\" described in the text. It shows the player engaged in combat with the large, monstrous Old Ginseng Guai in a muddy, snow-dusted field. The creature is positioned in a murky puddle, likely representing the poisonous areas it creates, as mentioned in the guide. The on-screen text displays the player's available attacks, \"Earth Shatter\" and \"Mountain Splitter,\" illustrating a moment during the battle.\n\nFollowing Text Summary:\nThis text concludes the boss fight guide, advising the player to first defeat the smaller \"Ginsenglings\" that the boss summons. It reiterates the best strategies for attacking the main boss and lists the rewards for victory, which include the Old Ginseng Guai Spirit and the Ginseng Cape. After the fight, the player can also find a new Gourd Drink, the Jade Essence, on a nearby table."
+    },
+    {
+      "fused_score": 0.6361586881562633,
+      "bm25_score": 0.7530684513795917,
+      "dense_score": 0.5860545039176941,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "h1_title": "Old Ginseng Guai",
+        "h2_title": "Where to Find The Old Ginseng Guai",
+        "h3_title": "Old Ginseng Guai Miniboss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f7/Wukong_Karma_19.jpg",
+        "alt_text": "Wukong Karma 19.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a guide for a video game, \"Black Myth Wukong,\" detailing how to find and defeat an optional miniboss called the Old Ginseng Guai. It describes the boss's location in the Towers of Karma area, its slow but powerful poison-based attacks, and strategies for the fight. The section concludes by listing the rewards for defeating the boss.\n\nImage Summary:\nThis image serves as a visual guide, showing the player character in a snowy, forested area next to a large stone monument. Following the context of the surrounding text, this scene takes place after the Old Ginseng Guai miniboss fight. A red arrow points to a glowing item on a snow-covered stone table, with an on-screen prompt indicating the player can \"Pick Up\" the item.\n\nFollowing Text Summary:\nThe following text provides instructions for an action to be taken after defeating the miniboss. It directs the player to look behind the large stone monument in the fight area to find a \"Jade Essence\" on a small, snow-covered table. This item is described as a new Gourd Drink that restores both mana and health."
+    },
+    {
+      "fused_score": 0.6348366200326447,
+      "bm25_score": 0.7655543285603539,
+      "dense_score": 0.5788147449493408,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "h1_title": "Old Ginseng Guai",
+        "h2_title": "Where to Find The Old Ginseng Guai",
+        "h3_title": "Old Ginseng Guai Miniboss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/88/Wukong_Karma_16.jpg",
+        "alt_text": "Wukong Karma 16.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional miniboss, the Old Ginseng Guai, found in the Valley of Ecstasy. It provides instructions on how to locate and trigger the fight. The text then begins a guide for the battle, describing the boss as a slow, hard-hitting creature that uses poisonous root attacks and stomps, and suggests strategies like using specific stances to counter its moves.\n\nImage Summary:\nThis image is a screenshot from a video game, illustrating the miniboss fight against the \"Old Ginseng Guai.\" The player's character is on the ground in a snowy, muddy forest clearing while the large, plant-like boss looms nearby. A motion blur or attack effect partially obscures the scene, capturing a dynamic moment from the combat encounter described in the guide.\n\nFollowing Text Summary:\nThe text continues the guide for fighting the Old Ginseng Guai, detailing more of its attacks, including lunges, a backward fall, and a major move where it creates a large poison area and summons smaller minions. It offers further strategies for defeating the boss and lists the various rewards the player will receive upon its defeat, such as spirits, equipment, and items."
+    },
+    {
+      "fused_score": 0.632723898445765,
+      "bm25_score": 0.7559512282583445,
+      "dense_score": 0.5799121856689453,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "h1_title": "Old Ginseng Guai",
+        "h2_title": "Where to Find The Old Ginseng Guai",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/cf/Wukong_Karma_10.jpg",
+        "alt_text": "Wukong Karma 10.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional miniboss called the Old Ginseng Guai, which is disguised as a plant. It provides general directions on how to reach its location, guiding the player through several areas to a region called the Towers of Karma.\n\nImage Summary:\nThis image serves as a visual guide, showing the player character in a snowy, muddy field in front of a large stone monument. This location matches the description of the Towers of Karma. A red circle highlights a small plant on the ground, and an on-screen \"Gather\" prompt indicates that this is an interactive item, which, according to the context, is one of the ginseng plants that must be plucked to find the boss.\n\nFollowing Text Summary:\nThe text provides specific instructions for the location shown in the image. It directs the player to find a large monument in a muddy field within the Towers of Karma and to pluck all the surrounding \"Aged Ginseng\" plants. This action will reveal that the central plant is the hidden Old Ginseng Guai boss."
+    },
+    {
+      "fused_score": 0.6199044978448737,
+      "bm25_score": 0.7159885088036417,
+      "dense_score": 0.5787256360054016,
+      "metadata": {
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "h1_title": "Valley of Ecstasy Walkthrough",
+        "h2_title": "Towers of Karma",
+        "h3_title": "Yaoguai Chief Miniboss Battle - Old Ginseng Guai",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/94/Wukong_Karma_18.jpg",
+        "alt_text": "Wukong Karma 18.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a walkthrough for a game section called \"Towers of Karma.\" It introduces a miniboss battle against the \"Old Ginseng Guai,\" describing it as a slow, hard-hitting creature that uses various attacks involving poisonous roots. The guide details the boss's moves and offers strategies, including how to handle a major attack where the boss creates a large poisonous area around itself.\n\nImage Summary:\nThis image, from the \"Valley of Ecstasy Walkthrough,\" shows the miniboss battle against the \"Old Ginseng Guai.\" The creature is depicted in the center of a discolored, muddy pool, which the text describes as an area of poisonous roots created by one of its attacks. The snowy, forested setting with stone structures in the background corresponds to the \"Towers of Karma\" location. The on-screen interface, showing attack options and health bars, confirms this is a gameplay screenshot illustrating the fight discussed in the guide.\n\nFollowing Text Summary:\nThe following text concludes the strategy for defeating the \"Old Ginseng Guai,\" noting that it summons smaller enemies that should be prioritized. It then lists the rewards for winning the battle, including a spirit, seeds, and a cape. The guide directs the player to find a hidden item in the area before proceeding to the next location, which is guarded by two \"Wolf Guardians\" at a large gate."
+    },
+    {
+      "fused_score": 0.6166077905501983,
+      "bm25_score": 0.7288142818894856,
+      "dense_score": 0.5685192942619324,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "h1_title": "Old Ginseng Guai",
+        "h2_title": "Where to Find The Old Ginseng Guai",
+        "h3_title": "Old Ginseng Guai Miniboss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/80/Wukong_Karma_12.jpg",
+        "alt_text": "Wukong Karma 12.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional miniboss, the \"Old Ginseng Guai,\" found in a muddy field within the Towers of Karma area. It provides a detailed guide for the fight, describing the boss's slow but powerful attacks, which primarily involve creating poisonous roots on the ground. The guide suggests various strategies, such as using hit-and-run tactics, specific stances like \"Thrust Stance\" and \"Pillar Stance,\" and being prepared for its most dangerous move where it creates a large area of poison roots and summons smaller minions.\n\nImage Summary:\nThis image is a screenshot from the video game, depicting the \"Old Ginseng Guai\" miniboss fight described in the text. A player character, seen from behind, is confronting the large, hulking, plant-like boss in a snowy, muddy clearing. The boss, identified by its health bar, appears to be executing an attack, as indicated by a starburst pattern of roots emerging from the ground in front of it. The image serves to visually illustrate the boss encounter and one of its signature root-based attacks mentioned in the guide.\n\nFollowing Text Summary:\nThe text concludes the guide by reiterating the best strategies for defeating the boss, focusing on using specific stances and attacking when it is vulnerable. It then lists the rewards for victory, which include the \"Old Ginseng Guai Spirit\" and the \"Ginseng Cape.\" Finally, it directs the player to find another item, the \"Jade Essence,\" on a nearby table after the fight is over."
+    },
+    {
+      "fused_score": 0.5985328462217623,
+      "bm25_score": 0.6958708056126617,
+      "dense_score": 0.556816577911377,
+      "metadata": {
+        "source_file": "101.Old_Ginseng_Guai.md",
+        "h1_title": "Old Ginseng Guai",
+        "h2_title": "Where to Find The Old Ginseng Guai",
+        "h3_title": "Old Ginseng Guai Miniboss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/3f/Wukong_Karma_17.jpg",
+        "alt_text": "Wukong Karma 17.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an optional miniboss, the Old Ginseng Guai, found in the Valley of Ecstasy. It provides a guide for the fight, describing the boss's slow but powerful attacks, many of which create areas of poisonous roots. For one of its most threatening moves, where it grows a large area of poison roots, the guide suggests a strategy: climbing onto your staff to wait out the attack from above.\n\nImage Summary:\nThis image from the \"Old Ginseng Guai Miniboss Fight and Guide\" visually demonstrates a key strategy described in the text. The player character is shown elevated on a glowing staff, hovering safely above a large, dark patch of roots covering the ground. This illustrates the tactic of using the staff to avoid the boss's widespread poison root attack in the snowy, forested arena.\n\nFollowing Text Summary:\nThe text explains the next phase of the attack shown in the image. After the boss finishes creating the root system, it tears the roots up in a large burst, allowing the player to slam down from their elevated position. This action also summons smaller \"Ginsengling\" enemies. The guide advises defeating these smaller enemies first before resuming the fight against the main boss to earn rewards like the Ginseng Cape and Millennium Ginseng Seeds."
+    },
+    {
+      "fused_score": 0.4020593523979187,
+      "bm25_score": 0.0,
+      "dense_score": 0.5743705034255981,
+      "metadata": {
+        "alt_text": "20240815101010 1.jpg",
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md",
+        "h2_title": "How to Gain Guidance to Absorb Spirits",
+        "h1_title": "How to Increase Gourd Uses and Healing Amount",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c9/20240815101010_1.jpg",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text explains that in the game *Black Myth: Wukong*, the Gourd is a key item used for healing and absorbing Spirits. Early in the game, players will be unable to absorb spirits and will receive a notification stating they \"Cannot absorb Spirits without guidance,\" indicating the need to find a way to unlock this ability.\n\nImage Summary:\nSet within a bamboo forest, the image depicts a monkey-like character observing an elderly man. The man, who has white hair and a beard, is standing at a wooden table, holding a large brush over a scroll. Based on the context, this image likely shows the player character meeting the non-player character (NPC) who will provide the \"guidance\" needed to upgrade the Gourd for Spirit Absorption.\n\nFollowing Text Summary:\nThis text provides the solution, explaining that players must find a \"strange man with a giant gourd on his back\" in the Bamboo Grove. Speaking to this man will upgrade the player's Gourd, enabling them to absorb spirits from defeated enemies. The text also notes that any previously encountered spirits can be retrieved at a Shrine after receiving this upgrade."
+    },
+    {
+      "fused_score": 0.39693031311035154,
+      "bm25_score": 0.0,
+      "dense_score": 0.5670433044433594,
+      "metadata": {
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0f/Wukong_Shen1.jpg",
+        "h2_title": "How to Increase Gourd Uses and Healing Amount",
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md",
+        "h1_title": "How to Increase Gourd Uses and Healing Amount",
+        "alt_text": "Wukong Shen1.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a guide on how to upgrade the \"Gourd,\" a healing item in the game \"Black Myth: Wukong.\" To do this, the player must first find a \"Luojia Fragrant Vine\" in the Bamboo Grove area. Afterward, they will encounter a character called the \"Shen Monkey\" on a bridge, who asks for help, triggering a cutscene.\n\nImage Summary:\nBased on the context, this image shows the \"Shen Monkey\" after he has led the player to his location. The monkey-like creature is seen resting in a dimly lit, cave-like area, sitting on a bamboo mat surrounded by large jars and rocks. This is the setting where the player will interact with him to upgrade their Gourd.\n\nFollowing Text Summary:\nThe text instructs the player to follow the Shen Monkey into the cave shown in the image. Speaking with him will unlock the ability to \"Upgrade Gourds,\" \"Upgrade Drinks,\" and \"Brew.\" This character will be the one the player must return to for all future Gourd-related upgrades."
+    },
+    {
+      "fused_score": 0.3903025329113006,
+      "bm25_score": 0.0,
+      "dense_score": 0.5575750470161438,
+      "metadata": {
+        "source_file": "478.Best_Spirits_to_Use.md",
+        "h1_title": "Best Spirits to Use",
+        "h2_title": "Best Spirits to Use in Black Myth: Wukong",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ad/Best_Spirits_%282%29.png",
+        "alt_text": "Best Spirits \\(2\\).png",
+        "h3_title": "Guangmou"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"Spirits\" in the game \"Black Myth: Wukong,\" which are captured enemies that players can transform into to use special moves and gain stat boosts. It provides a list of recommended Spirits and specifically introduces one named \"Guangmou.\"\n\nImage Summary:\nThis image is a screenshot from the game's \"Equipment\" menu, displaying the character model for the Spirit named \"Guangmou.\" The character has a fierce, beast-like face with white markings, wears a bulky straw garment, holds a fan, and has a white snake coiled on its body.\n\nFollowing Text Summary:\nThis text describes the abilities of the \"Guangmou\" Spirit. Its special attack, \"Veiled Vipers,\" summons four snakes to inflict poison damage. Using this Spirit also provides the player with increased poison damage and poison resistance, making it a useful tool for weakening enemies over time."
+    },
+    {
+      "fused_score": 0.3898850083351135,
+      "bm25_score": 0.0,
+      "dense_score": 0.5569785833358765,
+      "metadata": {
+        "alt_text": "Old Gourd.jpg",
+        "h2_title": "",
+        "h1_title": "Old Gourd",
+        "h3_title": "",
+        "source_file": "326.Old_Gourd.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b7/Old_Gourd.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe \"Old Gourd\" is the default starting health-restoration item in the game \"Black Myth: Wukong.\" It is a simple item with no special effects, providing four uses by default. Each use, or \"sip,\" contains Coconut Wine and restores 33% of the player's maximum health.\n\nImage Summary:\nThis image is a screenshot of the in-game \"Equipment\" menu, displaying the \"Old Gourd\" item. It visually confirms the information from the preceding text, showing the item's name, its four uses, and its function of restoring 33% of maximum health. A monkey-like character is shown on the right, holding the equipped gourd.\n\nFollowing Text Summary:\nThe text explains that the Old Gourd can be upgraded through a series of tiers, from \"Medicine Gourd\" to the final \"Supreme Gourd,\" by visiting a specific vendor. It also notes that players will likely switch to different gourds later in the game and reiterates that the Old Gourd is a default item given to the player at the beginning of Chapter 1."
+    },
+    {
+      "fused_score": 0.3871044039726257,
+      "bm25_score": 0.0,
+      "dense_score": 0.5530062913894653,
+      "metadata": {
+        "alt_text": "Wukong Bamboo 26.jpg",
+        "h1_title": "Guangmou",
+        "source_file": "63.Guangmou.md",
+        "h2_title": "Where to Find Guangmou",
+        "h3_title": "Guangmou Mini-Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/da/Wukong_Bamboo_26.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a required mini-boss named Guangmou, found in the Bamboo Grove area of Black Myth Wukong. He is described as a fast, ranged fighter who uses poison. The guide explains how to locate him and advises the player to prepare for a tricky fight involving projectiles and poison, suggesting the purchase of anti-poison medicine.\n\nImage Summary:\nThis image depicts the start of the mini-boss fight against Guangmou in a dark bamboo forest. The player character is in the foreground, facing the boss who is in the distance. The image specifically illustrates one of Guangmou's attacks, showing him unleashing a cluster of glowing, ghostly projectiles that burst outwards, as described in the accompanying guide.\n\nFollowing Text Summary:\nThe text provides a detailed guide to defeating Guangmou. It describes his various attacks, including homing projectiles, a poison spray, a tornado-summoning orb, and the ability to summon poisonous snakes. The guide offers strategies for the player, such as deflecting projectiles, using specific abilities like \"Immobilize\" to counter his moves, and taking advantage of his lack of close-range melee attacks to be aggressive."
+    },
+    {
+      "fused_score": 0.2418993670655904,
+      "bm25_score": 0.8063312235519681,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "h1_title": "Valley of Ecstasy Walkthrough",
+        "h2_title": "Towers of Karma",
+        "h3_title": "Yaoguai Chief Miniboss Battle - Old Ginseng Guai",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2a/Wukong_Karma_11.jpg",
+        "alt_text": "Wukong Karma 11.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a walkthrough for the \"Towers of Karma\" area within the \"Valley of Ecstasy.\" It guides the player through a region with stone monuments and various enemies, leading to a miniboss battle. The text introduces this boss, the \"Yaoguai Chief - Old Ginseng Guai,\" describing him as a slow, hard-hitting brute who uses poisonous roots in his attacks, making hit-and-run tactics advisable.\n\nImage Summary:\nThis image illustrates the \"Yaoguai Chief Miniboss Battle\" against the \"Old Ginseng Guai,\" as described in the walkthrough. It captures a moment of combat where the player character, wielding a glowing red staff, is in mid-air attacking the large, plant-like monster. The boss, identified by its health bar, is a hulking creature made of roots, and the fight takes place in a snowy, rocky environment consistent with the \"Towers of Karma\" setting.\n\nFollowing Text Summary:\nThe following text provides a detailed strategy for defeating the Old Ginseng Guai. It outlines his specific attacks, such as lurching stomps that create poison, a hand slam that sends out binding roots, and a major attack where he summons smaller \"Ginsenglings.\" The guide suggests specific stances to counter these moves and lists the rewards for defeating him, including the \"Old Ginseng Guai Spirit\" and \"Ginseng Cape.\" After the fight, the text directs the player to find a new item and continue to the next sub-region."
+    },
+    {
+      "fused_score": 0.22797536175971167,
+      "bm25_score": 0.7599178725323723,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "h1_title": "Valley of Ecstasy Walkthrough",
+        "h2_title": "Towers of Karma",
+        "h3_title": "Yaoguai Chief Miniboss Battle - Old Ginseng Guai",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/ac/Wukong_Karma_15.jpg",
+        "alt_text": "Wukong Karma 15.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is a walkthrough for the \"Towers of Karma\" area in a game. It guides the player through a forested region, detailing various enemies before introducing a miniboss battle against the \"Old Ginseng Guai.\" The guide describes this boss as a slow, hulking brute that uses powerful, poisonous root-based attacks and provides initial strategies for the fight.\n\nImage Summary:\nThis image illustrates the miniboss battle against the \"Old Ginseng Guai\" described in the walkthrough. In a snowy forest, the player character is on the ground, having been knocked down by the large, glowing, plant-like boss. The boss's name and health bar are visible at the bottom of the screen, confirming the encounter is in progress and visually representing the fight described in the text.\n\nFollowing Text Summary:\nThe text continues the strategy guide for defeating the Old Ginseng Guai. It details more of the boss's attacks, including a move that creates a large poisonous area and summons smaller minions. The guide provides tactics to counter these moves and lists the rewards for defeating the boss. It then directs the player to find a collectible item in the area before proceeding toward the next sub-region."
+    },
+    {
+      "fused_score": 0.2257591350937971,
+      "bm25_score": 0.7525304503126571,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "h1_title": "Valley of Ecstasy Walkthrough",
+        "h2_title": "Towers of Karma",
+        "h3_title": "Yaoguai Chief Miniboss Battle - Old Ginseng Guai",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6e/Wukong_Karma_14.jpg",
+        "alt_text": "Wukong Karma 14.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is a walkthrough for the \"Towers of Karma\" area in a video game. It guides the player through a forested region with various enemies, leading to a miniboss battle. The guide introduces the boss, \"Old Ginseng Guai,\" describing it as a slow, hulking brute that uses powerful attacks involving poisonous roots and physical lunges, and suggests strategies for the fight.\n\nImage Summary:\nThis image illustrates the beginning of the miniboss battle described in the walkthrough. It shows the player character in a snowy, forested area facing the \"Old Ginseng Guai,\" a large enemy identified by a health bar. The ground between them is covered in a thick mat of roots, visually representing the poison root attacks mentioned as a key mechanic of this fight.\n\nFollowing Text Summary:\nThe text continues the strategy guide for defeating the Old Ginseng Guai, detailing its most dangerous attack where it creates a large field of poison roots and summons smaller enemies. After the boss is defeated, the guide lists the rewards gained and directs the player to find a hidden item in the boss arena before describing the path to the next sub-region, including new enemies and treasures."
+    },
+    {
+      "fused_score": 0.21781855196240396,
+      "bm25_score": 0.7260618398746799,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "h1_title": "Valley of Ecstasy Walkthrough",
+        "h2_title": "Towers of Karma",
+        "h3_title": "Yaoguai Chief Miniboss Battle - Old Ginseng Guai",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/88/Wukong_Karma_16.jpg",
+        "alt_text": "Wukong Karma 16.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a walkthrough for the \"Towers of Karma\" area. It guides the player past several enemies to a miniboss battle against the \"Old Ginseng Guai.\" The guide describes this boss as a slow, hulking brute that uses powerful, poisonous root-based attacks, such as stomps and a hand slam that can trap the player. It advises using hit-and-run tactics and specific stances to counter these moves.\n\nImage Summary:\nThis image, from the \"Yaoguai Chief Miniboss Battle - Old Ginseng Guai\" section of the walkthrough, depicts a moment in the fight. In a snowy, forested environment, the player character is on the ground, facing the large, root-like boss identified by its health bar. The scene captures the action described in the text, showing the player evading or having been knocked down by one of the boss's slow, hard-hitting attacks.\n\nFollowing Text Summary:\nThe text continues the boss fight strategy, detailing more of the Old Ginseng Guai's attacks, including lunges, a backward fall, and a major poison-root attack that summons smaller \"Ginsengling\" enemies. After providing tips to defeat the boss and its minions, the guide lists the rewards for victory. It then directs the player to find a new item in the boss arena before proceeding through the rest of the area toward a large, guarded gate."
+    },
+    {
+      "fused_score": 0.18642957477579217,
+      "bm25_score": 0.6214319159193072,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "h1_title": "Valley of Ecstasy Walkthrough",
+        "h2_title": "Towers of Karma",
+        "h3_title": "Yaoguai Chief Miniboss Battle - Old Ginseng Guai",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Wukong_Karma_21.jpg",
+        "alt_text": "Wukong Karma 21.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a walkthrough for the \"Towers of Karma\" area. It guides the player through the environment, detailing various enemies before focusing on a comprehensive strategy for defeating the miniboss, \"Old Ginseng Guai.\" The guide explains the boss's slow but powerful poison-based attacks, its ability to summon smaller \"Ginsenglings,\" and the rewards obtained upon its defeat.\n\nImage Summary:\nBased on the surrounding text, this image illustrates an encounter in the snowy field just after the \"Old Ginseng Guai\" boss fight. It shows the player character confronting a small enemy, identified in the following text as a \"Ginsengling hiding in the ground.\" The image serves as a visual aid for this specific part of the walkthrough, showing the player what to expect on the path forward.\n\nFollowing Text Summary:\nThe following text describes the path and items available after the boss battle. It directs the player past a small wooden arch into an upper field where they will encounter more enemies, including a Crow Diviner and the hiding Ginsengling shown in the image. The guide also points out the locations of a collectible Wisp and a Treasure Chest before leading the player to a large gate that marks the entrance to the next sub-region."
+    }
+  ]
+}

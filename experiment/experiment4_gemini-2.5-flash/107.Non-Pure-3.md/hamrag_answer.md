@@ -1,0 +1,13 @@
+Q:
+Can you give a introduction to Non-Pure in Black Myth: Wukong?
+
+A:
+Non-Pure is a formidable foe and an optional miniboss in Black Myth: Wukong. He is identified as a Yaoguai Chief and one of Yellowbrow's four disciples, encountered in Chapter 3 of the game.
+
+You can find Non-Pure in the New Thunderclap Temple, located just below the entrance to the final boss. Specifically, he guards the New Thunderclap Temple Meditation Spot, found in a small building within the Temple Inner Courtyard after defeating two Dark-faced Overlords.
+
+Non-Pure is a heavy-set enemy who wields a large axe-like weapon called a Monk's Spade. He is an aggressive fighter, known for his wide, far-reaching swipes and long combo swings. He also possesses a gauntlet that can deflect attacks, indicated by a glow, and will retaliate with a counterattack if struck too many times while deflecting. His attack patterns include a forward thrust followed by a spinning horizontal slice, and a quick side slice leading into an overhead slam. He can also unleash extensive combos involving multiple sweeps, spins, and a running circular swing that transitions into a tornado of spins and a jumping slash. Transformation attacks are particularly effective against his deflecting gauntlet.
+
+Upon defeating Non-Pure, you can absorb his Spirit, which grants you temporary access to some of his powers. The rewards for defeating him include the Non-Pure Spirit, Blood of the Iron Bull, Refined Iron Sand, Random Materials, 1270 Experience, and 893 Will. His Spirit Power, named "Precept Upholder," allows you to transform into him and perform powerful circular swings with his axe-like weapon. Additionally, when equipped, this spirit moderately increases your Damage Reduction for a short duration after successfully performing the "Rock Solid" parry.
+
+Beyond his role as a boss, there is also a **Non-Pure Set** of Legendary Armor and Gear available in the game. This high-end, mid-game set consists of four pieces: the Non-Pure Broken Mask (headgear), Non-Pure Armor of Soiling Loong (body), Non-Pure Gauntlets (arms), and Non-Pure Greaves (legs). Each piece offers defense and some provide additional benefits like Poison Resistance. The set also features unique effects and a Set Bonus called "From Mud To Lotus." With two pieces equipped, it grants considerable damage reduction for a short duration after de-transforming or exiting spirit skills. With all four pieces, it further increases Might recovery rate when stained with mud, and dodges/perfect dodges recover additional Might. This armor set is found in Chapter 4 - The Webbed Hollow and can be crafted at any Shrine after defeating Zhu Bajie.

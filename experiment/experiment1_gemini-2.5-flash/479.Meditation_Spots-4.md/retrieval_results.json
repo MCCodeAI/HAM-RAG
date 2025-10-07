@@ -1,0 +1,549 @@
+{
+  "question": "Where are the Meditation Spots located in Chapter 4 of Black Myth: Wukong?",
+  "retrieval_stats": {
+    "text_count": 20,
+    "img_count": 20,
+    "mode": 1,
+    "fusion_weights": {
+      "bm25_weight": 0.3,
+      "dense_weight": 0.7
+    }
+  },
+  "filename": "479.Meditation_Spots-4.md",
+  "difficulty": "2",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8347009897232056,
+      "bm25_score": 1.0,
+      "dense_score": 0.7638585567474365,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "chunk_index": 4
+      },
+      "document": "| Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           | Black Myth Wukong Meditation Spots                           |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Black Wind Mountain | Yellow Wind Ridge | The New West |\n| The Webbed Hollow | Flaming Mountains |                                                              |"
+    },
+    {
+      "fused_score": 0.7563664456715228,
+      "bm25_score": 0.7568670181797751,
+      "dense_score": 0.7561519145965576,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "chunk_index": 1
+      },
+      "document": "You will come across several Meditation Spots scattered about the land as you're exploring in Black Myth: Wukong. These Meditation Spots not only provide a beautiful place to relax and enjoy the scenery but also supply you with one free Skill Point."
+    },
+    {
+      "fused_score": 0.7307005800197106,
+      "bm25_score": 0.7724111005298238,
+      "dense_score": 0.7128246426582336,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Yellow Wind Ridge Meditation Spots (Chapter 2)",
+        "chunk_index": 9
+      },
+      "document": "The number of Meditation Spots ramps up after Chapter 1. There are six Meditation Spots to find in Chapter 2."
+    },
+    {
+      "fused_score": 0.7041413317186539,
+      "bm25_score": 0.6821917328777926,
+      "dense_score": 0.7135483026504517,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Flaming Mountains Meditation Spots (Chapter 5)",
+        "chunk_index": 33
+      },
+      "document": "Here are instructions on how to find all Meditation Spots in Chapter 5."
+    },
+    {
+      "fused_score": 0.6933967387975002,
+      "bm25_score": 0.6409743747117602,
+      "dense_score": 0.7158634662628174,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "The New West Meditation Spots (Chapter 3)",
+        "chunk_index": 17
+      },
+      "document": "There are five Meditation Spots to find in Chapter 3. The New West is a huge, open expanse that can be difficult to navigate, so follow these instructions to find any Meditation Spots you may have missed."
+    },
+    {
+      "fused_score": 0.660055378091191,
+      "bm25_score": 0.6587321460639595,
+      "dense_score": 0.6606224775314331,
+      "metadata": {
+        "source_file": "414.Collectibles.md",
+        "h1_title": "Collectibles",
+        "chunk_index": 4
+      },
+      "document": "| Black Myth Wukong Collectibles                               | Black Myth Wukong Collectibles                               | Black Myth Wukong Collectibles                               |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Spirit Locations | Meditation Spots | Luojia Fragrant Vine Locations |\n| Awaken Wine Worm Locations | Celestial Jade Lotus Pill Locations | Celestial Nonary Pill Locations |\n| Celestial Taiyi Pill Locations |                                                              |                                                              |"
+    },
+    {
+      "fused_score": 0.6510211124253686,
+      "bm25_score": 0.6451717662256351,
+      "dense_score": 0.6535279750823975,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Black Wind Mountain Meditation Spots (Chapter 1)",
+        "chunk_index": 5
+      },
+      "document": "Chapter 1 has the least amount of Meditation Spots. There are three to find here."
+    },
+    {
+      "fused_score": 0.5372365117073059,
+      "bm25_score": 0.0,
+      "dense_score": 0.767480731010437,
+      "metadata": {
+        "chunk_index": 31,
+        "h1_title": "Meditation Spots",
+        "h2_title": "The Webbed Hollow Meditation Spots (Chapter 4)",
+        "h3_title": "The Ledge, Purple Cloud Mountain Meditation Spot",
+        "source_file": "479.Meditation_Spots.md"
+      },
+      "document": "This Meditation Spot is in the secret area in Chapter 4. To reach this area, you must first defeat the Venom Daoist in the chamber to the right of the Pool of Shattered Jade Keeper's Shrine. From there, revisit him again in an empty room on a path branching off to the right of the Temple of Yellow Flowers. Defeat him to open the secret area."
+    },
+    {
+      "fused_score": 0.5357215404510498,
+      "bm25_score": 0.0,
+      "dense_score": 0.7653164863586426,
+      "metadata": {
+        "h2_title": "The Webbed Hollow Meditation Spots (Chapter 4)",
+        "chunk_index": 32,
+        "h3_title": "The Ledge, Purple Cloud Mountain Meditation Spot",
+        "h1_title": "Meditation Spots",
+        "source_file": "479.Meditation_Spots.md"
+      },
+      "document": "Once at the Purple Cloud Mountain, follow the path up the hill and defeat the Scorpion Yaoguai. Continue along the path up the mountain until you reach the top. There, you will find the last Meditation Spot in Chapter 4."
+    },
+    {
+      "fused_score": 0.5099926054477691,
+      "bm25_score": 0.0,
+      "dense_score": 0.7285608649253845,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "chunk_index": 6,
+        "h2_title": "Black Wind Mountain Meditation Spots (Chapter 1)",
+        "h3_title": "The Arbor, Forest of Wolves Meditation Spot"
+      },
+      "document": "The first Meditation Spot can be found after you defeat the Bullguard. Pass through the temple behind the Bullguard arena and take the path to the left. You will find the Meditation Spot outside a cave on a large wooden platform overlooking the forest."
+    },
+    {
+      "fused_score": 0.5057333707809448,
+      "bm25_score": 0.0,
+      "dense_score": 0.7224762439727783,
+      "metadata": {
+        "chunk_index": 19,
+        "h2_title": "The New West Meditation Spots (Chapter 3)",
+        "source_file": "479.Meditation_Spots.md",
+        "h3_title": "The Bottom, Pagoda Realm Meditation Spot",
+        "h1_title": "Meditation Spots"
+      },
+      "document": "This Meditation Spot is somewhat hidden and only accessible after you've completed the Pagoda Realm. Once you've completed the Pagoda and defeated Captain Wise-Voice, follow the path out of the area until you reach a Celestial Taiyi Pill in a chest. Smash the fence behind it and head into a large, open area containing the Meditation Spot."
+    },
+    {
+      "fused_score": 0.5019035935401917,
+      "bm25_score": 0.0,
+      "dense_score": 0.7170051336288452,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Yellow Wind Ridge Meditation Spots (Chapter 2)",
+        "chunk_index": 10,
+        "h3_title": "The Altar, Sandgate Village Meditation Spot"
+      },
+      "document": "Head through the lake at the starting area and around to the left. Drop into the pond below, defeat Lang-Li-Guhh-Baw, and head up the wooden steps on the other side of the pool. Turn right instead of heading into the cave to find the first Meditation Spot in Chapter 2."
+    },
+    {
+      "fused_score": 0.4952413499355316,
+      "bm25_score": 0.0,
+      "dense_score": 0.7074876427650452,
+      "metadata": {
+        "h3_title": "The Rock, Sandgate Bound Meditation Spot",
+        "chunk_index": 16,
+        "h2_title": "Yellow Wind Ridge Meditation Spots (Chapter 2)",
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots"
+      },
+      "document": "The Sandgate Bound Meditation Spot is in the secret area in Chapter 2. After defeating Fuban, explore the buildings around the perimeter of the desert area to find the last Meditation Spot. The Meditation Spot is on top of a rock on the leftmost side of the area."
+    },
+    {
+      "fused_score": 0.48327090740203854,
+      "bm25_score": 0.0,
+      "dense_score": 0.6903870105743408,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h3_title": "The Screen, Purge Pit Meditation Spot",
+        "h2_title": "Flaming Mountains Meditation Spots (Chapter 5)",
+        "chunk_index": 37
+      },
+      "document": "The last Meditation Spot in Chapter 5 is in the secret area called Bushui Cave. Follow these instructions to unlock Bushui Cave:"
+    },
+    {
+      "fused_score": 0.4802375435829162,
+      "bm25_score": 0.0,
+      "dense_score": 0.6860536336898804,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "chunk_index": 7,
+        "h2_title": "Black Wind Mountain Meditation Spots (Chapter 1)",
+        "h3_title": "The Cavern, Bamboo Grove Meditation Spot",
+        "h1_title": "Meditation Spots"
+      },
+      "document": "You can find the Bamboo Grove Meditation Spot after defeating Lingxuzi at Guanyin Temple. Once you've defeated Lingxuzi, head down the hill and into the cave on the left. The Meditation Spot is in the center of the cave."
+    },
+    {
+      "fused_score": 0.4766417920589447,
+      "bm25_score": 0.0,
+      "dense_score": 0.6809168457984924,
+      "metadata": {
+        "chunk_index": 28,
+        "h1_title": "Meditation Spots",
+        "h3_title": "Cave Depths, Lower Hollow Meditation Spot",
+        "h2_title": "The Webbed Hollow Meditation Spots (Chapter 4)",
+        "source_file": "479.Meditation_Spots.md"
+      },
+      "document": "Turn right and head into a crack in the wall just before you enter the Hut of Immortality grounds. Follow the path until you find a cavern filled with hanging webs. On the left wall is another crack. Head through there to find the next Meditation Spot."
+    },
+    {
+      "fused_score": 0.4705017566680908,
+      "bm25_score": 0.0,
+      "dense_score": 0.6721453666687012,
+      "metadata": {
+        "h3_title": "The Relief, Camp of Seasons Meditation Spot",
+        "chunk_index": 34,
+        "h1_title": "Meditation Spots",
+        "source_file": "479.Meditation_Spots.md",
+        "h2_title": "Flaming Mountains Meditation Spots (Chapter 5)"
+      },
+      "document": "The first Meditation Spot is past the Brown-Iron Cart, through the cave, and up a set of stairs guarded by an archer. The Meditation Spot itself is at the top of a wooden structure."
+    },
+    {
+      "fused_score": 0.4704142212867736,
+      "bm25_score": 0.0,
+      "dense_score": 0.6720203161239624,
+      "metadata": {
+        "h3_title": "The Cliff, Black Wind Cave Meditation Spot",
+        "source_file": "479.Meditation_Spots.md",
+        "chunk_index": 8,
+        "h2_title": "Black Wind Mountain Meditation Spots (Chapter 1)",
+        "h1_title": "Meditation Spots"
+      },
+      "document": "Take the path on the left in the cave after defeating the Whiteclad Noble to find the last Meditation Spot in Chapter 1. The spot is right on the edge of the wooden platform looking out over the forest."
+    },
+    {
+      "fused_score": 0.4692069172859192,
+      "bm25_score": 0.0,
+      "dense_score": 0.6702955961227417,
+      "metadata": {
+        "h3_title": "The Tree, Middle of the Hollow Meditation Spot",
+        "chunk_index": 27,
+        "h2_title": "The Webbed Hollow Meditation Spots (Chapter 4)",
+        "h1_title": "Meditation Spots",
+        "source_file": "479.Meditation_Spots.md"
+      },
+      "document": "This Meditation Spot is directly opposite the Middle Hollow Keeper's Shrine. Head straight forward to the torches on the right to find the Meditation Spot amongst the grass on the edge of a cliff."
+    },
+    {
+      "fused_score": 0.45781726241111753,
+      "bm25_score": 0.0,
+      "dense_score": 0.6540246605873108,
+      "metadata": {
+        "h3_title": "Deadwood Forest, Rockrest Flat Meditation Spot",
+        "source_file": "479.Meditation_Spots.md",
+        "h2_title": "Yellow Wind Ridge Meditation Spots (Chapter 2)",
+        "h1_title": "Meditation Spots",
+        "chunk_index": 14
+      },
+      "document": "There, you will find the Meditation Spot, along with the character you need to interact with to access the secret area in Chapter 2."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7953492358483087,
+      "bm25_score": 0.9992588212613306,
+      "dense_score": 0.7079594135284424,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Yellow Wind Ridge Meditation Spots (Chapter 2)",
+        "h3_title": "The Rock, Sandgate Bound Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f5/The_Rock_Sandgate_Bound_Meditation_Spot.jpg",
+        "alt_text": "The Rock Sandgate Bound Meditation Spot.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is from a guide for the game \"Black Myth: Wukong,\" which explains that players can find \"Meditation Spots\" to gain free Skill Points. This section of the guide focuses on the six spots located in Chapter 2, specifically introducing \"The Rock, Sandgate Bound Meditation Spot\" in the Yellow Wind Ridge area.\n\nImage Summary:\nThis image serves as a visual guide, showing the location of \"The Rock, Sandgate Bound Meditation Spot.\" A character is seen from behind, standing on a rocky outcrop overlooking a vast, arid landscape with distant mountains and structures. An on-screen prompt invites the player to \"Meditate,\" which, according to the context, will grant a reward.\n\nFollowing Text Summary:\nThis text provides instructions for finding the Meditation Spot shown in the image. It explains that the spot is located in a secret area in Chapter 2, on top of a rock on the far left side of a desert area, and can be found after defeating a character named Fuban."
+    },
+    {
+      "fused_score": 0.7944426347938582,
+      "bm25_score": 0.9541458454818875,
+      "dense_score": 0.7259984016418457,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Yellow Wind Ridge Meditation Spots (Chapter 2)",
+        "h3_title": "The Sculpture, Crouching Tiger Temple Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/The_Sculpture_Crouching_Tiger_Temple_Meditation_Spot.jpg",
+        "alt_text": "The Sculpture Crouching Tiger Temple Meditation Spot.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"Meditation Spots\" in the game \"Black Myth: Wukong,\" which are locations where players can earn a free Skill Point. This specific section of the guide focuses on the six Meditation Spots found in Chapter 2, located in an area called Yellow Wind Ridge, and is about to describe the one at Crouching Tiger Temple.\n\nImage Summary:\nThis image serves as a visual guide, showing the \"Crouching Tiger Temple Meditation Spot.\" A character is depicted from behind, standing in a stone courtyard before a large, imposing sculpture of a tiger-like creature. A small, glowing point on the ground in front of the character indicates the interactive Meditation Spot itself.\n\nFollowing Text Summary:\nThe text provides explicit directions to the location shown in the image. It instructs the player to find the Meditation Spot by going up the stairs of the Crouching Tiger Temple and turning left just before the main entrance, where they will find the statue depicted."
+    },
+    {
+      "fused_score": 0.7896796330288438,
+      "bm25_score": 0.9244445908319252,
+      "dense_score": 0.7319232225418091,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "The Webbed Hollow Meditation Spots (Chapter 4)",
+        "h3_title": "The Tree, Middle of the Hollow Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2e/The_Tree_Middle_Hollow_Temple_Meditation_Spot.jpg",
+        "alt_text": "The Tree Middle Hollow Temple Meditation Spot.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"Meditation Spots\" in the game \"Black Myth: Wukong,\" which are locations that grant players a free Skill Point. This section of the guide focuses on the six Meditation Spots found in a chapter 4 area called \"The Webbed Hollow,\" specifically detailing the one named \"The Tree, Middle of the Hollow Meditation Spot.\"\n\nImage Summary:\nThis image is a screenshot from the game, visually identifying \"The Tree, Middle of the Hollow Meditation Spot.\" It shows a player character in a dark, web-covered, cavernous area. The focal point is a cushion on the ground next to a fire, with an on-screen prompt that reads \"Meditate,\" indicating the interactive spot.\n\nFollowing Text Summary:\nThe text provides directions to the location shown in the image. It instructs the player to find the spot by heading from the \"Middle Hollow Keeper's Shrine\" towards torches on the right, where the Meditation Spot is located in the grass at a cliff's edge."
+    },
+    {
+      "fused_score": 0.7872882515441905,
+      "bm25_score": 0.9329898854929642,
+      "dense_score": 0.7248446941375732,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Black Wind Mountain Meditation Spots (Chapter 1)",
+        "h3_title": "The Cavern, Bamboo Grove Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/dd/The_Cavern%2C_Bamboo_Grove.jpg",
+        "alt_text": "The Cavern, Bamboo Grove.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is from a guide for the game \"Black Myth: Wukong.\" It explains that players can find \"Meditation Spots\" to gain a free Skill Point. This specific section introduces the first of three spots in Chapter 1, titled \"The Cavern, Bamboo Grove Meditation Spot,\" located in the Black Wind Mountain area.\n\nImage Summary:\nThis image displays the \"Cavern, Bamboo Grove Meditation Spot\" mentioned in the guide. It shows a player character in a dimly lit, cavernous area with a shrine-like structure in the background. An on-screen prompt with the text \"Meditate\" indicates an interactive point, which, according to the context, will grant the player a Skill Point.\n\nFollowing Text Summary:\nThe following text provides directions to the location shown in the image. It instructs the player to find this Meditation Spot by heading down a hill and entering a cave on the left after a specific event at Guanyin Temple. The text confirms the spot is in the center of the cave."
+    },
+    {
+      "fused_score": 0.7863956868648528,
+      "bm25_score": 1.0,
+      "dense_score": 0.6948509812355042,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Black Wind Mountain Meditation Spots (Chapter 1)",
+        "h3_title": "The Cliff, Black Wind Cave Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8b/The_Cliff_Black_Wind_Cave_Meditation_Spot.jpg",
+        "alt_text": "The Cliff Black Wind Cave Meditation Spot.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for a game titled \"Black Myth: Wukong,\" detailing the locations of \"Meditation Spots.\" These spots are described as scenic places that reward the player with a Skill Point. The guide is currently focused on the three spots in Chapter 1, specifically introducing the \"The Cliff, Black Wind Cave Meditation Spot.\"\n\nImage Summary:\nBased on the context, this image visually depicts the \"Cliff, Black Wind Cave Meditation Spot.\" It shows a character wearing a mask meditating on a wooden platform built on a cliffside. The platform, shaded by a large tree, overlooks a vast, forested canyon, illustrating the scenic nature of these locations as described in the guide.\n\nFollowing Text Summary:\nThis text provides specific directions to find the location shown in the image. It instructs the player to take a left path inside a cave after a specific encounter to find this Meditation Spot, which is located on the edge of a wooden platform with a view of the forest."
+    },
+    {
+      "fused_score": 0.7721107326943941,
+      "bm25_score": 0.8617575244768684,
+      "dense_score": 0.7336906790733337,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "The New West Meditation Spots (Chapter 3)",
+        "h3_title": "The Hall, New Thunderclap Temple Mediation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6f/The_Hall_New_Thunderclap_Temple_Meditation_Spot.jpg",
+        "alt_text": "The Hall New Thunderclap Temple Meditation Spot.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" detailing the locations of \"Meditation Spots.\" These spots grant players a free Skill Point. This specific section provides directions to the five Meditation Spots in Chapter 3, \"The New West,\" and introduces the location known as \"The Hall, New Thunderclap Temple Mediation Spot.\"\n\nImage Summary:\nThis image serves as a visual guide, showing the location of the Meditation Spot within \"The Hall\" of the New Thunderclap Temple. A character, likely the player, stands in a dimly lit, ornate hall before a large, seated statue. A glowing point on the floor in front of the statue indicates the interactive Meditation Spot.\n\nFollowing Text Summary:\nThe text provides specific instructions for finding this location, stating it is in the temple structure to the right of the main New Thunderclap Temple. It also warns that the player must first fight and defeat a guardian spirit named \"Non-Pure\" to unlock and use this Meditation Spot."
+    },
+    {
+      "fused_score": 0.7709971959492835,
+      "bm25_score": 0.8828219755163699,
+      "dense_score": 0.7230722904205322,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Yellow Wind Ridge Meditation Spots (Chapter 2)",
+        "h3_title": "The Grotto, Yellow Wind Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/63/The_Grotto_Yellow_Wind_Meditation_Spot.jpg",
+        "alt_text": "The Grotto Yellow Wind Meditation Spot.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe document is a guide for the game \"Black Myth: Wukong,\" detailing the locations of \"Meditation Spots.\" These spots are scenic locations where players can collect a free Skill Point. This specific section focuses on the six Meditation Spots found in Chapter 2, \"Yellow Wind Ridge,\" and introduces the location known as \"The Grotto, Yellow Wind Meditation Spot.\"\n\nImage Summary:\nThis image displays \"The Grotto, Yellow Wind Meditation Spot\" from the game. It shows a player character standing in a rocky, sunlit grotto in front of large statues carved into the cliffside. To the right of the character is a circular cushion on the ground, which represents the interactive Meditation Spot where players can claim their Skill Point.\n\nFollowing Text Summary:\nThe text provides directions to the location shown in the image. It instructs the player to find the Yellow Wind boss arena near the Windseal Gate Keeper's Shrine and then follow the path opposite the arena to discover this Meditation Spot."
+    },
+    {
+      "fused_score": 0.757839847967669,
+      "bm25_score": 0.9086494888386617,
+      "dense_score": 0.6932071447372437,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "The New West Meditation Spots (Chapter 3)",
+        "h3_title": "The Shade, Mirrormere Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/ec/The_Shade_Mirrormere_Meditation_Spot.jpg",
+        "alt_text": "The Shade Mirrormere Meditation Spot.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for a game called \"Black Myth: Wukong,\" detailing the locations of \"Meditation Spots.\" These spots grant players a free Skill Point. This specific section provides directions to the five Meditation Spots found in Chapter 3, \"The New West,\" and is about to describe \"The Shade, Mirrormere Meditation Spot.\"\n\nImage Summary:\nThis image illustrates \"The Shade, Mirrormere Meditation Spot.\" It shows a character in a yellow robe standing on a snowy wooden platform overlooking a vast, frozen lake with mountains in the background. The platform, situated under a large, overhanging tree, features a glowing point of interaction, which is the Meditation Spot itself.\n\nFollowing Text Summary:\nThe text describes the location shown in the image, confirming it is the Mirrormere Meditation Spot. It specifies that the spot is found in front of a shrine and is characterized by its position under a large tree, looking out over the edge of the lake."
+    },
+    {
+      "fused_score": 0.7548583517425063,
+      "bm25_score": 0.8599180016096443,
+      "dense_score": 0.7098327875137329,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "The Webbed Hollow Meditation Spots (Chapter 4)",
+        "h3_title": "The Ledge, Purple Cloud Mountain Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4c/The_Ledge_Purple_Cloud_Mountain_Meditation_Spots.jpg",
+        "alt_text": "The Ledge Purple Cloud Mountain Meditation Spots.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" explaining that players can find \"Meditation Spots\" to relax and gain a free Skill Point. This particular section introduces the six Meditation Spots found in Chapter 4, \"The Webbed Hollow,\" and is about to describe a specific one called \"The Ledge, Purple Cloud Mountain Meditation Spot.\"\n\nImage Summary:\nThis image visually represents \"The Ledge, Purple Cloud Mountain Meditation Spot.\" It shows a character in a meditative pose on a rocky ledge, surrounded by trees with orange and yellow autumn leaves. The scene illustrates the scenic location described in the guide where a player can find a Meditation Spot.\n\nFollowing Text Summary:\nThis text provides a walkthrough on how to reach the Meditation Spot shown in the image. It explains that the location is in a secret area of Chapter 4, which is accessed by defeating a specific character twice. To find the spot, the player must then ascend Purple Cloud Mountain, defeat another enemy, and continue to the top."
+    },
+    {
+      "fused_score": 0.7511033049373175,
+      "bm25_score": 0.8471717010432964,
+      "dense_score": 0.7099311351776123,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "The New West Meditation Spots (Chapter 3)",
+        "h3_title": "The Bottom, Pagoda Realm Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4d/The_Bottom_Pagoda_Realm_Meditation_Spot.jpg",
+        "alt_text": "The Bottom Pagoda Realm Meditation Spot.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is from a guide for the game \"Black Myth: Wukong,\" detailing the locations of \"Meditation Spots.\" These spots provide players with a free Skill Point. The guide introduces the five spots found in \"The New West (Chapter 3)\" and is about to describe the specific location of \"The Bottom, Pagoda Realm Meditation Spot.\"\n\nImage Summary:\nThis image serves as a visual guide, showing the \"The Bottom, Pagoda Realm Meditation Spot.\" It depicts a player character in a snowy, open area standing before a small, glowing bowl. An on-screen prompt instructs the player to \"Meditate,\" indicating the point of interaction to receive the reward mentioned in the guide.\n\nFollowing Text Summary:\nThe text provides instructions on how to reach the location shown in the image. It explains that this Meditation Spot is hidden and can only be accessed after completing the \"Pagoda Realm.\" The player must then find a specific chest, break a fence behind it, and proceed into the large, open area to find the spot."
+    },
+    {
+      "fused_score": 0.7396934206845,
+      "bm25_score": 0.7722862745528866,
+      "dense_score": 0.7257250547409058,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Flaming Mountains Meditation Spots (Chapter 5)",
+        "h3_title": "The Buddha, Emerald Hall Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/19/Emerald_Hall_Meditation_Spot.jpg",
+        "alt_text": "Emerald Hall Meditation Spot.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is from a guide for the game \"Black Myth: Wukong,\" explaining that players can find \"Meditation Spots\" to gain free Skill Points. This specific section introduces the location of \"The Buddha, Emerald Hall Meditation Spot,\" which is found in Chapter 5, the Flaming Mountains.\n\nImage Summary:\nBased on the context, this image shows the location of \"The Buddha, Emerald Hall Meditation Spot.\" A character stands on a rocky balcony next to an ornate building in a mountainous area. On the ground is a glowing, circular object, which is the Meditation Spot the player is meant to find.\n\nFollowing Text Summary:\nThe text provides step-by-step directions for finding the Meditation Spot shown in the image. It instructs the player to enter the Emerald Hall, go to the balcony overlooking the grounds, and turn right to find the spot."
+    },
+    {
+      "fused_score": 0.7379040243255439,
+      "bm25_score": 0.8536307222403893,
+      "dense_score": 0.6883068680763245,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Flaming Mountains Meditation Spots (Chapter 5)",
+        "h3_title": "The Screen, Purge Pit Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/77/Bushui_Cave_Meditation_Spot.jpg",
+        "alt_text": "Bushui Cave Meditation Spot.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is from a guide for the game \"Black Myth: Wukong,\" detailing the locations of \"Meditation Spots\" where players can earn free Skill Points. It specifically introduces the section for Chapter 5, \"Flaming Mountains,\" and points to a location named \"The Screen, Purge Pit Meditation Spot.\"\n\nImage Summary:\nThis image serves as a visual guide, showing the player character at \"The Screen, Purge Pit Meditation Spot.\" The character is in a dark, rocky, cavern-like area and stands before a glowing bowl on the ground. An on-screen prompt indicates the player can interact with the bowl to \"Meditate,\" which, according to the context, will grant a Skill Point.\n\nFollowing Text Summary:\nThe text provides a detailed, multi-step walkthrough for finding the *next* Meditation Spot in Chapter 5, which is located in a secret area called Bushui Cave. This confirms the document's purpose as a sequential guide, with the image acting as a visual confirmation for the previously described location."
+    },
+    {
+      "fused_score": 0.7334590388374551,
+      "bm25_score": 0.827074154561435,
+      "dense_score": 0.6933382749557495,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Black Wind Mountain Meditation Spots (Chapter 1)",
+        "h3_title": "The Arbor, Forest of Wolves Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/72/The_Arbor_Forest_Meditaion_Shot.jpg",
+        "alt_text": "The Arbor Forest Meditaion Shot.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is from a guide for the game \"Black Myth: Wukong,\" explaining the purpose of \"Meditation Spots.\" These locations provide players with free Skill Points. The guide introduces the first area, Black Wind Mountain, and specifies that the first of three spots in this chapter is \"The Arbor, Forest of Wolves Meditation Spot.\"\n\nImage Summary:\nThis image visually represents \"The Arbor, Forest of Wolves Meditation Spot.\" It shows a character in red attire sitting on a mossy, dilapidated wooden platform. The platform overlooks a scenic, misty valley filled with lush forests and traditional-style buildings, illustrating the location players need to find to gain a Skill Point.\n\nFollowing Text Summary:\nThe following text provides directions to the location shown in the image. It instructs the player to find this Meditation Spot by passing through a temple and taking a path that leads to a large wooden platform outside a cave, which overlooks the forest."
+    },
+    {
+      "fused_score": 0.7309786779225438,
+      "bm25_score": 0.8260843497317928,
+      "dense_score": 0.6902191042900085,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Flaming Mountains Meditation Spots (Chapter 5)",
+        "h3_title": "The Crag, Ashen Pass III Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f4/The_Purge_Meditation_Spot.jpg",
+        "alt_text": "The Purge Meditation Spot.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for a game called \"Black Myth: Wukong,\" detailing the locations of \"Meditation Spots.\" These spots grant players a free Skill Point. This specific section provides instructions for finding the Meditation Spot located at \"The Crag, Ashen Pass III\" within the \"Flaming Mountains\" area.\n\nImage Summary:\nThis image shows the \"The Crag, Ashen Pass III Meditation Spot\" mentioned in the guide. A character stands in a dark, volcanic landscape with visible lava flows. In front of them is a small shrine and a glowing cushion with an on-screen prompt to \"Meditate,\" visually confirming the location for players following the guide.\n\nFollowing Text Summary:\nThe text provides step-by-step directions to reach the location shown in the image. It instructs the player to start at the \"Ashen Pass III Keeper's Shrine,\" go through a clearing with mushrooms, and find a small opening on the right that leads to this Meditation Spot."
+    },
+    {
+      "fused_score": 0.7253630338109732,
+      "bm25_score": 0.7571959687594576,
+      "dense_score": 0.71172034740448,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "The New West Meditation Spots (Chapter 3)",
+        "h3_title": "The Track, Mindfulness Cliff Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2f/The_Track_Mindfulness_Cliff_Meditation_Spot.jpg",
+        "alt_text": "The Track Mindfulness Cliff Meditation Spot.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" detailing the locations of \"Meditation Spots\" which grant the player a free Skill Point. This specific section focuses on finding the \"Mindfulness Cliff Meditation Spot\" located in \"The New West\" region.\n\nImage Summary:\nThis image is a gameplay screenshot showing the location of the \"Mindfulness Cliff Meditation Spot.\" A character is depicted in a snowy, circular arena at the base of a large rock cliff. According to the context, this arena is where a specific spirit must be defeated before the Meditation Spot can be accessed. A glowing, golden object lies on the ground near the character.\n\nFollowing Text Summary:\nThe text provides instructions for reaching this location, which involves passing through small cave entrances to find a large arena. To unlock the Meditation Spot, the player must first defeat a spirit named \"Non-White\" in this arena. The spot itself is described as facing a golden mural on the wall."
+    },
+    {
+      "fused_score": 0.7229512542149116,
+      "bm25_score": 0.7569674351681238,
+      "dense_score": 0.7083728909492493,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Flaming Mountains Meditation Spots (Chapter 5)",
+        "h3_title": "The Relief, Camp of Seasons Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/62/The_Relief_Camp_of_Seasons_Meditation_Spots.jpg",
+        "alt_text": "The Relief Camp of Seasons Meditation Spots.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is from a guide for the game \"Black Myth: Wukong,\" explaining that players can find Meditation Spots to gain free Skill Points. It introduces a specific location within Chapter 5, \"Flaming Mountains,\" called \"The Relief, Camp of Seasons Meditation Spot.\"\n\nImage Summary:\nThis image displays the \"The Relief, Camp of Seasons Meditation Spot.\" It shows a character in red and black attire meditating on a weathered wooden platform surrounded by unlit candles. In the misty background, a large stone relief is carved into the cliffside, visually representing the location's name and serving as a reference for the player.\n\nFollowing Text Summary:\nThe text provides step-by-step directions to reach the location shown in the image. It guides the player past a cart, through a cave, and up a set of stairs, confirming that the Meditation Spot is situated at the top of a wooden structure."
+    },
+    {
+      "fused_score": 0.6819334329637565,
+      "bm25_score": 0.7237733011353938,
+      "dense_score": 0.6640020608901978,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "Yellow Wind Ridge Meditation Spots (Chapter 2)",
+        "h3_title": "Deadwood Forest, Rockrest Flat Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/08/Deadwood_Forest_Rockrest_Flat_Meditation_Spot.jpg",
+        "alt_text": "Deadwood Forest Rockrest Flat Meditation Spot.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for the game \"Black Myth: Wukong,\" explaining that players can find \"Meditation Spots\" to gain free Skill Points. The guide is currently focused on the six spots in the \"Yellow Wind Ridge\" area, specifically introducing the \"Deadwood Forest, Rockrest Flat Meditation Spot.\"\n\nImage Summary:\nThis image displays the \"Rockrest Flat Meditation Spot\" from the game. It shows a player character in a dry, rocky landscape beneath a large, gnarled tree. In front of the character is a cushion on the ground with a game prompt to \"Meditate,\" indicating an interactive point of interest where the player can receive a Skill Point as described in the text.\n\nFollowing Text Summary:\nThe text provides instructions on how to reach the location shown in the image. It explains that the \"Rockrest Flat\" is a hidden area found behind a breakable gate. After fighting through enemies, the player will find the Meditation Spot depicted in the image."
+    },
+    {
+      "fused_score": 0.6817999473387476,
+      "bm25_score": 0.7345646987936484,
+      "dense_score": 0.6591864824295044,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "The Webbed Hollow Meditation Spots (Chapter 4)",
+        "h3_title": "The Carvings, Pool of Shattered Jade Meditation Spot",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e7/The_Carvings_Pool_of_Shattered_Jade_Meditation_Spots.jpg",
+        "alt_text": "The Carvings Pool of Shattered Jade Meditation Spots.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe document is a guide for the game \"Black Myth: Wukong,\" detailing the locations of \"Meditation Spots\" which grant players a free Skill Point. This specific section focuses on the six spots found in an area called \"The Webbed Hollow,\" introducing the first one, \"The Carvings, Pool of Shattered Jade Meditation Spot.\"\n\nImage Summary:\nBased on the context, this image displays \"The Carvings, Pool of Shattered Jade Meditation Spot.\" It shows a player character in a dark, cavernous area beside a pool of water. The Meditation Spot is a glowing, interactive point on a small wooden platform, surrounded by stone lanterns, visually identifying the location for the player.\n\nFollowing Text Summary:\nThis text provides step-by-step directions to find the location shown in the image. It guides the player from a \"Keeper's Shrine,\" down a series of platforms, and through a hall of webs to reach the \"Pool of Shattered Jade,\" confirming that the Meditation Spot is in the center of the pool."
+    },
+    {
+      "fused_score": 0.4849367499351501,
+      "bm25_score": 0.0,
+      "dense_score": 0.6927667856216431,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h2_title": "The Webbed Hollow Meditation Spots (Chapter 4)",
+        "alt_text": "The Pines Temple of Yellow FlowersMeditation Spot.jpg",
+        "h3_title": "The Pines, Temple of Yellow Flowers Meditation Spot",
+        "h1_title": "Meditation Spots",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/41/The_Pines_Temple_of_Yellow_FlowersMeditation_Spot.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is from a game guide for \"Black Myth: Wukong,\" detailing the locations of \"Meditation Spots\" which grant players a free Skill Point. This specific section focuses on \"The Webbed Hollow\" area and introduces \"The Pines, Temple of Yellow Flowers Meditation Spot.\"\n\nImage Summary:\nThis image visually depicts \"The Pines, Temple of Yellow Flowers Meditation Spot.\" It shows a character in a meditative pose on a raised stone platform within a dimly lit, leaf-strewn courtyard. A lit candle is placed near the character, and a traditional wall stands in the background. The image serves as a visual reference for players to identify the location in the game.\n\nFollowing Text Summary:\nThe text provides explicit directions to find the Meditation Spot shown in the image. It instructs the player to enter the Temple of Yellow Flowers, go through a door on the right, and find the spot on the left. It also mentions that another collectible, a \"Snake Shriff Spirit,\" can be found on a platform above this area."
+    },
+    {
+      "fused_score": 0.4651173710823059,
+      "bm25_score": 0.0,
+      "dense_score": 0.664453387260437,
+      "metadata": {
+        "h2_title": "The New West Meditation Spots (Chapter 3)",
+        "source_file": "479.Meditation_Spots.md",
+        "h3_title": "The Statue, Precept Corridor Meditation Spot",
+        "alt_text": "The Statue Precept Corridor Meditation Spot.jpg",
+        "h1_title": "Meditation Spots",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4b/The_Statue_Precept_Corridor_Meditation_Spot.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is a guide for a game titled \"Black Myth: Wukong,\" detailing the locations of \"Meditation Spots.\" These spots reward the player with a free Skill Point. This specific section focuses on finding a spot called \"The Statue, Precept Corridor Meditation Spot\" within a large area known as \"The New West.\"\n\nImage Summary:\nThis image serves as a visual guide, showing the specific \"Meditation Spot\" described in the text. It depicts a video game character in a snowy, mountainous environment standing before a large rock face carved with Buddha-like statues. A glowing area on the ground with the prompt \"Meditate\" indicates the interactive spot, confirming its location and appearance for the player.\n\nFollowing Text Summary:\nThe text provides explicit directions for reaching the location shown in the image. It instructs the player to follow a specific path near the \"Precept Corridor Keeper's Shrine\" and mentions that the spot is marked by an \"inconspicuous Buddha Statue\" that is easy to miss."
+    }
+  ]
+}

@@ -1,0 +1,813 @@
+{
+  "question": "How can I change the default text from Chinese to English?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "qwen2.5-7b-instruct"
+  },
+  "filename": "196.How_to_Change_Default_Chinese_Text_to_English-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.7118575173056169,
+      "bm25_score": 0.9453995682915196,
+      "dense_score": 0.6117680668830872,
+      "metadata": {
+        "source_file": "196.How_to_Change_Default_Chinese_Text_to_English.md",
+        "h1_title": "How to Change Default Chinese Text to English",
+        "chunk_index": 1
+      },
+      "document": "Black Myth Wukong was created by a Chinese development team, and it appears that some users have reported the game defaulting to Chinese text when first loading it up. This page explains how to change Chinese text to English in Black Myth Wukong."
+    },
+    {
+      "fused_score": 0.6269122719764709,
+      "bm25_score": 1.0,
+      "dense_score": 0.4670175313949585,
+      "metadata": {
+        "source_file": "195.How-to_Guides.md",
+        "h1_title": "How-to Guides",
+        "h2_title": "General How-to Guides",
+        "chunk_index": 2
+      },
+      "document": "* How to Change Default Chinese Text to English\n  * How to Claim Deluxe Edition Items\n  * How to Increase Gourd Uses and Healing Amount\n  * How to Upgrade Your Health, Magic, and Stamina\n  * How to Parry"
+    },
+    {
+      "fused_score": 0.6243786070183377,
+      "bm25_score": 0.723700633789255,
+      "dense_score": 0.5818120241165161,
+      "metadata": {
+        "source_file": "196.How_to_Change_Default_Chinese_Text_to_English.md",
+        "h1_title": "How to Change Default Chinese Text to English",
+        "h2_title": "How to Change Chinese Text in Black Myth Wukong",
+        "chunk_index": 2
+      },
+      "document": "If you encounter Chinese text when starting Black Myth Wukong and want to play in English but can't find the option, follow the steps below:"
+    },
+    {
+      "fused_score": 0.42018935890826653,
+      "bm25_score": 0.2202338249098284,
+      "dense_score": 0.50588458776474,
+      "metadata": {
+        "source_file": "196.How_to_Change_Default_Chinese_Text_to_English.md",
+        "h1_title": "How to Change Default Chinese Text to English",
+        "h2_title": "How to Change Chinese Text in Black Myth Wukong",
+        "chunk_index": 3
+      },
+      "document": "1. Launch Black Myth Wukong and press any button to go into the main menu\n  2. Pick the top option to start a new game (or continue one you started)\n  3. Get to a point where you can pause\n  4. Navigate to the last tab on the right in the pause menu\n  5. Select the last option in this menu and select the first submenu option. Then select the left option to return to the main menu\n  6. From the main menu, select the second to last menu option\n  7. From this submenu, pick the fifth menu option with a small chat box icon\n  8. Select the top drop-down menu and pick English or your preferred language for text in the game"
+    },
+    {
+      "fused_score": 0.38656671153659466,
+      "bm25_score": 0.5261446471729162,
+      "dense_score": 0.3267475962638855,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "h2_title": "How-to Guides",
+        "chunk_index": 21
+      },
+      "document": "* How-to Guides\n    * How to Change Default Chinese Text to English\n    * How to Claim Deluxe Edition Items\n    * How to Increase Gourd Uses and Healing Amount\n    * How to Upgrade Your Health, Magic, and Stamina\n    * How to Parry\n    * How to Ring the Three Bells in Chapter 1\n    * How to Unlock the Chapter 1 Secret Area\n    * How to Unlock the Chapter 2 Secret Area\n    * How to Unlock the Buddha's Eyeball Secret Boss\n    * How to Defeat the Stone Vanguard With Another Boss\n    * How to Unlock the Secret Loong Dragon Bosses\n    * How to Open the Purple Seal Prison Doors in the Pagoda Realm\n    * How to Unlock the Zodiac Village and Upgrade Armor\n    * How to Unlock the Chapter 4 Secret Area"
+    },
+    {
+      "fused_score": 0.17844659090042114,
+      "bm25_score": 0.0,
+      "dense_score": 0.2549237012863159,
+      "metadata": {
+        "h1_title": "Chapter 4 Secrets",
+        "h2_title": "Yellow Loong and Transformation Spell: Golden Lining",
+        "h3_title": "Relevant Guide Pages",
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "chunk_index": 62
+      },
+      "document": "* How to Find Yellow Loong"
+    },
+    {
+      "fused_score": 0.17627673149108886,
+      "bm25_score": 0.0,
+      "dense_score": 0.25182390213012695,
+      "metadata": {
+        "h2_title": "Cyan Loong",
+        "h1_title": "Chapter 3 Secrets",
+        "chunk_index": 50,
+        "h3_title": "Relevant Guide Pages",
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md"
+      },
+      "document": "* How to Find Cyan Loong"
+    },
+    {
+      "fused_score": 0.1736172080039978,
+      "bm25_score": 0.0,
+      "dense_score": 0.248024582862854,
+      "metadata": {
+        "h1_title": "Ebon Flow",
+        "h2_title": "**Black Myth: Wukong Ebon Flow Location**",
+        "chunk_index": 11,
+        "source_file": "310.Ebon_Flow.md"
+      },
+      "document": "Defeat him using our Chen Loong boss guide. Once defeated, he will become friendly and you will be able to talk to him. He will ask you for some medicine to help him. This can be obtained from Xu Dog by just talking with him back at the Cellar Shrine in the Crouching Tiger Temple. With it, you can then return to Chen Loong, who will give you Ruyi Scroll, teleporting you to the Zodiac Village."
+    },
+    {
+      "fused_score": 0.1658895194530487,
+      "bm25_score": 0.0,
+      "dense_score": 0.23698502779006958,
+      "metadata": {
+        "chunk_index": 10,
+        "h2_title": "How to Upgrade Armor",
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "h1_title": "How to Unlock the Zodiac Village and Upgrade Armor"
+      },
+      "document": "It's with the Yin Tiger that this new ability to upgrade armor can be found. When you speak to him, three options will appear in his menu:"
+    },
+    {
+      "fused_score": 0.16028988361358643,
+      "bm25_score": 0.0,
+      "dense_score": 0.22898554801940918,
+      "metadata": {
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md",
+        "chunk_index": 8,
+        "h2_title": "How to Increase Gourd Uses and Healing Amount",
+        "h1_title": "How to Increase Gourd Uses and Healing Amount"
+      },
+      "document": "Follow the Shen Monkey into the cave after this, and speak to him. You’ll now have the option appear to Upgrade Gourds, Upgrade Drinks, and Brew. Whenever you want to upgrade your Gourd or the drink you’re using, you’ll need to return to the Shen Monkey."
+    },
+    {
+      "fused_score": 0.15857414007186887,
+      "bm25_score": 0.0,
+      "dense_score": 0.22653448581695557,
+      "metadata": {
+        "h1_title": "How to Unlock the Zodiac Village and Upgrade Armor",
+        "chunk_index": 6,
+        "h2_title": "How to Unlock Zodiac Village in The Painted Realm",
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md"
+      },
+      "document": "To progress Loong's questline, you'll need to go back to Xu Dog. If you've been following our Walkthrough, by the time you reach Chapter 3, Xu Dog will have moved to the Cellar underneath the Crouching Tiger Temple in Yellow Wind Ridge."
+    },
+    {
+      "fused_score": 0.1548748731613159,
+      "bm25_score": 0.0,
+      "dense_score": 0.22124981880187988,
+      "metadata": {
+        "chunk_index": 13,
+        "h1_title": "Xu Dog Questline",
+        "source_file": "49.Xu_Dog_Questline.md",
+        "h2_title": "Helping Chen Loong Restore the Zodiac Village"
+      },
+      "document": "As a reward, Chen Loong will give you a special scroll to visit the Zodiac Village, where several merchants will now permanently reside, including the Xu Dog. You can now return to him periodically to request free medicine, and he'll give you a handful of random consumables each time."
+    },
+    {
+      "fused_score": 0.15432671308517454,
+      "bm25_score": 0.0,
+      "dense_score": 0.2204667329788208,
+      "metadata": {
+        "source_file": "186.Special-made_Bone-Strengthening_Pellet.md",
+        "h1_title": "Special-made Bone-Strengthening Pellet",
+        "chunk_index": 6,
+        "h2_title": "Where to use the Special-made Bone-Strengthening Pellet in Black Myth: Wukong"
+      },
+      "document": "That's it! This is one of the easier Key Items to follow the quest chain for, as it only consists of a few steps. Chen Loong's quest doesn't end there though, so be sure to continue helping him out and talking with him and the other NPCs in the Zodiac Realm."
+    },
+    {
+      "fused_score": 0.15251813530921934,
+      "bm25_score": 0.0,
+      "dense_score": 0.21788305044174194,
+      "metadata": {
+        "h2_title": "How to Use Seeds and Harvest Ingredients",
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "h1_title": "How to Unlock the Zodiac Village and Upgrade Armor",
+        "chunk_index": 21
+      },
+      "document": "If you've acquired any seeds so far in your journey, you can give them to Chen Loong. He sits behind the Shen Monkey and Xu Dog, up the stairs. Just before the stairs, you can find baskets where you can harvest ingredients, or you can speak to him and the option to harvest the ingredients will appear."
+    },
+    {
+      "fused_score": 0.15224000811576843,
+      "bm25_score": 0.0,
+      "dense_score": 0.2174857258796692,
+      "metadata": {
+        "h1_title": "How to Increase Gourd Uses and Healing Amount",
+        "chunk_index": 9,
+        "source_file": "197.How_to_Increase_Gourd_Uses_and_Healing_Amount.md",
+        "h2_title": "How to Upgrade Gourds"
+      },
+      "document": "Now that you have access to the Upgrade Gourds menu, you’ll be able to increase the number of uses. To do this, you’ll need to collect Luojia Fragrant Vine. Using these will not upgrade all your Gourds; you’ll need to improve each one individually."
+    },
+    {
+      "fused_score": 0.15120431184768676,
+      "bm25_score": 0.0,
+      "dense_score": 0.21600615978240967,
+      "metadata": {
+        "h1_title": "Chapter 2 Secrets",
+        "chunk_index": 32,
+        "h3_title": "Relevant Guide Pages",
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h2_title": "The Loong Scales"
+      },
+      "document": "* How to Find the Loong Scales"
+    },
+    {
+      "fused_score": 0.1510487675666809,
+      "bm25_score": 0.0,
+      "dense_score": 0.215783953666687,
+      "metadata": {
+        "chunk_index": 3,
+        "h1_title": "Prologue",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md"
+      },
+      "document": "Upon beginning your journey, you’ll be thrust into the role of the mythical Sun Wukong as he rebels against the Court of Heaven and its Heavenly Kings. Undaunted by their army, Sun Wukong calls them out, prompting the nephew of the Jade Emperor, Erlang Shen, to meet him in combat."
+    },
+    {
+      "fused_score": 0.15027538537979124,
+      "bm25_score": 0.0,
+      "dense_score": 0.21467912197113037,
+      "metadata": {
+        "chunk_index": 8,
+        "h1_title": "Ebon Flow",
+        "source_file": "310.Ebon_Flow.md",
+        "h2_title": "**Black Myth: Wukong Ebon Flow Location**"
+      },
+      "document": "Once you have killed Lang-Li-Guhh-Baw, talk to Xu Dog once again, and he will move to the Cellar location in Crouching Tiger Temple. This can only be accessed by interacting with the Tally in the Tiger Vanguard arena fight, and heading into the temple through the staircase that opens."
+    },
+    {
+      "fused_score": 0.14953187704086301,
+      "bm25_score": 0.0,
+      "dense_score": 0.2136169672012329,
+      "metadata": {
+        "chunk_index": 51,
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 3 Secrets",
+        "h2_title": "The Painted Realm and Zodiac Village"
+      },
+      "document": "After riding the giant turtle to the Bitter Lake, you'll land on the North Shore. If you turn back on yourself and head up the beach toward the cabin, you'll find an NPC in the water. This is Chen Loong and if you fight him and then collect the tonic he wants from Xu Dog, he'll give the Ruyi Scroll. This takes you to a completely different area in the Painted Realm called Zodiac Village. This is a hub where a number of the NPCs you've met will go, and you can even **unlock the ability to upgrade armor**."
+    },
+    {
+      "fused_score": 0.14842370748519895,
+      "bm25_score": 0.0,
+      "dense_score": 0.21203386783599854,
+      "metadata": {
+        "h1_title": "Wind Chime",
+        "chunk_index": 3,
+        "source_file": "269.Wind_Chime.md"
+      },
+      "document": "Curios in Black Myth: Wukong can't be upgraded, so you can't increase their power or potency. Therefore, you will want to switch to other Curios items to better fit your build as you play. This can be done at any point from the Equipment menu."
+    },
+    {
+      "fused_score": 0.09193679229473074,
+      "bm25_score": 0.30645597431576915,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "321.Wind_Tamer.md",
+        "h1_title": "Wind Tamer",
+        "chunk_index": 3
+      },
+      "document": "Vessels are so strong by default that they can completely change how you approach fights, or get you through really tough, tight battles. There are only a few of them in the game, however. Finding Black Myth: Wukong's secrets and killing some of the Black Myth: Wukong secret bosses will lead you to them."
+    },
+    {
+      "fused_score": 0.09193679229473074,
+      "bm25_score": 0.30645597431576915,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "322.Weaver's_Needle.md",
+        "h1_title": "Weaver's Needle",
+        "chunk_index": 3
+      },
+      "document": "Vessels are strong by default, so much so that they can completely change how you approach fights, or get you through hard fights. There are only a few of them in the game, however. Finding Black Myth: Wukong's secrets and killing some of the Black Myth: Wukong secret bosses will lead you to them. They can't be upgraded."
+    },
+    {
+      "fused_score": 0.08020078111545775,
+      "bm25_score": 0.26733593705152586,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "326.Old_Gourd.md",
+        "h1_title": "Old Gourd",
+        "chunk_index": 2
+      },
+      "document": "Each sip from the Gourd will restore 33% of your maximum health by default with the Coconut Wine, and the Gourd has four uses by default."
+    },
+    {
+      "fused_score": 0.07338179036519706,
+      "bm25_score": 0.2446059678839902,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "326.Old_Gourd.md",
+        "h1_title": "Old Gourd",
+        "chunk_index": 8
+      },
+      "document": "As mentioned, you can't find the Old Gourd. It is given to you by default at the start of Chapter 1. It is provided alongside the default starting weapon in the game, as well as the basic equipment and gear set."
+    },
+    {
+      "fused_score": 0.0723564512825533,
+      "bm25_score": 0.24118817094184433,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "239.Default_Set.md",
+        "h1_title": "Default Set",
+        "chunk_index": 1
+      },
+      "document": "The Default set of Armor and Gear in Black Myth: Wukong consists of three pieces. It is basic, with no special stats or unique effects. The Default Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.06663729184958436,
+      "bm25_score": 0.2221243061652812,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "239.Default_Set.md",
+        "h1_title": "Default Set",
+        "chunk_index": 4
+      },
+      "document": "Additionally, the Default Set of Armor and Gear can't be crafted, as it is the starting armor in the game."
+    },
+    {
+      "fused_score": 0.059407909335555245,
+      "bm25_score": 0.19802636445185082,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "h1_title": "Black Wind Cave Walkthrough",
+        "h2_title": "Yaoguai King Boss Fight - Black Bear Guai",
+        "chunk_index": 64
+      },
+      "document": "Note that you do actually have the ability to change your decision later, in the Reignite the Sparks Menu, you’ll just need to move to the Relic Tab."
+    },
+    {
+      "fused_score": 0.053200879036822406,
+      "bm25_score": 0.1773362634560747,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "319.Vessels.md",
+        "h1_title": "Vessels",
+        "chunk_index": 2
+      },
+      "document": "The passive ability usually provides a general stat boost in an area, while the active ability can be activated to provide a much stronger buff that can change the tide of a fight."
+    },
+    {
+      "fused_score": 0.052111931977986005,
+      "bm25_score": 0.17370643992662002,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "149.Supreme_Celestial_Inspector_.md",
+        "h1_title": "Supreme Celestial Inspector",
+        "h2_title": "How to Find the Supreme Celestial Inspector",
+        "h3_title": "Yaoguai Chief - Supreme Inspector",
+        "chunk_index": 12
+      },
+      "document": "The biggest change from here on out is that it introduces a fiery unicycle into the mix. This will make it easier for him to move around the arena, but he'll also kick it out and send this to attack you independently. When this is introduced, he'll be able to burn you."
+    },
+    {
+      "fused_score": 0.05193454973274167,
+      "bm25_score": 0.17311516577580557,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "339.Coconut_Wine.md",
+        "h1_title": "Coconut Wine",
+        "chunk_index": 1
+      },
+      "document": "Coconut Wine is the default drink in Black Myth: Wukong, so it can't be found. It is given to you at the start of Chapter 1. Compared to the other Drinks in the game, it offers the most basic buff, but arguably the best for the Gourds."
+    },
+    {
+      "fused_score": 0.05006251369638567,
+      "bm25_score": 0.1668750456546189,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "108.Yellowbrow.md",
+        "h1_title": "Yellowbrow",
+        "h2_title": "Yellowbrow Boss Fight and Guide",
+        "chunk_index": 9
+      },
+      "document": "Yellowbrow chiefly attacks with a large spiked mace while he holds his magic seedbag in the other hand. Be incredibly wary of his weapon, as it has the ability to change its shape, and he can extend the handle at will both in size, length, and flexibility."
+    },
+    {
+      "fused_score": 0.05006251369638567,
+      "bm25_score": 0.1668750456546189,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "320.Fireproof_Mantle.md",
+        "h1_title": "Fireproof Mantle",
+        "chunk_index": 1
+      },
+      "document": "The Fireproof Mantle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you powerful, active abilities that completely change combat for a brief moment, enhancing your power, defense, and more."
+    },
+    {
+      "fused_score": 0.04898681259660579,
+      "bm25_score": 0.16328937532201931,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "107.Non-Pure.md",
+        "h1_title": "Non-Pure",
+        "h2_title": "Where to Find Non-Pure",
+        "h3_title": "Non-Pure Miniboss Fight and Guide",
+        "chunk_index": 14
+      },
+      "document": "Watch his movements carefully to see if he goes back to his default positioning. If he comes out of the jump attack by pulling his blade around with him, he'll follow up with two spinning slashes that need to be avoided to deflected to stop him in his tracks."
+    },
+    {
+      "fused_score": 0.04898681259660579,
+      "bm25_score": 0.16328937532201931,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "333.Immortal_Blessing_Gourd.md",
+        "h1_title": "Immortal Blessing Gourd",
+        "chunk_index": 1
+      },
+      "document": "The Immortal Blessing Gourd is one of the strongest Gourds in Black Myth: Wukong, with one of the most unique abilities out of the entire range of them. Due to its strength, and the fact it has 8 uses by default, the Immortal Blessing Gourd can't be upgraded."
+    },
+    {
+      "fused_score": 0.0480772126869218,
+      "bm25_score": 0.16025737562307266,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "339.Coconut_Wine.md",
+        "h1_title": "Coconut Wine",
+        "chunk_index": 2
+      },
+      "document": "With the Coconut Wine equipped, you will restore 33% of your maximum health with each Gourd use by default. However, as with all Drinks, the potency of this can be increased by finding the Awoken Wine Worm locations around each of the game's chapters. Our guide has all of their locations for you."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6913111090660096,
+      "bm25_score": 1.0,
+      "dense_score": 0.5590158700942993,
+      "metadata": {
+        "source_file": "196.How_to_Change_Default_Chinese_Text_to_English.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/88/Black_myth_wukong_.jpg",
+        "alt_text": "Black myth wukong .jpg"
+      },
+      "document": "This is a screenshot of a language settings menu, likely from a video game. The menu is primarily in Chinese and shows options to change the text and voice language. The \"Voice Language\" (语音语言) setting is currently selected, with \"Simplified Chinese\" (简体中文) highlighted. Other available voice options include Traditional Chinese, English, Français, and Deutsch."
+    },
+    {
+      "fused_score": 0.2653877140083478,
+      "bm25_score": 0.36034858259842356,
+      "dense_score": 0.22469019889831543,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/81/Wukong_BlackLoong_3.jpg",
+        "alt_text": "Wukong BlackLoong 3.jpg"
+      },
+      "document": "This is a screenshot from a video game featuring a large, monstrous creature with a dark, beastly face, identified by the on-screen text as \"Black Loong.\" The creature is in a dynamic pose, surrounded by crackling white lightning and glowing particles against a hazy, orange-brown background. A vertical banner with Chinese characters is also visible on the left."
+    },
+    {
+      "fused_score": 0.2573964836619843,
+      "bm25_score": 0.31975388607136057,
+      "dense_score": 0.23067188262939453,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/ba/Tonifying_Decoction_.jpg",
+        "alt_text": "Tonifying Decoction .jpg"
+      },
+      "document": "A close-up image shows a single, creased sheet of paper with a torn right edge. The paper is inscribed with vertical columns of East Asian characters, likely Chinese, within a printed border. The large characters on the right, \"益氣膏\" (Yì Qì Gāo), suggest the name of a medicinal ointment, while the smaller text mentions an ingredient, \"甘草\" (Gān Cǎo), which is licorice root."
+    },
+    {
+      "fused_score": 0.24999673732973962,
+      "bm25_score": 0.207353802815339,
+      "dense_score": 0.2682722806930542,
+      "metadata": {
+        "source_file": "409.Blood_of_the_Iron_Bull.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c8/Guangmo.jpg",
+        "alt_text": "Guangmo.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a dark, misty forest. A large, dark-skinned humanoid character named Guangmou, holding a bow, is shown speaking. Subtitles display his dialogue: \"please pass this message to my master:\". His name is also written in Chinese characters (广谋) on the screen."
+    },
+    {
+      "fused_score": 0.21798013216000836,
+      "bm25_score": 0.1790033501301223,
+      "dense_score": 0.23468446731567383,
+      "metadata": {
+        "source_file": "309.Azure_Dust.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/47/Azure_Dust.jpg",
+        "alt_text": "Azure Dust.jpg"
+      },
+      "document": "This is a screenshot from a video game displaying information about a spell called \"Azure Dust.\" The spell's description explains that it transforms the user into a \"rock guai,\" which is immune to \"all Four Banes\" and builds up \"Might\" when hit. The screen features a hexagonal icon with a Chinese character (石, meaning rock or stone) and a controller prompt to \"Confirm.\""
+    },
+    {
+      "fused_score": 0.19639226078728733,
+      "bm25_score": 0.6546408692909578,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1e/Wukong_Sahali_22.jpg",
+        "alt_text": "Wukong Sahali 22.jpg"
+      },
+      "document": "This is a screenshot, likely from a video game, set in a vast, arid landscape. A character in ornate armor, seen from behind, looks towards a tall, multi-tiered pagoda in the distance. On-screen text in both English and Chinese identifies the location as the \"Kingdom of Sahāli.\""
+    },
+    {
+      "fused_score": 0.18602409450595733,
+      "bm25_score": 0.6200803150198578,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "22.Pagoda_Realm_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1b/Wukong_Pagoda_1.jpg",
+        "alt_text": "Wukong Pagoda 1.jpg"
+      },
+      "document": "A low-angle shot captures a colossal, dark, and intricately carved pagoda situated within a deep, rocky canyon under an overcast sky. The structure is adorned with numerous silhouetted statues. The image is labeled with the English text \"Pagoda Realm\" and the Chinese characters \"浮屠界\"."
+    },
+    {
+      "fused_score": 0.17723190188407897,
+      "bm25_score": 0.0,
+      "dense_score": 0.25318843126296997,
+      "metadata": {
+        "alt_text": "Tips and Tricks \\(5\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/58/Tips_and_Tricks_%285%29.png",
+        "source_file": "2.Essential_Tips_and_Tricks-1.md"
+      },
+      "document": "This is a screenshot from a video game, showing an interaction menu with a character named \"Shen Monkey.\" The menu provides several options: \"Upgrade Gourds,\" \"Upgrade Drinks,\" \"Brew,\" \"Store,\" and \"Leave.\" In the background, a large, dark-furred, monkey-like creature is sitting on a mat in a dimly lit setting next to several large jars."
+    },
+    {
+      "fused_score": 0.17575201988220213,
+      "bm25_score": 0.0,
+      "dense_score": 0.25107431411743164,
+      "metadata": {
+        "alt_text": "Wukong NewShop.jpg",
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c3/Wukong_NewShop.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing an interaction with a character named \"Shen Monkey.\" The monkey-like creature is sitting in a dimly lit, rustic environment next to large pots. A menu on the left provides several options: \"Upgrade Gourds,\" \"Upgrade Drinks,\" \"Brew,\" \"Store,\" and \"Leave,\" with the \"Brew\" option currently highlighted."
+    },
+    {
+      "fused_score": 0.1706518530845642,
+      "bm25_score": 0.0,
+      "dense_score": 0.24378836154937744,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "alt_text": "Wukong KeeperUpdate.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/ca/Wukong_KeeperUpdate.jpg"
+      },
+      "document": "This is a screenshot of a video game menu set in a location called the \"Grand Chamber\" within the \"Ancient Guanyin Temple.\" The player has highlighted the \"Store\" option from a list of actions, which has opened a sub-menu with \"Buy\" and \"Sell\" choices. The \"Buy\" option is currently selected, and a description indicates that \"Will\" is the resource used to acquire goods."
+    },
+    {
+      "fused_score": 0.16455049514770506,
+      "bm25_score": 0.0,
+      "dense_score": 0.23507213592529297,
+      "metadata": {
+        "source_file": "212.How_to_Find_the_Five_Skandhas_and_Unlock_a_Secret_Boss_.md",
+        "alt_text": "Five Skandhas .png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2e/Five_Skandhas_.png"
+      },
+      "document": "This is a screenshot from a video game showing a player character in ornate armor interacting with an anthropomorphic dog-like NPC named Xu Dog in a forest. An on-screen menu presents several interaction options, including \"Request Medicine,\" \"Make Medicines,\" and \"Store.\" Dialogue from Xu Dog is displayed at the bottom, reading, \"'Mine eyes doth see the Dao from the confines of my abode.' Greetings, brave one!\""
+    },
+    {
+      "fused_score": 0.1623974084854126,
+      "bm25_score": 0.0,
+      "dense_score": 0.2319962978363037,
+      "metadata": {
+        "source_file": "2.Essential_Tips_and_Tricks-1.md",
+        "alt_text": "Tips and Tricks \\(3\\).png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f8/Tips_and_Tricks_%283%29.png"
+      },
+      "document": "This is a screenshot of a video game menu for upgrading \"Spirits.\" The player has selected an \"Epic\" spirit named \"Guangmou.\" The menu displays the spirit's details, including its high Qi cost, its equipped effect (moderately increases Poison Damage and Poison Resistance), and a potential upgrade to reduce its Qi cost. The player has 2630 \"Will\" and can spend 1500 to \"Cultivate\" (upgrade) the spirit."
+    },
+    {
+      "fused_score": 0.15676109790802,
+      "bm25_score": 0.0,
+      "dense_score": 0.22394442558288574,
+      "metadata": {
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/66/Wukong_Bitter_22.jpg",
+        "alt_text": "Wukong Bitter 22.jpg"
+      },
+      "document": "This is a screenshot of a video game menu for a character named \"Yin Tiger,\" an anthropomorphic tiger warrior wearing armor and holding a large weapon. The player has navigated to the \"Craft\" section and has highlighted the \"Upgrade Armor\" option. Other visible menu choices include \"Craft Weapons,\" \"Craft Armor,\" \"Store,\" and \"Challenge.\""
+    },
+    {
+      "fused_score": 0.15328033566474913,
+      "bm25_score": 0.0,
+      "dense_score": 0.21897190809249878,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e0/Wukong_LowerHollow_40.jpg",
+        "alt_text": "Wukong LowerHollow 40.jpg"
+      },
+      "document": "This is a screenshot from a video game showing an intense combat scene in a courtyard with cherry blossom trees. A monkey-like warrior, presumably the player character, is in a low stance facing a large, pig-like enemy named Zhu Bajie. The enemy is surrounded by a cloud of blue energy and flying debris, suggesting a powerful attack or impact. Subtitles at the bottom of the screen show Zhu Bajie saying, \"Darn it! Did you see all of that? You think I'm a bad joke, don't you?\". The image includes various user interface elements, such as health bars and ability icons."
+    },
+    {
+      "fused_score": 0.1528136610984802,
+      "bm25_score": 0.0,
+      "dense_score": 0.21830523014068604,
+      "metadata": {
+        "source_file": "63.Guangmou.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/11/Wukong_Bamboo_31.jpg",
+        "alt_text": "Wukong Bamboo 31.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, capturing a combat scene in a lush, rocky environment. The player character is mid-attack against an enemy named \"Guangmou,\" whose health bar is visible at the bottom of the screen. On the left, an on-screen tutorial displays a list of combat moves, including \"Light Attack 'Moon Dance'\" and \"Heavy Attack 'Moon Chase',\" with their corresponding controller inputs."
+    },
+    {
+      "fused_score": 0.14904721975326538,
+      "bm25_score": 0.0,
+      "dense_score": 0.21292459964752197,
+      "metadata": {
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b2/Wukong_Snowhill_8.jpg",
+        "alt_text": "Wukong Snowhill 8.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a snowy, mountainous landscape with traditional East Asian architecture in the background. In the center, a player character is engaged in combat with a large, grey-skinned humanoid monster wielding a heavy, bladed club. The game's user interface is visible, displaying health bars, ability icons, and a notification that a \"New Lesser Yaoguai Anecdote\" has been recorded."
+    },
+    {
+      "fused_score": 0.14672269225120543,
+      "bm25_score": 0.0,
+      "dense_score": 0.20960384607315063,
+      "metadata": {
+        "alt_text": "Wukong Bitter 9.jpg",
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7a/Wukong_Bitter_9.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a battle in a body of water. A player character confronts a colossal, tentacled monster named \"Chen Loong,\" whose spiky tentacles rise from the water, crackling with lightning. The setting is a snowy, mountainous landscape with East Asian-style architecture in the background. Subtitles at the bottom read, \"To the deepest trench I dive!\""
+    },
+    {
+      "fused_score": 0.14602528810501098,
+      "bm25_score": 0.0,
+      "dense_score": 0.20860755443572998,
+      "metadata": {
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e7/Zodiac_Village_%2819%29.png",
+        "alt_text": "Zodiac Village \\(19\\).png"
+      },
+      "document": "This is a screenshot from a video game, showing a player character in ornate red and blue armor facing a large, monstrous creature in a dark, watery environment. The creature, partially submerged, has a long, curved tail. A dialogue box at the bottom of the screen identifies the creature as \"Chen Loong\" and displays the text, \"I've got this rake and I've got me!\". The game's user interface, including health bars and ability icons, is also visible."
+    },
+    {
+      "fused_score": 0.14529709219932554,
+      "bm25_score": 0.0,
+      "dense_score": 0.2075672745704651,
+      "metadata": {
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b4/Zodiac_Village_%2836%29.png",
+        "alt_text": "Zodiac Village \\(36\\).png"
+      },
+      "document": "This is a screenshot from a video game showing a player character interacting with an anthropomorphic, dog-like character named \"Xu Dog.\" A menu is displayed on the left, offering options such as \"Request Medicine,\" \"Make Medicines,\" and \"Store,\" indicating that Xu Dog is a vendor or craftsman for medicinal items. The player character is seen from behind, wearing ornate armor and a horned mask."
+    },
+    {
+      "fused_score": 0.144198477268219,
+      "bm25_score": 0.0,
+      "dense_score": 0.20599782466888428,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/97/Non-White.jpg",
+        "source_file": "444.Non-White_Spirit.md",
+        "alt_text": "Non-White.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a scene in a dark, narrow passage with walls lined with what appear to be numerous statues or figures. In the center stands a large, bald, muscular character with reddish, mottled skin, glowing red eyes, and a wide grin. He is identified by the name \"Non-White\" and the Chinese characters \"不白\". Subtitles at the bottom quote him saying, \"The face of the Destined One? It will fit me just as well.\""
+    },
+    {
+      "fused_score": 0.1441459059715271,
+      "bm25_score": 0.0,
+      "dense_score": 0.20592272281646729,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_BlackLoong_11.jpg",
+        "source_file": "87.Black_Loong.md",
+        "alt_text": "Wukong BlackLoong 11.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character facing a large, monstrous enemy named \"Black Loong.\" The confrontation takes place in a desolate, rocky landscape with a ruined pagoda in the background. The game's user interface, including health bars and ability icons, is visible, and red arrows have been added to the image, pointing to different parts of the terrain."
+    },
+    {
+      "fused_score": 0.14347224235534667,
+      "bm25_score": 0.0,
+      "dense_score": 0.20496034622192383,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 46.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.1222050561652158,
+      "bm25_score": 0.40735018721738603,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "145.Top_Takes_Bottom,_Bottom_Takes_Top.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/28/Bishui_Cave_Walkthrough_%2818%29.png",
+        "alt_text": "Bishui Cave Walkthrough \\(18\\).png"
+      },
+      "document": "This is a screenshot from a video game set in a dark, cavernous environment. In the foreground, a large, muscular, horned warrior wearing a fierce mask lunges forward, holding an ornate, spiked shield. A second, similar warrior can be seen in the background. The image also features on-screen text in both English and Asian characters."
+    },
+    {
+      "fused_score": 0.10674932728006885,
+      "bm25_score": 0.35583109093356285,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/ca/Secret_Loong_Bosses_%2819%29.png",
+        "alt_text": "Secret Loong Bosses \\(19\\).png"
+      },
+      "document": "A close-up, rear-view shot of a large, fantastical humanoid creature with cyan-colored skin and prominent, coral-like growths on its head and shoulders. The creature stands in a bleak, misty landscape with a bare tree branch in the foreground. The image includes the text \"Cyan Loong\" and a vertical banner with Chinese characters in the upper left corner."
+    },
+    {
+      "fused_score": 0.10045272491462964,
+      "bm25_score": 0.33484241638209883,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/60/Wukong_Shigandang_2.jpg",
+        "alt_text": "Wukong Shigandang 2.jpg"
+      },
+      "document": "This is a digital image depicting a large, quadrupedal monster made of rock in a desolate, rocky landscape. The creature, identified by the on-screen text \"Shigandang\" and the corresponding Chinese characters \"石敢當\", has a formidable appearance with a body composed of fused stones and faces. The setting includes dry grass, bare trees, and rocky cliffs, with a structure visible in the background."
+    },
+    {
+      "fused_score": 0.09178996445291439,
+      "bm25_score": 0.3059665481763813,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e3/Wukong_BlackWind_1.jpg",
+        "alt_text": "Wukong BlackWind 1.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a character from behind holding a gnarled staff. The character stands before the dark entrance to a location identified by on-screen text as \"Black Wind Cave,\" with the name also displayed in Chinese characters (黑风洞). The cave is situated in a rocky, moss-covered environment, with a large tree whose branches, adorned with hanging paper talismans, extend over the entrance. A small, glowing green object is visible in the shadows to the right."
+    },
+    {
+      "fused_score": 0.07997210282189778,
+      "bm25_score": 0.2665736760729926,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/47/Enhanced_Tiger_Subduing_Pellets_.jpg",
+        "alt_text": "Enhanced Tiger Subduing Pellets .jpg"
+      },
+      "document": "A short, clear, and informative English summary of the image:\n\nA glossy, dark-colored, double-gourd vase is set against a dim background. The vase is adorned with a coppery-colored, ribbon-like design tied around its center. An orange, folded object is placed in the opening at the top."
+    },
+    {
+      "fused_score": 0.0726798838494634,
+      "bm25_score": 0.24226627949821136,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5c/Fire_Bellflower_.jpg",
+        "alt_text": "Fire Bellflower .jpg"
+      },
+      "document": "A short, clear, and informative English summary of the image:\n\nIn a dimly lit setting, two glowing, cone-shaped objects are presented on a piece of light brown paper. Each object consists of a red sphere enclosed within a cage-like structure of fine, branching filaments that are red at the base and yellow at the pointed tip."
+    },
+    {
+      "fused_score": 0.0666012533786078,
+      "bm25_score": 0.22200417792869265,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "319.Vessels.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/af/Wind_Tamer_.jpg",
+        "alt_text": "Wind Tamer .jpg"
+      },
+      "document": "A close-up, low-key photograph shows an ornate, spherical metal object hanging from a chain against a dark background. The object is decorated with intricate pierced patterns and features a prominent Chinese character, \"shòu\" (壽), meaning longevity, on its reflective surface."
+    },
+    {
+      "fused_score": 0.06477072900264692,
+      "bm25_score": 0.2159024300088231,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0c/Wukong_YellowFlower_59.jpg",
+        "alt_text": "Wukong YellowFlower 59.jpg"
+      },
+      "document": "A warrior-like figure, seen from behind, stands in the courtyard of an East Asian temple, facing a large, imposing being with massive, feathered wings. The winged figure is adorned in ornate gold and red armor and stands before the temple's entrance, which features a sign with Chinese characters."
+    },
+    {
+      "fused_score": 0.06357082187306017,
+      "bm25_score": 0.21190273957686723,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "145.Top_Takes_Bottom,_Bottom_Takes_Top.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/af/Bishui_Cave_Walkthrough_%2822%29.png",
+        "alt_text": "Bishui Cave Walkthrough \\(22\\).png"
+      },
+      "document": "A short, clear, and informative English summary of the image:\n\nIn a dimly lit, cavernous environment, a character wearing a conical hat and holding a large staff stands on dark, rocky ground. Before the character is a massive, ornate golden sphere covered in intricate patterns and large spikes. Sparks and a faint glow emanate from the base of the sphere. In the background, stone structures and a red, fiery glow are visible in the darkness."
+    },
+    {
+      "fused_score": 0.060606340988555135,
+      "bm25_score": 0.20202113662851712,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "457.Snake_Herbalist_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8a/Snake_Herbalist_pic.jpg",
+        "alt_text": "Snake Herbalist pic.jpg"
+      },
+      "document": "This is a screenshot from a video game, capturing a combat scene in a forest setting. The central character, wearing green, organic-looking armor, is surrounded by a green aura. The game's user interface is visible, showing health bars and ability icons at the bottom of the screen, along with a glowing golden Chinese character (定) on the right."
+    },
+    {
+      "fused_score": 0.059086764370385854,
+      "bm25_score": 0.19695588123461952,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/30/Black-myth-wukong-celestial-registry-tablet.jpg",
+        "alt_text": "Black-myth-wukong-celestial-registry-tablet.jpg"
+      },
+      "document": "A close-up photograph shows a fragment of an ancient, greenish, rectangular tablet against a black background. The main face is engraved with a large, intricate, stylized character filled with red pigment, resembling a form of Chinese seal script. Smaller, darker characters are also visible on the surface. The artifact appears weathered and is broken at one corner."
+    },
+    {
+      "fused_score": 0.057641524299263,
+      "bm25_score": 0.1921384143308767,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/43/Wukong_Sahali_27.jpg",
+        "alt_text": "Wukong Sahali 27.jpg"
+      },
+      "document": "This is a screenshot, likely from a video game, featuring a giant, insect-like monster named \"Fuban.\" The creature has a hard, brown exoskeleton, a large horn on its head, and sharp, red-tipped claws. It stands in a vast, dusty desert with ancient ruins and a crumbling tower visible in the background. An emblem with Chinese characters is displayed in the upper right corner."
+    },
+    {
+      "fused_score": 0.05610247238447172,
+      "bm25_score": 0.1870082412815724,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "9.Bamboo_Grove_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1b/Wukong_Bamboo_37.jpg",
+        "alt_text": "Wukong Bamboo 37.jpg"
+      },
+      "document": "This is a screenshot of a video game's upgrade menu. A character on the right is holding a glowing gourd, which has just been upgraded. The on-screen text indicates that a \"Medicine Gourd\" has been improved, increasing its number of uses from five to six."
+    }
+  ]
+}

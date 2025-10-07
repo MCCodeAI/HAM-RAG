@@ -1,0 +1,35 @@
+Q:
+Can you give a introduction to Apramana Bat in Black Myth: Wukong?
+
+A:
+# Apramana Bat in Black Myth: Wukong
+
+The Apramana Bat is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Apramana Bat offers up its Spirit for you to absorb, allowing you to use some of its powers for a short time.
+
+![Apramana Bat](https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b3/Apramana_bat_1.jpg)
+
+The Apramana Bat can be found along the North Shore of the Bitter Lake, near the skeletal remains of a great snake. To defeat the Apramana Bat, you will need to use a combination of attacks and strategies. The bat is a larger gold variant of the lesser Apramana Bats you've encountered, and while some moves will be similar, this boss can dish out damage quickly while remaining frustratingly out of reach.
+
+![Apramana Bat Miniboss Fight](https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/53/Wukong_Bitter_42.jpg)
+
+When on the ground, the Apramana Bat can slam its wings down, creating a huge gust of cold air that will billow out for an extended period. Evade this by dodging and sprinting to the side so you can perform a flank attack. It can also charge up its wings by twisting its body, and will launch into two or three spin attacks by waving its wings around in a vortex as it flies at you several times.
+
+![Apramana Bat's Aerial Attacks](https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b2/Wukong_Bitter_38.jpg)
+
+Once it's tired of staying on the ground, it will often spread its wings wide to create another gust of freezing wind in a huge radius as it propels itself back into the air, where it can perform a number of attacks. Its most common attack in the air is spreading its wings wide before beating them together, creating a cross slash projectile down at your location that requires some quick dodging.
+
+![Apramana Bat's Cross Slash Projectile](https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b2/Wukong_Bitter_38.jpg)
+
+If you see its legs extend upwards (similar to the lesser variants) it's preparing to slam down its talons on you in a quick downward slam. However, deflecting with Rock Solid will send it flying backward, only to topple out of the sky and provide you a moment to sprint over and retaliate.
+
+![Apramana Bat's Downward Slam](https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/13/Wukong_Bitter_35.jpg)
+
+After defeating the Apramana Bat, you will gain a journal entry, experience, and some materials for your victory, but the Apramana Bat itself will retreat, and fly off into the distance. This won't be the last you see of it...
+
+![Apramana Bat's Retreat](https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f7/Wukong_Bitter_39.jpg)
+
+The Apramana Bat Spirit allows you to take the form of the bat, launching yourself up into the air and beating your wings, creating an X-shaped slice of frosty air to damage your target with. This can potentially freeze the target solid if you've dealt enough frost damage beforehand.
+
+![Apramana Bat Spirit](https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9f/Apramana_Bat_Power.jpg)
+
+The Apramana Bat Spirit is a powerful tool in your arsenal, and can be used to great effect in combat. With its ability to deal frost damage and potentially freeze enemies solid, it can be a game-changer in tough battles.

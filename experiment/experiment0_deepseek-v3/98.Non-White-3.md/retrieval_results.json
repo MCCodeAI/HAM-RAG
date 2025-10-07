@@ -1,0 +1,856 @@
+{
+  "question": "Can you give a introduction to Non-White in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "deepseek-v3"
+  },
+  "filename": "98.Non-White-3.md",
+  "difficulty": "3",
+  "doc_difficulty": "3",
+  "text_results": [
+    {
+      "fused_score": 0.7685182332992553,
+      "bm25_score": 1.0,
+      "dense_score": 0.6693117618560791,
+      "metadata": {
+        "source_file": "440.Non-White_Spirit.md",
+        "h1_title": "Non-White Spirit",
+        "chunk_index": 1
+      },
+      "document": "**Non-White** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Non-White offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about Non-White, including where to find him, how to defeat him, and what power his Spirit gives you."
+    },
+    {
+      "fused_score": 0.6783196708806147,
+      "bm25_score": 0.7651014795726504,
+      "dense_score": 0.6411274671554565,
+      "metadata": {
+        "source_file": "98.Non-White.md",
+        "h1_title": "Non-White",
+        "chunk_index": 1
+      },
+      "document": "Non-White is a required miniboss fight, and one of Yellowbrow's four disciples that you can encounter in Chapter 3 of Black Myth Wukong. This Yaoguai Chief is sent to block your progress into the Valley of Ecstasy, but you'll need to fight him twice to defeat this foe."
+    },
+    {
+      "fused_score": 0.6112019560334263,
+      "bm25_score": 0.6938227883965367,
+      "dense_score": 0.5757930278778076,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "h1_title": "Things Black Myth Wukong Doesn't Tell You",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong comes with an in-game journal with some hints and tips but even if you read the know-how and wisdom sections, there’s plenty that the game lets you figure out on your own. To give you a helping hand, here are some things that Black Myth: Wukong doesn’t tell you."
+    },
+    {
+      "fused_score": 0.42811185121536255,
+      "bm25_score": 0.0,
+      "dense_score": 0.6115883588790894,
+      "metadata": {
+        "chunk_index": 3,
+        "source_file": "423.Spirit_Locations.md",
+        "h1_title": "Spirit Locations"
+      },
+      "document": "Black Myth: Wukong Spirits"
+    },
+    {
+      "fused_score": 0.4201825141906738,
+      "bm25_score": 0.0,
+      "dense_score": 0.6002607345581055,
+      "metadata": {
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "chunk_index": 1,
+        "h1_title": "Forest of Wolves Walkthrough"
+      },
+      "document": "Black Myth: Wukong's Chapter 1 begins with a prologue that takes place during a pivotal scene in the story of the Monkey King, Sun Wukong. Below you'll find a guide to the tutorial, and for the first major area of Black Wind Mountain: The Forest of Wolves, as well as how to defeat its many bosses that include the Bullguard, Gaugnzhi and Yaoguai King Lingxuzi."
+    },
+    {
+      "fused_score": 0.4140462338924408,
+      "bm25_score": 0.0,
+      "dense_score": 0.591494619846344,
+      "metadata": {
+        "chunk_index": 3,
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong Guide"
+      },
+      "document": "Welcome to IGN's Guide to Black Myth: Wukong, an Action RPG by developer Game Science set in the ancient realm of the classic Chinese tale, Journey to the West. As a Monkey Warrior destined to follow in the footsteps of the legendary Sun Wukong, you'll journey across ancient China and face off against countless fearsome Yaoguai creatures."
+    },
+    {
+      "fused_score": 0.40770893096923827,
+      "bm25_score": 0.0,
+      "dense_score": 0.5824413299560547,
+      "metadata": {
+        "h2_title": "Walkthrough",
+        "source_file": "1.black-myth-wukong.md",
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "chunk_index": 8
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.39636396169662474,
+      "bm25_score": 0.0,
+      "dense_score": 0.5662342309951782,
+      "metadata": {
+        "chunk_index": 3,
+        "h1_title": "Sandgate Village Walkthrough",
+        "source_file": "14.Sandgate_Village_Walkthrough.md"
+      },
+      "document": "In Black Myth Wukong’s second chapter, you’ll leave behind the forests of Black Wind Mountain for the dry sands of the Yellow Wind Ridge. An energetic (yet headless) man playing a Chinese lute (known as a sanxian) will set the stage for this realm, and helpfully revive our Destined One from becoming a pincushion full of arrows."
+    },
+    {
+      "fused_score": 0.3947845697402954,
+      "bm25_score": 0.0,
+      "dense_score": 0.5639779567718506,
+      "metadata": {
+        "h2_title": "Beginner's Guide and Getting Started",
+        "h1_title": "Black Myth: Wukong Wiki Sections",
+        "source_file": "1.black-myth-wukong.md",
+        "chunk_index": 5
+      },
+      "document": "Black Myth: Wukong throws you into the action with only a brief tutorial. So, to help you understand some of the gameplay mechanics and features, we've compiled a list of handy beginner tips and tricks, as well as things that the game doesn't explain to you."
+    },
+    {
+      "fused_score": 0.3947690069675445,
+      "bm25_score": 0.0,
+      "dense_score": 0.5639557242393494,
+      "metadata": {
+        "h1_title": "How to Change Default Chinese Text to English",
+        "source_file": "196.How_to_Change_Default_Chinese_Text_to_English.md",
+        "chunk_index": 1
+      },
+      "document": "Black Myth Wukong was created by a Chinese development team, and it appears that some users have reported the game defaulting to Chinese text when first loading it up. This page explains how to change Chinese text to English in Black Myth Wukong."
+    },
+    {
+      "fused_score": 0.39202023744583125,
+      "bm25_score": 0.0,
+      "dense_score": 0.5600289106369019,
+      "metadata": {
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "h1_title": "Snowhill Path Walkthrough",
+        "chunk_index": 3
+      },
+      "document": "In Black Myth Wukong's third chapter, the Destined One will travel far from the arid deserts to the snowy mountaintops of The New West, where you'll spy an odd character masquerading as a statue."
+    },
+    {
+      "fused_score": 0.38671191334724425,
+      "bm25_score": 0.0,
+      "dense_score": 0.5524455904960632,
+      "metadata": {
+        "source_file": "45.Endings_Explained.md",
+        "h1_title": "Endings Explained",
+        "chunk_index": 2,
+        "h2_title": "The Story So Far"
+      },
+      "document": "Black Myth: Wukong begins with Wukong fighting Erlang, The Sacred Divinity, and the Heavenly Kings. Despite putting up a good fight, Erlang and the kings are too strong, and Wukong runs off to the woods."
+    },
+    {
+      "fused_score": 0.38561826348304745,
+      "bm25_score": 0.0,
+      "dense_score": 0.5508832335472107,
+      "metadata": {
+        "h1_title": "Non-White Spirit",
+        "chunk_index": 3,
+        "h2_title": "Non-White Location",
+        "source_file": "440.Non-White_Spirit.md"
+      },
+      "document": "Non-White is a boss you will encounter naturally as you progress through the story. After interacting with the Child Buddha, you will be tasked with finding and resonating with the four Buddha statues hidden around the area. Once you've done that, head up the steps at the back of the clearing to enter the cave system."
+    },
+    {
+      "fused_score": 0.3856143832206726,
+      "bm25_score": 0.0,
+      "dense_score": 0.5508776903152466,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Side Questlines",
+        "source_file": "47.Side_Questlines.md"
+      },
+      "document": "Black Myth Wukong features a small collection of characters and items that you can meet who have their own small Side Questlines that you can pursue independently of your main objective in each Chapter. These Questlines are not tracked, and can be easily missed if you don't explore each chapter thoroughly or miss out on speaking to particular characters or using a Key Item in the right place."
+    },
+    {
+      "fused_score": 0.38546885251998897,
+      "bm25_score": 0.0,
+      "dense_score": 0.55066978931427,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Walkthrough",
+        "source_file": "5.Walkthrough.md"
+      },
+      "document": "IGN's Walkthrough for Black Myth: Wukong will guide you through the legendary adventure of the Destined One, following in the footsteps of Sun Wukong and his Journey to the West, and features and in-depth walkthrough for every main chapter and region within, where to find treasure and gear, and how to seek out and defeat the many Yaoguai Bosses."
+    },
+    {
+      "fused_score": 0.38295782208442686,
+      "bm25_score": 0.0,
+      "dense_score": 0.5470826029777527,
+      "metadata": {
+        "h1_title": "Whiteclad Noble",
+        "chunk_index": 1,
+        "source_file": "64.Whiteclad_Noble.md"
+      },
+      "document": "The Whiteclad Noble is a required Character boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located at the end of the Bamboo Grove, he is not listed as a Yaoguai Boss, but is akin to a end-of-area Yaoguai King, and even has two boss phases you'll need to survive."
+    },
+    {
+      "fused_score": 0.3826824903488159,
+      "bm25_score": 0.0,
+      "dense_score": 0.5466892719268799,
+      "metadata": {
+        "source_file": "5.Walkthrough.md",
+        "chunk_index": 6,
+        "h2_title": "Chapter 1 - Black Cloud, Red Fire",
+        "h1_title": "Walkthrough"
+      },
+      "document": "Chapter 1 of Black Myth: Wukong takes place in the deep forests of Black Wind Mountain, ruled by a fierce Black Wind King, and is where the Destined One's journey begins."
+    },
+    {
+      "fused_score": 0.3810044229030609,
+      "bm25_score": 0.0,
+      "dense_score": 0.5442920327186584,
+      "metadata": {
+        "source_file": "5.Walkthrough.md",
+        "h1_title": "Walkthrough",
+        "chunk_index": 2
+      },
+      "document": "In Black Myth: Wukong, you'll need to trek across deadly regions divided up by chapters that you can freely travel between once unlocking Shrines to rest at. Between these shrines you'll have to fight against deadly Yaoguai creatures, and uncover both optional and required Yaoguai Chief \"minibosses\" and Yaoguai King bosses at the end of each region. Every area is also home to many secrets, including treasures, characters and hidden questlines, and even secret bosses."
+    },
+    {
+      "fused_score": 0.37880439758300777,
+      "bm25_score": 0.0,
+      "dense_score": 0.5411491394042969,
+      "metadata": {
+        "source_file": "2.Essential_Tips_and_Tricks.md",
+        "chunk_index": 1,
+        "h1_title": "Essential Tips and Tricks"
+      },
+      "document": "Black Myth: Wukong is a challenging action game with some RPG elements, and whether you consider yourself a combat expert or not, there's a lot of essential tips and tricks to learn as you follow in the footsteps of Sun Wukong. Below you'll find important tips for both exploration and combat to start you on the right foot."
+    },
+    {
+      "fused_score": 0.3781394958496094,
+      "bm25_score": 0.0,
+      "dense_score": 0.5401992797851562,
+      "metadata": {
+        "source_file": "177.Buddha's_Eyeball_Locations.md",
+        "h2_title": "Where to Use the Buddha's Eyeball in Black Myth: Wukong",
+        "chunk_index": 17,
+        "h1_title": "Buddha's Eyeball Locations"
+      },
+      "document": "**For more Black Myth: Wukong game help, check out:**"
+    },
+    {
+      "fused_score": 0.2640201139095731,
+      "bm25_score": 0.8800670463652436,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "440.Non-White_Spirit.md",
+        "h1_title": "Non-White Spirit",
+        "chunk_index": 2
+      },
+      "document": "* Non-White Location\n* Non-White Fight\n* Non-White Spirit"
+    },
+    {
+      "fused_score": 0.21804605278722722,
+      "bm25_score": 0.7268201759574241,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "All Hidden Trophies and Achievements in Black Myth: Wukong",
+        "h3_title": "Devoted Disciples",
+        "chunk_index": 160
+      },
+      "document": "**Defeat the Yoaguai Chiefs Non-White, Non-Able, Non-Pure, and Non-Void and collect their spirits.**"
+    },
+    {
+      "fused_score": 0.2052282291609102,
+      "bm25_score": 0.684094097203034,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "h1_title": "Valley of Ecstasy Walkthrough",
+        "h2_title": "Yaoguai Chief Miniboss Fight - Non-White (Round Two)",
+        "chunk_index": 37
+      },
+      "document": "When Non-White finally falls, you'll be able to claim the Non-White Spirit from him, and also make use of the **Meditation Spot** nearby to claim a free Skill Point."
+    },
+    {
+      "fused_score": 0.1946962830701951,
+      "bm25_score": 0.6489876102339837,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "445.Non-Pure_Spirit.md",
+        "h1_title": "Non-Pure Spirit",
+        "chunk_index": 1
+      },
+      "document": "**Non-Pure** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Non-Pure offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about Non-Pure, including where to find him, how to defeat him, and what power his Spirit gives you."
+    },
+    {
+      "fused_score": 0.1946962830701951,
+      "bm25_score": 0.6489876102339837,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "446.Non-Able_Spirit.md",
+        "h1_title": "Non-Able Spirit",
+        "chunk_index": 1
+      },
+      "document": "**Non-Able** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Non-Able offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about Non-Able, including where to find him, how to defeat him, and what power his Spirit gives you."
+    },
+    {
+      "fused_score": 0.1946962830701951,
+      "bm25_score": 0.6489876102339837,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "447.Non-Void_Spirit.md",
+        "h1_title": "Non-Void Spirit",
+        "chunk_index": 1
+      },
+      "document": "**Non-Void** is a foe that you will face off against in Black Myth: Wukong. Once defeated, Non-Void offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about Non-Void, including where to find him, how to defeat him, and what power his Spirit gives you."
+    },
+    {
+      "fused_score": 0.19214517030553416,
+      "bm25_score": 0.6404839010184472,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "321.Wind_Tamer.md",
+        "h1_title": "Wind Tamer",
+        "chunk_index": 1
+      },
+      "document": "The Wind Tamer is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.19214517030553416,
+      "bm25_score": 0.6404839010184472,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "322.Weaver's_Needle.md",
+        "h1_title": "Weaver's Needle",
+        "chunk_index": 1
+      },
+      "document": "Weaver's Needle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.19214517030553416,
+      "bm25_score": 0.6404839010184472,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "323.Plantain_Fan.md",
+        "h1_title": "Plantain Fan",
+        "chunk_index": 1
+      },
+      "document": "Plantain Fan is one of the Vessels you can find in Black Myth: Wukong. Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.18928353430997785,
+      "bm25_score": 0.6309451143665928,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "106.Non-Void.md",
+        "h1_title": "Non-Void",
+        "chunk_index": 1
+      },
+      "document": "Non-Void is an optional miniboss fight, and one of Yellowbrow's four disciples that you can encounter in Chapter 3 of Black Myth Wukong. The target of a Snow Fox's revenge and questline you can undertake, Non-Void hides within the New Thunderclap Temple."
+    },
+    {
+      "fused_score": 0.18928353430997785,
+      "bm25_score": 0.6309451143665928,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "258.Non-Pure_Set.md",
+        "h1_title": "Non-Pure Set",
+        "chunk_index": 1
+      },
+      "document": "The Non-Pure Set of Armor and Gear in Black Myth: Wukong consists of four Legendary pieces. It is high-end, mid-game gear with special stats and a Unique Effect. The Non-Pure Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.1891215639172276,
+      "bm25_score": 0.6304052130574254,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "300.White_Seashell_Waist_Chain.md",
+        "h1_title": "White Seashell Waist Chain",
+        "chunk_index": 1
+      },
+      "document": "The White Seashell Waist Chain is one of the many Curios items you can find in Black Myth: Wukong. Like the rest of these items, once found, it can be equipped from the Equipment menu."
+    },
+    {
+      "fused_score": 0.18490710520249234,
+      "bm25_score": 0.6163570173416412,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "350.Gall_Gem.md",
+        "h1_title": "Gall Gem",
+        "h2_title": "Black Myth: Wukong Gall Gem Location",
+        "chunk_index": 4
+      },
+      "document": "The Gall Gem Soak in Black Myth: Wukong can be found in Bamboo Grove \\- Marsh of White Mist Shrine in Black Wind Mountain after talking to the Shen Monkey Vendor upon freeing him from the enemy attacking him."
+    },
+    {
+      "fused_score": 0.183544800556752,
+      "bm25_score": 0.6118160018558401,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "h1_title": "Valley of Ecstasy Walkthrough",
+        "h2_title": "Yaoguai Chief Miniboss Fight - Non-White",
+        "chunk_index": 6
+      },
+      "document": "Non-White is a peculiar foe who attacks in haphazard fashion with his large thin blade. The most important thing to note is the smaller bar above his health bar: Non-White can use his blade to repeatedly block and parry your attacks, which can at times effectively give him a second health bar. Finding the right times to strike can be useful in circumventing his defenses, but you'll want to be wary of his frost and poison attacks. Stock up on both Antimiasma and Body-Warming medicine to deal with both scenarios should they arise."
+    },
+    {
+      "fused_score": 0.18176745210213563,
+      "bm25_score": 0.6058915070071188,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "351.Celestial_Lotus_Seeds.md",
+        "h1_title": "Celestial Lotus Seeds",
+        "h2_title": "Black Myth: Wukong Celestial Lotus Seeds Location",
+        "chunk_index": 4
+      },
+      "document": "The Celestial Lotus Seeds Soak in Black Myth: Wukong can be found in Bamboo Grove \\- Marsh of White Mist Shrine in Black Wind Mountain after talking to the Shen Monkey Vendor upon freeing him from the enemy attacking him."
+    },
+    {
+      "fused_score": 0.1797556560572329,
+      "bm25_score": 0.5991855201907763,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "479.Meditation_Spots.md",
+        "h1_title": "Meditation Spots",
+        "h2_title": "The New West Meditation Spots (Chapter 3)",
+        "h3_title": "The Track, Mindfulness Cliff Meditation Spot",
+        "chunk_index": 21
+      },
+      "document": "The Mindfulness Cliff Track leads you through several small cave entrances, some of which are more like cracks in the wall. Follow these small entrances until you reach a large arena with a Spirit called Non-White in it. Defeat Non-White and absorb his spirit before unlocking the Meditation Spot."
+    },
+    {
+      "fused_score": 0.1770320931349651,
+      "bm25_score": 0.5901069771165504,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "320.Fireproof_Mantle.md",
+        "h1_title": "Fireproof Mantle",
+        "chunk_index": 1
+      },
+      "document": "The Fireproof Mantle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you powerful, active abilities that completely change combat for a brief moment, enhancing your power, defense, and more."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6732590436935424,
+      "bm25_score": 1.0,
+      "dense_score": 0.5332272052764893,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.3843022002476294,
+      "bm25_score": 0.25286659058525807,
+      "dense_score": 0.4406317472457886,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/81/Wukong_BlackLoong_3.jpg",
+        "alt_text": "Wukong BlackLoong 3.jpg"
+      },
+      "document": "This is a screenshot from a video game featuring a large, monstrous creature with a dark, beastly face, identified by the on-screen text as \"Black Loong.\" The creature is in a dynamic pose, surrounded by crackling white lightning and glowing particles against a hazy, orange-brown background. A vertical banner with Chinese characters is also visible on the left."
+    },
+    {
+      "fused_score": 0.37606685161590575,
+      "bm25_score": 0.0,
+      "dense_score": 0.537238359451294,
+      "metadata": {
+        "alt_text": "Non-White.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/97/Non-White.jpg",
+        "source_file": "444.Non-White_Spirit.md"
+      },
+      "document": "This is a screenshot from a video game, showing a scene in a dark, narrow passage with walls lined with what appear to be numerous statues or figures. In the center stands a large, bald, muscular character with reddish, mottled skin, glowing red eyes, and a wide grin. He is identified by the name \"Non-White\" and the Chinese characters \"不白\". Subtitles at the bottom quote him saying, \"The face of the Destined One? It will fit me just as well.\""
+    },
+    {
+      "fused_score": 0.32812750339508057,
+      "bm25_score": 0.0,
+      "dense_score": 0.4687535762786865,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4c/Zodiac_Village_%289%29.png",
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "alt_text": "Zodiac Village \\(9\\).png"
+      },
+      "document": "A character with monkey-like features, dressed in ornate armor and a red and blue robe, stands on a snowy beach next to a turbulent sea. They are holding and looking at a large, unrolled scroll. The scene is viewed from over the shoulder of another character. Subtitles at the bottom read: \"The Painted Realm. A peaceful haven I built with my fellow deities.\""
+    },
+    {
+      "fused_score": 0.32503973245620726,
+      "bm25_score": 0.0,
+      "dense_score": 0.46434247493743896,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e0/Wukong_LowerHollow_40.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 40.jpg"
+      },
+      "document": "This is a screenshot from a video game showing an intense combat scene in a courtyard with cherry blossom trees. A monkey-like warrior, presumably the player character, is in a low stance facing a large, pig-like enemy named Zhu Bajie. The enemy is surrounded by a cloud of blue energy and flying debris, suggesting a powerful attack or impact. Subtitles at the bottom of the screen show Zhu Bajie saying, \"Darn it! Did you see all of that? You think I'm a bad joke, don't you?\". The image includes various user interface elements, such as health bars and ability icons."
+    },
+    {
+      "fused_score": 0.32277474403381345,
+      "bm25_score": 0.0,
+      "dense_score": 0.4611067771911621,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 46.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.32081596255302425,
+      "bm25_score": 0.0,
+      "dense_score": 0.45830851793289185,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/29/Wukong_Bamboo_25.jpg",
+        "alt_text": "Wukong Bamboo 25.jpg",
+        "source_file": "63.Guangmou.md"
+      },
+      "document": "This is a screenshot from a third-person video game set in a lush bamboo forest. The player character, a monkey-like figure with a tail and a staff on their back, is in a combat stance facing an enemy named \"Guangmou\" and a shadowy creature. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3195760726928711,
+      "bm25_score": 0.0,
+      "dense_score": 0.45653724670410156,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c8/Guangmo.jpg",
+        "alt_text": "Guangmo.jpg",
+        "source_file": "409.Blood_of_the_Iron_Bull.md"
+      },
+      "document": "This is a screenshot from a video game set in a dark, misty forest. A large, dark-skinned humanoid character named Guangmou, holding a bow, is shown speaking. Subtitles display his dialogue: \"please pass this message to my master:\". His name is also written in Chinese characters (广谋) on the screen."
+    },
+    {
+      "fused_score": 0.3184439122676849,
+      "bm25_score": 0.0,
+      "dense_score": 0.45491987466812134,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b0/Wukong_MindCliff_4.jpg",
+        "alt_text": "Wukong MindCliff 4.jpg",
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark, rocky cavern. The player character, seen from behind in the foreground, is facing an enemy labeled \"Non-White.\" The enemy, a bald figure in orange attire, is in a dynamic pose, wielding a glowing blue sword. The ground is made of stone paving, and the scene is framed by dark rock walls and rubble."
+    },
+    {
+      "fused_score": 0.312949001789093,
+      "bm25_score": 0.0,
+      "dense_score": 0.44707000255584717,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0a/Wukong_Mindcliff_21.jpg",
+        "alt_text": "Wukong Mindcliff 21.jpg",
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person action video game set in a snowy, rocky, temple-like environment. In the foreground, a character stands over a defeated enemy on a stone path, with a white and orange particle effect bursting from the point of impact. The game's user interface is visible, showing a health bar for the enemy, who is named \"Non-White,\" along with descriptions for a \"Light Attack 'Moon Dance'\" and a \"Heavy Attack 'Moon Chase'\"."
+    },
+    {
+      "fused_score": 0.3127001643180847,
+      "bm25_score": 0.0,
+      "dense_score": 0.44671452045440674,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d7/Wukong_Mindcliff_18.jpg",
+        "alt_text": "Wukong Mindcliff 18.jpg",
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game, capturing an intense boss battle in a dark, cavernous setting. The player is facing a large, monstrous enemy named \"Non-White,\" which has a dark, rocky or crystalline body with glowing orange and red sections. The screen is filled with motion blur and particle effects, indicating fast-paced action. Various user interface elements, including health bars, ability icons, and button prompts, are visible around the edges of the screen."
+    },
+    {
+      "fused_score": 0.31131286621093746,
+      "bm25_score": 0.0,
+      "dense_score": 0.444732666015625,
+      "metadata": {
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/51/Wukong_Snowhill_23.jpg",
+        "alt_text": "Wukong Snowhill 23.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game. The scene takes place in a snowy courtyard in front of a large, traditional East Asian-style building.\n\nIn the foreground, the player character, a monkey-like figure in a yellow tunic holding a staff, is viewed from behind. In the middle ground, a combat encounter is underway, featuring a large, muscular, shirtless enemy with a red health bar above his head. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.31102422475814817,
+      "bm25_score": 0.0,
+      "dense_score": 0.44432032108306885,
+      "metadata": {
+        "source_file": "5.Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/96/Walkthrough3.jpg",
+        "alt_text": "Walkthrough3.jpg"
+      },
+      "document": "A character with monkey-like features, seen from behind, stands on a snowy overlook gazing at a vast, wintry landscape. In the distance, a traditional East Asian-style building sits on the edge of a body of water, dwarfed by the towering, snow-covered mountains that dominate the background. Snow is falling lightly throughout the scene."
+    },
+    {
+      "fused_score": 0.30494969487190243,
+      "bm25_score": 0.0,
+      "dense_score": 0.43564242124557495,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/76/Wukong_LowerHollow_59.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 59.jpg"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, capturing a boss battle in a gloomy, cavernous setting. A large, black, amorphous monster named \"Zhu Bajie\" hovers menacingly over the player character. The game's user interface, showing health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.304628050327301,
+      "bm25_score": 0.0,
+      "dense_score": 0.43518292903900146,
+      "metadata": {
+        "alt_text": "Wukong Yellow 50.jpg",
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/69/Wukong_Yellow_50.jpg"
+      },
+      "document": "This is a screenshot from a video game, set in a rocky, cavernous area with large, weathered statues carved into the cliffside. An elderly man with white hair and a yellow robe, carrying gourds on his back, is speaking to a warrior in ornate armor who is seen from behind. Subtitles at the bottom of the screen indicate they are discussing a hidden treasure: \"a scale shed by the Old Loong King of Jing River upon his beheading.\""
+    },
+    {
+      "fused_score": 0.30352480411529537,
+      "bm25_score": 0.0,
+      "dense_score": 0.4336068630218506,
+      "metadata": {
+        "alt_text": "Wukong Snowhill 8.jpg",
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b2/Wukong_Snowhill_8.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a snowy, mountainous landscape with traditional East Asian architecture in the background. In the center, a player character is engaged in combat with a large, grey-skinned humanoid monster wielding a heavy, bladed club. The game's user interface is visible, displaying health bars, ability icons, and a notification that a \"New Lesser Yaoguai Anecdote\" has been recorded."
+    },
+    {
+      "fused_score": 0.303315269947052,
+      "bm25_score": 0.0,
+      "dense_score": 0.4333075284957886,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_LowerHollow_63.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 63.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a curved sword, is facing a large, black, boar-like creature with glowing eyes named \"Zhu Bajie\" in a dark, rocky, and wet environment. The user interface displays a tutorial for light and heavy attacks, along with the boss's health bar at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3003630995750427,
+      "bm25_score": 0.0,
+      "dense_score": 0.42909014225006104,
+      "metadata": {
+        "alt_text": "Wukong Wolves 47.jpg",
+        "source_file": "61.Lingxuzi.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a1/Wukong_Wolves_47.jpg"
+      },
+      "document": "This video game screenshot captures a confrontation between a player character and a large, bipedal beast covered in shaggy white fur. The character, seen from behind, wields a staff and is running on a stone path in an environment with East Asian architecture, including a pagoda and bamboo trees. The game's user interface, displaying health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.30001220703125,
+      "bm25_score": 0.0,
+      "dense_score": 0.4285888671875,
+      "metadata": {
+        "alt_text": "Five Skandhas .png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2e/Five_Skandhas_.png",
+        "source_file": "212.How_to_Find_the_Five_Skandhas_and_Unlock_a_Secret_Boss_.md"
+      },
+      "document": "This is a screenshot from a video game showing a player character in ornate armor interacting with an anthropomorphic dog-like NPC named Xu Dog in a forest. An on-screen menu presents several interaction options, including \"Request Medicine,\" \"Make Medicines,\" and \"Store.\" Dialogue from Xu Dog is displayed at the bottom, reading, \"'Mine eyes doth see the Dao from the confines of my abode.' Greetings, brave one!\""
+    },
+    {
+      "fused_score": 0.29996839761734007,
+      "bm25_score": 0.0,
+      "dense_score": 0.42852628231048584,
+      "metadata": {
+        "alt_text": "Wukong YellowLoong 13.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f6/Wukong_YellowLoong_13.jpg",
+        "source_file": "116.Yellow_Loong.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat scene in a dark, misty forest. The player character is facing a large, horned enemy named \"Yellow Loong,\" who is wielding a polearm and is surrounded by blue lightning. The game's user interface is visible, displaying the player's available items and special abilities."
+    },
+    {
+      "fused_score": 0.09673862074691898,
+      "bm25_score": 0.32246206915639664,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/95/Black-myth-wukong-amber-prayer-beads.jpg",
+        "alt_text": "Black-myth-wukong-amber-prayer-beads.jpg"
+      },
+      "document": "A bracelet made of spherical beads is arranged in a circle against a plain black background. Most of the beads are dark and glossy, with one contrasting bead that is opaque white and has a matte finish."
+    },
+    {
+      "fused_score": 0.09387846175383739,
+      "bm25_score": 0.31292820584612463,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d5/Wukong_BlackWind_10.jpg",
+        "alt_text": "Wukong BlackWind 10.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game, set in a dark, leaf-strewn clearing at night. The player's character is confronting a swirling vortex of dark energy and white light particles. An on-screen health bar identifies this entity as the \"Black Wind King,\" with a line of dialogue below it that reads, \"I am the Black Wind!\"."
+    },
+    {
+      "fused_score": 0.09225772689576044,
+      "bm25_score": 0.3075257563192015,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "377.Crafting_Materials.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f3/Black-myth-wukong-buddhas-left-hand.jpg",
+        "alt_text": "Black-myth-wukong-buddhas-left-hand.jpg"
+      },
+      "document": "A close-up photograph shows a sculpture of a pale, white hand with long, pointed black fingernails. The hand is resting on a gnarled, dark brown, wood-like structure that is mounted on a flat, circular base."
+    },
+    {
+      "fused_score": 0.08949417098676964,
+      "bm25_score": 0.29831390328923213,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Death.jpg",
+        "alt_text": "Wukong Death.jpg"
+      },
+      "document": "A figure with light-colored hair, dressed in black and gold attire, lies on their back in a dimly lit, rocky environment with reddish-brown earth. Small, white particles are floating around the figure's upper body."
+    },
+    {
+      "fused_score": 0.08949417098676964,
+      "bm25_score": 0.29831390328923213,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "319.Vessels.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9e/Black-myth-wukong-plantain-fan.jpg",
+        "alt_text": "Black-myth-wukong-plantain-fan.jpg"
+      },
+      "document": "A close-up, artistic shot shows a dark, skeletal figure against a black background. The figure, which appears to be a torso with a skull-like head and a long, thin arm, is enveloped in swirling wisps of pale blue and white smoke."
+    },
+    {
+      "fused_score": 0.08674405711197342,
+      "bm25_score": 0.2891468570399114,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/62/Wukong_Bamboo_35.jpg",
+        "alt_text": "Wukong Bamboo 35.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a dark, forested environment. The player's character, armed with a staff, is on a rickety wooden bridge and is confronting a hostile, beast-like creature further ahead. The game's user interface, including health bars and ability icons, is visible, along with subtitles at the bottom that read, \"Come, come! Help a big brother and give them a drubbing!\""
+    },
+    {
+      "fused_score": 0.08325915578306108,
+      "bm25_score": 0.2775305192768703,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/70/Black-myth-wukong-auspicious-lantern.jpg",
+        "alt_text": "Black-myth-wukong-auspicious-lantern.jpg"
+      },
+      "document": "A close-up shot shows a globular, white paper lantern against a black background. The lantern features a dark, textured, diamond-shaped lattice frame and is suspended by a brown cord handle. A red character or design is visible on the right side of the lantern's surface."
+    },
+    {
+      "fused_score": 0.08181049075540245,
+      "bm25_score": 0.2727016358513415,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/be/Wukong_LowerHollow_9.jpg",
+        "alt_text": "Wukong LowerHollow 9.jpg"
+      },
+      "document": "This is a screenshot from a fantasy video game depicting a combat scene in a lush, mossy forest. A player character in armor is engaged in a close-quarters fight with a large, bipedal monster that has prominent, moth-like wings with black and white patterns. The creature, which has a white carapace, is wielding two long swords. The game's user interface, including health bars and ability icons, is visible around the edges of the screen."
+    },
+    {
+      "fused_score": 0.07942136568258167,
+      "bm25_score": 0.26473788560860556,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Yellow_35.jpg",
+        "alt_text": "Wukong Yellow 35.jpg"
+      },
+      "document": "This is a screenshot from a video game, set within the weathered stone courtyard of a temple or ruin. In the center, a warrior with monkey-like features, clad in ornate armor and holding a staff, stands ready. To the right, a large, anthropomorphic pig-like creature sits on the ground. The background is dominated by a massive, carved statue and walls filled with smaller figures in niches. Subtitles at the bottom read, \"It's the right time now. I'm taking it to the right place to give it a try.\""
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.0730767173378575,
+      "bm25_score": 0.24358905779285836,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "21.Snowhill_Path_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/87/Wukong_Snowhill_40.jpg",
+        "alt_text": "Wukong Snowhill 40.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a dramatic battle in a vast, frozen, mountainous landscape. A massive, white, winged dragon-like creature named \"Kang-Jin Loong\" is unleashing a powerful lightning attack across a frozen body of water. In the foreground, a warrior character with a tail, clad in yellow and black, is running to evade the electrifying blast."
+    },
+    {
+      "fused_score": 0.07133196427479244,
+      "bm25_score": 0.2377732142493081,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c9/Wukong_Prologue_5.jpg",
+        "alt_text": "Wukong Prologue 5.jpg"
+      },
+      "document": "This is a screenshot from a video game, depicting a dramatic boss battle. A character named \"Erlang, the Sacred Divinity\" is shown mid-air, dressed in white and black robes, unleashing a sweeping attack with a long, bladed weapon. His opponent, a figure in dark, ornate armor, is on the left. The fight takes place against a stormy, red sky filled with crackling lightning."
+    },
+    {
+      "fused_score": 0.07133196427479244,
+      "bm25_score": 0.2377732142493081,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1a/Wukong_BlackLoong_5.jpg",
+        "alt_text": "Wukong BlackLoong 5.jpg"
+      },
+      "document": "This video game screenshot captures a dramatic boss battle in a barren, rocky landscape. From a third-person perspective, a player character confronts a colossal creature named \"Black Loong,\" which is unleashing a massive, explosive burst of blue and white lightning. The game's user interface, including the boss's health bar, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.06808100954482776,
+      "bm25_score": 0.2269366984827592,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fa/Wukong_BlackLoong_4.jpg",
+        "alt_text": "Wukong BlackLoong 4.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle against a large, monstrous creature named \"Black Loong.\" The creature, which has dark, scaly skin and a glowing eye, is crouched and smashing its fists into the ground. The impact creates bursts of white and blue electrical energy, causing the rocky floor to fracture with glowing orange cracks. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.06731404997978672,
+      "bm25_score": 0.2243801665992891,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "219.Wind_Bear_Staff.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/87/Wind_Bear_Staff_2.jpg",
+        "alt_text": "Wind Bear Staff 2.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, displaying the statistics for a weapon called the \"Wind Bear Staff.\" The staff is of \"Rare\" quality, has an Attack value of 50, and a 4% Critical Hit Chance. Its unique effect is to \"Considerably increase the Critical Hit Chance of the Unveiling Strike of Cloud Step.\" A character wearing a white and black mask is shown holding the weapon."
+    },
+    {
+      "fused_score": 0.06702394420116595,
+      "bm25_score": 0.22341314733721981,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Black-myth-wukong-celestial-nonary-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-nonary-pill.jpg"
+      },
+      "document": "A decorative object is shown against a solid black background. It features a textured, golden sphere that appears to be floating above a bowl shaped like a lotus flower. The lotus bowl has layered petals with a rustic, multi-toned finish in shades of dark blue, black, and bronze."
+    },
+    {
+      "fused_score": 0.06583082919722336,
+      "bm25_score": 0.21943609732407784,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/68/Wukong_BlackLoong_7.jpg",
+        "alt_text": "Wukong BlackLoong 7.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting an intense combat scene. A player character, seen from behind, is fighting a large, green, serpentine dragon-like creature identified by a health bar as \"Black Loong.\" The battle is filled with dynamic effects, including bright white lightning arcing across the screen and orange sparks from weapon impacts. The setting is a barren, rocky landscape with pagoda-like structures in the background under a sepia-toned sky."
+    },
+    {
+      "fused_score": 0.06511346304820416,
+      "bm25_score": 0.21704487682734722,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5f/Wukong_BlackLoong_10.jpg",
+        "alt_text": "Wukong BlackLoong 10.jpg"
+      },
+      "document": "This is a video game screenshot depicting a boss battle in a dusty, orange-hued environment. In the foreground, a player character is seen from behind, facing a large, monstrous enemy named \"Black Loong,\" whose health bar is displayed at the bottom of the screen. The boss is partially obscured by dust and is surrounded by crackling white energy. The screen also features various user interface elements, including health bars and ability icons."
+    }
+  ]
+}

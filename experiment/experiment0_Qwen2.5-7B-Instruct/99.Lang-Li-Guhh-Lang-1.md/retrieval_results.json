@@ -1,0 +1,760 @@
+{
+  "question": "How do you defeat the boss Lang-Li-Guhh-Lang in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "Qwen2.5-7B-Instruct-Local"
+  },
+  "filename": "99.Lang-Li-Guhh-Lang-1.md",
+  "difficulty": "2",
+  "doc_difficulty": "2",
+  "text_results": [
+    {
+      "fused_score": 0.724909876328845,
+      "bm25_score": 0.8283225647017002,
+      "dense_score": 0.6805901527404785,
+      "metadata": {
+        "source_file": "99.Lang-Li-Guhh-Lang.md",
+        "h1_title": "Lang-Li-Guhh-Lang",
+        "chunk_index": 1
+      },
+      "document": "Lang-Li-Guhh-Lang is an optional miniboss fight that you can encounter in Chapter 3 of Black Myth Wukong. One of several possible frog guai bosses you can defeat, this one lurks in the Valley of Ecstasy, and has the power of frost on its side."
+    },
+    {
+      "fused_score": 0.7063674369564688,
+      "bm25_score": 0.9202881187568227,
+      "dense_score": 0.6146871447563171,
+      "metadata": {
+        "source_file": "425.Baw-Li-Guhh-Lang_Spirit.md",
+        "h1_title": "Baw-Li-Guhh-Lang Spirit",
+        "chunk_index": 1
+      },
+      "document": "**Baw-Li-Guhh-Lang** is a large frog Spirit you will encounter on Black Wind Mountain in Black Myth: Wukong. On this page, we will go over everything you need to know about Baw-Li-Guhh-Lang, including where to find it, how to defeat it, and what Spirit Powers it grants you."
+    },
+    {
+      "fused_score": 0.6602728242900415,
+      "bm25_score": 0.69592809519054,
+      "dense_score": 0.6449919939041138,
+      "metadata": {
+        "source_file": "71.Lang-Li-Guhh-Baw.md",
+        "h1_title": "Lang-Li-Guhh-Baw",
+        "chunk_index": 1
+      },
+      "document": "Lang-Li-Guhh-Baw is an optional Yaoguai Chief miniboss that you can encounter in Chapter 2 of Black Myth Wukong. As an optional foe, you can seek out this boss near the entrance to Sandgate Village to help assist a friendly Xu Dog with a quest."
+    },
+    {
+      "fused_score": 0.6166954687716255,
+      "bm25_score": 0.6179736029710006,
+      "dense_score": 0.6161476969718933,
+      "metadata": {
+        "source_file": "62.Baw-Li-Guhh-Lang.md",
+        "h1_title": "Baw-Li-Guhh-Lang",
+        "chunk_index": 1
+      },
+      "document": "Baw-Li-Guhh-Lang is an optional Yaoguai Chief miniboss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located in an optional area of the Bamboo Grove, this Toad Guai will ambush you as you explore a marsh, and can use its long tongue as a formidable weapon."
+    },
+    {
+      "fused_score": 0.6107424985264134,
+      "bm25_score": 0.6139615611547865,
+      "dense_score": 0.6093629002571106,
+      "metadata": {
+        "source_file": "141.Baw-Lang_Lang.md",
+        "h1_title": "Baw-Lang Lang",
+        "chunk_index": 1
+      },
+      "document": "Baw-Lang-Lang is one of the six frog bosses you can find in Black Myth: Wukong. The fifth of the frogs, Baw-Lang-Lang can only be discovered once you've taken down the Five Element Carts and gained access to Bishui Cave."
+    },
+    {
+      "fused_score": 0.453458434343338,
+      "bm25_score": 0.0,
+      "dense_score": 0.6477977633476257,
+      "metadata": {
+        "h1_title": "How to Defeat the Stone Vanguard With Another Boss",
+        "chunk_index": 1,
+        "source_file": "203.How_to_Defeat_the_Stone_Vanguard_With_Another_Boss.md"
+      },
+      "document": "Black Myth Wukong features a staggering amount of tough bosses to defeat, but often hides some secret weakpoints and strategies to defeat them. The Stone Vanguard boss in Chapter 2 in particular has one big weakness - the ability to summon a second boss to defeat him for you! This page contains information on how to summon the Shigandang Yaoguai King boss to defeat the Stone Vanguard for you."
+    },
+    {
+      "fused_score": 0.4530055284500122,
+      "bm25_score": 0.0,
+      "dense_score": 0.6471507549285889,
+      "metadata": {
+        "source_file": "476.Mad_Tiger_Spirit.md",
+        "chunk_index": 11,
+        "h1_title": "Mad Tiger Spirit",
+        "h2_title": "Mad Tiger Fight"
+      },
+      "document": "Some bosses in Black Myth: Wukong can be handled with pure aggression, but this is not one of them. Choosing your moments wisely is imperative in this fight, and try not to get greedy. If you've got one hit left in your combo, but the boss is recovering, leave it. Retreat and attack again once the Mad Tiger is done with its next combo."
+    },
+    {
+      "fused_score": 0.4493255794048309,
+      "bm25_score": 0.0,
+      "dense_score": 0.6418936848640442,
+      "metadata": {
+        "chunk_index": 45,
+        "h2_title": "Yaoguai Chief Miniboss Fight - Lang-Li-Guhh-Lang",
+        "h1_title": "Valley of Ecstasy Walkthrough",
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md"
+      },
+      "document": "Like the two Frog Guai before him, Lang-Li-Guhh-Lang is a formidable foe with surprising reach, and if you thought you'd seen everything a frog boss could do, you're sadly in for a surprise. Much as Chapter 2's frog boss was imbued with lightning attacks, so too does this boss have the power of ice on his side, and unless you take precautions, you'll be frozen solid and out of stamina -- unable to move while you're torn to pieces."
+    },
+    {
+      "fused_score": 0.4449991703033447,
+      "bm25_score": 0.0,
+      "dense_score": 0.6357131004333496,
+      "metadata": {
+        "chunk_index": 1,
+        "source_file": "61.Lingxuzi.md",
+        "h1_title": "Lingxuzi"
+      },
+      "document": "Lingxuzi is a required Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Located at the end of the Forest of Wolves, this towering Wolf Guai will be your first true test for taking on very strong and very large boss enemies."
+    },
+    {
+      "fused_score": 0.4397757530212402,
+      "bm25_score": 0.0,
+      "dense_score": 0.6282510757446289,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "chunk_index": 1,
+        "h1_title": "Black Loong"
+      },
+      "document": "Black Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Hidden beyond a waterfall of sand in the Fright Cliff, you won't be able to encounter this boss until you obtain a Key Item elswhere in this chapter, Black Loong is one of four Loong Dragons that can be defeated to earn powerful weapon crafting materials."
+    },
+    {
+      "fused_score": 0.43457724452018737,
+      "bm25_score": 0.0,
+      "dense_score": 0.6208246350288391,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Boss List and Guides",
+        "source_file": "55.Boss_List_and_Guides.md"
+      },
+      "document": "Black Myth: Wukong will have you retracing the journey of Sun Wukong, and along the way you'll face an overwhelming amount of deadly Yaoguai Bosses that are as dangerous as they are formidable. This page lists all known Yaoguai Chief and Yaoguai King Bosses found in Black Myth: Wukong, including where to find secret bosses and strategies to defeat them."
+    },
+    {
+      "fused_score": 0.430592006444931,
+      "bm25_score": 0.0,
+      "dense_score": 0.6151314377784729,
+      "metadata": {
+        "source_file": "150.Jiao-Loong_of_Waves.md",
+        "h2_title": "Jiao-Loong of Waves Boss Fight and Guides",
+        "h1_title": "Jiao-Loong of Waves",
+        "chunk_index": 5
+      },
+      "document": "You can generally stay close to this boss, but just watch out for its roar that will stun you for a few seconds. To combat Jiao-Loong of Waves, you'll want to use heavy attacks. It's not so steady on its feet, so you can easily knock it over or at least temporarily stun it. This will give you longer periods of time to give it a beatdown without interruption. If you use the Plantain Fan here, it'll be constantly knocked down on the floor, giving you even more time to attack."
+    },
+    {
+      "fused_score": 0.43043304085731504,
+      "bm25_score": 0.0,
+      "dense_score": 0.6149043440818787,
+      "metadata": {
+        "h1_title": "Lang-Baw-Baw",
+        "source_file": "153.Lang-Baw-Baw.md",
+        "chunk_index": 1
+      },
+      "document": "Lang-Baw-Baw is one of the optional Yaoguai Chiefs you can fight in Chapter 6 of Black Myth: Wukong. This frog boss is the final of the six you can find across the chapters."
+    },
+    {
+      "fused_score": 0.43039169311523434,
+      "bm25_score": 0.0,
+      "dense_score": 0.6148452758789062,
+      "metadata": {
+        "h1_title": "Boss List and Guides",
+        "source_file": "55.Boss_List_and_Guides.md",
+        "h2_title": "List of Bosses and Boss Locations",
+        "chunk_index": 6
+      },
+      "document": "Below you will find a list of all known Bosses in Black Myth Wukong, in the order they are listed, which is divided up by chapter. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them."
+    },
+    {
+      "fused_score": 0.4298059821128845,
+      "bm25_score": 0.0,
+      "dense_score": 0.6140085458755493,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "h2_title": "Walkthrough",
+        "chunk_index": 8,
+        "h1_title": "Black Myth: Wukong Wiki Sections"
+      },
+      "document": "In Black Myth: Wukong, you'll control the Destined One as you explore various treacherous regions divided by chapters, with several sub-regions linked by the Keeper's Shrines, and guarded by fierce Yaoguai Chief Minibosses, and Yaoguai King Bosses. Each area boasts secrets a plenty, and may also contain friendly characters, new gear and treasure, and secret boss fights."
+    },
+    {
+      "fused_score": 0.4297471523284912,
+      "bm25_score": 0.0,
+      "dense_score": 0.613924503326416,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Red Loong",
+        "source_file": "68.Red_Loong.md"
+      },
+      "document": "Red Loong is an optional secret Yaoguai King boss fight that you can encounter in Chapter 1 of Black Myth Wukong. Hidden away in the Forest of Wolves, you won't be able to encounter this boss until you obtain a Key Item later in the game, and this boss is and appropriate challenging fight far stronger than anything else in Black Wind Mountain. Red Loong is one of four Loong Dragons that can be defeated to earn powerful weapon crafting materials."
+    },
+    {
+      "fused_score": 0.42869873046874996,
+      "bm25_score": 0.0,
+      "dense_score": 0.6124267578125,
+      "metadata": {
+        "source_file": "204.How_to_Unlock_the_Secret_Loong_Dragon_Bosses.md",
+        "h1_title": "How to Unlock the Secret Loong Dragon Bosses",
+        "chunk_index": 1
+      },
+      "document": "Chapter 1 of Black Myth: Wukong has more than one secret boss for you to find, and one of these is a Dragon that's tucked away behind a waterfall. Getting to the boss, however, requires finding a key item that you can't get until Chapter 2. This isn't the only Loong boss you can find in the game, so if you want to access the secret area, and know the whereabouts of the Loong Dragon Bosses, here's everything you need to know."
+    },
+    {
+      "fused_score": 0.4285062193870544,
+      "bm25_score": 0.0,
+      "dense_score": 0.6121517419815063,
+      "metadata": {
+        "h1_title": "Pagoda Realm Walkthrough",
+        "chunk_index": 128,
+        "h2_title": "Yaoguai King Boss Fight - Captain Wise-Voice",
+        "source_file": "22.Pagoda_Realm_Walkthrough.md"
+      },
+      "document": "To defeat him, stay patient by building up focus points with sustained damage on his leg, using your Spirit Attacks too to rack up damage so that it can stagger the boss, then unleash more combos before your biggest charged up strike to maximize damage to his weak point before he rises. Use Cloud Step to get away from some of his more pesky lighting strikes and beams, and use Immobilize to stop Lotus-Vision's wild melee stomps and attacks (it generally doesn't work to help extend his stunned state)."
+    },
+    {
+      "fused_score": 0.4265619993209839,
+      "bm25_score": 0.0,
+      "dense_score": 0.6093742847442627,
+      "metadata": {
+        "h2_title": "Stone Monkey Boss Fight and Guide",
+        "h1_title": "The Stone Monkey",
+        "h3_title": "The Stone Monkey Phase One",
+        "chunk_index": 28,
+        "source_file": "160.The_Stone_Monkey.md"
+      },
+      "document": "Your aim during this portion of the fight should be to dodge attacks while building focus, and max out the four Focus Points as soon as possible. With Wukong's armor and staff, these won't deplete, so you can land impressive heavy attacks with the staff."
+    },
+    {
+      "fused_score": 0.42547944784164426,
+      "bm25_score": 0.0,
+      "dense_score": 0.6078277826309204,
+      "metadata": {
+        "source_file": "160.The_Stone_Monkey.md",
+        "h1_title": "The Stone Monkey",
+        "chunk_index": 1
+      },
+      "document": "The Stone Monkey is one of the main and final bosses you'll fight Chapter 6 of Black Myth: Wukong. This multi-phase battle is a challenging fight that brings you toward the conclusion of the game."
+    },
+    {
+      "fused_score": 0.3,
+      "bm25_score": 1.0,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "All Hidden Trophies and Achievements in Black Myth: Wukong",
+        "h3_title": "The Clamor of Frogs",
+        "chunk_index": 241
+      },
+      "document": "**Each Chapter has an optional frog boss to be defeated. These are Baw-Li-Guhh-Lang, Lang-Li-Guhh Baw, Lang-Li-Guhh-Lang, Baw-Li-Guhh-Baw, Baw-Lang-Lang, and Lang-Baw-Baw.**"
+    },
+    {
+      "fused_score": 0.27442135754791325,
+      "bm25_score": 0.9147378584930442,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "425.Baw-Li-Guhh-Lang_Spirit.md",
+        "h1_title": "Baw-Li-Guhh-Lang Spirit",
+        "chunk_index": 2
+      },
+      "document": "* Baw-Li-Guhh-Lang Location\n* Baw-Li-Guhh-Lang Fight\n* Baw-Li-Guhh-Lang Spirit"
+    },
+    {
+      "fused_score": 0.24686834956682618,
+      "bm25_score": 0.8228944985560873,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "405.Tadpole.md",
+        "h1_title": "Tadpole",
+        "chunk_index": 3
+      },
+      "document": "* Baw-Li-Guhh-Lang \\- Snake Trail - Bamboo Grove - Black Wind Mountain\n  * Lang-Li-Guhh-Baw \\- Village Entrance - Sandgate Village - Yellow Wind Ridge\n  * Lang-Li-Guhh-Lang \\- Forest of Felicity - Valley of Ecstasy - The New West\n  * Baw-Li-Guhh-Baw \\- Lower Hollow - Webbed Hollow - The Webbed Hollow\n  * Baw-Li-Lang-Lang \\- Cooling Slope - Field of Fire - Flaming Mountains\n  * Lang-Baw-Baw \\- Verdant Path - Foothills - Mount Huaguo"
+    },
+    {
+      "fused_score": 0.23012069599010532,
+      "bm25_score": 0.7670689866336844,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "425.Baw-Li-Guhh-Lang_Spirit.md",
+        "h1_title": "Baw-Li-Guhh-Lang Spirit",
+        "chunk_index": 3
+      },
+      "document": "Baw-Li-Guhh-Lang can be fully upgraded using Tadpoles to unlock the Baw-Baw-Lang-Lang Spirit!"
+    },
+    {
+      "fused_score": 0.22206378100704313,
+      "bm25_score": 0.7402126033568105,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "310.Ebon_Flow.md",
+        "h1_title": "Ebon Flow",
+        "h2_title": "**Black Myth: Wukong Ebon Flow Location**",
+        "chunk_index": 7
+      },
+      "document": "Beneath Xu Dog you can find a small pond with Lang-Li-Guhh-Baw, whom you will need to defeat."
+    },
+    {
+      "fused_score": 0.19648600399978491,
+      "bm25_score": 0.6549533466659497,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "477.Baw-Baw-Lang-Lang_Spirit.md",
+        "h1_title": "Baw-Baw-Lang-Lang Spirit",
+        "h2_title": "How to Get the Baw-Baw-Lang-Lang Spirit",
+        "chunk_index": 3
+      },
+      "document": "Instead of finding Baw-Baw-Lang-Lang lurking somewhere waiting for a fight, you have to evolve this one from an existing Spirit you will have picked up in Chapter 1, Baw-Li-Guh-Lang. Baw-Li-Guh-Lang can be found after reaching the Snake Trail Keeper's Shrine on Black Wind Mountain. Once you're there, run up the stairs on the right and take a left. You will come across a flimsy fence on the edge of a cliff on the left. Smash the fence and drop into the river below. Run to the right to find Baw-Li-Guhh-Lang."
+    },
+    {
+      "fused_score": 0.19580379419635854,
+      "bm25_score": 0.6526793139878618,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "477.Baw-Baw-Lang-Lang_Spirit.md",
+        "h1_title": "Baw-Baw-Lang-Lang Spirit",
+        "h2_title": "How to Get the Baw-Baw-Lang-Lang Spirit",
+        "chunk_index": 6
+      },
+      "document": "**There is one frog boss in each chapter. You must defeat all of them to collect enough Tadpoles to fully upgrade Baw-Li-Guh-Yang and unlock Baw-Baw-Lang-Lang.**"
+    },
+    {
+      "fused_score": 0.1936376517754432,
+      "bm25_score": 0.6454588392514774,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "9.Bamboo_Grove_Walkthrough.md",
+        "h1_title": "Bamboo Grove Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "The Bamboo Grove is the second main region of Chapter 1's Black Wind Mountain in Black Myth: Wukong. Below you'll find a guide to the progressing through the grove and learning how to cultivate Spirits, accessing a secret realm, as well as how to defeat the many bosses of this area that include Baw-Li-Guhh-Lang, Guangmou, and the Whiteclad Noble."
+    },
+    {
+      "fused_score": 0.19332544500198603,
+      "bm25_score": 0.6444181500066202,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "99.Lang-Li-Guhh-Lang.md",
+        "h1_title": "Lang-Li-Guhh-Lang",
+        "h2_title": "Where to Find Lang-Li-Guhh-Lang",
+        "chunk_index": 3
+      },
+      "document": "Lang-Li-Guhh-Lang is located early on after entering the Valley of Ecstasy proper, which requires sliding down a large snowy slope from the Mindfulness Cliff after crossing the Bitter Lake."
+    },
+    {
+      "fused_score": 0.19293652230827327,
+      "bm25_score": 0.6431217410275776,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "62.Baw-Li-Guhh-Lang.md",
+        "h1_title": "Baw-Li-Guhh-Lang",
+        "chunk_index": 2
+      },
+      "document": "* **Rewards:** Baw-Li-Guhh-Lang Spirit, Stone Spirit x1, 482 Experience, 385 Will"
+    },
+    {
+      "fused_score": 0.1841377524728384,
+      "bm25_score": 0.6137925082427946,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "425.Baw-Li-Guhh-Lang_Spirit.md",
+        "h1_title": "Baw-Li-Guhh-Lang Spirit",
+        "h2_title": "Baw-Li-Guhh-Lang Fight",
+        "chunk_index": 5
+      },
+      "document": "Baw-Li-Guhh-Lang is a relentless fighter with attacks that require some quick reaction times to avoid. Here's what you can expect from the fight:"
+    },
+    {
+      "fused_score": 0.18293986137095308,
+      "bm25_score": 0.609799537903177,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "477.Baw-Baw-Lang-Lang_Spirit.md",
+        "h1_title": "Baw-Baw-Lang-Lang Spirit",
+        "chunk_index": 1
+      },
+      "document": "**Baw-Baw-Lang-Lang** is a Spirit that you can channel in Black Myth: Wukong. This is one of the more unique Spirits in the game, deviating from the usual defeat-and-collect tactics that you typically engage in to collect Spirits. On this page, we will go over everything you need to know about Baw-Baw-Lang-Lang, including how to get its Spirit and what power it gives you."
+    },
+    {
+      "fused_score": 0.18031876090677637,
+      "bm25_score": 0.6010625363559212,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "425.Baw-Li-Guhh-Lang_Spirit.md",
+        "h1_title": "Baw-Li-Guhh-Lang Spirit",
+        "h2_title": "Baw-Li-Guhh-Lang Spirit",
+        "chunk_index": 9
+      },
+      "document": "Baw-Li-Guhh-Lang's Spirit Power allows you to take the form of the massive frog and perform a sweeping strike with it's long tongue. This attack can deal some decent damage and has great reach. Having Baw-Li-Guhh-Lang equipped as your Spirit also reduces Stamina cost for jumping, including jump attacks, which is a nice bonus."
+    },
+    {
+      "fused_score": 0.17857494964697007,
+      "bm25_score": 0.5952498321565669,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "h1_title": "Valley of Ecstasy Walkthrough",
+        "h2_title": "Yaoguai Chief Miniboss Fight - Lang-Li-Guhh-Lang",
+        "chunk_index": 52
+      },
+      "document": "Certain times, Lang-Li-Guhh-Lang will also let out a loud screech, causing ice shards to form at various points around the arena. Stay mobile and away a good distance away, but not too far."
+    },
+    {
+      "fused_score": 0.17422079066203547,
+      "bm25_score": 0.5807359688734516,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "9.Bamboo_Grove_Walkthrough.md",
+        "h1_title": "Bamboo Grove Walkthrough",
+        "chunk_index": 2
+      },
+      "document": "* **Jump to A Section:**\n* **Back Hills**\n* **Snake Trail**\n  - Yaoguai Chief - Baw-Li-Guhh-Lang\n  - Yaoguai Chief - Guangmo\n* **Marsh of the White Mist**\n  - Boss FIght - Whiteclad Noble"
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.4996267509716602,
+      "bm25_score": 0.300708079423458,
+      "dense_score": 0.584877610206604,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/89/Secrets_Wukong_%282%29.png",
+        "alt_text": "Secrets Wukong \\(2\\).png"
+      },
+      "document": "This is a screenshot from a video game, showing a warrior character confronting a large, monstrous boss named \"Black Loong.\" The battle takes place in a desolate, rocky landscape with a stone lantern in the background. The boss is a crouched, reptilian creature holding a large, spiked mace, while the player character is seen from behind, ready for combat."
+    },
+    {
+      "fused_score": 0.48668587278909703,
+      "bm25_score": 0.28280492860698786,
+      "dense_score": 0.5740634202957153,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_LowerHollow_63.jpg",
+        "alt_text": "Wukong LowerHollow 63.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a curved sword, is facing a large, black, boar-like creature with glowing eyes named \"Zhu Bajie\" in a dark, rocky, and wet environment. The user interface displays a tutorial for light and heavy attacks, along with the boss's health bar at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.4750820596023874,
+      "bm25_score": 0.2694700621911144,
+      "dense_score": 0.5632014870643616,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5f/Wukong_BlackLoong_10.jpg",
+        "alt_text": "Wukong BlackLoong 10.jpg"
+      },
+      "document": "This is a video game screenshot depicting a boss battle in a dusty, orange-hued environment. In the foreground, a player character is seen from behind, facing a large, monstrous enemy named \"Black Loong,\" whose health bar is displayed at the bottom of the screen. The boss is partially obscured by dust and is surrounded by crackling white energy. The screen also features various user interface elements, including health bars and ability icons."
+    },
+    {
+      "fused_score": 0.4749953309710012,
+      "bm25_score": 0.24297361904223305,
+      "dense_score": 0.5744332075119019,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/85/Wukong_BlackLoong_9.jpg",
+        "alt_text": "Wukong BlackLoong 9.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting an intense boss battle in a rocky, dimly lit environment. A player character, wielding a long weapon with a flaming tip, is engaged in combat with a large, monstrous creature identified by a health bar as \"Black Loong.\" The monster is shown mid-attack, with its fist glowing and emitting electrical energy that crackles across the ground."
+    },
+    {
+      "fused_score": 0.4683571402560751,
+      "bm25_score": 0.29147501929967967,
+      "dense_score": 0.5441637635231018,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1a/Wukong_BlackLoong_5.jpg",
+        "alt_text": "Wukong BlackLoong 5.jpg"
+      },
+      "document": "This video game screenshot captures a dramatic boss battle in a barren, rocky landscape. From a third-person perspective, a player character confronts a colossal creature named \"Black Loong,\" which is unleashing a massive, explosive burst of blue and white lightning. The game's user interface, including the boss's health bar, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.45853589058688005,
+      "bm25_score": 0.2713131865120835,
+      "dense_score": 0.5387741923332214,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/33/Wukong_LowerHollow_61.jpg",
+        "alt_text": "Wukong LowerHollow 61.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character engaged in a boss fight. The character, wielding a large, ornate staff, is standing in a dark, rocky area filled with a viscous black liquid. They are facing a large, amorphous, black sludge-like creature identified by a health bar at the bottom of the screen as \"Zhu Bajie.\" The game's user interface, including health bars, ability icons, and button prompts, is visible around the edges of the screen."
+    },
+    {
+      "fused_score": 0.4549274798770576,
+      "bm25_score": 0.23190009479384616,
+      "dense_score": 0.5505106449127197,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/fa/Wukong_BlackLoong_4.jpg",
+        "alt_text": "Wukong BlackLoong 4.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle against a large, monstrous creature named \"Black Loong.\" The creature, which has dark, scaly skin and a glowing eye, is crouched and smashing its fists into the ground. The impact creates bursts of white and blue electrical energy, causing the rocky floor to fracture with glowing orange cracks. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.4464161606497598,
+      "bm25_score": 0.22423544587924504,
+      "dense_score": 0.5416364669799805,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/21/Wukong_BlackLoong_8.jpg",
+        "alt_text": "Wukong BlackLoong 8.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a chaotic boss battle. In the center, a large, green-skinned monster, identified by a health bar as \"Black Loong,\" is engaged in combat. The scene is filled with motion blur and bright electrical or magical effects, set within a desolate, rocky landscape with glowing, cracked ground. The game's user interface, showing health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.4451910271808198,
+      "bm25_score": 0.24590923871089715,
+      "dense_score": 0.5305975079536438,
+      "metadata": {
+        "source_file": "87.Black_Loong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b2/Wukong_BlackLoong_6.jpg",
+        "alt_text": "Wukong BlackLoong 6.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle in a rocky, cavernous environment. A large, dark, dragon-like creature named \"Black Loong\" is in the center, unleashing a powerful electrical attack with arcs of lightning. In the foreground, the player's character is visible, along with the game's user interface showing health bars and ability icons."
+    },
+    {
+      "fused_score": 0.4193868935108185,
+      "bm25_score": 0.0,
+      "dense_score": 0.5991241335868835,
+      "metadata": {
+        "alt_text": "Wukong Wolves 54.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bc/Wukong_Wolves_54.jpg",
+        "source_file": "61.Lingxuzi.md"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle. A human character is in a low stance, facing a massive, horned monster covered in shaggy, greyish-white fur. The fight takes place on a stone-paved ground in a dark, forested area with traditional East Asian architecture in the background. The monster, identified by a health bar as \"Lingxuzi,\" has a glowing red weak point on its shoulder, and a streak of light suggests a fast-paced attack is in progress."
+    },
+    {
+      "fused_score": 0.39394572377204895,
+      "bm25_score": 0.0,
+      "dense_score": 0.5627796053886414,
+      "metadata": {
+        "source_file": "24.Valley_of_Ecstasy_Walkthrough.md",
+        "alt_text": "Wukong Felicity 10.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/86/Wukong_Felicity_10.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a dramatic boss battle in a snowy, rocky environment. A player character, wielding a long staff, confronts a large, dark, hooded monster. The scene is filled with a chaotic flurry of rocks suspended in mid-air, suggesting a powerful attack has just occurred. The game's user interface is visible, including health bars and ability icons, identifying the boss as \"Lang-Li-Guhh-Lang\"."
+    },
+    {
+      "fused_score": 0.38799982666969296,
+      "bm25_score": 0.0,
+      "dense_score": 0.55428546667099,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 50.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f1/Wukong_LowerHollow_50.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a dramatic boss battle. A heavily armored character is in combat with a large, monstrous, pig-like creature identified by a health bar as \"Zhu Bajie.\" Their weapons are clashing, creating a bright explosion of fire and sparks in a dark, murky environment."
+    },
+    {
+      "fused_score": 0.3825549006462097,
+      "bm25_score": 0.0,
+      "dense_score": 0.5465070009231567,
+      "metadata": {
+        "alt_text": "Wukong BlackLoong 14.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/76/Wukong_BlackLoong_14.jpg",
+        "source_file": "87.Black_Loong.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, capturing a boss battle. The player's character is facing a large, dark, monstrous creature identified by a health bar as \"Black Loong.\" The fight takes place in a rocky, canyon-like environment, with the scene filled with sparks and glowing blue energy emanating from the monster's hands as it prepares an attack. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.3814692199230194,
+      "bm25_score": 0.0,
+      "dense_score": 0.5449560284614563,
+      "metadata": {
+        "source_file": "14.Sandgate_Village_Walkthrough.md",
+        "alt_text": "Wukong Sandgate 19.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2b/Wukong_Sandgate_19.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, depicting a boss battle in a dark, rocky cavern with a pool of water. A large, armored enemy named \"Lang-Li-Guhh-Baw\" is unleashing a powerful attack with yellow, electrical energy that crackles across the water's surface, while the player's character is on the ground amidst the effect. The game's user interface, showing health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.38116251230239867,
+      "bm25_score": 0.0,
+      "dense_score": 0.5445178747177124,
+      "metadata": {
+        "alt_text": "Wukong Guanyin 12.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/77/Wukong_Guanyin_12.jpg",
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a video game showing a combat scene against a boss named \"Elder Jinchi.\" The enemy is a monstrous, humanoid creature with a large, cracked head, engulfed in flames and captured mid-air. The game's user interface is visible, displaying the boss's health bar and a list of the player's available attacks, such as \"Moon Dance\" and \"Moon Chase.\""
+    },
+    {
+      "fused_score": 0.37407439947128296,
+      "bm25_score": 0.0,
+      "dense_score": 0.5343919992446899,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0d/Wukong_Bitter_6.jpg",
+        "alt_text": "Wukong Bitter 6.jpg",
+        "source_file": "23.Bitter_Lake_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a long staff, confronts a large, serpentine creature named \"Chen Loong\" that is emerging from the water in a snowy, rocky environment. The creature is crackling with blue electrical energy, and on-screen dialogue warns that it is a \"nasty piece of work.\" The game's user interface, including health bars and ability icons, is visible."
+    },
+    {
+      "fused_score": 0.37220728397369385,
+      "bm25_score": 0.0,
+      "dense_score": 0.5317246913909912,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9b/Wukong_LowerHollow_57.jpg",
+        "alt_text": "Wukong LowerHollow 57.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from a third-person action video game, capturing a chaotic boss battle. An armored character wielding a glowing orange weapon is fighting a large creature named \"Zhu Bajie\" in a dark, rocky environment. Debris is scattered in the air, suggesting a recent impact or attack, and the game's user interface, including health bars and ability icons, is visible on screen."
+    },
+    {
+      "fused_score": 0.37205395102500916,
+      "bm25_score": 0.0,
+      "dense_score": 0.5315056443214417,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8a/Wukong_LowerHollow_42.jpg",
+        "alt_text": "Wukong LowerHollow 42.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md"
+      },
+      "document": "This is a screenshot from an action video game, capturing an intense combat scene. A player character is fighting a large, anthropomorphic pig-like boss named \"Zhu Bajie,\" who has glowing red eyes and is swinging a large, rake-like weapon. The battle takes place in a dimly lit, traditional-style setting with pink petals floating in the air, and the game's user interface is visible on the screen."
+    },
+    {
+      "fused_score": 0.37112281322479246,
+      "bm25_score": 0.0,
+      "dense_score": 0.5301754474639893,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 46.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.36999428272247314,
+      "bm25_score": 0.0,
+      "dense_score": 0.5285632610321045,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 60.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/01/Wukong_LowerHollow_60.jpg"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, showing a player character confronting a boss in a gloomy, cavernous setting. The player character, viewed from behind, is armed with a long weapon and stands in a dark, viscous liquid. In front of them is a large, amorphous boss identified by a health bar as \"Zhu Bajie,\" which is emerging from the liquid and has a glowing spot. The game's user interface is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3,
+      "bm25_score": 1.0,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.09216138445520225,
+      "bm25_score": 0.3072046148506742,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2f/Wukong_BlackWind_36.jpg",
+        "alt_text": "Wukong BlackWind 36.jpg"
+      },
+      "document": "This is a screenshot from a video game, capturing a boss battle against an enemy named \"Black Bear Guai.\" The fight takes place in a dark, fiery environment, with the boss in the center unleashing a massive explosion of flames. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.08746852915681651,
+      "bm25_score": 0.29156176385605503,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c6/Wukong_BlackWind_33.jpg",
+        "alt_text": "Wukong BlackWind 33.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a boss battle in a dark, wooded area with scattered fires. A massive, black, bear-like creature with glowing red eyes, identified by a health bar as \"Black Bear Guai,\" is in mid-air, seemingly performing a powerful downward attack on the player character below. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.08431975961650282,
+      "bm25_score": 0.2810658653883427,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/88/Wukong_BlackWind_38.jpg",
+        "alt_text": "Wukong BlackWind 38.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle in a dark, fiery setting. A player character in the foreground faces a colossal, monstrous black bear named \"Black Bear Guai,\" which is wreathed in flames. The battle takes place on rocky ground with a burning, temple-like building and gnarled trees in the background, all under a dark sky. The game's user interface, showing health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.07851593956279268,
+      "bm25_score": 0.26171979854264227,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/76/Wukong_LowerHollow_59.jpg",
+        "alt_text": "Wukong LowerHollow 59.jpg"
+      },
+      "document": "This is a screenshot from a dark fantasy video game, capturing a boss battle in a gloomy, cavernous setting. A large, black, amorphous monster named \"Zhu Bajie\" hovers menacingly over the player character. The game's user interface, showing health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.07584605932136977,
+      "bm25_score": 0.25282019773789927,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c2/Wukong_LowerHollow_43.jpg",
+        "alt_text": "Wukong LowerHollow 43.jpg"
+      },
+      "document": "This is a screenshot from a video game, showing a nighttime combat scene in a traditional East Asian-style courtyard. A character, enveloped in golden, fiery energy, is fighting a large, demonic-looking boss identified as \"Zhu Bajie.\" The boss is unleashing a burst of red and black energy from its shadowy form, which has glowing red eyes. The scene is lit by lanterns on the surrounding buildings, and pink petals are floating in the air. The game's user interface, including health bars and ability icons, is visible on screen."
+    },
+    {
+      "fused_score": 0.0755995672753735,
+      "bm25_score": 0.25199855758457834,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7a/Wukong_BlackWind_11.jpg",
+        "alt_text": "Wukong BlackWind 11.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a dark, outdoor environment at night. In the center, a monkey-like warrior is drinking from a gourd, surrounded by a faint green glow and smoke. The game's user interface is visible, including a large health bar for an enemy named \"Black Wind King,\" indicating a boss battle is in progress."
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.07289208571266992,
+      "bm25_score": 0.24297361904223305,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c9/Wukong_Prologue_5.jpg",
+        "alt_text": "Wukong Prologue 5.jpg"
+      },
+      "document": "This is a screenshot from a video game, depicting a dramatic boss battle. A character named \"Erlang, the Sacred Divinity\" is shown mid-air, dressed in white and black robes, unleashing a sweeping attack with a long, bladed weapon. His opponent, a figure in dark, ornate armor, is on the left. The fight takes place against a stormy, red sky filled with crackling lightning."
+    },
+    {
+      "fused_score": 0.06702394420116595,
+      "bm25_score": 0.22341314733721981,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Black-myth-wukong-celestial-nonary-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-nonary-pill.jpg"
+      },
+      "document": "A decorative object is shown against a solid black background. It features a textured, golden sphere that appears to be floating above a bowl shaped like a lotus flower. The lotus bowl has layered petals with a rustic, multi-toned finish in shades of dark blue, black, and bronze."
+    },
+    {
+      "fused_score": 0.06653757789809965,
+      "bm25_score": 0.22179192632699885,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bd/Wukong_BlackWind_12.jpg",
+        "alt_text": "Wukong BlackWind 12.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a nighttime battle in a torch-lit, wooded clearing. A large, muscular boss character named \"Black Wind King\" is shown lunging with a spear towards a smaller player character. The scene is dynamic, with fire on the ground and glowing special effects indicating an intense combat encounter. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    }
+  ]
+}

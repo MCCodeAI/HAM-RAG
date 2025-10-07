@@ -1,0 +1,11 @@
+Q:
+Can you give me an introduction to the Jade Moon Rabbit in Black Myth: Wukong?
+
+A:
+# Jade Moon Rabbit in Black Myth: Wukong
+
+The Jade Moon Rabbit is one of the many Curios items you can find in *Black Myth: Wukong*. Once found, it can be equipped from the Equipment menu. When equipped, the Jade Moon Rabbit slightly increases your damage reduction. This effect is enhanced if you also have the Gold Sun Crow equipped.
+
+![Wukong LowerHollow 51.jpg](https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/47/Wukong_LowerHollow_51.jpg)
+
+Curios items in *Black Myth: Wukong* cannot be upgraded, so the Jade Moon Rabbit will remain at its current power throughout the game. If you want a better buff or something else to fit your build, you will need to switch it out. The Jade Moon Rabbit is dropped by Zhu Bajie upon defeating him in The Webbed Hollow.

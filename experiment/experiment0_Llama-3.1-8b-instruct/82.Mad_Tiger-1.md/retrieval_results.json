@@ -1,0 +1,712 @@
+{
+  "question": "How do you defeat the boss Mad Tiger in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "llama-3.1-8b-instruct"
+  },
+  "filename": "82.Mad_Tiger-1.md",
+  "difficulty": "3",
+  "doc_difficulty": "3",
+  "text_results": [
+    {
+      "fused_score": 0.8143446326255799,
+      "bm25_score": 1.0,
+      "dense_score": 0.7347780466079712,
+      "metadata": {
+        "source_file": "476.Mad_Tiger_Spirit.md",
+        "h1_title": "Mad Tiger Spirit",
+        "chunk_index": 1
+      },
+      "document": "The **Mad Tiger** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Mad Tiger offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about the Mad Tiger, including where to find him, how to defeat him, and what power his Spirit gives you."
+    },
+    {
+      "fused_score": 0.7541416715928028,
+      "bm25_score": 0.7133511739797427,
+      "dense_score": 0.7716233134269714,
+      "metadata": {
+        "source_file": "476.Mad_Tiger_Spirit.md",
+        "h1_title": "Mad Tiger Spirit",
+        "h2_title": "Mad Tiger Fight",
+        "chunk_index": 11
+      },
+      "document": "Some bosses in Black Myth: Wukong can be handled with pure aggression, but this is not one of them. Choosing your moments wisely is imperative in this fight, and try not to get greedy. If you've got one hit left in your combo, but the boss is recovering, leave it. Retreat and attack again once the Mad Tiger is done with its next combo."
+    },
+    {
+      "fused_score": 0.728215792474154,
+      "bm25_score": 0.7921327044467246,
+      "dense_score": 0.7008228302001953,
+      "metadata": {
+        "source_file": "82.Mad_Tiger.md",
+        "h1_title": "Mad Tiger",
+        "chunk_index": 1
+      },
+      "document": "The Mad Tiger is an optional secret Yaoguai Chief miniboss that you can encounter deep in a well in Chapter 2 of Black Myth Wukong. Not to be confused with his brother, the Tiger Vanguard of the Crouching Tiger Temple, you can only reach this boss by following the trail of a ghostly boy using the Old Rattle-Drum Key Item."
+    },
+    {
+      "fused_score": 0.6570163852332479,
+      "bm25_score": 0.6562372467115345,
+      "dense_score": 0.6573503017425537,
+      "metadata": {
+        "source_file": "78.Tiger_Vanguard.md",
+        "h1_title": "Tiger Vanguard",
+        "chunk_index": 1
+      },
+      "document": "The Tiger Vanguard is a required Yaoguai King boss fight that you can encounter in Chapter 2 of Black Myth Wukong. Located in the center of the Crouching Tiger Temple, this fearsome Tiger Guai is one of the hardest bosses to overcome in all of Chapter 2."
+    },
+    {
+      "fused_score": 0.6389890472964463,
+      "bm25_score": 0.6510286069168044,
+      "dense_score": 0.6338292360305786,
+      "metadata": {
+        "source_file": "79.Tiger's Acolyte.md",
+        "h1_title": "Tiger's Acolyte",
+        "chunk_index": 1
+      },
+      "document": "The Tiger's Acolyte is an optional Yaoguai Chief miniboss that you can encounter in Chapter 2 of Black Myth Wukong. As an optional foe, you can seek out this boss in the Yellow Wind Formation high above on the Windrest Hamlet's bridge at the back of the region. He is required to defeat to unlock a secret boss using an item he drops."
+    },
+    {
+      "fused_score": 0.6316065681486815,
+      "bm25_score": 0.7251656494238281,
+      "dense_score": 0.5915098190307617,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "All Hidden Trophies and Achievements in Black Myth: Wukong",
+        "h3_title": "Buried in the Sand",
+        "chunk_index": 106
+      },
+      "document": "**Defeat the Tiger's Acolyte and follow the Old-Rattle Drum questline to uncover three spots. This will reveal a well, where you can drop down and defeat the Mad Tiger.**"
+    },
+    {
+      "fused_score": 0.6133880735570403,
+      "bm25_score": 0.6038134499173073,
+      "dense_score": 0.6174914836883545,
+      "metadata": {
+        "source_file": "203.How_to_Defeat_the_Stone_Vanguard_With_Another_Boss.md",
+        "h1_title": "How to Defeat the Stone Vanguard With Another Boss",
+        "chunk_index": 1
+      },
+      "document": "Black Myth Wukong features a staggering amount of tough bosses to defeat, but often hides some secret weakpoints and strategies to defeat them. The Stone Vanguard boss in Chapter 2 in particular has one big weakness - the ability to summon a second boss to defeat him for you! This page contains information on how to summon the Shigandang Yaoguai King boss to defeat the Stone Vanguard for you."
+    },
+    {
+      "fused_score": 0.597507516672497,
+      "bm25_score": 0.6102515595829654,
+      "dense_score": 0.592045783996582,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "h1_title": "Crouching Tiger Temple Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "The Crouching Tiger Temple is one of two possible second main regions of Chapter 2 in the Yellow Wind Ridge of Black Myth: Wukong. Below you'll find a guide for the Temple and its main boss fight against the Tiger Vanguard, as well as the secret Cellar beneath it once you have the Keeness of Tiger."
+    },
+    {
+      "fused_score": 0.5834829514169326,
+      "bm25_score": 0.5684729433535307,
+      "dense_score": 0.5899158120155334,
+      "metadata": {
+        "source_file": "180.Old_Rattle-Drum.md",
+        "h1_title": "Old Rattle-Drum",
+        "h2_title": "Where To Use The Old Rattle-Drum in Black Myth: Wukong",
+        "h3_title": "Sandgate Village Old Rattle-Drum Location",
+        "chunk_index": 14
+      },
+      "document": "Once down in the well, you will be able to fight the Mad Tiger. It is one of the tougher fights in the Yellow Wind Ridge and our guide has a ton of tips on how to defeat them. You can also read our full walkthrough for the chapter."
+    },
+    {
+      "fused_score": 0.48418064117431636,
+      "bm25_score": 0.0,
+      "dense_score": 0.6916866302490234,
+      "metadata": {
+        "chunk_index": 9,
+        "source_file": "476.Mad_Tiger_Spirit.md",
+        "h1_title": "Mad Tiger Spirit",
+        "h2_title": "Mad Tiger Fight"
+      },
+      "document": "The Mad Tiger is an extremely aggressive fighter with a plethora of moves ranging from punch combos, swipes, and leaps resulting in earth-shattering landings, rock showers, roars strong enough to knock you off your feet, and even a move where the boss picks up a massive boulder to obliterate you with. The Mad Tiger is a large enemy but extremely agile. **The key to this fight is Perfect Dodging.**"
+    },
+    {
+      "fused_score": 0.4342037796974182,
+      "bm25_score": 0.0,
+      "dense_score": 0.6202911138534546,
+      "metadata": {
+        "h2_title": "Mad Tiger Fight",
+        "chunk_index": 10,
+        "h1_title": "Mad Tiger Spirit",
+        "source_file": "476.Mad_Tiger_Spirit.md"
+      },
+      "document": "Most swipe and punch moves are delivered in threes, often followed by a leap where the Mad Tiger soars into the air to crash back down on you. You will get a brief moment of reprieve when he lands to cast Immobilize, giving you time to land your own combo before he leaps back into action and you have to get back on the defensive."
+    },
+    {
+      "fused_score": 0.42973288297653195,
+      "bm25_score": 0.0,
+      "dense_score": 0.6139041185379028,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "h2_title": "Yaoguai Chief Battle - Mad Tiger",
+        "h1_title": "Old Rattle-Drum Questline",
+        "chunk_index": 12
+      },
+      "document": "The ostracized brother of the Tiger Vanguard, the Mad Tiger may not have his sword, but he’s a violent powerhouse of a boss that’s even more dangerous and possibly more difficult than the other two Tiger bosses. As such, you’ll want to equip yourself with the best possible gear in Chapter 2 — you may even want to complete the chapter and return back from Chapter 3 if you find yourself unable to make a dent in this boss. Make sure you’re stocked up on medicines to help bolster your damage output and damage reduction."
+    },
+    {
+      "fused_score": 0.4275661110877991,
+      "bm25_score": 0.0,
+      "dense_score": 0.6108087301254272,
+      "metadata": {
+        "chunk_index": 13,
+        "source_file": "310.Ebon_Flow.md",
+        "h1_title": "Ebon Flow",
+        "h2_title": "**Black Myth: Wukong Ebon Flow Location**"
+      },
+      "document": "Upon talking to Yin Tiger, you can choose to have a duel, which starts a boss battle. Our breakdown of the Yin Tiger boss has a detailed overview of the moves to watch out for and tips to succeed. If you are successful at taking down Yin Tiger, you will obtain the Ebon Flow Transformation."
+    },
+    {
+      "fused_score": 0.4251039385795593,
+      "bm25_score": 0.0,
+      "dense_score": 0.6072913408279419,
+      "metadata": {
+        "h1_title": "Boss List and Guides",
+        "h2_title": "List of Bosses and Boss Locations",
+        "chunk_index": 6,
+        "source_file": "55.Boss_List_and_Guides.md"
+      },
+      "document": "Below you will find a list of all known Bosses in Black Myth Wukong, in the order they are listed, which is divided up by chapter. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them."
+    },
+    {
+      "fused_score": 0.4160545825958252,
+      "bm25_score": 0.0,
+      "dense_score": 0.5943636894226074,
+      "metadata": {
+        "h2_title": "Yaoguai Chief Mini-Boss Fight - \"Tiger Vanguard\" (Kingdom of Sahali)",
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "h1_title": "Chapter 2 Secret - Kingdom of Sahali Walkthrough",
+        "chunk_index": 30
+      },
+      "document": "Since he’s not as powerful or varied as the Vanguard of the Crouching Tiger Temple, nor is he as unrelentingly powerful as the Mad Tiger below the well, he shouldn’t give you as much problems as his sons. Remember to try switching up your stances — especially to the Thrust Stance — if you want to play it safe with longer range heavy strikes out of his reach."
+    },
+    {
+      "fused_score": 0.41527164578437803,
+      "bm25_score": 0.0,
+      "dense_score": 0.5932452082633972,
+      "metadata": {
+        "chunk_index": 5,
+        "h2_title": "List of Chapter 1 Bosses",
+        "h1_title": "Chapter 1 - Black Cloud, Red Fire",
+        "source_file": "7.Chapter_1_-_Black_Cloud,_Red_Fire.md"
+      },
+      "document": "Below you will find a list of all known Bosses in Chapter 1 of Black Myth Wukong, in the order they are listed in the journal. Click on a Boss below to get in-depth guides for where you can find them, and strategies for defeating them."
+    },
+    {
+      "fused_score": 0.41458300352096555,
+      "bm25_score": 0.0,
+      "dense_score": 0.5922614336013794,
+      "metadata": {
+        "h1_title": "The Great Sage's Broken Shell",
+        "source_file": "161.The_Great_Sage's_Broken_Shell.md",
+        "chunk_index": 1
+      },
+      "document": "The Great Sage's Broken Shell is one of the main and final bosses you'll fight in Chapter 6 of Black Myth: Wukong. You'll jump into this fight as soon as you finish against The Stone Monkey, and it's the final one needed to see the ending of the game."
+    },
+    {
+      "fused_score": 0.4142064929008484,
+      "bm25_score": 0.0,
+      "dense_score": 0.5917235612869263,
+      "metadata": {
+        "h1_title": "The Stone Monkey",
+        "chunk_index": 1,
+        "source_file": "160.The_Stone_Monkey.md"
+      },
+      "document": "The Stone Monkey is one of the main and final bosses you'll fight Chapter 6 of Black Myth: Wukong. This multi-phase battle is a challenging fight that brings you toward the conclusion of the game."
+    },
+    {
+      "fused_score": 0.4141099452972412,
+      "bm25_score": 0.0,
+      "dense_score": 0.591585636138916,
+      "metadata": {
+        "h1_title": "Pagoda Realm Walkthrough",
+        "chunk_index": 128,
+        "h2_title": "Yaoguai King Boss Fight - Captain Wise-Voice",
+        "source_file": "22.Pagoda_Realm_Walkthrough.md"
+      },
+      "document": "To defeat him, stay patient by building up focus points with sustained damage on his leg, using your Spirit Attacks too to rack up damage so that it can stagger the boss, then unleash more combos before your biggest charged up strike to maximize damage to his weak point before he rises. Use Cloud Step to get away from some of his more pesky lighting strikes and beams, and use Immobilize to stop Lotus-Vision's wild melee stomps and attacks (it generally doesn't work to help extend his stunned state)."
+    },
+    {
+      "fused_score": 0.413145512342453,
+      "bm25_score": 0.0,
+      "dense_score": 0.5902078747749329,
+      "metadata": {
+        "h1_title": "Boss List and Guides",
+        "source_file": "55.Boss_List_and_Guides.md",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong will have you retracing the journey of Sun Wukong, and along the way you'll face an overwhelming amount of deadly Yaoguai Bosses that are as dangerous as they are formidable. This page lists all known Yaoguai Chief and Yaoguai King Bosses found in Black Myth: Wukong, including where to find secret bosses and strategies to defeat them."
+    },
+    {
+      "fused_score": 0.24532760804783543,
+      "bm25_score": 0.8177586934927848,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "480.Achievements_and_Trophies_Guide.md",
+        "h1_title": "Achievements and Trophies Guide",
+        "h2_title": "All Hidden Trophies and Achievements in Black Myth: Wukong",
+        "h3_title": "The Tiger Family",
+        "chunk_index": 112
+      },
+      "document": "**Defeat the Tiger Vanguard, past \"Tiger Vanguard\" and Mad Tiger in Chapter 2.**"
+    },
+    {
+      "fused_score": 0.2331624597655339,
+      "bm25_score": 0.7772081992184464,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "h1_title": "Old Rattle-Drum Questline",
+        "chunk_index": 1
+      },
+      "document": "The Rattle-Drum Questline is a hidden side quest in Chapter 2 of Black Myth Wukong, and involves using a specific Old Rattle-Drum Key Item to communicate with the spirit of a boy, and unlock a hidden boss - the Mad Tiger."
+    },
+    {
+      "fused_score": 0.23197848549504524,
+      "bm25_score": 0.7732616183168175,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "476.Mad_Tiger_Spirit.md",
+        "h1_title": "Mad Tiger Spirit",
+        "chunk_index": 2
+      },
+      "document": "* Mad Tiger Location\n* Mad Tiger Fight\n* Mad Tiger Spirit"
+    },
+    {
+      "fused_score": 0.22460301637291574,
+      "bm25_score": 0.7486767212430525,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "329.Plaguebane_Gourd.md",
+        "h1_title": "Plaguebane Gourd",
+        "h2_title": "Black Myth: Wukong Plaguebane Gourd Location",
+        "chunk_index": 11
+      },
+      "document": "If you defeat the Mad Tiger down here, you will be able to open the chest and get yourself the Gourd."
+    },
+    {
+      "fused_score": 0.22367567133942756,
+      "bm25_score": 0.7455855711314252,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "h1_title": "Chapter 2 Secrets",
+        "h2_title": "The Mad Tiger in the Well",
+        "h3_title": "Relevant Guide Pages",
+        "chunk_index": 41
+      },
+      "document": "* Tiger's Acolyte Boss Guide\n  * Old Rattle-Drum Questline\n  * Mad Tiger Boss Guide"
+    },
+    {
+      "fused_score": 0.2198009669614872,
+      "bm25_score": 0.7326698898716241,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "329.Plaguebane_Gourd.md",
+        "h1_title": "Plaguebane Gourd",
+        "h2_title": "Black Myth: Wukong Plaguebane Gourd Location",
+        "chunk_index": 3
+      },
+      "document": "The Plaguebane Gourd can be found in in the chest after defeating the Mad Tiger boss in Yellow Wind Ridge. It requires you to defeat the Tiger Acolyte and obtain the Old Rattle-Drum Key Item."
+    },
+    {
+      "fused_score": 0.20799771459309194,
+      "bm25_score": 0.6933257153103065,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "476.Mad_Tiger_Spirit.md",
+        "h1_title": "Mad Tiger Spirit",
+        "h2_title": "Mad Tiger Location",
+        "chunk_index": 3
+      },
+      "document": "The Mad Tiger is waiting at the bottom of a well in Yellow Wind Ridge, but reaching it is quite the process. To begin the Mad Tiger quest, you must first defeat the Tiger's Acolyte and collect his Spirit along with an item called the Old Rattle Drum."
+    },
+    {
+      "fused_score": 0.1880656950487292,
+      "bm25_score": 0.6268856501624307,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "431.Tiger's Acolyte Spirit.md",
+        "h1_title": "Tiger's Acolyte Spirit",
+        "chunk_index": 1
+      },
+      "document": "The **Tiger's Acolyte** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Tiger's Acolyte offers up his Spirit for you to absorb, allowing you to use some of his powers for a short time. On this page, we will go over everything you need to know about the Tiger's Acolyte, including where to find him, how to defeat him, and what power his Spirit gives you."
+    },
+    {
+      "fused_score": 0.1822382869465421,
+      "bm25_score": 0.6074609564884736,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "h1_title": "Chapter 2 Secret - Kingdom of Sahali Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "The Kingdom of Sahali is a Secret Area found in Chapter 2's Yellow Wind Ridge of Black Myth Wukong. Below you'll find a guide to accessing the kingdom of the past by undertaking the Drunk Boar's Questline to find a Sobering Stone, and how to defeat the Tiger Vanguard and secret Yaoguai King Boss, Fuban."
+    },
+    {
+      "fused_score": 0.1750066149024923,
+      "bm25_score": 0.5833553830083077,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "409.Blood_of_the_Iron_Bull.md",
+        "h1_title": "Blood of the Iron Bull",
+        "h2_title": "Blood of the Iron Bull Locations",
+        "h3_title": "Blood of the Iron Bull Location 13",
+        "chunk_index": 26
+      },
+      "document": "After defeating the Tiger's Acolyte in Yellow Sand Formation \\- Windrest Hamlet, you will get the Old Rattle-Drum. You will need to complete this questline to then take on the Mad Tiger. Defeating the Mad-Tiger will give you another Blood of the Iron Bull."
+    },
+    {
+      "fused_score": 0.17381455588776476,
+      "bm25_score": 0.5793818529592158,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "198.How_to_Upgrade_Your_Health,_Magic,_and_Stamina.md",
+        "h1_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "h2_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "h3_title": "How to Upgrade Health, Mana, and Stamina with Xu Dog",
+        "chunk_index": 12
+      },
+      "document": "In Chapter 2 of Black Myth: Wukong, you can explore the Crouching Tiger Temple. You can even enter the Crouching Tiger Temple Cellar if you use the Sterness of Stone and Keeness of Tiger Key Items to unlock it."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.5402576537738452,
+      "bm25_score": 0.5186093157563639,
+      "dense_score": 0.5495355129241943,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6b/Wukong_MadTiger_22.jpg",
+        "alt_text": "Wukong MadTiger 22.jpg"
+      },
+      "document": "This video game screenshot captures an intense boss fight inside a dark, reddish cavern. A player character, wielding a glowing weapon, confronts a massive, furry, bipedal monster identified by a health bar as \"Mad Tiger.\" The scene is dynamic, with debris and water splashing around the combatants."
+    },
+    {
+      "fused_score": 0.4952317882501429,
+      "bm25_score": 0.42089189718940057,
+      "dense_score": 0.5270917415618896,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/76/Wukong_MadTiger_8.jpg",
+        "alt_text": "Wukong MadTiger 8.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a combat encounter in a dark, cavernous environment. A large, fur-covered, beast-like enemy named \"Mad Tiger\" is captured mid-air as it leaps down to attack the player character, who is positioned below. The scene is filled with motion blur, indicating fast-paced action."
+    },
+    {
+      "fused_score": 0.49230260969874773,
+      "bm25_score": 0.4265975595076058,
+      "dense_score": 0.520461916923523,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/52/Wukong_MadTiger_11.jpg",
+        "alt_text": "Wukong MadTiger 11.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in combat with a giant, bipedal, tiger-like monster in a dark, rocky cave. The player is wielding a large weapon and facing the massive creature, which is identified by an on-screen health bar as \"Mad Tiger.\""
+    },
+    {
+      "fused_score": 0.49100575281738223,
+      "bm25_score": 0.36268221780853094,
+      "dense_score": 0.5460015535354614,
+      "metadata": {
+        "source_file": "409.Blood_of_the_Iron_Bull.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/21/Wukong_MadTiger_10.jpg",
+        "alt_text": "Wukong MadTiger 10.jpg"
+      },
+      "document": "This is a video game screenshot depicting a combat encounter in a dark, cavernous environment. A large, furry, ape-like creature, identified by a health bar as \"Mad Tiger,\" is rearing up on its hind legs with one arm raised in an aggressive posture. The ground appears wet and reddish, and the game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.46802253749113054,
+      "bm25_score": 0.33922469702498037,
+      "dense_score": 0.5232216119766235,
+      "metadata": {
+        "source_file": "476.Mad_Tiger_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a0/Mad_Tiger_Battle.jpg",
+        "alt_text": "Mad Tiger Battle.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a combat scene in a dark, fiery environment. The player is facing a large, furry creature identified by a health bar as \"Mad Tiger.\" On the left side of the screen, a tutorial displays instructions for a Light Attack called \"Moon Dance\" and a Heavy Attack called \"Moon Chase.\" The player's health bar and other UI elements are visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.4663133847108411,
+      "bm25_score": 0.38020999808805767,
+      "dense_score": 0.5032148361206055,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/13/Wukong_MadTiger_23.jpg",
+        "alt_text": "Wukong MadTiger 23.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a combat scene in a dark, cavernous environment. A player character, seen from behind, is fighting a large, furry, beast-like enemy identified by a health bar as \"Mad Tiger.\" The creature has a glowing golden face and is being struck, with sparks flying at the point of impact, while the surrounding scene is blurred to convey fast motion."
+    },
+    {
+      "fused_score": 0.46492624738060595,
+      "bm25_score": 0.3848598949857275,
+      "dense_score": 0.4992403984069824,
+      "metadata": {
+        "source_file": "476.Mad_Tiger_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/77/Mad_Tiger.jpg",
+        "alt_text": "Mad Tiger.jpg"
+      },
+      "document": "This is a screenshot from a video game set within a dark, rocky cave. In the center, a large, hunched, and furry creature with a monstrous face stands in a pool of water. A health bar at the bottom of the screen identifies this enemy as \"Mad Tiger.\" The game's user interface, showing health, stamina, and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.4641117321839856,
+      "bm25_score": 0.38020999808805767,
+      "dense_score": 0.5000696182250977,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d1/Wukong_MadTiger_9.jpg",
+        "alt_text": "Wukong MadTiger 9.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a combat scene in a dark, rocky cavern. A player character is in a dynamic, mid-action pose, confronting a large, ape-like monster with a single glowing eye that is clinging to the rock face above. A health bar at the bottom of the screen identifies the creature as \"Mad Tiger,\" and other user interface elements for health and abilities are visible."
+    },
+    {
+      "fused_score": 0.45057955109262293,
+      "bm25_score": 0.3072046148506742,
+      "dense_score": 0.5120259523391724,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2f/Wukong_BlackWind_36.jpg",
+        "alt_text": "Wukong BlackWind 36.jpg"
+      },
+      "document": "This is a screenshot from a video game, capturing a boss battle against an enemy named \"Black Bear Guai.\" The fight takes place in a dark, fiery environment, with the boss in the center unleashing a massive explosion of flames. The game's user interface, including health bars and ability icons, is visible on the screen."
+    },
+    {
+      "fused_score": 0.4425250602024646,
+      "bm25_score": 0.300708079423458,
+      "dense_score": 0.5033037662506104,
+      "metadata": {
+        "source_file": "166.Secrets_in_Black_Myth_Wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/89/Secrets_Wukong_%282%29.png",
+        "alt_text": "Secrets Wukong \\(2\\).png"
+      },
+      "document": "This is a screenshot from a video game, showing a warrior character confronting a large, monstrous boss named \"Black Loong.\" The battle takes place in a desolate, rocky landscape with a stone lantern in the background. The boss is a crouched, reptilian creature holding a large, spiked mace, while the player character is seen from behind, ready for combat."
+    },
+    {
+      "fused_score": 0.38000114560127257,
+      "bm25_score": 0.0,
+      "dense_score": 0.5428587794303894,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/73/Wukong_LowerHollow_63.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 63.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a player character in a boss battle. The character, wielding a curved sword, is facing a large, black, boar-like creature with glowing eyes named \"Zhu Bajie\" in a dark, rocky, and wet environment. The user interface displays a tutorial for light and heavy attacks, along with the boss's health bar at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3665306687355041,
+      "bm25_score": 0.0,
+      "dense_score": 0.5236152410507202,
+      "metadata": {
+        "alt_text": "Wukong Wolves 54.jpg",
+        "source_file": "61.Lingxuzi.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bc/Wukong_Wolves_54.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle. A human character is in a low stance, facing a massive, horned monster covered in shaggy, greyish-white fur. The fight takes place on a stone-paved ground in a dark, forested area with traditional East Asian architecture in the background. The monster, identified by a health bar as \"Lingxuzi,\" has a glowing red weak point on its shoulder, and a streak of light suggests a fast-paced attack is in progress."
+    },
+    {
+      "fused_score": 0.3654393136501312,
+      "bm25_score": 0.0,
+      "dense_score": 0.5220561623573303,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f1/Wukong_LowerHollow_50.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 50.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a dramatic boss battle. A heavily armored character is in combat with a large, monstrous, pig-like creature identified by a health bar as \"Zhu Bajie.\" Their weapons are clashing, creating a bright explosion of fire and sparks in a dark, murky environment."
+    },
+    {
+      "fused_score": 0.36187919378280636,
+      "bm25_score": 0.0,
+      "dense_score": 0.5169702768325806,
+      "metadata": {
+        "alt_text": "Wukong Guanyin 12.jpg",
+        "source_file": "11.Chapter_1_Secret_-_Ancient_Guanyin_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/77/Wukong_Guanyin_12.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a combat scene against a boss named \"Elder Jinchi.\" The enemy is a monstrous, humanoid creature with a large, cracked head, engulfed in flames and captured mid-air. The game's user interface is visible, displaying the boss's health bar and a list of the player's available attacks, such as \"Moon Dance\" and \"Moon Chase.\""
+    },
+    {
+      "fused_score": 0.3618261635303497,
+      "bm25_score": 0.0,
+      "dense_score": 0.516894519329071,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/95/Wukong_Tiger_11.jpg",
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "alt_text": "Wukong Tiger 11.jpg"
+      },
+      "document": "This is a screenshot from an action video game, showing a player character in combat with a large, leaping, tiger-like enemy named \"Tiger Vanguard.\" The battle takes place in a setting with East Asian-style architecture. The user interface is visible, displaying the enemy's health bar and descriptions for the player's light and heavy attacks, named \"Moon Dance\" and \"Moon Chase\" respectively."
+    },
+    {
+      "fused_score": 0.35443856120109557,
+      "bm25_score": 0.0,
+      "dense_score": 0.5063408017158508,
+      "metadata": {
+        "source_file": "16.Crouching_Tiger_Temple_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/33/Wukong_Tiger_9.jpg",
+        "alt_text": "Wukong Tiger 9.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, depicting a boss battle. The player's character is wading through a pool of red liquid within a stone courtyard, facing a large, anthropomorphic tiger-like enemy. A health bar at the bottom of the screen identifies the enemy as \"Tiger Vanguard.\" The setting includes rocky cliffs and large stone structures in the background."
+    },
+    {
+      "fused_score": 0.3543635845184326,
+      "bm25_score": 0.0,
+      "dense_score": 0.5062336921691895,
+      "metadata": {
+        "alt_text": "Wukong LowerHollow 42.jpg",
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8a/Wukong_LowerHollow_42.jpg"
+      },
+      "document": "This is a screenshot from an action video game, capturing an intense combat scene. A player character is fighting a large, anthropomorphic pig-like boss named \"Zhu Bajie,\" who has glowing red eyes and is swinging a large, rake-like weapon. The battle takes place in a dimly lit, traditional-style setting with pink petals floating in the air, and the game's user interface is visible on the screen."
+    },
+    {
+      "fused_score": 0.3507968723773956,
+      "bm25_score": 0.0,
+      "dense_score": 0.5011383891105652,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/85/Wukong_BlackLoong_9.jpg",
+        "alt_text": "Wukong BlackLoong 9.jpg",
+        "source_file": "87.Black_Loong.md"
+      },
+      "document": "This is a screenshot from a video game depicting an intense boss battle in a rocky, dimly lit environment. A player character, wielding a long weapon with a flaming tip, is engaged in combat with a large, monstrous creature identified by a health bar as \"Black Loong.\" The monster is shown mid-attack, with its fist glowing and emitting electrical energy that crackles across the ground."
+    },
+    {
+      "fused_score": 0.3502696573734283,
+      "bm25_score": 0.0,
+      "dense_score": 0.5003852248191833,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "alt_text": "Wukong BlackWind 35.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b9/Wukong_BlackWind_35.jpg"
+      },
+      "document": "This is a screenshot from a video game depicting a boss battle. A player character is in close combat with a massive, dark-furred monster identified by a health bar as \"Black Bear Guai.\" The character is unleashing an attack that creates a bright, explosive flash of light and particles. The fight is set in a dark, rocky environment at dusk, with burning trees and scattered fires on the ground. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.3497558772563934,
+      "bm25_score": 0.0,
+      "dense_score": 0.4996512532234192,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9b/Wukong_LowerHollow_57.jpg",
+        "alt_text": "Wukong LowerHollow 57.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, capturing a chaotic boss battle. An armored character wielding a glowing orange weapon is fighting a large creature named \"Zhu Bajie\" in a dark, rocky environment. Debris is scattered in the air, suggesting a recent impact or attack, and the game's user interface, including health bars and ability icons, is visible on screen."
+    },
+    {
+      "fused_score": 0.3,
+      "bm25_score": 1.0,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.13042587730949626,
+      "bm25_score": 0.4347529243649876,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/Wukong_MadTiger_21.jpg",
+        "alt_text": "Wukong MadTiger 21.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game, showing a player character in a dark, rocky, and cavernous environment. The character is in a combat stance, wielding a polearm with glowing orange ends, and is facing a large, shadowy, indistinct enemy. A health bar at the bottom of the screen identifies the enemy as \"Mad Tiger,\" indicating a boss battle. The game's user interface, including health bars and ability icons, is visible around the edges of the screen."
+    },
+    {
+      "fused_score": 0.11835283438674021,
+      "bm25_score": 0.39450944795580073,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/02/Wukong_MadTiger_14.jpg",
+        "alt_text": "Wukong MadTiger 14.jpg"
+      },
+      "document": "A screenshot from a video game shows a player character in combat with a large, bipedal, tiger-like monster inside a dark cave. The monster, labeled \"Mad Tiger,\" is captured mid-air during a leaping attack. A line of dialogue at the bottom of the screen reads, \"Food has come to me. Can't let you flee!\""
+    },
+    {
+      "fused_score": 0.11835283438674021,
+      "bm25_score": 0.39450944795580073,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/05/Wukong_MadTiger_17.jpg",
+        "alt_text": "Wukong MadTiger 17.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a combat scene in a dark, rocky cave. A player character, wielding a staff with glowing red ends, is facing a large, white-furred, bipedal creature identified by a health bar as \"Mad Tiger.\" The creature is captured mid-leap as it attacks the player, who is standing in a shallow body of water."
+    },
+    {
+      "fused_score": 0.11688748043752945,
+      "bm25_score": 0.38962493479176485,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d6/Wukong_MadTiger_19.jpg",
+        "alt_text": "Wukong MadTiger 19.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a combat scene inside a dark cave. A player character is fighting a large, furry monster with glowing eyes, which is identified by a health bar as \"Mad Tiger.\" The fight is taking place on a rocky shore next to a body of water, and the game's user interface is visible on the screen."
+    },
+    {
+      "fused_score": 0.11688748043752945,
+      "bm25_score": 0.38962493479176485,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9a/Wukong_MadTiger_20.jpg",
+        "alt_text": "Wukong MadTiger 20.jpg"
+      },
+      "document": "This video game screenshot captures a high-angle view of a combat encounter in a dark, rocky environment with a reddish glow. A character with grey hair is fighting a large, ferocious, tiger-like creature, which is identified by an on-screen health bar as \"Mad Tiger.\" The monster has glowing white eyes, prominent whiskers, and white markings on its face."
+    },
+    {
+      "fused_score": 0.11406299942641729,
+      "bm25_score": 0.38020999808805767,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bd/Wukong_MadTiger_15.jpg",
+        "alt_text": "Wukong MadTiger 15.jpg"
+      },
+      "document": "This video game screenshot shows a player character confronting a large, bipedal, furry monster in a dark, rocky cave. The player wields a long, glowing red weapon, while the monster, identified by a health bar as \"Mad Tiger,\" stands in a pool of water with its arms outstretched. The scene is backlit by a bright light from a cavern opening in the background."
+    },
+    {
+      "fused_score": 0.11007326693589188,
+      "bm25_score": 0.36691088978630626,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/dc/Wukong_MadTiger_16.jpg",
+        "alt_text": "Wukong MadTiger 16.jpg"
+      },
+      "document": "This is a screenshot from a video game, capturing a dynamic and chaotic battle scene. In a dark, fiery cavern, a large, furry, bipedal monster is mid-action, towering over a smaller figure on the ground. A health bar at the bottom of the screen identifies the creature as \"Mad Tiger.\" The game's user interface, showing health, abilities, and controls, is visible along the bottom and sides of the frame."
+    },
+    {
+      "fused_score": 0.10176740910749411,
+      "bm25_score": 0.33922469702498037,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "476.Mad_Tiger_Spirit.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/50/Mad_Tiger_Spirit.jpg",
+        "alt_text": "Mad Tiger Spirit.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, specifically the \"Spirits\" section. The player is viewing the details of an \"Epic\" spirit called \"Mad Tiger.\" Equipping this spirit moderately increases the character's Attack but massively reduces their maximum Health. The character is level 103, and the stats panel on the right shows the numerical changes to Health (-75) and Attack (+7) that would result from equipping this item."
+    },
+    {
+      "fused_score": 0.09961967887883735,
+      "bm25_score": 0.3320655962627912,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "52.Old_Rattle-Drum_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/ed/Wukong_MadTiger_18.jpg",
+        "alt_text": "Wukong MadTiger 18.jpg"
+      },
+      "document": "This is a screenshot from a video game showing a combat encounter in a dark, rocky cave. The player's character, a dark, rocky creature, is facing a large, white, pouncing enemy identified as \"Mad Tiger.\" The on-screen user interface displays the enemy's health bar and provides descriptions for the player's abilities: a Light Attack called \"Earth Shatter\" and a Heavy Attack named \"Mountain Splitter.\""
+    }
+  ]
+}

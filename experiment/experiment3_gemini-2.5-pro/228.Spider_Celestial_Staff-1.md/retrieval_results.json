@@ -1,0 +1,926 @@
+{
+  "question": "Can you give me an introduction to the Spider Celestial Staff in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "gemini-2.5-pro"
+  },
+  "filename": "228.Spider_Celestial_Staff-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.7939968705177307,
+      "bm25_score": 1.0,
+      "dense_score": 0.7057098150253296,
+      "metadata": {
+        "source_file": "228.Spider_Celestial_Staff.md",
+        "h1_title": "Spider Celestial Staff",
+        "h1_content": "The Spider Celestial Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game.\nThe weapon comes with 85 damage, an impressive 12% Critical Hit Chance, and the following unique effect:\n* Upon a successful hit with charged heavy attacks, each Focus Point cost slightly recovers Health\nIn Poisoned state, hits inflict the enemy with Poison Bane",
+        "h2_title": "Black Myth: Wukong Spider Celestial Staff Location",
+        "chunk_index": 2
+      },
+      "document": "The Spider Celestial Staff can be found in Chapter 4 - The Webbed Hollow upon defeating the Violet Spider in Gathering Cave.\nWeapons can be crafted throughout the game from the Shrines throughout the game's six chapters. Crafting weapons will require Will and various Crafting Materials from the game's locales and enemies. To craft the Spider Celestial Staff you will need:\n* 1 Spider Leg\n* 2 Refined Iron Sand\n* 1,500 Will\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.7519162387362586,
+      "bm25_score": 0.7965650064122236,
+      "dense_score": 0.7327810525894165,
+      "metadata": {
+        "source_file": "228.Spider_Celestial_Staff.md",
+        "h1_title": "Spider Celestial Staff",
+        "chunk_index": 1
+      },
+      "document": "The Spider Celestial Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game. \n\nThe weapon comes with 85 damage, an impressive 12% Critical Hit Chance, and the following unique effect: \n\n  * Upon a successful hit with charged heavy attacks, each Focus Point cost slightly recovers Health\n\nIn Poisoned state, hits inflict the enemy with Poison Bane"
+    },
+    {
+      "fused_score": 0.5896786181505146,
+      "bm25_score": 0.5144963159745343,
+      "dense_score": 0.6218996047973633,
+      "metadata": {
+        "source_file": "217.Bronze_Cloud_Staff.md",
+        "h1_title": "Bronze Cloud Staff",
+        "chunk_index": 1
+      },
+      "document": "The Bronze Cloud Staff is another basic weapon you get at the beginning of Black Myth: Wukong. However, it is exclusive to the Deluxe Edition of the game. It comes with slightly improved stats compared to the Willow Wood Staff. Despite that, before long you will want to switch to one of the other Weapons when you get them due to its low damage. \n\nThe weapon has a 36 damage stat, with a decent 2% Critical Hit Chance. While it doesn't have a unique effect, the damage and critical hit chance can give you a slight edge at this point in the game."
+    },
+    {
+      "fused_score": 0.44655027389526364,
+      "bm25_score": 0.0,
+      "dense_score": 0.6379289627075195,
+      "metadata": {
+        "source_file": "218.Twin_Serpents_Staff.md",
+        "chunk_index": 1,
+        "h1_title": "Twin Serpents Staff"
+      },
+      "document": "The Twin Serpents Staff is an Uncommon weapon in Black Myth: Wukong. It comes with slightly improved stats compared to the Willow Wood Staff you are given at the beginning of the game. This will likely be your weapon of choice for most of the early game before you switch out to one of the other Weapons in Chapter 2 and beyond. \n\nThe weapon has a 40 damage stat, with no bonus critical hit chance. One perk of it over other weapons, however, is its unique effect. With the Twin Serpents Staff equipped, your light attack damage combo finishers have increased damage (by a moderate amount). When you are fighting in water, this effect is enhanced even more, making it a great weapon for the first chapter."
+    },
+    {
+      "fused_score": 0.44238416552543636,
+      "bm25_score": 0.0,
+      "dense_score": 0.631977379322052,
+      "metadata": {
+        "h1_title": "Cloud-Patterned Stone Staff",
+        "source_file": "222.Cloud-Patterned_Stone_Staff.md",
+        "chunk_index": 1
+      },
+      "document": "The Cloud-Patterned Stone Staff is a Rare weapon in Black Myth: Wukong. It comes with solid stats, damage, and a decent, albeit easily outbeaten unique effect compared to the other Weapons in the game. \n\nThe weapon comes with a respectable 60 damage, and the unique effect of making the fourth move of moderately increasing the damage executed by charged smash heavy attacks. It also has a bonus 30 Defense."
+    },
+    {
+      "fused_score": 0.435022097826004,
+      "bm25_score": 0.0,
+      "dense_score": 0.6214601397514343,
+      "metadata": {
+        "source_file": "226.Spikeshaft_Staff.md",
+        "chunk_index": 1,
+        "h1_title": "Spikeshaft Staff"
+      },
+      "document": "The Spikeshaft Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game. \n\nThe weapon comes with 80 damage, and the following unique effect: \n\n  * Continuously gains Focus for a brief moment after seeing through the enemy"
+    },
+    {
+      "fused_score": 0.4338677406311035,
+      "bm25_score": 0.0,
+      "dense_score": 0.6198110580444336,
+      "metadata": {
+        "h1_content": "The Chitin Staff is a weapon in Black Myth: Wukong. It comes with high stats, damage, and a unique effect like many of the other Weapons in the game.\nThe weapon comes with 75 damage, a 5% Critical Hit Chance boost, and the following unique effect:\n* Upon a successful hit with charged heavy attack, each Focus Point cost slightly recovers health.",
+        "chunk_index": 2,
+        "source_file": "227.Chitin_Staff.md",
+        "h1_title": "Chitin Staff",
+        "h2_title": "Black Myth: Wukong Chitin Staff Location"
+      },
+      "document": "The Chitin Staff can be found in Chapter 4 - The Webbed Hollow, upon defeating [ The Second Sister] in the Village of Lanxi.\nWeapons can be crafted throughout the game from the Shrines throughout the game's six chapters. Crafting weapons will require Will and various Crafting Materials from the game's locales and enemies. To craft the Chitin Staff you will need:\n* 1 Venomous Hair\n* 1 Refined Iron Sand\n* 2 Yaoguai Core\n* 1,200 Will\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.43183381557464595,
+      "bm25_score": 0.0,
+      "dense_score": 0.6169054508209229,
+      "metadata": {
+        "source_file": "236.Adept_Spine-Shooting_Fuban_Staff.md",
+        "chunk_index": 1,
+        "h1_title": "Adept Spine-Shooting Fuban Staff"
+      },
+      "document": "The Adept Spine-Shooting Fuban Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game. \n\nThe weapon comes with 120 damage and a immense 25% critical hit chance - meaning 1 in every four hits will be a critical hit. It also has this Unique Effect: \n\n  * Upon a successful hit with charged heavy attack, each Focus Point cost slightly recover health, attacking enemies nearby with spines shooting from the staff"
+    },
+    {
+      "fused_score": 0.4309341788291931,
+      "bm25_score": 0.0,
+      "dense_score": 0.6156202554702759,
+      "metadata": {
+        "source_file": "218.Twin_Serpents_Staff.md",
+        "h1_content": "The Twin Serpents Staff is an Uncommon weapon in Black Myth: Wukong. It comes with slightly improved stats compared to the Willow Wood Staff you are given at the beginning of the game. This will likely be your weapon of choice for most of the early game before you switch out to one of the other Weapons in Chapter 2 and beyond.\nThe weapon has a 40 damage stat, with no bonus critical hit chance. One perk of it over other weapons, however, is its unique effect. With the Twin Serpents Staff equipped, your light attack damage combo finishers have increased damage (by a moderate amount). When you are fighting in water, this effect is enhanced even more, making it a great weapon for the first chapter.",
+        "h1_title": "Twin Serpents Staff",
+        "h2_title": "Black Myth: Wukong Twin Serpents Staff Location",
+        "chunk_index": 2
+      },
+      "document": "The Twin Serpents Staff can be found in Chapter 1 - Black Wind Mountain upon defeating Whiteclad Noble in Bamboo Grove. This is a mandatory boss, so you can't miss him.\nWeapons can be crafted throughout the game from the Shrines throughout the game's six chapters. Crafting weapons will require Will and various Crafting Materials from the game's locales and enemies. To craft the Twin Serpents Staff you will need:\n* 1 Jade Fang\n* 8 Stone Spirit\n* 2,700 Will\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.4276900291442871,
+      "bm25_score": 0.0,
+      "dense_score": 0.6109857559204102,
+      "metadata": {
+        "chunk_index": 2,
+        "h2_title": "Black Myth: Wukong Cloud-Patterned Stone Staff Location",
+        "source_file": "222.Cloud-Patterned_Stone_Staff.md",
+        "h1_title": "Cloud-Patterned Stone Staff",
+        "h1_content": "The Cloud-Patterned Stone Staff is a Rare weapon in Black Myth: Wukong. It comes with solid stats, damage, and a decent, albeit easily outbeaten unique effect compared to the other Weapons in the game.\nThe weapon comes with a respectable 60 damage, and the unique effect of making the fourth move of moderately increasing the damage executed by charged smash heavy attacks. It also has a bonus 30 Defense."
+      },
+      "document": "The Cloud-Patterned Stone Staff can be found in Chapter 2 - Yellow Wind Ridge upon defeating Shigandang in Fright Cliff - Rock Clash Platform. You will need obtain all the Buddha Eyeballs items from the Fright Cliff area to activate the fight.\nWeapons can be crafted throughout the game from the Shrines throughout the game's six chapters. Crafting weapons will require Will and various Crafting Materials from the game's locales and enemies. To craft the Cloud-Patterned Stone Staff you will need:\n* 1 Heart of Stone\n* 4 Yaoguai Core\n* 8 Stone Spirit\n* 8,100 Will\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.4271570146083832,
+      "bm25_score": 0.0,
+      "dense_score": 0.6102243065834045,
+      "metadata": {
+        "h1_title": "Kang-Jin Staff",
+        "chunk_index": 2,
+        "source_file": "223.Kang-Jin_Staff.md",
+        "h2_title": "Black Myth: Wukong Kang-Jin Staff Location",
+        "h1_content": "The Kang-Jin Staff is an Epic weapon in Black Myth: Wukong. It comes with solid stats, damage, and a decent, albeit easily outbeaten unique effect compared to the other Weapons in the game.\nThe weapon comes with 70 damage and a 6% critical hit chance. It also has the unique effect of dealing thunder damage to the enemy instead of area damage when performing punishing downpour."
+      },
+      "document": "The Kang-Jin Staff can be found in Chapter 3 in The New West, upon defeating Kang-JIn Loong. This is a mandatory boss.\nWeapons can be crafted throughout the game from the Shrines throughout the game's six chapters. Crafting weapons will require Will and various Crafting Materials from the game's locales and enemies. To craft the Kang-Jin Staff you will need:\n* 1 Starlit Cloud-Bidden Antler\n* 4 Refined Iron Sand\n* 8 Yaoguai Core\n* 21,000 Will\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.42597128152847286,
+      "bm25_score": 0.0,
+      "dense_score": 0.6085304021835327,
+      "metadata": {
+        "h1_title": "Willow Wood Staff",
+        "source_file": "216.Willow_Wood_Staff.md",
+        "chunk_index": 1
+      },
+      "document": "The Willow Wood Staff is the basic weapon you get at the beginning of Black Myth: Wukong. It comes with standard stats, little damage, and overall isn't much use beyond the initial opening moments of the game. Before long you will want to switch to one of the other Weapons. \n\nThe weapon has a basic 30 damage stat, with no additional critical hit chance bonus. It also doesn't have any unique effect. \n\n\n\nWith it being given to you at the beginning of Chapter 1 - Black Wind Mountain, you can't craft it. However, it can be crafted into a variety of other weapons as you progress. \n\nWeapons can be crafted throughout the game from the Shrines throughout the game's six chapters. Crafting weapons will require Will and various Crafting Materials from the game's locales and enemies. \n\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.425367796421051,
+      "bm25_score": 0.0,
+      "dense_score": 0.6076682806015015,
+      "metadata": {
+        "h1_title": "Wind Bear Staff",
+        "chunk_index": 1,
+        "source_file": "219.Wind_Bear_Staff.md"
+      },
+      "document": "The Wind Bear Staff is a Rare weapon in Black Myth: Wukong. It comes with solid stats, especially for the point in the game where you earn it. It is one of the best Weapons in the early game. \n\nThis is largely down to its unique effect. With this weapon, the critical hit chance of the Unveiling Strike of Cloud Step is considerably increased. Pair that with the 4% Critical Hit Chance boost and 50 damage, and you have a really great weapon."
+    },
+    {
+      "fused_score": 0.4253522753715515,
+      "bm25_score": 0.0,
+      "dense_score": 0.607646107673645,
+      "metadata": {
+        "source_file": "226.Spikeshaft_Staff.md",
+        "h1_title": "Spikeshaft Staff",
+        "h1_content": "The Spikeshaft Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, and a unique effect like many of the other Weapons in the game.\nThe weapon comes with 80 damage, and the following unique effect:\n* Continuously gains Focus for a brief moment after seeing through the enemy",
+        "chunk_index": 2,
+        "h2_title": "Black Myth: Wukong Spikeshaft Staff Location"
+      },
+      "document": "The Spikeshaft Staff can be found after completing Chapter 3 - The New West. Once you start Chapter 4, it can be crafted from a Shrine.\nWeapons can be crafted throughout the game from the Shrines throughout the game's six chapters. Crafting weapons will require Will and various Crafting Materials from the game's locales and enemies. To craft the Spikeshaft Staff you will need:\n* 1 Cosmo Radiance\n* 4 Gold Tree Core\n* 8 Refined Iron Sand\n* 30,000 Will\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.4252960324287414,
+      "bm25_score": 0.0,
+      "dense_score": 0.6075657606124878,
+      "metadata": {
+        "chunk_index": 1,
+        "h1_title": "Loongwreathe Staff",
+        "source_file": "220.Loongwreathe_Staff.md"
+      },
+      "document": "The Loongwreathe Staff is a Epic weapon in Black Myth: Wukong. It comes with great stats, damage, and a solid unique effect if you use the Pillar Stance. It is one of the best Weapons in the early-to-mid game. \n\nThe weapon comes with a respectable 70 damage, and the unique effect of increase the damage dealt by every attack while you are in Pillar Stance. Pillar Stance is the most specalized of the stances, but it can be useful for avoiding ground attacks or area-of-effect attacks."
+    },
+    {
+      "fused_score": 0.4242369711399078,
+      "bm25_score": 0.0,
+      "dense_score": 0.606052815914154,
+      "metadata": {
+        "source_file": "224.Golden_Loong_Staff.md",
+        "chunk_index": 1,
+        "h1_title": "Golden Loong Staff"
+      },
+      "document": "The Golden Loong Staff is an Mythical weapon in Black Myth: Wukong. It comes with solid stats, damage, and a decent, albeit easily outbeaten unique effect compared to the other Weapons in the game. \n\n\n\nThe weapon comes with 108 damage and has the following unique effect: \n\n  * Moderately increases the damage dealt by all Pillar Stance moves. A loong can be summoned to execute Thunder at the enemy at Pillar Stance heavy attacks that cost 3 or 4 Focus"
+    },
+    {
+      "fused_score": 0.42322038412094115,
+      "bm25_score": 0.0,
+      "dense_score": 0.6046005487442017,
+      "metadata": {
+        "h1_title": "Visionary Centipede Staff",
+        "h2_title": "Black Myth: Wukong Visionary Centipede Staff Location",
+        "chunk_index": 2,
+        "source_file": "229.Visionary_Centipede_Staff.md",
+        "h1_content": "The Visionary Centipede Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, a high critical hit chance, and a unique effect like many of the other Weapons in the game.\nThe weapon comes with 90 damage, 10% Critical Hit Chance, and the following unique effect:\n* Upon a successful hit with charged heavy attack, each Focus Point cost slightly recovers health. If the enemy is in Poisoned State, massively enhances the recovery"
+      },
+      "document": "The Visionary Centipede Staff can be found after completing Chapter 4 - The Webbed Hollow. Once you start Chapter 5, you can rest at a Shrine to craft it.\nWeapons can be crafted throughout the game from the Shrines throughout the game's six chapters. Crafting weapons will require Will and various Crafting Materials from the game's locales and enemies. To craft the Visionary Centipede Staff you will need:\n* 1 Golden Glowing Eye\n* 2 Refined Iron Sand\n* 1,500 Will\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.42070872783660884,
+      "bm25_score": 0.0,
+      "dense_score": 0.6010124683380127,
+      "metadata": {
+        "h1_content": "The Wind Bear Staff is a Rare weapon in Black Myth: Wukong. It comes with solid stats, especially for the point in the game where you earn it. It is one of the best Weapons in the early game.\nThis is largely down to its unique effect. With this weapon, the critical hit chance of the Unveiling Strike of Cloud Step is considerably increased. Pair that with the 4% Critical Hit Chance boost and 50 damage, and you have a really great weapon.",
+        "source_file": "219.Wind_Bear_Staff.md",
+        "chunk_index": 2,
+        "h2_title": "Black Myth: Wukong Wind Bear Staff Location",
+        "h1_title": "Wind Bear Staff"
+      },
+      "document": "The Wind Bear Staff can be found in Chapter 1 - Black Wind Mountain upon defeating Black Bear Guai in Black Wind Mountain. This is a mandatory boss at the end of the chapter, so you can't miss him. When you load into Chapter 2, you will be able to craft it at a Shrine.\nWeapons can be crafted throughout the game from the Shrines throughout the game's six chapters. Crafting weapons will require Will and various Crafting Materials from the game's locales and enemies. To craft the Wind Bear Staff you will need:\n* 1 Flame Ebongold\n* 4 Yaoguai Core\n* 8 Stone Spirit\n* 8,100 Will\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.4205110430717468,
+      "bm25_score": 0.0,
+      "dense_score": 0.6007300615310669,
+      "metadata": {
+        "chunk_index": 2,
+        "h2_title": "Black Myth: Wukong Bishui Beast Staff Location",
+        "h1_content": "The Bishui Beast Staff is a weapon in Black Myth: Wukong. It comes with solid stats and high critical hit chance, like the other Weapons in the game.\nThe weapon comes with 805 damage, an impressive 10% Critical Hit Chance. Unlike many of the other weapons, it doesn't have a Unique Effect.",
+        "h1_title": "Bishui Beast Staff",
+        "source_file": "231.Bishui_Beast_Staff.md"
+      },
+      "document": "The Bishui Beast Staff can be found in Chapter 5 - Flaming Mountains, upon defeating the Bishui Golden-Eyed Beast in the Bishui Cave.\nWeapons can be crafted throughout the game from the Shrines throughout the game's six chapters. Crafting weapons will require Will and various Crafting Materials from the game's locales and enemies. To craft the Bishui Beast Staff you will need:\n* 1 Bishui Beast Bit\n* 2 Refined Iron Sand\n* 8 Yaoguai Core\n* 1,500 Will\nFor even more guides and tips on finding all the items in the game, be sure to check out our guide on all the Black Myth: Wukong Armor and Gear locations, as well as the Gourds, Curios, Vessels, and Transformation Spells locations. You can also find a library of all the Medicine Ingredients and Consumable Items in the game."
+    },
+    {
+      "fused_score": 0.41660478711128235,
+      "bm25_score": 0.0,
+      "dense_score": 0.5951496958732605,
+      "metadata": {
+        "source_file": "229.Visionary_Centipede_Staff.md",
+        "chunk_index": 1,
+        "h1_title": "Visionary Centipede Staff"
+      },
+      "document": "The Visionary Centipede Staff is a weapon in Black Myth: Wukong. It comes with solid stats, damage, a high critical hit chance, and a unique effect like many of the other Weapons in the game. \n\nThe weapon comes with 90 damage, 10% Critical Hit Chance, and the following unique effect: \n\n  * Upon a successful hit with charged heavy attack, each Focus Point cost slightly recovers health. If the enemy is in Poisoned State, massively enhances the recovery"
+    },
+    {
+      "fused_score": 0.19108444377113862,
+      "bm25_score": 0.6369481459037954,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "h1_title": "Temple of Yellow Flowers Walkthrough",
+        "h1_content": "The Temple of Yellow Flowers is the final main area of Black Myth: Wukong's Chapter 4, located high above the Webbed Hollow on. Below you'll find a guide for the final area of The Webbed Hollow, including how to track down the Violet Spider and defeat the Hundred-Eyed Daoist Master, as well as getting a rematch with the Venom Daoist to unlock a Secret Area, and finding the last Purple Talisman Altar.\n* **Jump to a Section**\n* **Mountain Trail**\n* **Forest of Ferocity**\n- Yaoguai Chief - Commander Beetle\n* **Temple Entrance**\n- Yaoguai Chief - Fungiwoman\n- Boss Fight - Venom Daoist\n* **Court of Illuminatio**\n- Boss Fight - Supreme Inspector\n- Yaoguai King - Hundred-Eyed Daoist Master\nAfter defeating the Violet Spider, you'll have to escape her spider swarm as she retreats, but luckily you'll be plucked to safety by the one Spider Sister that seems to be on your side.\nWhen you untangle yourself from the webbing, you'll find yourself high above the Webbed Hollow, on a mountain path leading to a large temple filled with Daoist martial artists.",
+        "h2_title": "Boss Fight - Supreme Inspector",
+        "chunk_index": 9
+      },
+      "document": "In truth, this is only a prelude to an actual boss fight you won't encounter until much later, but it doesn't make the Supreme Inspector any less intimidating. He's got a ton of attacks that hit extremely hard, and even though you're supposed to \"lose\" this fight, you can end it by taking off 10% of his health.\nWith that in mind, do you best to dodge his wing attacks after he extends them slightly, and unleash everything you've got in your arsenal to try burning down that 10%.\nIf he takes to the air, play it safe and hang back, waiting to dodge when he divekicks his way back to you before trying to Immobilize and counter him.\nIf he tries to shoot out various wing-tip projectiles at you, don't panic and just use your staff spin to knock them all aside.\nOnce the battle comes to a conclusion, a Heron Noble will intervene, calling his attack... hand, off. He'll reprimand you (or Wukong) for your foolish acts, and despite destroying the altars, it seems they are set on keeping the Spider Sister who has been helping you from breaking free of her life in the Webbed Hollow.\nThat's all you can do with him for now, but at the very least, you can now approach the table behind where the purple talisman altar was placed to find a **Celestial Nonary Pill** , increasing your stamina by a bit more!\nNow that you've done all there is to do here, you can return to rest at the Shrine, and head toward the large field to finally catch up to the Violet Spider and her master, the Hundred-Eyed Daoist."
+    },
+    {
+      "fused_score": 0.1823471545674285,
+      "bm25_score": 0.607823848558095,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "126.Hundred-Eyed_Daoist_Master.md",
+        "h1_title": "Hundred-Eyed Daoist Master",
+        "chunk_index": 1
+      },
+      "document": "The Hundred-Eyed Daoist Master is a required Yaoguai King boss fight that you can encounter in Chapter 4 of Black Myth Wukong. The leader of the Temple of Yellow Flowers and master of the Spider Guai, he is the final boss of the larger Webbed Hollow region. \n\n  * Rewards: Golden Glowing Eye, Sky-Piercing Horn, Celestial Ribbon, Fine Gold Thread, Gold Tree Core, Kun Steel, Mind Core, 5329 Experience, 3693 Will"
+    },
+    {
+      "fused_score": 0.1681075845874113,
+      "bm25_score": 0.560358615291371,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "463.Puppet_Spider_Spirit.md",
+        "h1_title": "Puppet Spider Spirit",
+        "chunk_index": 1
+      },
+      "document": "The **Puppet Spider** is a foe that you will face off against in Black Myth: Wukong. Once defeated, the Puppet Spider offers up its Spirit for you to absorb, allowing you to use some of its powers for a short time. On this page, we will go over everything you need to know about the Puppet Spider, including where to find it, how to defeat it, and what power its Spirit gives you. \n\n  * Puppet Spider Location\n* Puppet Spider Fight\n* Puppet Spider Spirit"
+    },
+    {
+      "fused_score": 0.16733472872988114,
+      "bm25_score": 0.5577824290996038,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h1_content": "Throughout Black Myth: Wukong, you will unlock a collection of new weapons, almost all of which can be crafted from the game’s Shrines. These weapons boost your damage, critical hit chance, and sometimes they have a unique perk that can change how you approach combat. However, each new weapon will require you to defeat one, or several, of the dozens of Black Myth: Wukong bosses scattered across the game’s chapters.\nMost compulsory bosses will unlock a new piece of gear like a weapon, but you will often need to kill an optional boss in a side area to get the right crafting materials to craft the weapon in question. This guide will take you through all the weapons in the game, their stats, unique effects, and where they can be found.",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "chunk_index": 2
+      },
+      "document": "Below, you can find a list of all the weapons in the game, how you can unlock them. Clicking on each individual link, will take you to a dedicated page on how to obtain that weapon in more detail. You can also head our Walkthrough for the game. You can also check each one off as you unlock them.\nChapter 1: Black Cloud, Red Fire Map\nWeapon | Damage | Critical Hit Chance/Defense | Unique Effect | Unlock Requirement | Crafting Ingredients Needed | Collected\n---|---|---|---|---|---|---\nWillow Wood Staff | 30 | N/A | N/A | • Default weapon at the start of Chapter 1 | Not craftable | **Willow Wood Staff**\nBronze Cloud Staff | 36 | 2% Critical Hit Chance | N/A | • Deluxe Edition exclusive weapon.• Can be picked up from the first Shrine “Front Hills” in the Forest of Wolves in Black Wind Mountain | Not craftable | **Bronze Cloud Staff**\nTwin Serpents Staff | 40 | N/A | Moderately increases the damage of light attack combo finishers. The effect is massively enhanced when fighting in water | • Defeat Whiteclad Noble in Bamboo Grove (mandatory boss) in Black Wind Mountain | • 1 Jade Fang • 8 Stone Spirit • 2,700 Will | **Twin Serpents Staff**\nWind Bear Staff | 50 | 4% Critical Hit Chance | Considerably increases the critical hit chance of the Unveiling Strike of Cloud Step | • Defeat Black Bear Guai in Black Wind Cave (mandatory boss) in Black Wind Mountain | • 1 Flame Ebongold • 4 Yaoguai Core • 8 Stone Spirit • 8,100 Will | **Wind Bear Staff**\nLoongwreathe Staff | 70 | N/A | Moderately increases the damage dealt by all Pillar Stance moves | • Defeat Black Loong behind the sand waterfall in Fright Cliff - Rockrest Flat (secret boss) in Chapter 2 - Yellow Wind Ridge and open the chest (requires Loong Scales)• Or, defeat Red Loong behind the waterfall in Forest of Wolves - Outside the Forest (secret boss) in Black Wind Mountain and open the chest (requires Loong Scales)• Or, defeat Cyan Loong in Turtle Island - Bitter Lake (secret boss) in The New West (requires Loong Scales | • 1 Thunder Tail • 1 Thunderbone • 4 Refined Iron Sand • 21,000 Will | **Loongwreathe Staff**\nRat Sage Staff | 66 | 7% Critical Hit Chance | The fourth move of light attack combo and mobile staff spin can stir up a whirlwind of sands, increases attack range and damage | • Defeat Yellow Wind Sage in Yellow Sand Formation - Windseal Gate (mandatory boss) in Yellow Wind Ridge | • 1 Samadhi Wind Agate • 4 Refined Iron Sand • 8 Yaoguai Core • 21,000 Will | **Rat Sage Staff**\nCloud-Patterned Stone Staff | 60 | 30 Defense | Moderately increases the damage executed by charged smash heavy attacks | • Defeat Shigandang in Fright Cliff- Rock Clash Platform (secret boss) in Yellow Wind Ridge (requires all Buddha Eyeballs) | • 1 Heart of Stone • 4 Yaoguai Core • 8 Stone Spirit • 8,100 Will | **Cloud-Patterned Stone Staff**\nKang-Jin Staff | 70 | 6% Critical Hit Chance | Punishing downpour executes Thunder damage to the enemy instead of area damage | • Defeat Kang-Jin Loong in Snowhill Path - Mirrormere (mandatory boss) in The New West | • 1 Starlit Cloud-Bidden Antler • 4 Refined Iron Sand • 8 Yaoguai Core • 21,000 Will | **Kang-Jin Staff**\nGolden Loong Staff | 108 | N/A | Moderately increases the damage dealt by all Pillar Stance moves. A loong can be summoned to execute Thunder at the enemy at Pillar Stance heavy attacks that cost 3 or 4 Focus | • Defeat Cyan Loong in Bitter Lake - Turtle Island (secret boss) in The New West (requires Loong Scales) | • 1 Mountain-Shaking Claw • 1 Sea-Supporting Tendon • 2 Kun Steel • 45,000 Will | **Golden Loong Staff**\nChu-Bai Spear | 75 | N/A | Integrate spear techniques into light attack combo and increases the damage dealt by Thrust stance moves | • Craftable upon completing the Prisoner's questline in The New West | • 1 Chubai Spearhead • 4 Refined Iron Sand • 8 Yaoguai Core • 21,000 Will | **Chu-Bai Spear**\nSpikeshaft Staff | 80 | N/A | Continuously gains Focus for a brief moment after seeing through the enemy | • Craftable upon completing Chapter 3 | • 1 Cosmo Radiance • 4 Gold Tree Core • 8 Refined Iron Sand • 30,000 Will | **Spikeshaft Staff**\nChitin Staff | 80 | 5% Critical Hit Chance | Upon a successful hit with charged heavy attack, each Focus Point cost slightly recovers health. | • Defeat The Second Sister in Village of Lanxi in The Webbed Hollow | • 1 Venomous Hair • 1 Refined Iron Sand • 2 Yaoguai Core • 1,200 Will | **Chitin Staff**\nSpider Celestial Staff | 85 | 12% Critical Hit Chance | Upon a successful hit with charged heavy attacks, each Focus Point cost slightly recovers HealthIn Poisoned state, hits inflict the enemy with Poison Bane | • Defeat Violet Spider in Gathering Cave in The Webbed Hollow | • 1 Spider Leg • 2 Refined Iron Sand • 1,500 Will | **Spider Celestial Staff**\nVisionary Centipede Staff | 90 | 10% Critical Hit Chance | Upon a successful hit with charged heavy attack, each Focus Point cost slightly recovers healthIf the enemy is in Poisoned State, massively enhances the recovery | • Craftable upon completing Chapter 4 | • 1 Golden Glowing Eye • 2 Refined Iron Sand • 1,500 Will | **Visionary Centipede Staff**\nStaff of Blazing Karma | 100 | 40 Defense, 10 Burn Resistance | Charged heavy attacks in Smash stance that cost over 3 Focus Points inflict a bursting lava effect on the ground | • Craftable in Flaming Mountains after defeating Flint Chief, Flint Vanguard, and Mother of Flamlings | • 3 Samadhi Fire Crystal • 2 Refined Iron Sand • 1,500 Will | **Staff of Blazing Karma**\nBishui Beast Staff | 105 | 10% Critical Hit Chance | N/A | • Defeat Bishui Golden-Eyed Beast in Bishui Cave in Flaming Mountains | • 1 Bishui Beast Bit • 2 Refined Iron Sand • 1,500 Will | **Bishui Beast Staff**\nJingubang | 135 | 6% Critical Hit Chance | The gauge of the 4th Focus Point no longer depletes over timeMonkey King Set bonus: For a short duration after casting a spell, moderately increases critical hit chance (3 pieces), Upon critical hit, slightly reduces cooldown for all spells (5 pieces) | • Defeat Gold Armored Rhino, Cloudtreading Deer, Feng-Tail General, and Emerald-Armed Mantis in Mount Huaguo and use the Somersault Cloud to head towards the trees with golden leaves and then the waterfall | Not craftable | **Jingubang**\nTri-Point Double-Edged Spear | 135 | 6% Critical Hit Chance | Integrate spear techniques into light attack combo and increases the damage dealt by Thrust Stance movesUpon performing Forceful Thrust shoots swords from the staff to attack | • Unlocked upon obtaining the secret ending | Not craftable | **Tri-Point Double-Edged Spear**\nStormflash Loong Staff | 140 | 9% Critical Hit Chance | Draws Thunder while charging, and inflicts Thunder Damage with every staff attack when in Shocked State | • Craftable in New Game Plus | • 9 Loong Pearl • 4 Gold Tree Core • 2 Kun Steel • 45,000 Will | **Stormflash Loong Staff**\nDark Iron Staff | 110 | 5 Chill Resistance, 5 Burn Resistance | Considerably increases attack based on defense | • Craftable in New Game Plus | • 2 The Bull King's Iron Horn • 2 Kun Steal • 4 Gold Tree Core | **Dark Iron Staff**\nAdept Spine-Shooting Fuban Staff | 120 | 25% Critical Hit Chance | Upon a successful hit with charged heavy attack, each Focus Point cost slightly recover health, attacking enemies nearby with spines shooting from the staff | • Craftable in New Game Plus | • 4 Sky-Piercing Horn • 4 Gold Tree Core • 2 Kun Steel • 45,000 Will | **Adept Spine-Shooting Fuban Staff**"
+    },
+    {
+      "fused_score": 0.1607833870137639,
+      "bm25_score": 0.535944623379213,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "119.Violet_Spider.md",
+        "h1_title": "Violet Spider",
+        "chunk_index": 1
+      },
+      "document": "The Violet Spider is a main Yaoguai \"Queen\" boss fight that you can encounter in Chapter 4 of Black Myth Wukong. The leader of the Spider Guai and master of The Webbed Hollow, the Violet Spider and her six daughters control this region, and their mother has particular plans for the pig known as Zhu Bajie. \n\n  * Rewards: Spider Leg, Refined Iron Sand, 3410 Experience, 2608 Will"
+    },
+    {
+      "fused_score": 0.15489283527868156,
+      "bm25_score": 0.5163094509289385,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "198.How_to_Upgrade_Your_Health,_Magic,_and_Stamina.md",
+        "h1_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "h1_content": "Keeping an eye on your Health, Mana, and Stamina bars is essential for combat success in Black Myth: Wukong. Despite their importance, it can be confusing to work out how to upgrade them all. In fact, there are few ways you can do this, so here's everything you need to know to max them out.\n**Jump to:**\n* **How to Upgrade Your Health, Magic, and Stamina**\n- How to Use Skills to Upgrade Health, Mana, and Stamina\n- How to Use Collectibles to Upgrade Health, Mana, and Stamina\n- How to Upgrade Health, Mana, and Stamina with Xu Dog",
+        "h2_title": "How to Upgrade Your Health, Magic, and Stamina",
+        "chunk_index": 2
+      },
+      "document": "If you're looking to upgrade your Health, Magic, and Stamina, there are a few ways you can do about it.\n1. Spend Sparks under the Self-Advancement\n2. Pick up Collectibles for permanent increases\n3. Give Mind Cores to Xu Dog in exchange for buffs\n### How to Use Skills to Upgrade Health, Mana, and Stamina\nThe first way to upgrade your Health, Magic, and Stamina levels is to unlock skills. Open the Self-Advancement sub-menu from the main menu.\nOnce you're here, you can use the Foundation tab to upgrade your Health, Stamina, and Mana. Look for the Survival category, and you'll see the top two icons are for increasing your Health and Stamina.**Robust Constitution increases your health, while Rampant Vigor will boost your Stamina**. You can upgrade these both 6 times to give you an extra boost.\nWhen you reach **Level 30, you'll also unlock Spiritual Awakening** under the Survival category, which will increase your Maximum Mana.\n### How to Use Collectibles to Upgrade Health, Mana, and Stamina\nIf you're looking for a way to permanently upgrade your Health, Mana, and Stamina then Collectibles are the way to go. Thorough exploration will reward you with items including:\n* Celestial Jade Lotus Pills (health upgrades)\n* Celestial Taiyi Pill (mana upgrades)\n* Celestial Nonary Pill (stamina upgrade)\nIf you want to find every one of the Celestial Pills, see our Celestial Pill Locations guide.\n### How to Upgrade Health, Mana, and Stamina with Xu Dog\nIn Chapter 2 of Black Myth: Wukong, you can explore the Crouching Tiger Temple. You can even enter the Crouching Tiger Temple Cellar if you use the Sterness of Stone and Keeness of Tiger Key Items to unlock it.\nYou can collect the Sterness of Stone from the Stone Vanguard near Rockrest Flat and the Keeness of Tiger from the Tiger Vanguard in the Crouching Tiger Temple.\nHead down into the Cellar, until you reach the sand where you'll automatically start to slide down. Just off to the right, you'll see a fire burning and a Keeper's Shrine. Here, you can find Xu Dog by the fire.\nAs you progress through the story, you'll be able to make Celestial Medicines from his store, which will **permanently increase your Health, Magic, and Stamina levels**. You'll need Mind Cores and Will, and then you can purchase the following upgrades:\n* **Jade Lotus Pill (health upgrade)**\n* **Taiyi Pill (mana upgrade)**\n* **Nonary Pill (stamina upgrade)**"
+    },
+    {
+      "fused_score": 0.14813045224997048,
+      "bm25_score": 0.4937681741665683,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "h1_title": "Things Black Myth Wukong Doesn't Tell You",
+        "h1_content": "Black Myth: Wukong comes with an in-game journal with some hints and tips but even if you read the know-how and wisdom sections, there’s plenty that the game lets you figure out on your own. To give you a helping hand, here are some things that Black Myth: Wukong doesn’t tell you.\n**Jump to:**\n* 1. Keepers Shrines Will Keep Expanding\n* 2. Always Speak to NPCs\n* 3. It’s Really Easy to Reset Your Skills\n* 4. Additional Combat Styles Can Be Unlocked in the Skills Menu\n* 5. You Can Pick Up Missed Spirits at Keepers Shrines\n* 6. There’s No Penalties for Dying\n* 7. Not All Items Are What They Appear to Be\n* 8. Look for Enemies With Blue Glowing Outlines\n* 9. It Pays to Backtrack\n* 10. Meditation Spots Grant Skill Points\n* 11. Heavy Attacks Work Differently\n* 12. Enter Photo Mode in Alternate Ways\n* 13. Get Permanent Upgrades with Celestial Medicines",
+        "h2_title": "13\\. Get Permanent Upgrades with Celestial Medicines",
+        "chunk_index": 14
+      },
+      "document": "After reaching Chapter 2 and defeating the lightning frog in the small pool of water at the far end of the canyon, you’ll run into an NPC, the Xu Dog, who will grant you the ability to make medicines. While you can only make consumable Mortal Medicines at first when you stop at shrines, once you reach the Cellar Keeper’s Shrine below the Crouching Tiger Temple further into Chapter 2, you’ll run into Xu Dog again, and he’ll grant the ability to craft Celestial Medicines.\nCelestial Medicines give permanent boosts to different stats, such as health, mana, stamina, and even certain Bane resistances. You consume Mind Cores to create these medicines, but can refund all of them at any time. You must return to Xu Dog every time you want to either create Celestial Medicines, or refund your Mind Cores."
+    },
+    {
+      "fused_score": 0.1465674883792412,
+      "bm25_score": 0.48855829459747063,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "119.Violet_Spider.md",
+        "h1_title": "Violet Spider",
+        "h1_content": "The Violet Spider is a main Yaoguai \"Queen\" boss fight that you can encounter in Chapter 4 of Black Myth Wukong. The leader of the Spider Guai and master of The Webbed Hollow, the Violet Spider and her six daughters control this region, and their mother has particular plans for the pig known as Zhu Bajie.\n* Rewards: Spider Leg, Refined Iron Sand, 3410 Experience, 2608 Will",
+        "h2_title": "Violet Spider Boss Fight and Guide",
+        "chunk_index": 3
+      },
+      "document": "Much like The Second Sister, this boss will take the form of a gigantic and fearsome spider, and uses attacks in a few similar ways. She can lash out with her appendages, which will subtly shift into long blades but also give you a clue as to where her main attacks will come from. As you might expect, you'll also have to deal with dodging both poison and webbing, making mobility key to your survival.\nThe Violet Spider will often begin the fight with a signature webbing attack, shooting out several strands in a large frontal arc that you'll need to dodge or you'll waste time getting stuck and having to free yourself while being unable to do much else. Even if you do dodge the initial blast, there will be a web coating on the ground where the attack land that will slow you considerably, and you'll want to move the fight away from such spots as much as possible.\nShe'll often follow up her webbing with a poison attack, sending out a similar salvo of five poison projectiles that will seek you out rather quickly. The good news is you'll be able to use your staff spin to repel these heat-seeking gobs of poison, rather than having to dodge at the last moment.\nThe Violet Spider shares more than just the look of The Second Sister -- she also uses a few of the same moves with her talon-like appendages. This includes the feint of raising up her front leg to the side before performing alternating downward stabs, followed by a large leaping slam.\nThe bad news is even if you've gotten familiar with these attacks, she often follows them by spewing poison right onto the ground in front of her, which will limit your ability to retaliate. Be sure to dodge to the side first before starting your attack to get out of the way of most of her poison.\nThe same goes for their shared moveset of leaping forward to stab straight ahead with two talons, as she'll quickly follow the stab with a concentrated poison spray right in front of her, which you can avoid by dodging to the sides rather than rolling forward or backward.\nWhen she goes into a frenzy of stamping down all of her legs quickly, she'll do so while spewing out poison in several directions. Try to stay one step ahead of her by keeping to her right side, and watch for her final talon stab at her front to your right, sending out another plume of poison, but leaving the rest of that area exposed to a counter attack.\nShe also has a nasty habit of rapidly twitching her body while standing still, only to suddenly pivot and slam her rear into you at full force, which can deal a ton of damage. Even if you're at range, expect webbing strands to fly out that you need to dodge or deflect with your staff spin.\nOne of her more insidious moves is another play on her webbing attack, where she'll laugh as she sends out strands from her back to slowly arc across the air and seek you out. She'll send these webbing strands out one after the other to try and both slow you down and also deal damage, ending with a huge wave of 12 projectiles in a large arc that all fly to you at once. If you're stuck trying to get out of her earlier webbing, you'll be a sitting duck, making evading the last salvo even harder.\nLuckily, these strands all count as projectiles that can be deflected, meaning you need only stand your ground and spin your staff to knock each webbing projectile away as it comes, letting you evade both getting stuck and taking damage all at once.\nRather annoyingly, while most attacks can be deflected with Rock Solid easily, they'll cause her to retreat backward by a good amount, and out of range or regular retaliations. It's better that you build up your Focus Points before trying to deflect her attack, and then immediately follow with a high powered heavy strike with your thrust or pillar stance to catch her as she retreats.\nSimilarly, you'll also need to be careful if you want to employ your Immobilizing spell, as you don't watch to catch her with her body too high in the air to hit. Try instead to catch her right after an attack where she ducks low to strike at you, and make the most of that time or after staggering her when she falls down.\nOnce she reaches about half of her health or less, you'll need to keep your eyes peeled for when she dives her head into the ground. This will leave only her rear abdomen sticking out of the ground, but resist the urge to smack at it. Zhu Bajie may try to warn you, but it may not come out in time that she's preparing a deadly poison explosion!\nThe poison blast has an extremely wide area of effect, and can be difficult to escape if you're still very close to her when she burrows in. Luckily, as long as you have a lot of stamina saved up, you can also negate the blast by using the Pillar Stance. It will likely take 50% of your stamina bar to soak, but you'll be free of any damage or poison!\nAt this point, her eyes will start to glow, signifying her second phase. Things will get very scary if her eyes start to glow even brighter and mesmerize you.\nIf this happens, you'll suddenly be transported to an illusory realm where you're on a bed of webs instead of solid ground. This can get extremely bad as the more you move around, the more you'll be slowed until eventually you'll be exposed as you try and break free of the webbing.\nExpect the Violet Spider to absolutely take advantage of your vulnerability in these moments, attacking with both her talons and a large jump slam attack that even staggers her for a bit. You'll need to stand your ground and use Rock Solid to knock away her blasts if you're unable to dodge them in time.\nThe good news is this phase doesn't last forever, but you will need to survive it for about 30 seconds, so you should also consider utilizing Immobilize to trap her in place, or even a Transformation Spell to offload the damage onto a different form.\nHer eyes will stop glowing after you've been mesmerized once, so once the room is back to normal, continue to dodge her projectiles and get your hits in after her violent stabs and slam attacks.\nWhen the queen of spiders finally falls to your assault, she'll beat a hasty retreat to return to wherever she's hidden the Sage's Relic. You'll need to follow quickly, because a literal spider army will appear to give chase!"
+    },
+    {
+      "fused_score": 0.1463962264734259,
+      "bm25_score": 0.4879874215780864,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "h1_title": "Webbed Hollow - Lower Hollow Walkthrough",
+        "h1_content": "The Webbed Hollow is the second main area of Black Myth: Wukong's Chapter 4, concluding with the lower portion of the large underground cave system. Below you'll find a guide for the third and final lower area of The Webbed Hollow, including where to find the secret Yellow Loong and frog boss, and rescue Zhu Bajie from the clutches of the Violet Spider.\n* **Jump to a Section**\n* **Relief of the Fallen Loong**\n* **Lower Hollow**\n- Yaoguai Chief - Baw-Li-Guhh-Baw\n* **Hut of Immortality**\n- Boss Fight - Zhu Bajie\n* **The Purifying Spring**\n* **The Gathering Cave**\n- Yaoguai Queen - Violet Spider\nDue to the length, complexity, and number of bosses scattered throughout the Webbed Hollow section of Chapter 4, this particular region walkthrough will be split up into three parts with each section largely covering a major floor level of the hollow.",
+        "h2_title": "Yaoguai Queen Boss Fight - Violet Spider",
+        "chunk_index": 11
+      },
+      "document": "Much like The Second Sister, this boss will take the form of a gigantic and fearsome spider, and uses attacks in a few similar ways. She can lash out with her appendages, which will subtly shift into long blades but also give you a clue as to where her main attacks will come from. As you might expect, you'll also have to deal with dodging both poison and webbing, making mobility key to your survival.\nThe Violet Spider will often begin the fight with a signature webbing attack, shooting out several strands in a large frontal arc that you'll need to dodge or you'll waste time getting stuck and having to free yourself while being unable to do much else. Even if you do dodge the initial blast, there will be a web coating on the ground where the attack land that will slow you considerably, and you'll want to move the fight away from such spots as much as possible.\nShe'll often follow up her webbing with a poison attack, sending out a similar salvo of five poison projectiles that will seek you out rather quickly. The good news is you'll be able to use your staff spin to repel these heat-seeking gobs of poison, rather than having to dodge at the last moment.\nThe Violet Spider shares more than just the look of The Second Sister -- she also uses a few of the same moves with her talon-like appendages. This includes the feint of raising up her front leg to the side before performing alternating downward stabs, followed by a large leaping slam.\nThe bad news is even if you've gotten familiar with these attacks, she often follows them by spewing poison right onto the ground in front of her, which will limit your ability to retaliate. Be sure to dodge to the side first before starting your attack to get out of the way of most of her poison.\nThe same goes for their shared moveset of leaping forward to stab straight ahead with two talons, as she'll quickly follow the stab with a concentrated poison spray right in front of her, which you can avoid by dodging to the sides rather than rolling forward or backward.\nWhen she goes into a frenzy of stamping down all of her legs quickly, she'll do so while spewing out poison in several directions. Try to stay one step ahead of her by keeping to her right side, and watch for her final talon stab at her front to your right, sending out another plume of poison, but leaving the rest of that area exposed to a counter attack.\nShe also has a nasty habit of rapidly twitching her body while standing still, only to suddenly pivot and slam her rear into you at full force, which can deal a ton of damage. Even if you're at range, expect webbing strands to fly out that you need to dodge or deflect with your staff spin.\nOne of her more insidious moves is another play on her webbing attack, where she'll laugh as she sends out strands from her back to slowly arc across the air and seek you out. She'll send these webbing strands out one after the other to try and both slow you down and also deal damage, ending with a huge wave of 12 projectiles in a large arc that all fly to you at once. If you're stuck trying to get out of her earlier webbing, you'll be a sitting duck, making evading the last salvo even harder.\nLuckily, these strands all count as projectiles that can be deflected, meaning you need only stand your ground and spin your staff to knock each webbing projectile away as it comes, letting you evade both getting stuck and taking damage all at once.\nRather annoyingly, while most attacks can be deflected with Rock Solid easily, they'll cause her to retreat backward by a good amount, and out of range or regular retaliations. It's better that you build up your Focus Points before trying to deflect her attack, and then immediately follow with a high powered heavy strike with your thrust or pillar stance to catch her as she retreats.\nSimilarly, you'll also need to be careful if you want to employ your Immobilizing spell, as you don't watch to catch her with her body too high in the air to hit. Try instead to catch her right after an attack where she ducks low to strike at you, and make the most of that time or after staggering her when she falls down.\nOnce she reaches about half of her health or less, you'll need to keep your eyes peeled for when she dives her head into the ground. This will leave only her rear abdomen sticking out of the ground, but resist the urge to smack at it. Zhu Bajie may try to warn you, but it may not come out in time that she's preparing a deadly poison explosion!\nThe poison blast has an extremely wide area of effect, and can be difficult to escape if you're still very close to her when she burrows in. Luckily, as long as you have a lot of stamina saved up, you can also negate the blast by using the Pillar Stance. It will likely take 50% of your stamina bar to soak, but you'll be free of any damage or poison!\nAt this point, her eyes will start to glow, signifying her second phase. Things will get very scary if her eyes start to glow even brighter and mesmerize you.\nIf this happens, you'll suddenly be transported to an illusory realm where you're on a bed of webs instead of solid ground. This can get extremely bad as the more you move around, the more you'll be slowed until eventually you'll be exposed as you try and break free of the webbing.\nExpect the Violet Spider to absolutely take advantage of your vulnerability in these moments, attacking with both her talons and a large jump slam attack that even staggers her for a bit. You'll need to stand your ground and use Rock Solid to knock away her blasts if you're unable to dodge them in time.\nThe good news is this phase doesn't last forever, but you will need to survive it for about 30 seconds, so you should also consider utilizing Immobilize to trap her in place, or even a Transformation Spell to offload the damage onto a different form.\nHer eyes will stop glowing after you've been mesmerized once, so once the room is back to normal, continue to dodge her projectiles and get your hits in after her violent stabs and slam attacks.\nWhen the queen of spiders finally falls to your assault, she'll beat a hasty retreat to return to wherever she's hidden the Sage's Relic. You'll need to follow quickly, because a literal spider army will appear to give chase!\nQuickly run toward the cave entrance on the far side, and don't stop sprinting for anything.\nWhen you reach the other side of the cave tunnel, you can spot a large sloping mountain path toward a big tree. Even though you may see spiders appearing ahead of you, keep running straight regardless and they'll dip to the side.\nEventually, the road will crumble, but you'll be saved by that one mysterious spider sister who seems to be on your side. This will take you high above the Webbed Hollow, and onto the mountain trail toward the **Temple of Yellow Flowers**."
+    },
+    {
+      "fused_score": 0.14536271090705105,
+      "bm25_score": 0.48454236969017017,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "418.Celestial_Pill_Locations.md",
+        "h1_title": "Celestial Pill Locations",
+        "chunk_index": 1
+      },
+      "document": "**Celestial Pills** are one of the collectibles in Black Myth: Wukong. In this Celestial Pill hub, we will have links that can direct you to a page showing you where to find each and every Celestial Pill the game has to offer. There are three different types of Celestial Pills, each of which serves a different function: \n\n  * Celestial Jade Lotus Pills upgrade your **maximum Health**.\n  * Celestial Nonary Pills upgrade your **maximum Stamina**.\n  * Celestial Taiyi Pills upgrade your **maximum Mana**.\n\nThese pills can be found in small golden chests scattered about the land in each chapter. They are usually presented as a sort of reward for defeating a challenging foe. Click the links below to see the locations of each type of Celestial Pill so you can have the best stats possible! \n\n| **Black Myth Wukong Celestial Pill Locations**               | **Black Myth Wukong Celestial Pill Locations**               | **Black Myth Wukong Celestial Pill Locations**               |\n| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |\n| Celestial Jade Lotus Pill Locations | Celestial Nonary Pill Locations | Celestial Taiyi Pill Locations |\n\nThese pages are a work in progress! Check back in regularly to find even more Celestial Pill locations."
+    },
+    {
+      "fused_score": 0.1417362208181598,
+      "bm25_score": 0.4724540693938661,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "193.Skandha_of_Consciousness.md",
+        "h1_title": "Skandha of Consciousness",
+        "h1_content": "The Skandha of Consciousness is the final of the Skandha Key Items you will find in the game. It will allow you to unlock the final big reward at the end of the quest. But, the journey to get it is quite long.\n_\"Adaptability alone uncovers significance in subtlety. Once hidden inside the Buddha’s head, this treasure has a secret yet to be revealed.\"_\nThe Skandha of Consciousness can be found in Mount Huago in Chapter 6. Upon accessing the Cloud ability in this chapter, you can head towards a massive enemy in the distance - the Son of Stones. Fly past this boss, to find a small path leading to the Giant Shigandang. To activate the Giant Shigandang, you will need the other four Skandha items scattered throughout the game: Skandha of Form, Skandha of Thought, Skandha of Choice, and Skandha of Feeling.\nUpon its defeat, you will get this final Skandha item.",
+        "h2_title": "Where to use the Skandha of Consciousness in Black Myth: Wukong",
+        "chunk_index": 2
+      },
+      "document": "With the Skandha of Consciousness in your hands, and the Skandha of Form, Skandha of Thought, Skandha of Choice, and Skandha of Feeling, you can now use them at Xu Dog to obtain the Five Skandhas Pill. Visit Xu Dog in Yellow Wind Ridge and show him the Skandhas.\nIn return, he will give you the celestial medicine, boosting your health, mana, and stamina significantly."
+    },
+    {
+      "fused_score": 0.14094823404851117,
+      "bm25_score": 0.4698274468283706,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "h1_title": "Temple of Yellow Flowers Walkthrough",
+        "chunk_index": 1
+      },
+      "document": "The Temple of Yellow Flowers is the final main area of Black Myth: Wukong's Chapter 4, located high above the Webbed Hollow on. Below you'll find a guide for the final area of The Webbed Hollow, including how to track down the Violet Spider and defeat the Hundred-Eyed Daoist Master, as well as getting a rematch with the Venom Daoist to unlock a Secret Area, and finding the last Purple Talisman Altar. \n\n  * **Jump to a Section**\n* **Mountain Trail**\n* **Forest of Ferocity**\n  - Yaoguai Chief - Commander Beetle\n* **Temple Entrance**\n  - Yaoguai Chief - Fungiwoman\n  - Boss Fight - Venom Daoist\n* **Court of Illuminatio**\n  - Boss Fight - Supreme Inspector\n  - Yaoguai King - Hundred-Eyed Daoist Master\n\nAfter defeating the Violet Spider, you'll have to escape her spider swarm as she retreats, but luckily you'll be plucked to safety by the one Spider Sister that seems to be on your side. \n\n\n\nWhen you untangle yourself from the webbing, you'll find yourself high above the Webbed Hollow, on a mountain path leading to a large temple filled with Daoist martial artists."
+    },
+    {
+      "fused_score": 0.14088823346012946,
+      "bm25_score": 0.46962744486709823,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "h1_title": "Things Black Myth Wukong Doesn't Tell You",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong comes with an in-game journal with some hints and tips but even if you read the know-how and wisdom sections, there’s plenty that the game lets you figure out on your own. To give you a helping hand, here are some things that Black Myth: Wukong doesn’t tell you. \n\n**Jump to:**\n\n  * 1. Keepers Shrines Will Keep Expanding\n* 2. Always Speak to NPCs\n* 3. It’s Really Easy to Reset Your Skills\n* 4. Additional Combat Styles Can Be Unlocked in the Skills Menu\n* 5. You Can Pick Up Missed Spirits at Keepers Shrines\n* 6. There’s No Penalties for Dying\n* 7. Not All Items Are What They Appear to Be\n* 8. Look for Enemies With Blue Glowing Outlines\n* 9. It Pays to Backtrack\n* 10. Meditation Spots Grant Skill Points\n* 11. Heavy Attacks Work Differently\n* 12. Enter Photo Mode in Alternate Ways\n* 13. Get Permanent Upgrades with Celestial Medicines"
+    },
+    {
+      "fused_score": 0.14033332424670864,
+      "bm25_score": 0.46777774748902884,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "420.Celestial_Nonary_Pill_Locations.md",
+        "h1_title": "Celestial Nonary Pill Locations",
+        "chunk_index": 1
+      },
+      "document": "**Celestial Nonary Pills** are items you can find in Black Myth: Wukong that permanently increase your maximum Stamina. Stamina is a core skill in Black Myth: Wukong that affects how far you can sprint and even how many combos you can produce. If you want as much Stamina as possible, here is where you can find each and every Celestial Nonary Pill. \n\n  * Black Wind Mountain Celestial Nonary Pill\n* Yellow Wind Ridge Celestial Nonary Pill\n* Xu-Dog Celestial Nonary Pills\n* The New West Celestial Nonary Pill\n* The Webbed Hollow Celestial Nonary Pill\n* Flaming Mountains Celestial Nonary Pill"
+    },
+    {
+      "fused_score": 0.13959016727797016,
+      "bm25_score": 0.46530055759323385,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "421.Celestial_Taiyi_Pill_Locations.md",
+        "h1_title": "Celestial Taiyi Pill Locations",
+        "chunk_index": 1
+      },
+      "document": "**Celestial Taiyi Pills** are an item you can collect in Black Myth: Wukong to upgrade your maximum Mana. Mana is used to cast spells like Immobilize, A Pluck of Many, and Cloud Step. Spells are a massive part of combat in Black Myth: Wukong, and running out of Mana can be a problem. Here, we will review all the Celestial Taiyi locations so you can have as much Mana as possible. \n\n  * Black Wind Mountain Celestial Taiyi Pill\n* Yellow Wind Ridge Celestial Taiyi Pill\n* Xu-Dog Celestial Taiyi Pills\n* The Webbed Hollow Celestial Taiyi Pill\n* The New West Celestial Taiyi Pill\n* Flaming Mountains Celestial Taiyi Pill"
+    },
+    {
+      "fused_score": 0.13922243283429264,
+      "bm25_score": 0.4640747761143088,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "419.Celestial_Jade_Lotus_Pill_Locations.md",
+        "h1_title": "Celestial Jade Lotus Pill Locations",
+        "chunk_index": 1
+      },
+      "document": "**Celestial Jade Lotus Pills** are items that you can collect in Black Myth: Wukong to increase your maximum HP. Every hit counts in Black Myth: Wukong, and having less health to burn through can easily be the difference between life and death. Here, we will cover the locations of all Celestial Jade Lotus Pills so you can have as much HP as possible. \n\n  * Black Wind Mountain Celestial Jade Lotus Pill\n* Yellow Wind Ridge Celestial Jade Lotus Pills\n* Xu-Dog Celestial Jade Lotus Pills\n* The New West Celestial Jade Lotus Pill\n* The Webbed Hollow Celestial Jade Lotus Pill\n* Flaming Mountains Celestial Jade Lotus Pill"
+    },
+    {
+      "fused_score": 0.13743168966315703,
+      "bm25_score": 0.4581056322105234,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md",
+        "h1_title": "Temple of Yellow Flowers Walkthrough",
+        "h1_content": "The Temple of Yellow Flowers is the final main area of Black Myth: Wukong's Chapter 4, located high above the Webbed Hollow on. Below you'll find a guide for the final area of The Webbed Hollow, including how to track down the Violet Spider and defeat the Hundred-Eyed Daoist Master, as well as getting a rematch with the Venom Daoist to unlock a Secret Area, and finding the last Purple Talisman Altar.\n* **Jump to a Section**\n* **Mountain Trail**\n* **Forest of Ferocity**\n- Yaoguai Chief - Commander Beetle\n* **Temple Entrance**\n- Yaoguai Chief - Fungiwoman\n- Boss Fight - Venom Daoist\n* **Court of Illuminatio**\n- Boss Fight - Supreme Inspector\n- Yaoguai King - Hundred-Eyed Daoist Master\nAfter defeating the Violet Spider, you'll have to escape her spider swarm as she retreats, but luckily you'll be plucked to safety by the one Spider Sister that seems to be on your side.\nWhen you untangle yourself from the webbing, you'll find yourself high above the Webbed Hollow, on a mountain path leading to a large temple filled with Daoist martial artists.",
+        "h2_title": "Mountain Trail",
+        "chunk_index": 2
+      },
+      "document": "Waiting for you just above the ridge where you start is a tree that holds a **Luojia Fragrant Vine** , and the Mountain Trail Shrine lies not far after.\nWhile resting at the Shrine, note that you can now craft the Spider Celestial Staff, which boasts an odd additional effect against enemies if you're currently poisoned. In fact, you can actually make this into an effective build by intentionally poisoning yourself with the Deathclaw Soak, and further boosting your skills by equipping the Elder Amourworm Spirit to increase critical hit chance when poisoned, but it is a bit of a risky tradeoff.\nAfter resting at the Shrine, you may start to notice giant pools of blood left by something on the run, meaning the Violet Spider must have come this way.\nAt the top of a short stairway, you'll encounter new enemies guarding a green Wisp - a Sword Daoist. They attack with flowing sword combos and even a wave of force from certain swings, but on the plus side they aren't very durable, and a sustained light attack combo is enough to put them down.\nFurther up the mountain path, you'll encounter a second type of fighter - the Fly-Whisk Daoist. More support than main attacker, they'll harass you with a variety of wind and force projectiles, and while you'll need to dodge the waves, you can deflect the smaller wind projectiles with your staff.\nHeading up the steps to a large balcony, defeat another Fly-Whisk Daoist to find a small turtle-shaped **Treasure Chest** that holds a **Bee Mountain Stone Soak** for your Gourd.\nNear the balcony, you'll find a large plaza where two Spear Daoists guard a building with a green Wisp, while a Snake Herbalist patrols the main path to the left. You'll find he strikes similarly to the Snake Patrollers in Black Wind Mountain, only he can use the poison pot on his back to toss out even more splashes of poison.\nFollow the blood trail that leads to the left and through a dark shaded corridor, and then up to another large open area.\nWhile the blood trail quickly peels off to the right up another narrow pathway, there's a **Treasure Chest** up ahead that's guarded by a creepy half snake, half tiger known as a Snake Sheriff. The weird yaoguai can let loose a loud roar to increase its power, and then it will often raise its claws before leaping at you repeatedly unless deflected.\nAfter defeating the beast, head to the right up the narrow tree-lined trail to find a green Wisp and a few more Daoists guarding the pathway.\nOnce you cross a bridge over the trail below, you'll head through a small tunnel and come out onto another large area lined with murals, one of which has a green Wisp to absorb, and another alcove that holds a **Treasure Chest** guarded by a second Snake Sheriff.\nYou'll also see a hideous creature in monk robes stagger forth by the chest -- a Worm Practitioner. They'll attack haphazardly with a long tendril-like arm to deal poison damage, so you'll want to engage them cautiously.\nAfter grabbing the Treasure Chest they were guarding, head right past a third green Wisp, and through a small ravine guarded by several Daoists to reach a large forested area."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.7785961091518402,
+      "bm25_score": 1.0,
+      "dense_score": 0.6837087273597717,
+      "metadata": {
+        "source_file": "228.Spider_Celestial_Staff.md",
+        "h1_title": "Spider Celestial Staff",
+        "h2_title": "Black Myth: Wukong Spider Celestial Staff Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0d/Wukong_LowerHollow_79.jpg",
+        "alt_text": "Wukong LowerHollow 79.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a weapon called the \"Spider Celestial Staff\" from the game \"Black Myth: Wukong.\" It details the weapon's stats and special abilities, and specifies that it can be found in a location called \"The Webbed Hollow\" after defeating an enemy known as the \"Violet Spider.\"\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting a player character in a dark, web-covered cave. The character is in combat with a large, monstrous spider, which is identified by an on-screen health bar as the \"Violet Spider.\" The image visually represents the specific enemy and location mentioned in the text for obtaining the Spider Celestial Staff.\n\nFollowing Text Summary:\nThe text explains that the Spider Celestial Staff can also be crafted using specific materials, including a \"Spider Leg,\" \"Refined Iron Sand,\" and \"Will.\" It also directs readers to other guides for finding additional items and gear within the game."
+    },
+    {
+      "fused_score": 0.5366205211920668,
+      "bm25_score": 0.48550152660844403,
+      "dense_score": 0.5585286617279053,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/81/Twin_Serpent%27s_Staff_.jpg",
+        "alt_text": "Twin Serpent's Staff .jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a guide on weapons in the video game \"Black Myth: Wukong\". It explains that players can unlock and craft new weapons by defeating bosses and collecting materials. The text sets up a detailed list of all available weapons, their stats, and unlock requirements, beginning with a table for the game's first chapter.\n\nImage Summary:\nThis image serves as a visual header for the \"Black Myth: Wukong Weapons Locations\" guide. It features a character in a stylized white mask and red armor, holding a unique, gnarled staff with a coiled creature at its tip. The image visually represents the theme of the section by showcasing the type of character and weapon players might encounter or acquire in the game.\n\nFollowing Text Summary:\nThere is no text following the image."
+    },
+    {
+      "fused_score": 0.5346727546496322,
+      "bm25_score": 0.48550152660844403,
+      "dense_score": 0.5557461380958557,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/94/Black-myth-wukong-bishui-beast-staff.jpg",
+        "alt_text": "Black-myth-wukong-bishui-beast-staff.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text is an introduction to a weapons guide for the game \"Black Myth: Wukong.\" It explains that players can unlock and craft new weapons by defeating bosses and collecting materials. The text sets up a detailed table that will list each weapon's stats, effects, and how to obtain it, beginning with the first chapter of the game.\n\nImage Summary:\nBased on the context of a weapons guide, this image serves as a visual header for the \"Black Myth: Wukong Weapons Locations\" section. It showcases a character in ornate armor holding a detailed weapon, likely a staff with a golden, beast-like head, representing the type of equipment players can acquire in the game.\n\nFollowing Text Summary:\nThere is no text following the image, indicating that it is immediately followed by the weapon information table described in the preceding text."
+    },
+    {
+      "fused_score": 0.5329996876847055,
+      "bm25_score": 0.4634891526339143,
+      "dense_score": 0.5627899169921875,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e3/Black-myth-wukong-chitin-staff.jpg",
+        "alt_text": "Black-myth-wukong-chitin-staff.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a guide on weapons in the game \"Black Myth: Wukong.\" It explains that players can unlock and craft new weapons by defeating bosses and gathering materials. The text sets up a detailed list, presented as a table, that will detail each weapon's stats, unique effects, and unlock requirements, starting with the game's first chapter.\n\nImage Summary:\nBased on the context of a weapons guide, this image serves as a visual example of a weapon from the game \"Black Myth: Wukong.\" It shows a close-up of a character in ornate armor holding a highly detailed staff or mace. The weapon features an intricate, pointed head, illustrating the type of unique gear players can acquire as described in the text.\n\nFollowing Text Summary:\nThere is no text following the image, which suggests it is positioned at the end of the introductory section, immediately before the detailed table of weapons begins."
+    },
+    {
+      "fused_score": 0.5283881001602915,
+      "bm25_score": 0.4634891526339143,
+      "dense_score": 0.5562019348144531,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1b/Rat_Sage_Staff_.jpg",
+        "alt_text": "Rat Sage Staff .jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a guide about weapons in the game \"Black Myth: Wukong.\" It explains that players can unlock and craft new weapons by defeating bosses, and these weapons have various stats and unique effects. The text sets up a detailed list or table that will provide information on each weapon's location, stats, and crafting requirements, starting with the first chapter of the game.\n\nImage Summary:\nBased on the context, this image serves as a visual header for the \"Black Myth: Wukong Weapons Locations\" section of the guide. It features a close-up of an ornate, dark-colored staff or mace with intricate, bone-like details, held by a shadowy figure in the background. The image showcases an example of the detailed in-game weapons that the subsequent list will describe.\n\nFollowing Text Summary:\nThere is no text following the image, which suggests it is placed immediately before the beginning of the detailed weapon table mentioned in the preceding text."
+    },
+    {
+      "fused_score": 0.42351641058921813,
+      "bm25_score": 0.0,
+      "dense_score": 0.6050234436988831,
+      "metadata": {
+        "alt_text": "Loongwreathe Staff.jpg",
+        "h1_title": "Loongwreathe Staff",
+        "source_file": "220.Loongwreathe_Staff.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/50/Loongwreathe_Staff.jpg",
+        "h2_title": "",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Loongwreathe Staff,\" an Epic weapon from the game *Black Myth: Wukong*. It is described as a powerful weapon for the early-to-mid game, featuring 70 damage and a unique effect that boosts the damage of attacks made while using the \"Pillar Stance.\"\n\nImage Summary:\nThis image displays the in-game crafting menu for the \"Loongwreathe Staff.\" It visually confirms the staff's \"Epic\" rarity and 70 attack power. The menu details the staff's unique effect, which \"moderately increases the Damage dealt by all Pillar Stance moves.\" It also shows the materials needed for crafting, indicating the player has \"Insufficient Materials.\" A character model wearing a mask is shown holding the ornate staff.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.4222604990005493,
+      "bm25_score": 0.0,
+      "dense_score": 0.603229284286499,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Twin Serpents Staff Location",
+        "source_file": "218.Twin_Serpents_Staff.md",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_Bamboo_42.jpg",
+        "alt_text": "Wukong Bamboo 42.jpg",
+        "h1_title": "Twin Serpents Staff"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Twin Serpents Staff,\" an Uncommon weapon in the game \"Black Myth: Wukong.\" It is an early-game weapon with a special effect that increases the damage of light attack combo finishers, an effect that is enhanced when fighting in water. The text explicitly states that this staff is obtained by defeating a mandatory boss named \"Whiteclad Noble\" in Chapter 1.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle mentioned in the preceding text. The scene shows a character identified by a health bar as \"Whiteclad Noble\" partially submerged in turbulent water. This visual illustrates the location and the specific enemy that must be defeated to acquire the Twin Serpents Staff.\n\nFollowing Text Summary:\nThe text provides an alternative method for acquiring the Twin Serpents Staff: crafting. It lists the necessary materials (1 Jade Fang, 8 Stone Spirit) and the required amount of a resource called \"Will\" (2,700). The text concludes by directing readers to other guides for finding more items within the game."
+    },
+    {
+      "fused_score": 0.42062327861785886,
+      "bm25_score": 0.0,
+      "dense_score": 0.6008903980255127,
+      "metadata": {
+        "alt_text": "Willow Wood Staff.jpg",
+        "h2_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Willow_Wood_Staff.jpg",
+        "h3_title": "",
+        "source_file": "216.Willow_Wood_Staff.md",
+        "h1_title": "Willow Wood Staff"
+      },
+      "document": "Preceding Text Summary:\nThe Willow Wood Staff is the basic starting weapon in the game \"Black Myth: Wukong.\" It is described as having low damage (30), no critical hit bonus, and no unique effects, making it useful only for the very beginning of the game before being replaced.\n\nImage Summary:\nThis image displays the \"Willow Wood Staff\" within the game's \"Equipment\" menu. A monkey-like character is shown holding the staff, while an information panel confirms its name, \"Common\" rarity, and 30 attack power. An in-game description further reinforces that the weapon is not very powerful, aligning with the context that it is a basic starting item.\n\nFollowing Text Summary:\nThe staff is given to the player at the start of the game and cannot be crafted. However, it can be used as a material to craft a variety of other weapons at Shrines throughout the game, which requires \"Will\" and other crafting materials. The text also directs players to other guides for different in-game items."
+    },
+    {
+      "fused_score": 0.417023229598999,
+      "bm25_score": 0.0,
+      "dense_score": 0.5957474708557129,
+      "metadata": {
+        "alt_text": "Loongwreathe Staff .jpg",
+        "source_file": "215.Weapons.md",
+        "h3_title": "",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "h1_title": "Weapons",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d9/Loongwreathe_Staff_.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a guide on weapons in the game *Black Myth: Wukong*. It explains that players can unlock and craft new weapons by defeating bosses and gathering materials. The text then sets up a table that will list all the weapons from \"Chapter 1: Black Cloud, Red Fire Map,\" detailing their stats, effects, and unlock requirements.\n\nImage Summary:\nThis image is a screenshot from the game, displaying an ornate staff-like weapon with a dragon-like creature coiled around its top. In the background, a shadowy, monkey-like character is visible. To the right, a column of icons and numbers represents the weapon's in-game statistics. Given the context, this image serves as a visual example of a weapon and its stats, likely corresponding to the first entry in the weapon list introduced by the preceding text.\n\nFollowing Text Summary:\nThere is no following text, which indicates that this image is placed at the very beginning of the detailed weapon list, immediately after the table headers."
+    },
+    {
+      "fused_score": 0.40688014030456543,
+      "bm25_score": 0.0,
+      "dense_score": 0.5812573432922363,
+      "metadata": {
+        "h1_title": "Rat Sage Staff",
+        "alt_text": "Wukong Yellow 56.jpg",
+        "h2_title": "Black Myth: Wukong Rat Sage Staff Location",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7f/Wukong_Yellow_56.jpg",
+        "source_file": "221.Rat_Sage_Staff.md",
+        "h3_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Rat Sage Staff,\" an Epic weapon in the game \"Black Myth: Wukong.\" It details the weapon's stats and unique sand-whirlwind effect. To acquire this staff, the player must defeat a mandatory boss named Yellow Wind Sage at the end of Chapter 2, located in Yellow Wind Ridge.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle against the \"Yellow Wind Sage,\" whose name is visible on the health bar. The player character is shown facing this large, imposing enemy in a sandy, cavernous environment. This visual illustrates the mandatory encounter that, according to the text, rewards the player with the Rat Sage Staff.\n\nFollowing Text Summary:\nThe text explains an alternative method for acquiring the Rat Sage Staff: crafting. It lists the specific materials and currency required for crafting the weapon at in-game Shrines. The section concludes by directing readers to other guides for finding different items within the game."
+    },
+    {
+      "fused_score": 0.4059567630290985,
+      "bm25_score": 0.0,
+      "dense_score": 0.5799382328987122,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Wind Bear Staff Location",
+        "h1_title": "Wind Bear Staff",
+        "alt_text": "Wukong BlackWind 32.jpg",
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/f/f8/Wukong_BlackWind_32.jpg",
+        "source_file": "219.Wind_Bear_Staff.md"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text describes the \"Wind Bear Staff,\" a powerful early-game weapon in the game \"Black Myth: Wukong.\" It explains that this weapon becomes available to craft after the player defeats a mandatory boss named \"Black Bear Guai\" in Chapter 1 at Black Wind Mountain.\n\nImage Summary:\nThis image is a screenshot from the game, visually depicting the boss battle mentioned in the text. It shows a player character facing a large, monstrous bear-like creature identified by an on-screen health bar as \"Black Bear Guai.\" The fight takes place in a fiery, rocky area, illustrating the encounter required to unlock the Wind Bear Staff.\n\nFollowing Text Summary:\nThe following text provides the specific crafting recipe for the Wind Bear Staff. It lists the required materials (1 Flame Ebongold, 4 Yaoguai Core, 8 Stone Spirit) and the cost in \"Will\" (8,100) needed to create the weapon at an in-game Shrine."
+    },
+    {
+      "fused_score": 0.4035256743431091,
+      "bm25_score": 0.0,
+      "dense_score": 0.5764652490615845,
+      "metadata": {
+        "h3_title": "",
+        "source_file": "231.Bishui_Beast_Staff.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Bishui_Cave_Walkthrough_%2844%29.png",
+        "h1_title": "Bishui Beast Staff",
+        "alt_text": "Bishui Cave Walkthrough \\(44\\).png",
+        "h2_title": "Black Myth: Wukong Bishui Beast Staff Location"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces the Bishui Beast Staff, a weapon in the game \"Black Myth: Wukong\" with high damage and critical hit chance. It states that to acquire this staff, the player must go to the Bishui Cave in Chapter 5 and defeat the Bishui Golden-Eyed Beast.\n\nImage Summary:\nThis image visually depicts the boss battle described in the text. In a dark, icy cavern identified as the Bishui Cave, a large, monstrous creature, the Bishui Golden-Eyed Beast, lunges aggressively towards a smaller, player-controlled character. This encounter is the primary method for obtaining the Bishui Beast Staff.\n\nFollowing Text Summary:\nThe following text describes an alternative method for acquiring the Bishui Beast Staff: crafting. It lists the required materials, which include a \"Bishui Beast Bit\"—a component presumably obtained from defeating the beast shown in the image—along with other resources like Refined Iron Sand, Yaoguai Cores, and Will."
+    },
+    {
+      "fused_score": 0.4034222424030304,
+      "bm25_score": 0.0,
+      "dense_score": 0.5763174891471863,
+      "metadata": {
+        "alt_text": "Cloud-Patterned Stone Staff 2.jpg",
+        "h2_title": "",
+        "h1_title": "Cloud-Patterned Stone Staff",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/65/Cloud-Patterned_Stone_Staff_2.jpg",
+        "h3_title": "",
+        "source_file": "222.Cloud-Patterned_Stone_Staff.md"
+      },
+      "document": "Preceding Text Summary:\nThe text describes a \"Rare\" weapon from the game \"Black Myth: Wukong\" called the \"Cloud-Patterned Stone Staff.\" It details the weapon's statistics, including 60 damage and 30 defense, and its unique effect, which moderately increases the damage of charged heavy attacks.\n\nImage Summary:\nThis image is a screenshot from a video game's equipment menu, visually presenting the \"Cloud-Patterned Stone Staff\" mentioned in the document title and preceding text. The screen confirms the weapon's stats (60 Attack, 30 Defense) and its unique effect. A character model on the right is shown holding the staff, and a list of other weapons is visible on the left.\n\nFollowing Text Summary:\nThere is no following text to provide additional context."
+    },
+    {
+      "fused_score": 0.40107176303863523,
+      "bm25_score": 0.0,
+      "dense_score": 0.5729596614837646,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/60/Wukong_Shigandang_2.jpg",
+        "h2_title": "Black Myth: Wukong Cloud-Patterned Stone Staff Location",
+        "h1_title": "Cloud-Patterned Stone Staff",
+        "alt_text": "Wukong Shigandang 2.jpg",
+        "h3_title": "",
+        "source_file": "222.Cloud-Patterned_Stone_Staff.md"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text describes a weapon called the \"Cloud-Patterned Stone Staff\" from the game \"Black Myth: Wukong.\" It details the weapon's statistics and unique effects. To acquire this staff, the text explains that a player must defeat a character named Shigandang at a location called Fright Cliff - Rock Clash Platform.\n\nImage Summary:\nThis image displays a large, aggressive-looking monster made of rock, set in a dry, mountainous landscape. The creature is identified by the name \"Shigandang\" in text at the bottom of the frame. Based on the context, this image shows the specific enemy that must be defeated to obtain the Cloud-Patterned Stone Staff, as described in the accompanying text.\n\nFollowing Text Summary:\nThe following text provides an alternative method for obtaining the Cloud-Patterned Stone Staff: crafting. It lists the specific materials and in-game currency required for this process. The text concludes by directing the reader to other guides for finding different items within the game."
+    },
+    {
+      "fused_score": 0.400478458404541,
+      "bm25_score": 0.0,
+      "dense_score": 0.5721120834350586,
+      "metadata": {
+        "h3_title": "",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b7/Bronze_Cloud_Staff.jpg",
+        "alt_text": "Bronze Cloud Staff.jpg",
+        "h2_title": "",
+        "source_file": "217.Bronze_Cloud_Staff.md",
+        "h1_title": "Bronze Cloud Staff"
+      },
+      "document": "Preceding Text Summary:\nThe text describes the \"Bronze Cloud Staff,\" a basic weapon available at the start of the game \"Black Myth: Wukong\" for players with the Deluxe Edition. It is a slight upgrade over the standard starting weapon, with a damage stat of 36 and a 2% Critical Hit Chance, offering a small advantage in the early game.\n\nImage Summary:\nThis image is a screenshot of the in-game \"Equipment\" menu, visually confirming the information from the preceding text. It displays the \"Bronze Cloud Staff\" with its \"Uncommon\" rarity and its statistics: 36 Attack and 2% Critical Hit Chance. A character is shown on the right holding the staff, and the menu provides the option to equip it.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.3973351955413818,
+      "bm25_score": 0.0,
+      "dense_score": 0.5676217079162598,
+      "metadata": {
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h3_title": "",
+        "alt_text": "Kang-Jin Staff .jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/69/Kang-Jin_Staff_.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for the video game \"Black Myth: Wukong,\" explaining that players can unlock and craft various weapons by defeating bosses. It sets up a table that will list each weapon, its stats (damage, critical hit chance), unique effects, and the requirements to obtain it, beginning with the weapons found in Chapter 1.\n\nImage Summary:\nBased on the preceding text, this image serves as the visual entry for the first weapon in the guide's table. It displays a close-up of an ornate weapon, likely a staff, featuring a silver dragon design. An in-game interface overlay shows its statistics, including a value of 70 and 6%, alongside a partial description of its effect.\n\nFollowing Text Summary:\nThere is no text following the image, indicating that this is the beginning of the weapon list described in the preceding text."
+    },
+    {
+      "fused_score": 0.39342017769813536,
+      "bm25_score": 0.0,
+      "dense_score": 0.5620288252830505,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9d/Wukong_Turtle_35.jpg",
+        "h1_title": "Mountain-Shaking Claw",
+        "source_file": "397.Mountain-Shaking_Claw.md",
+        "alt_text": "Wukong Turtle 35.jpg",
+        "h3_title": "",
+        "h2_title": ""
+      },
+      "document": "Preceding Text Summary:\nThe text describes a unique crafting material in the game \"Black Myth: Wukong\" called the \"Mountain-Shaking Claw.\" To obtain this item, which is used to craft the Golden Loong Staff, the player must defeat a boss named Cyan Loong.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" depicting the boss battle described in the text. The player character is in the foreground, facing a large, dark, monstrous creature identified by its health bar as \"Cyan Loong.\" The fight takes place in a stormy, desolate landscape, and this encounter is necessary to acquire the \"Mountain-Shaking Claw\" material.\n\nFollowing Text Summary:\nThe text serves as a navigational guide, directing the reader to other resources and guides for \"Black Myth: Wukong,\" covering topics like weapons, armor, and various other in-game items."
+    },
+    {
+      "fused_score": 0.3920271217823028,
+      "bm25_score": 0.0,
+      "dense_score": 0.5600387454032898,
+      "metadata": {
+        "h3_title": "",
+        "h2_title": "Water Curtain Cave",
+        "h1_title": "Water Curtain Cave and Birthstone Walkthrough",
+        "source_file": "43.Water_Curtain_Cave_and_Birthstone_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/df/Water_Curtain_Cave_Walkthrough_.png",
+        "alt_text": "Water Curtain Cave Walkthrough .png"
+      },
+      "document": "Preceding Text Summary:\nThe text provides a walkthrough for the \"Water Curtain Cave\" area in a game. It instructs the player to navigate through the cave, behind a waterfall, and into a room containing a giant staff. The player is told to approach the staff, which will trigger a cutscene.\n\nImage Summary:\nThis image likely depicts a moment from the cutscene mentioned in the text. It shows a monkey-like character in ornate golden armor and a headdress, holding a staff inside a dark, cave-like environment. According to the context, this is the player character, \"The Destined One,\" who has just acquired Wukong's armor and is about to obtain his staff.\n\nFollowing Text Summary:\nAfter the cutscene, the giant staff shrinks, allowing the player to acquire it. This weapon is identified as the \"Jingubang.\" Having obtained the staff and now looking \"exactly like Wukong,\" the player is instructed to continue through the cave to the next area."
+    },
+    {
+      "fused_score": 0.3878477036952972,
+      "bm25_score": 0.0,
+      "dense_score": 0.5540681481361389,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h3_title": "",
+        "alt_text": "Black-myth-wukong-adept-spine-shooting-fuban-staff.jpg",
+        "h1_title": "Weapons",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c3/Black-myth-wukong-adept-spine-shooting-fuban-staff.jpg",
+        "h2_title": "Black Myth: Wukong Weapons Locations"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a guide on weapons in the game \"Black Myth: Wukong\". It explains that players can unlock and craft new weapons by defeating bosses and gathering materials. These weapons offer improved stats and unique effects. The text concludes by setting up a table to list the weapons available in the game's first chapter, detailing their stats, effects, and how to obtain them.\n\nImage Summary:\nBased on the context, this image serves as a visual header for the \"Black Myth: Wukong Weapons Locations\" guide. It showcases a character in ornate armor holding a highly detailed and unique staff-like weapon. This weapon, likely an example of the craftable gear mentioned in the text, features an elaborate, monstrous head with blue, white, and red accents, illustrating the type of equipment players can acquire.\n\nFollowing Text Summary:\nThere is no following text, which suggests the image is placed immediately before the detailed table listing the game's weapons is presented."
+    },
+    {
+      "fused_score": 0.3837845683097839,
+      "bm25_score": 0.0,
+      "dense_score": 0.548263669013977,
+      "metadata": {
+        "h1_title": "Weapons",
+        "alt_text": "Willow Wood Staff .jpg",
+        "h3_title": "",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "source_file": "215.Weapons.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d3/Willow_Wood_Staff_.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a guide about weapons in the video game \"Black Myth: Wukong.\" It explains that players can unlock and craft new weapons by defeating bosses. The text sets up a detailed table that will list all the weapons in the game, their stats, unique effects, and the requirements to obtain them, beginning with the first chapter.\n\nImage Summary:\nBased on the context of a weapons guide, this image serves as a visual example of a weapon from \"Black Myth: Wukong.\" It shows a close-up of a person holding a staff-like weapon with a gnarled, textured shaft and golden-colored metal fittings against a dark background. The image's purpose is to illustrate the type of item that will be detailed in the guide's weapon list.\n\nFollowing Text Summary:\nThere is no text following the image, which suggests that the image is either a general illustration for the weapons section or the first visual entry for the weapon table that was just introduced."
+    },
+    {
+      "fused_score": 0.1938500641414765,
+      "bm25_score": 0.6461668804715884,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "463.Puppet_Spider_Spirit.md",
+        "h1_title": "Puppet Spider Spirit",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/72/Puppet_Spider.png",
+        "alt_text": "Puppet Spider.png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces an enemy called the \"Puppet Spider\" from the game \"Black Myth: Wukong.\" It explains that after defeating this foe, the player can absorb its \"Spirit\" to temporarily gain its powers. The text acts as an introduction to a guide covering the spider's location, how to fight it, and the nature of its Spirit.\n\nImage Summary:\nThis gameplay screenshot visually depicts the \"Puppet Spider Fight\" described in the preceding text. It shows a player character in a dark, web-covered cave confronting the large, multi-eyed Puppet Spider enemy. The on-screen interface, including health bars and ability icons, confirms that this is a combat encounter from the game.\n\nFollowing Text Summary:\nThere is no following text provided."
+    },
+    {
+      "fused_score": 0.1742209582449074,
+      "bm25_score": 0.5807365274830247,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "119.Violet_Spider.md",
+        "h1_title": "Violet Spider",
+        "h2_title": "Violet Spider Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a3/Wukong_LowerHollow_84.jpg",
+        "alt_text": "Wukong LowerHollow 84.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces the \"Violet Spider,\" a major boss in the game \"Black Myth Wukong.\" It serves as a guide for the first phase of the fight, detailing the spider's various attacks, which include using her bladed appendages, shooting webs that slow the player, and launching poison projectiles. The guide offers strategies for players, such as dodging, using a staff spin to deflect projectiles, and identifying opportunities to counter-attack.\n\nImage Summary:\nThis image is a screenshot from the \"Violet Spider\" boss fight, illustrating a moment of combat described in the guide. It shows the player's character on top of the large, pale, multi-legged spider creature, striking it with a glowing staff. The boss's name and health bar are visible at the bottom of the screen, confirming its identity. The setting is a dim, web-covered area, consistent with the spider's lair.\n\nFollowing Text Summary:\nThe following text continues the boss fight guide, describing the Violet Spider's second phase, which begins when her health is low. This phase introduces new, more dangerous attacks, including a massive poison explosion and a mesmerizing gaze that transports the player to an illusory realm where movement is severely hindered. The guide provides tactics for surviving these mechanics to ultimately defeat the boss."
+    },
+    {
+      "fused_score": 0.1693818001780172,
+      "bm25_score": 0.5646060005933907,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "119.Violet_Spider.md",
+        "h1_title": "Violet Spider",
+        "h2_title": "Violet Spider Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/a/a0/Wukong_LowerHollow_83.jpg",
+        "alt_text": "Wukong LowerHollow 83.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Violet Spider,\" a major boss in a game called *Black Myth Wukong*. It serves as a guide, detailing the spider's attacks, which include shooting webs that slow the player, launching poison projectiles, and using her bladed appendages for physical strikes. The guide provides strategies for dodging, deflecting, and counter-attacking. It also describes a key moment when the spider, at half health, burrows into the ground to unleash a massive poison explosion, signaling the start of her second phase where her eyes begin to glow.\n\nImage Summary:\nThis image is a screenshot from the \"Violet Spider\" boss fight. It depicts a player character, wielding a glowing staff, facing a giant, monstrous spider in a dark, web-covered cavern. A health bar at the bottom of the screen identifies the boss as the \"Violet Spider.\" The spider's eyes are glowing, which, according to the context, indicates that the fight has progressed to its more dangerous second phase.\n\nFollowing Text Summary:\nThe text describes the mechanics of the spider's second phase. If the spider's glowing eyes mesmerize the player, they are transported to an illusory realm where movement on the webbed ground is severely slowed. The player must survive the spider's aggressive attacks for about 30 seconds in this vulnerable state. After this phase ends, the fight returns to normal. Upon defeat, the Violet Spider retreats, and the player must flee from a pursuing spider army."
+    },
+    {
+      "fused_score": 0.16753161207100148,
+      "bm25_score": 0.5584387069033383,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "420.Celestial_Nonary_Pill_Locations.md",
+        "h1_title": "Celestial Nonary Pill Locations",
+        "h2_title": "Black Wind Mountain Celestial Nonary Pill",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/02/Black_Mountain_Nonary.jpg",
+        "alt_text": "Black Mountain Nonary.jpg"
+      },
+      "document": "**Preceding Text Summary:**\nThe text introduces \"Celestial Nonary Pills\" as items in the game \"Black Myth: Wukong\" that permanently increase a player's maximum stamina. It provides a list of locations where these pills can be found, with the current section focusing specifically on the one in the Black Wind Mountain area.\n\n**Image Summary:**\nThis image is a screenshot from the game, showing the player character, a monkey-like figure holding a staff, in the Black Wind Mountain location. The character is standing on a weathered wooden platform before an ornate table or altar that holds golden bowls. The setting is a dimly lit, rocky environment, visually representing the area where the Celestial Nonary Pill can be found.\n\n**Following Text Summary:**\nThe text provides step-by-step instructions for finding the pill. After defeating a boss named the Black Wind King, the player must continue up a hill, fight through an ambush, and climb to a place called Bodhi Peak. The Celestial Nonary Pill is located there, inside a golden chest on the left."
+    },
+    {
+      "fused_score": 0.16386844531824876,
+      "bm25_score": 0.5462281510608292,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "119.Violet_Spider.md",
+        "h1_title": "Violet Spider",
+        "h2_title": "Violet Spider Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/13/Wukong_LowerHollow_76.jpg",
+        "alt_text": "Wukong LowerHollow 76.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Violet Spider,\" a major boss in a game called *Black Myth Wukong*. It begins a guide for the fight, detailing her initial attacks which include shooting webs that slow the player, launching seeking poison projectiles, and using her talon-like appendages for stabs and slams. The guide emphasizes the importance of mobility and dodging to the side to avoid her follow-up poison attacks.\n\nImage Summary:\nThis image is a screenshot from the \"Violet Spider\" boss fight. It shows a large, hairy spider, identified by its health bar, being struck by a long, light-green staff. The spider's health is nearly depleted, indicating the battle is close to its conclusion. The setting is a dark, web-filled cavern, and the user interface at the bottom of the screen confirms this is a moment of gameplay.\n\nFollowing Text Summary:\nThis text continues the boss fight guide, describing the Violet Spider's more advanced moves. These include a frenzy of poison-spewing leg stamps, a powerful rear slam, and complex webbing attacks. The guide explains that at half health, the spider enters a second phase, starting with a massive poison explosion. She then gains the ability to trap the player in an illusory, web-filled realm where movement is severely restricted. After the player defeats her, she retreats, and a spider army gives chase."
+    },
+    {
+      "fused_score": 0.16312443425025686,
+      "bm25_score": 0.5437481141675229,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "119.Violet_Spider.md",
+        "h1_title": "Violet Spider",
+        "h2_title": "Violet Spider Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/0/0d/Wukong_LowerHollow_79.jpg",
+        "alt_text": "Wukong LowerHollow 79.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Violet Spider,\" a major boss in the game \"Black Myth Wukong.\" It begins a guide for the boss fight, describing her as a gigantic spider who uses bladed appendages, poison, and webbing. The guide notes that she often starts the fight with a frontal webbing attack that leaves a slowing web coating on the ground.\n\nImage Summary:\nThis image captures a moment from the \"Violet Spider\" boss fight described in the guide. From a third-person perspective, the player character, wielding a staff with a glowing tip, confronts the large Violet Spider in a dark, web-filled cave. The ground is covered in white web patches, visually representing the slowing effect of the spider's attacks mentioned in the text. A health bar at the bottom of the screen identifies the enemy as the \"Violet Spider.\"\n\nFollowing Text Summary:\nThe text continues the guide, detailing the Violet Spider's various attacks and how to counter them. It describes her poison projectiles, stabbing combos followed by poison sprays, and a frenzy attack. The guide also explains her second phase, which triggers at half health and includes a massive poison explosion and an illusory realm that slows the player. It provides specific strategies, such as deflecting projectiles and using certain abilities to gain an advantage."
+    },
+    {
+      "fused_score": 0.1599080569156537,
+      "bm25_score": 0.5330268563855124,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "h1_title": "Webbed Hollow - Lower Hollow Walkthrough",
+        "h2_title": "Yaoguai Queen Boss Fight - Violet Spider",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/80/Wukong_LowerHollow_86.jpg",
+        "alt_text": "Wukong LowerHollow 86.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a walkthrough for a boss fight against the \"Yaoguai Queen - Violet Spider\" in a location called the Webbed Hollow. It details the spider's various attacks, such as webbing, poison, and physical strikes, and provides strategies for the player to counter them. The text concludes by stating that once the queen is defeated, she retreats, and a \"literal spider army will appear to give chase.\"\n\nImage Summary:\nThis image captures the moment immediately following the defeat of the Violet Spider boss. From a third-person perspective, the player character is shown facing a massive, overwhelming swarm of spiders that fills the cave floor. On-screen notifications indicate the player has just received rewards, including a \"Spider Leg.\" The scene visually represents the \"spider army\" mentioned in the text, setting the stage for the subsequent chase sequence.\n\nFollowing Text Summary:\nThe following text provides instructions for the player on how to survive the spider army shown in the image. It directs the player to immediately start sprinting through a cave and up a mountain path without stopping. This describes an escape sequence that concludes when the path crumbles and the player is saved, leading them to the next area."
+    },
+    {
+      "fused_score": 0.15678901204823176,
+      "bm25_score": 0.5226300401607725,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "28.Village_of_Lanxi_Walkthrough.md",
+        "h1_title": "Village of Lanxi Walkthrough",
+        "h2_title": "Yaoguai Chief Miniboss Fight - The Second Sister",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/38/Wukong_Lanxi_31.jpg",
+        "alt_text": "Wukong Lanxi 31.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is a walkthrough for a miniboss fight against a giant spider named \"The Second Sister.\" After defeating her, the guide advises the player not to immediately give chase but to first explore the arena. It specifically directs the player to find a \"glowing pot\" in a large building, which, when broken, reveals a collectible \"Awaken Wine Worm.\"\n\nImage Summary:\nThis image visually guides the player to the collectible mentioned in the text. It shows the player's character in the gloomy, web-covered arena after the boss fight, looking towards a building. A red circle highlights the \"glowing pot\" in the back of the room, indicating the exact location of the \"Awaken Wine Worm\" the player is instructed to find.\n\nFollowing Text Summary:\nThe following text describes the next area, which features a large pit. It points out another item, a \"Celestial Jade Lotus Pill,\" that can be collected from an altar before the player is instructed to jump into the pit to descend into the \"Webbed Hollow.\""
+    },
+    {
+      "fused_score": 0.15297473132208692,
+      "bm25_score": 0.5099157710736231,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "421.Celestial_Taiyi_Pill_Locations.md",
+        "h1_title": "Celestial Taiyi Pill Locations",
+        "h2_title": "Black Wind Mountain Celestial Taiyi Pill",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/42/Black_Mountain_Taiyi.jpg",
+        "alt_text": "Black Mountain Taiyi.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces \"Celestial Taiyi Pills,\" which are collectible items in the game \"Black Myth: Wukong\" used to upgrade a player's maximum Mana. It then begins a guide for finding the specific pill located in the Black Wind Mountain area.\n\nImage Summary:\nBased on the surrounding text, this image from the game \"Black Myth: Wukong\" shows the location of the Celestial Taiyi Pill in Black Wind Mountain. The player character stands on a wooden platform within a temple area, looking at a wooden bench where the collectible item is located.\n\nFollowing Text Summary:\nThe text explains that to acquire the Celestial Taiyi Pill, the player must first defeat the \"Black Wind King\" boss. Afterward, the pill can be found by exploring the wooden platforms within the temple and locating it on a wooden bench."
+    },
+    {
+      "fused_score": 0.15022115180630638,
+      "bm25_score": 0.5007371726876879,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "119.Violet_Spider.md",
+        "h1_title": "Violet Spider",
+        "h2_title": "Violet Spider Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/27/Wukong_LowerHollow_77.jpg",
+        "alt_text": "Wukong LowerHollow 77.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text introduces the \"Violet Spider,\" a major boss in a game. It serves as a guide for the fight, detailing her attacks which include using her bladed appendages, shooting webs that slow the player, and firing seeking poison projectiles. The text suggests that a key defensive tactic is to use a \"staff spin\" to repel the poison attacks.\n\nImage Summary:\nThis image illustrates a moment from the \"Violet Spider Boss Fight.\" In a dark, web-covered cave, the player character is engaged in combat with the large Violet Spider. The character is actively using a \"staff spin\" ability, creating a vortex of glowing white energy trails. Based on the context, this action is likely a defensive maneuver to deflect the spider's projectile attacks, such as the webbing or poison mentioned in the guide.\n\nFollowing Text Summary:\nThe following text continues the boss fight guide, describing more of the Violet Spider's attacks. It explicitly confirms that the \"staff spin\" shown in the image is an effective way to deflect the spider's webbing projectiles. The guide then details the boss's second phase, which begins at half health and includes a massive poison explosion and the ability to transport the player to an illusory, web-filled realm."
+    },
+    {
+      "fused_score": 0.1494582595320787,
+      "bm25_score": 0.4981941984402623,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "119.Violet_Spider.md",
+        "h1_title": "Violet Spider",
+        "h2_title": "Violet Spider Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9f/Wukong_LowerHollow_78.jpg",
+        "alt_text": "Wukong LowerHollow 78.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Violet Spider,\" a major boss in the game *Black Myth Wukong*. It serves as a guide for the first phase of the fight, detailing her various attacks which include shooting webs to slow the player, launching poison projectiles, and using her bladed appendages for stabs and slams. The guide offers strategies for survival, emphasizing mobility, deflecting projectiles with a staff spin, and timing counter-attacks.\n\nImage Summary:\nThis image is a screenshot from the video game, depicting the start of the \"Violet Spider\" boss fight. A player character is shown in a ready stance, facing the gigantic, fearsome spider in a dark, web-covered cavern. The boss's name and a full health bar are displayed at the bottom of the screen, indicating the encounter has just begun, visually setting the scene for the battle described in the guide.\n\nFollowing Text Summary:\nThis text describes the second phase of the boss fight, which begins when the Violet Spider's health is reduced by half. Her attacks become more dangerous, including a powerful poison explosion and a \"mesmerize\" ability that transports the player to an illusory, web-covered realm where movement is restricted. The guide provides strategies for surviving this phase, such as using specific abilities to negate damage or trap the boss, until she is finally defeated."
+    },
+    {
+      "fused_score": 0.14282457913279126,
+      "bm25_score": 0.4760819304426376,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "5.Walkthrough.md",
+        "h1_title": "Walkthrough",
+        "h2_title": "Chapter 4 - Rosy Cheeks, Gray Hair",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/2a/20240906113942_1.jpg",
+        "alt_text": "20240906113942 1.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe preceding text is an introduction to a walkthrough for the game \"Black Myth: Wukong.\" It explains that the guide is structured by chapters and will help players navigate regions, find treasure, and defeat bosses known as Yaoguai. The text specifically introduces the start of \"Chapter 4 - Rosy Cheeks, Gray Hair.\"\n\nImage Summary:\nThis image serves as a visual introduction to Chapter 4 of the walkthrough. It depicts the player character, the \"Destined One,\" standing at the edge of a vast, dark, and misty cavern. The character, seen from the side, holds a glowing, fiery object, illuminating their ornate clothing as they gaze into the foreboding landscape of rock formations and gnarled trees. Based on the context, this scene likely shows the entrance to \"The Webbed Hollow,\" the primary setting for this chapter.\n\nFollowing Text Summary:\nThe following text outlines the premise and locations for Chapter 4. The player will journey to a place called \"The Webbed Hollow\" to confront a \"Violet Spider Queen\" and her daughters. The chapter is broken down into several key areas, including the Village of Lanxi, various sections of the Webbed Hollow, and the Temple of Yellow Flowers."
+    },
+    {
+      "fused_score": 0.1402013973083032,
+      "bm25_score": 0.4673379910276773,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "215.Weapons.md",
+        "h1_title": "Weapons",
+        "h2_title": "Black Myth: Wukong Weapons Locations",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1e/Wind_Bear_Staff_.jpg",
+        "alt_text": "Wind Bear Staff .jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a guide for the game \"Black Myth: Wukong,\" focusing on how to acquire weapons. It explains that players can craft new weapons with unique stats and effects using materials obtained by defeating bosses. The text sets up a detailed list of all available weapons, their locations, and crafting requirements, beginning with a table for the game's first chapter.\n\nImage Summary:\nThis image serves as a visual introduction to the \"Weapons\" section of the guide. It features a character with a menacing, mask-like face holding a large, ornate staff against a dark background. The focus on the weapon illustrates the type of gear discussed in the following guide for the game \"Black Myth: Wukong.\"\n\nFollowing Text Summary:\nThere is no following text provided. This indicates the image is placed immediately before the start of the detailed weapon list or table mentioned in the preceding text."
+    },
+    {
+      "fused_score": 0.1390467457901743,
+      "bm25_score": 0.4634891526339143,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "443.Enslaved_Yaksha_Spirit.md",
+        "h1_title": "Enslaved Yaksha Spirit",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/86/Enslaved_Yaksha_2.png",
+        "alt_text": "Enslaved Yaksha 2.png"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces a foe from the video game \"Black Myth: Wukong\" called the \"Enslaved Yaksha.\" It explains that players can fight this enemy and, upon defeating it, absorb its spirit to temporarily use its powers. The text serves as an introduction to a guide that will detail the Yaksha's location, the fight itself, and the abilities its spirit grants.\n\nImage Summary:\nThis image is a screenshot from the video game \"Black Myth: Wukong,\" illustrating the \"Enslaved Yaksha Fight\" mentioned in the preceding text. It shows a player character, viewed from behind and wielding a staff with a glowing orange tip, engaged in combat with the Enslaved Yaksha. The Yaksha is a larger, armored figure with a blue glow, holding a long polearm. The fight takes place in a dark, rocky, cave-like environment.\n\nFollowing Text Summary:\nThere is no following text to provide additional context."
+    },
+    {
+      "fused_score": 0.1353714285369024,
+      "bm25_score": 0.45123809512300805,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "119.Violet_Spider.md",
+        "h1_title": "Violet Spider",
+        "h2_title": "Violet Spider Boss Fight and Guide",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d9/Wukong_LowerHollow_75.jpg",
+        "alt_text": "Wukong LowerHollow 75.jpg"
+      },
+      "document": "Preceding Text Summary:\nThe text introduces the \"Violet Spider,\" a main boss from the game \"Black Myth Wukong.\" It describes her as a gigantic spider who uses various attacks, including lashing with her appendages, shooting webs that slow the player, and using poison projectiles. The guide emphasizes that mobility is crucial for survival and warns that the spider often spews poison on the ground, limiting the player's ability to attack.\n\nImage Summary:\nThis image is a screenshot from the \"Violet Spider Boss Fight\" described in the guide. It depicts the player facing the large, monstrous Violet Spider in a dark, web-filled environment. Consistent with the guide's description, the spider is shown spewing a green substance, identified as poison, onto the ground. The image also displays the game's user interface, including the boss's health bar and the player's available items and abilities for the fight.\n\nFollowing Text Summary:\nThe text continues the boss fight guide, detailing more of the Violet Spider's attacks, such as a rear slam and various webbing and poison attacks. It offers player strategies, including deflecting projectiles and using specific abilities like \"Rock Solid\" and \"Immobilize.\" The guide also describes a second phase of the fight that begins when the spider's health is low, featuring a powerful poison explosion and an attack that transports the player to an \"illusory realm.\" Upon defeat, the spider retreats."
+    }
+  ]
+}

@@ -1,0 +1,755 @@
+{
+  "question": "Can you give me an introduction to the Galeguard Set in Black Myth: Wukong?",
+  "generation_stats": {
+    "top_k": 20,
+    "top_n": 20,
+    "dense_weight": 0.7,
+    "bm25_weight": 0.3,
+    "generation_model": "qwen2.5-7b-instruct"
+  },
+  "filename": "247.Galeguard_Set-1.md",
+  "difficulty": "1",
+  "doc_difficulty": "1",
+  "text_results": [
+    {
+      "fused_score": 0.8414535641670227,
+      "bm25_score": 1.0,
+      "dense_score": 0.7735050916671753,
+      "metadata": {
+        "source_file": "247.Galeguard_Set.md",
+        "h1_title": "Galeguard Set",
+        "chunk_index": 1
+      },
+      "document": "The Galeguard Set of Armor and Gear in Black Myth: Wukong consists of four Rare pieces. It is advanced, with special stats, and a Unique Effect too. The Galeguard Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6219917847045164,
+      "bm25_score": 0.555914326948557,
+      "dense_score": 0.6503106951713562,
+      "metadata": {
+        "source_file": "257.Golden_Set.md",
+        "h1_title": "Golden Set",
+        "chunk_index": 1
+      },
+      "document": "The Golden Set of Armor and Gear in Black Myth: Wukong consists of four Legendary pieces. It is high-end, mid-game gear. The Golden Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6102086275157719,
+      "bm25_score": 0.5655612645339269,
+      "dense_score": 0.6293432116508484,
+      "metadata": {
+        "source_file": "239.Default_Set.md",
+        "h1_title": "Default Set",
+        "chunk_index": 1
+      },
+      "document": "The Default set of Armor and Gear in Black Myth: Wukong consists of three pieces. It is basic, with no special stats or unique effects. The Default Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6055472797681116,
+      "bm25_score": 0.5204868536953211,
+      "dense_score": 0.642001748085022,
+      "metadata": {
+        "source_file": "252.Iron_Set.md",
+        "h1_title": "Iron Set",
+        "chunk_index": 1
+      },
+      "document": "The Iron Set of Armor and Gear in Black Myth: Wukong consists of four Legendary pieces. It is high-end, early game gear with high stats and a Unique Effect. The Iron Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6031961692698699,
+      "bm25_score": 0.555914326948557,
+      "dense_score": 0.6234598159790039,
+      "metadata": {
+        "source_file": "251.Loongscale_Set.md",
+        "h1_title": "Loongscale Set",
+        "chunk_index": 1
+      },
+      "document": "The Loongscale Set of Armor and Gear in Black Myth: Wukong consists of three Epic pieces. It is high-end, early game gear. The Loongscale Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6018898559935789,
+      "bm25_score": 0.555914326948557,
+      "dense_score": 0.6215936541557312,
+      "metadata": {
+        "source_file": "246.Ebongold_Set.md",
+        "h1_title": "Ebongold Set",
+        "chunk_index": 1
+      },
+      "document": "The Ebongold Set of Armor and Gear in Black Myth: Wukong consists of three Rare pieces. It is advanced, with a special stat, and a Unique Effect too. The Ebongold Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.6002806789208674,
+      "bm25_score": 0.5204868536953211,
+      "dense_score": 0.6344780325889587,
+      "metadata": {
+        "source_file": "240.Folk_Set.md",
+        "h1_title": "Folk Set",
+        "chunk_index": 1
+      },
+      "document": "The Folk set of Armor and Gear in Black Myth: Wukong consists of four Uncommon pieces. It is basic, with no special stats or unique effects, and is only available to those who have the Deluxe Edition of the game. The Folk Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.5943045251059649,
+      "bm25_score": 0.5376014287233741,
+      "dense_score": 0.6186058521270752,
+      "metadata": {
+        "source_file": "264.Bull_King's_Set.md",
+        "h1_title": "Bull King's Set",
+        "chunk_index": 1
+      },
+      "document": "The Bull King's Set of Armor and Gear in Black Myth: Wukong consists of four Mythical pieces. It is high-end, end-game gear. The Bull King's Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.5916973225777369,
+      "bm25_score": 0.5466001605010764,
+      "dense_score": 0.6110246777534485,
+      "metadata": {
+        "source_file": "241.Pilgrim_Set.md",
+        "h1_title": "Pilgrim Set",
+        "chunk_index": 1
+      },
+      "document": "The Pilgrim set of Armor and Gear in Black Myth: Wukong consists of four Uncommon pieces. It is basic, with no special stats. Although, it does have a Unique Effect. The Pilgrim Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.5896470837300043,
+      "bm25_score": 0.5466001605010764,
+      "dense_score": 0.6080957651138306,
+      "metadata": {
+        "source_file": "243.Serpentscale_Set.md",
+        "h1_title": "Serpentscale Set",
+        "chunk_index": 1
+      },
+      "document": "The Serpentscale Set of Armor and Gear in Black Myth: Wukong consists of three Uncommon pieces. It is slightly advanced with special stats and a Unique Effect. The Serpentscale Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.5851051323120813,
+      "bm25_score": 0.5466001605010764,
+      "dense_score": 0.6016072630882263,
+      "metadata": {
+        "source_file": "245.Bronze_Set.md",
+        "h1_title": "Bronze Set",
+        "chunk_index": 1
+      },
+      "document": "The Bronze Set of Armor and Gear in Black Myth: Wukong consists of four Rare pieces. It is advanced, with two special stats, and a Unique Effect too. The Bronze Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.5686867857041633,
+      "bm25_score": 0.5289020021964034,
+      "dense_score": 0.585737407207489,
+      "metadata": {
+        "source_file": "250.Insect_Set.md",
+        "h1_title": "Insect Set",
+        "chunk_index": 1
+      },
+      "document": "The Insect Set of Armor and Gear in Black Myth: Wukong consists of three Epic pieces and one Legendary piece. It is high-end, early game gear. The Insect Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.4573899328708648,
+      "bm25_score": 0.0,
+      "dense_score": 0.6534141898155212,
+      "metadata": {
+        "h1_title": "Armor and Gear",
+        "chunk_index": 1,
+        "source_file": "238.Armor_and_Gear.md"
+      },
+      "document": "Armor and Gear form the core of your defence in Black Myth: Wukong. The defense buffs and extra buffs are vital for suvival as you progress through the game's chapters in our Walkthrough. Armor and Gear sets also come with set bonuses that are unlocked upon equipping several pieces of gear within the same set."
+    },
+    {
+      "fused_score": 0.44516476988792414,
+      "bm25_score": 0.0,
+      "dense_score": 0.6359496712684631,
+      "metadata": {
+        "h1_title": "Monkey King Set",
+        "chunk_index": 1,
+        "source_file": "266.Monkey_King_Set.md"
+      },
+      "document": "The Monkey King Set of Armor and Gear in Black Myth: Wukong consists of four Mythical pieces. It is high-end, end-game gear and one of the most powerful sets in the game. The Monkey King Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.43573043346405027,
+      "bm25_score": 0.0,
+      "dense_score": 0.6224720478057861,
+      "metadata": {
+        "h1_title": "Yaksha Outrage Set",
+        "chunk_index": 1,
+        "source_file": "265.Yaksha_Outrage_Set.md"
+      },
+      "document": "The Yaksha Outrage Set of Armor and Gear in Black Myth: Wukong consists of four Legendary pieces. It is high-end, end-game gear with powerful stats. The Yaksha Outrage Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.42933208942413326,
+      "bm25_score": 0.0,
+      "dense_score": 0.6133315563201904,
+      "metadata": {
+        "source_file": "258.Non-Pure_Set.md",
+        "h1_title": "Non-Pure Set",
+        "chunk_index": 1
+      },
+      "document": "The Non-Pure Set of Armor and Gear in Black Myth: Wukong consists of four Legendary pieces. It is high-end, mid-game gear with special stats and a Unique Effect. The Non-Pure Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.4268760085105896,
+      "bm25_score": 0.0,
+      "dense_score": 0.6098228693008423,
+      "metadata": {
+        "source_file": "247.Galeguard_Set.md",
+        "chunk_index": 5,
+        "h1_title": "Galeguard Set"
+      },
+      "document": "The full Galeguard Set of Armor and Gear is located within Chapter 2 - Yellow Wind Ridge. It is unlocked once you defeat the Stone Vanguard, one of the mandatory bosses of the chapter. After the fight you can then craft it at any Shrine."
+    },
+    {
+      "fused_score": 0.41048573851585385,
+      "bm25_score": 0.0,
+      "dense_score": 0.5864081978797913,
+      "metadata": {
+        "source_file": "256.Vajra_Armguard.md",
+        "h1_title": "Vajra Armguard",
+        "chunk_index": 1
+      },
+      "document": "The Vajra Armguard is a unique piece of Armor and Gear in Black Myth: Wukong. It comes with some basic defense, and a unique ability that no other piece of armor has."
+    },
+    {
+      "fused_score": 0.4047339797019958,
+      "bm25_score": 0.0,
+      "dense_score": 0.5781913995742798,
+      "metadata": {
+        "source_file": "259.Venomous_Armguard.md",
+        "h1_title": "Venomous Armguard",
+        "chunk_index": 1
+      },
+      "document": "The Venomous Armguard is a unique piece of Armor and Gear in Black Myth: Wukong. It comes with some basic defense, a stat boost, and a unique ability that no other piece of armor has."
+    },
+    {
+      "fused_score": 0.40437424182891846,
+      "bm25_score": 0.0,
+      "dense_score": 0.5776774883270264,
+      "metadata": {
+        "h1_title": "Guanyin's Prayer Beads",
+        "chunk_index": 1,
+        "source_file": "244.Guanyin's_Prayer_Beads.md"
+      },
+      "document": "The Guanyin's Prayer Beads is a unique piece of Armor and Gear in Black Myth: Wukong It comes with some basic defense, and a unique ability that no other piece of armor has."
+    },
+    {
+      "fused_score": 0.23958656546844703,
+      "bm25_score": 0.7986218848948234,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "247.Galeguard_Set.md",
+        "h1_title": "Galeguard Set",
+        "chunk_index": 3
+      },
+      "document": "The Set Bonus for the Galeguard Set is:"
+    },
+    {
+      "fused_score": 0.18877207549311112,
+      "bm25_score": 0.6292402516437038,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "247.Galeguard_Set.md",
+        "h1_title": "Galeguard Set",
+        "chunk_index": 6
+      },
+      "document": "The Galeguard Set of Armor and Gear can be crafted, as it is the only way to get it. To craft it you need the following:"
+    },
+    {
+      "fused_score": 0.17578145557077932,
+      "bm25_score": 0.5859381852359311,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "3.Things_Black_Myth_Wukong_Doesn't_Tell_You.md",
+        "h1_title": "Things Black Myth Wukong Doesn't Tell You",
+        "chunk_index": 1
+      },
+      "document": "Black Myth: Wukong comes with an in-game journal with some hints and tips but even if you read the know-how and wisdom sections, there’s plenty that the game lets you figure out on your own. To give you a helping hand, here are some things that Black Myth: Wukong doesn’t tell you."
+    },
+    {
+      "fused_score": 0.1667742980845671,
+      "bm25_score": 0.555914326948557,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "261.Centipede_Set.md",
+        "h1_title": "Centipede Set",
+        "chunk_index": 1
+      },
+      "document": "The Centipede Set of Armor and Gear in Black Myth: Wukong consists of four Legendary pieces. It is high-end, mid-game gear. The Centipede Set of Armor and Gear comes with:"
+    },
+    {
+      "fused_score": 0.1622679368183687,
+      "bm25_score": 0.5408931227278957,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "321.Wind_Tamer.md",
+        "h1_title": "Wind Tamer",
+        "chunk_index": 1
+      },
+      "document": "The Wind Tamer is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.1622679368183687,
+      "bm25_score": 0.5408931227278957,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "322.Weaver's_Needle.md",
+        "h1_title": "Weaver's Needle",
+        "chunk_index": 1
+      },
+      "document": "Weaver's Needle is one of the Vessels you can find in Black Myth: Wukong. These Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.1622679368183687,
+      "bm25_score": 0.5408931227278957,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "323.Plantain_Fan.md",
+        "h1_title": "Plantain Fan",
+        "chunk_index": 1
+      },
+      "document": "Plantain Fan is one of the Vessels you can find in Black Myth: Wukong. Vessels give you unique, powerful abilities that can significantly affect your gameplay and how you play."
+    },
+    {
+      "fused_score": 0.15837578437272257,
+      "bm25_score": 0.5279192812424086,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "15.Fright_Cliff_Walkthrough.md",
+        "h1_title": "Fright Cliff Walkthrough",
+        "h2_title": "Rock Clash Platform",
+        "chunk_index": 69
+      },
+      "document": "Just beyond the arena where you fought the Stone Vanguard, you can find a new Shrine to rest at. Defeating the Stone Vanguard will unlock a new armor set to craft: The Galeguard Set, which will grant you certain bonuses when utilizing Perfect Dodges."
+    }
+  ],
+  "img_results": [
+    {
+      "fused_score": 0.6809294044971466,
+      "bm25_score": 1.0,
+      "dense_score": 0.5441848635673523,
+      "metadata": {
+        "source_file": "1.black-myth-wukong.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b6/WukongHeader.jpg",
+        "alt_text": "WukongHeader.jpg"
+      },
+      "document": "This is a promotional image for the video game \"Black Myth: Wukong.\" It features the main character, a monkey-like figure, wearing ornate black and gold armor. The image also includes a \"Wiki Guide\" label."
+    },
+    {
+      "fused_score": 0.33465414643287655,
+      "bm25_score": 0.0,
+      "dense_score": 0.47807735204696655,
+      "metadata": {
+        "alt_text": "Guanyin's Prayer Beads 2.jpg",
+        "source_file": "244.Guanyin's_Prayer_Beads.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/8a/Guanyin%27s_Prayer_Beads_2.jpg"
+      },
+      "document": "This is a screenshot of a video game's equipment menu. The player is viewing the details of an \"Uncommon\" item called \"Guanyin's Prayer Beads\" for the \"Arms\" slot. The item provides 10 Defense and has a unique effect that moderately increases Maximum Health and Mana for a long duration. To the right, a character model wearing a decorative mask and armor is displayed next to a list of their stats."
+    },
+    {
+      "fused_score": 0.3343335449695587,
+      "bm25_score": 0.0,
+      "dense_score": 0.47761934995651245,
+      "metadata": {
+        "alt_text": "Wukong Sahali 12.jpg",
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c0/Wukong_Sahali_12.jpg"
+      },
+      "document": "This is a screenshot from a video game set in a desolate, rocky landscape with ruined East Asian-style architecture. A character, seen from behind, confronts a large, anthropomorphic guard wielding a sword under a dilapidated stone gateway. According to the subtitles, the guard is speaking, saying, \"I am the vanguard of the Yellow Wind King. I patrol this land by royal decree.\" In the distant background, a pagoda and a large Buddha statue are visible."
+    },
+    {
+      "fused_score": 0.3241717219352722,
+      "bm25_score": 0.0,
+      "dense_score": 0.46310245990753174,
+      "metadata": {
+        "alt_text": "Wukong YellowFlower 16.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/74/Wukong_YellowFlower_16.jpg",
+        "source_file": "32.Temple_of_Yellow_Flowers_Walkthrough.md"
+      },
+      "document": "From an over-the-shoulder perspective, a character wearing ornate armor with a glowing artifact on their back stands in a forested area. In a clearing ahead, in front of traditional East Asian-style buildings, several figures in dark attire are scattered on the ground, while a few others remain standing in combat stances."
+    },
+    {
+      "fused_score": 0.31921308040618895,
+      "bm25_score": 0.0,
+      "dense_score": 0.45601868629455566,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bc/Black-myth-wukong-spikeshaft-staff.jpg",
+        "source_file": "215.Weapons.md",
+        "alt_text": "Black-myth-wukong-spikeshaft-staff.jpg"
+      },
+      "document": "A dimly lit, close-up view shows a warrior with monkey-like features wearing ornate dark armor with gold details. The character holds a large, formidable staff that is intricately decorated with spiky, golden motifs and green accents, all set against a dark background."
+    },
+    {
+      "fused_score": 0.3187225818634033,
+      "bm25_score": 0.0,
+      "dense_score": 0.45531797409057617,
+      "metadata": {
+        "source_file": "63.Guangmou.md",
+        "alt_text": "Wukong Bamboo 25.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/2/29/Wukong_Bamboo_25.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a lush bamboo forest. The player character, a monkey-like figure with a tail and a staff on their back, is in a combat stance facing an enemy named \"Guangmou\" and a shadowy creature. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.31736907958984373,
+      "bm25_score": 0.0,
+      "dense_score": 0.4533843994140625,
+      "metadata": {
+        "alt_text": "Zodiac Village \\(9\\).png",
+        "source_file": "208.How_to_Unlock_the_Zodiac_Village_and_Upgrade_Armor_.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/4c/Zodiac_Village_%289%29.png"
+      },
+      "document": "A character with monkey-like features, dressed in ornate armor and a red and blue robe, stands on a snowy beach next to a turbulent sea. They are holding and looking at a large, unrolled scroll. The scene is viewed from over the shoulder of another character. Subtitles at the bottom read: \"The Painted Realm. A peaceful haven I built with my fellow deities.\""
+    },
+    {
+      "fused_score": 0.3119302451610565,
+      "bm25_score": 0.0,
+      "dense_score": 0.44561463594436646,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/69/Wukong_Yellow_50.jpg",
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "alt_text": "Wukong Yellow 50.jpg"
+      },
+      "document": "This is a screenshot from a video game, set in a rocky, cavernous area with large, weathered statues carved into the cliffside. An elderly man with white hair and a yellow robe, carrying gourds on his back, is speaking to a warrior in ornate armor who is seen from behind. Subtitles at the bottom of the screen indicate they are discussing a hidden treasure: \"a scale shed by the Old Loong King of Jing River upon his beheading.\""
+    },
+    {
+      "fused_score": 0.30998381376266476,
+      "bm25_score": 0.0,
+      "dense_score": 0.4428340196609497,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/cc/Fireproof_Mantle.jpg",
+        "alt_text": "Fireproof Mantle.jpg",
+        "source_file": "320.Fireproof_Mantle.md"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game, showing the details of a \"Legendary\" item called the \"Fireproof Mantle.\" The item is currently equipped and its description states that it significantly increases Burn Resistance and grants immunity to Burn and Scorch Damage from lava-covered terrain. Using the mantle in combat has a high \"Qi Cost.\""
+    },
+    {
+      "fused_score": 0.30801581144332885,
+      "bm25_score": 0.0,
+      "dense_score": 0.4400225877761841,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/cc/Father_of_Stones_Location.png",
+        "source_file": "465.Father_of_Stones_Spirit.md",
+        "alt_text": "Father of Stones Location.png"
+      },
+      "document": "A warrior in ornate golden armor and a horned helmet stands with their back to the viewer in a desolate, foggy landscape. The gloomy scene features rocky ground, bare gnarled trees, and indistinct ruins in the background. To the right, a small, illuminated golden shrine sits next to a fire burning in a brazier."
+    },
+    {
+      "fused_score": 0.3074502944946289,
+      "bm25_score": 0.0,
+      "dense_score": 0.43921470642089844,
+      "metadata": {
+        "alt_text": "FLing Chief Spirit.png",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/1c/FLing_Chief_Spirit.png",
+        "source_file": "468.Flint_Chief_Spirit.md"
+      },
+      "document": "A screenshot from a video game shows the \"Equipment\" menu, specifically the \"Spirits\" section. The player is viewing the details of an \"Epic\" spirit named \"Flint Chief.\" This spirit grants an ability called \"Solid Stance,\" which allows the player to turn into a rock to deflect enemy attacks at a high Qi cost. Equipping it also provides a passive effect that slightly increases \"Four Banes Resistance.\""
+    },
+    {
+      "fused_score": 0.30376208424568174,
+      "bm25_score": 0.0,
+      "dense_score": 0.43394583463668823,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/9/9e/Shield_Spirit.jpg",
+        "source_file": "475.Earth_Rakshasa_Spirit.md",
+        "alt_text": "Shield Spirit.jpg"
+      },
+      "document": "This is a screenshot of an equipment menu from a video game. The player is viewing the details of a \"Rare\" spirit named \"Earth Rakshasa.\" Its ability, \"Bulwark Shield,\" allows the user to smash the ground with a heavy shield to damage foes and then plant it to block attacks. The spirit also has a passive effect that moderately increases damage reduction after being hit."
+    },
+    {
+      "fused_score": 0.302823144197464,
+      "bm25_score": 0.0,
+      "dense_score": 0.43260449171066284,
+      "metadata": {
+        "source_file": "23.Bitter_Lake_Walkthrough.md",
+        "alt_text": "Wukong Bitter 67.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b4/Wukong_Bitter_67.jpg"
+      },
+      "document": "A warrior with monkey-like features, wearing ornate armor and holding a staff, stands in a snowy, mountainous landscape. The scene is dominated by massive stone sculptures carved into the rock, including a giant, laughing face and numerous seated figures. A traditional, snow-covered building is also visible, nestled into the mountainside."
+    },
+    {
+      "fused_score": 0.30233610868453975,
+      "bm25_score": 0.0,
+      "dense_score": 0.4319087266921997,
+      "metadata": {
+        "alt_text": "Wukong PurpleCloud 40.jpg",
+        "source_file": "33.Chapter_4_Secret_-_Purple_Cloud_Mountain_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/45/Wukong_PurpleCloud_40.jpg"
+      },
+      "document": "This is a third-person video game screenshot set in a courtyard with traditional East Asian architecture. The player character, seen from behind wearing ornate armor and a green cloak, has a large, glowing weapon on their back. In the courtyard, they are facing a monstrous, multi-limbed enemy. To the left, a treasure chest is highlighted by a red dashed circle. The screen displays a user interface with health bars and ability icons."
+    },
+    {
+      "fused_score": 0.30173979997634887,
+      "bm25_score": 0.0,
+      "dense_score": 0.4310568571090698,
+      "metadata": {
+        "source_file": "241.Pilgrim_Set.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/ee/Pilgrim%27s_Garb_1.jpg",
+        "alt_text": "Pilgrim's Garb 1.jpg"
+      },
+      "document": "This is a screenshot of a video game's \"Craft Armor\" menu. The player is viewing the \"Pilgrim's Garb,\" an uncommon chest armor piece for a monkey-like character. The item provides 16 defense and has a \"Swift Pilgrim\" effect that increases sprint speed and boosts attack power while sprinting. The interface shows the player has the necessary materials to craft it."
+    },
+    {
+      "fused_score": 0.30173120498657224,
+      "bm25_score": 0.0,
+      "dense_score": 0.4310445785522461,
+      "metadata": {
+        "alt_text": "Black-myth-wukong-staff-of-blazing-karma.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/cf/Black-myth-wukong-staff-of-blazing-karma.jpg",
+        "source_file": "215.Weapons.md"
+      },
+      "document": "A dimly lit, close-up image shows a warrior with monkey-like features wearing ornate, dark armor with intricate gold detailing. The figure is holding a large, heavy staff or mace, the head of which is gnarled and glows with an orange light, resembling hot embers."
+    },
+    {
+      "fused_score": 0.3012338638305664,
+      "bm25_score": 0.0,
+      "dense_score": 0.43033409118652344,
+      "metadata": {
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c0/Wukong_Prologue_6.jpg",
+        "source_file": "8.Forest_of_Wolves_Walkthrough.md",
+        "alt_text": "Wukong Prologue 6.jpg"
+      },
+      "document": "A dynamic screenshot from a video game shows several armored, monkey-like warriors leaping through a stormy, cloud-filled sky. They are wielding long polearms as a massive bolt of lightning arcs across the scene. A health bar at the bottom of the screen identifies a character named \"Erlang, the Sacred Divinity.\""
+    },
+    {
+      "fused_score": 0.3004589796066284,
+      "bm25_score": 0.0,
+      "dense_score": 0.4292271137237549,
+      "metadata": {
+        "source_file": "18.Chapter_2_Secret_-_Kingdom_of_Sahali_Walkthrough.md",
+        "alt_text": "Wukong Sahali 21.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/e/e6/Wukong_Sahali_21.jpg"
+      },
+      "document": "This is a screenshot from a video game featuring an anthropomorphic tiger warrior. The character, dressed in a green tunic and leather gear, stands in front of a large, weathered wooden gate in a rocky, arid landscape. It holds a large, serrated blade with both paws. Subtitles at the bottom read: \"Brave soul, why not use this might to aid my king's good deed?\""
+    },
+    {
+      "fused_score": 0.3004430830478668,
+      "bm25_score": 0.0,
+      "dense_score": 0.42920440435409546,
+      "metadata": {
+        "source_file": "63.Guangmou.md",
+        "alt_text": "Wukong Bamboo 24.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d3/Wukong_Bamboo_24.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game set in a bamboo forest. The player's character, seen from behind, is in the middle of a dynamic combat sequence, indicated by motion blur and streaks of blue and white magical energy. The character is facing an enemy named \"Guangmou,\" whose health bar is displayed at the bottom of the screen along with other user interface elements for abilities and health."
+    },
+    {
+      "fused_score": 0.2997720062732696,
+      "bm25_score": 0.0,
+      "dense_score": 0.4282457232475281,
+      "metadata": {
+        "source_file": "31.Webbed_Hollow_-_Lower_Hollow_Walkthrough.md",
+        "alt_text": "Wukong LowerHollow 46.jpg",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/82/Wukong_LowerHollow_46.jpg"
+      },
+      "document": "This is a screenshot from a third-person action video game, showing a combat encounter in a dark courtyard with traditional East Asian architecture. The player character, seen from behind and wielding a spiked staff, confronts a large, monstrous enemy with a wolf-like head and glowing red eyes. The enemy, identified by a health bar as \"Zhu Bajie,\" is emerging from a pool of red and black mist under a cherry blossom tree with falling pink petals. The game's user interface, including health bars and ability icons, is visible at the bottom of the screen."
+    },
+    {
+      "fused_score": 0.09970356880652959,
+      "bm25_score": 0.33234522935509864,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "48.Shen_Monkey_Questline.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/62/Wukong_Bamboo_35.jpg",
+        "alt_text": "Wukong Bamboo 35.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a dark, forested environment. The player's character, armed with a staff, is on a rickety wooden bridge and is confronting a hostile, beast-like creature further ahead. The game's user interface, including health bars and ability icons, is visible, along with subtitles at the bottom that read, \"Come, come! Help a big brother and give them a drubbing!\""
+    },
+    {
+      "fused_score": 0.09128687153541973,
+      "bm25_score": 0.3042895717847324,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "17.Yellow_Sand_Formation_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/7b/Wukong_Yellow_35.jpg",
+        "alt_text": "Wukong Yellow 35.jpg"
+      },
+      "document": "This is a screenshot from a video game, set within the weathered stone courtyard of a temple or ruin. In the center, a warrior with monkey-like features, clad in ornate armor and holding a staff, stands ready. To the right, a large, anthropomorphic pig-like creature sits on the ground. The background is dominated by a massive, carved statue and walls filled with smaller figures in niches. Subtitles at the bottom read, \"It's the right time now. I'm taking it to the right place to give it a try.\""
+    },
+    {
+      "fused_score": 0.07779605649887193,
+      "bm25_score": 0.2593201883295731,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/5/5a/Black-myth-wukong-celestial-pear-seeds.jpg",
+        "alt_text": "Black-myth-wukong-celestial-pear-seeds.jpg"
+      },
+      "document": "A small, dark, square tray holds several round, lumpy, reddish-brown objects. The entire item is set against a plain black background."
+    },
+    {
+      "fused_score": 0.0764944095923501,
+      "bm25_score": 0.25498136530783366,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/17/Black-myth-wukong-gold-button.jpg",
+        "alt_text": "Black-myth-wukong-gold-button.jpg"
+      },
+      "document": "A polished golden sculpture of a stylized, smiling figure is set against a plain black background. The figure is in a seated or crouching pose next to a golden sphere."
+    },
+    {
+      "fused_score": 0.07628454346395429,
+      "bm25_score": 0.2542818115465143,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "10.Black_Wind_Cave_Walkthrough.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/d/d5/Wukong_BlackWind_10.jpg",
+        "alt_text": "Wukong BlackWind 10.jpg"
+      },
+      "document": "This is a third-person screenshot from a video game, set in a dark, leaf-strewn clearing at night. The player's character is confronting a swirling vortex of dark energy and white light particles. An on-screen health bar identifies this entity as the \"Black Wind King,\" with a line of dialogue below it that reads, \"I am the Black Wind!\"."
+    },
+    {
+      "fused_score": 0.07550474346943557,
+      "bm25_score": 0.2516824782314519,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/79/Mani_Bead.jpg",
+        "alt_text": "Mani Bead.jpg"
+      },
+      "document": "A close-up photograph shows a polished, vertically oriented, oval-shaped object against a solid black background. The object is a glossy, dark blue and features a large, central, eye-like pattern. This pattern consists of a black circular core surrounded by textured, concentric rings of yellow, tan, and black."
+    },
+    {
+      "fused_score": 0.07523560298576909,
+      "bm25_score": 0.25078534328589697,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/42/Cat_Eye_Beads_.jpg",
+        "alt_text": "Cat Eye Beads .jpg"
+      },
+      "document": "A coiled string of spherical beads is set against a solid black background. The beads are two-toned, with one part being a polished, vibrant green and the other a rough-textured, light beige."
+    },
+    {
+      "fused_score": 0.07058909265095534,
+      "bm25_score": 0.23529697550318449,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b1/Black-myth-wukong-celestial-taiyi-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-taiyi-pill.jpg"
+      },
+      "document": "A small, mottled sphere with a patch of orange-gold rests inside an ornate, leaf-shaped dish. The dish is pale blue with intricate, flowing gold accents and veining, all set against a solid black background."
+    },
+    {
+      "fused_score": 0.06951577838915914,
+      "bm25_score": 0.23171926129719714,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/bd/Black-myth-wukong-nine-capped-lingzhi-seeds.jpg",
+        "alt_text": "Black-myth-wukong-nine-capped-lingzhi-seeds.jpg"
+      },
+      "document": "A still life photograph shows a dark, elongated, footed tray with a decorative rim. Inside the tray are several small, light-colored, round objects. The entire scene is set against a solid black background."
+    },
+    {
+      "fused_score": 0.06847461497337004,
+      "bm25_score": 0.22824871657790016,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/1/15/Black-myth-wukong-thunderstone.jpg",
+        "alt_text": "Black-myth-wukong-thunderstone.jpg"
+      },
+      "document": "A close-up photograph shows a metallic ring with a dark finish against a black background. The ring is adorned with three dark, carved stones resembling closed flower buds, which are set on a lighter-colored, wider section of the band."
+    },
+    {
+      "fused_score": 0.06847461497337004,
+      "bm25_score": 0.22824871657790016,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "349.Soaks.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b0/Black-myth-wukong-guanyins-willow-leaf.jpg",
+        "alt_text": "Black-myth-wukong-guanyins-willow-leaf.jpg"
+      },
+      "document": "A still life image shows a light-colored, ribbed vase with a bulbous base set against a solid black background. A single plant with long, drooping green leaves emerges from the vase's narrow neck."
+    },
+    {
+      "fused_score": 0.0674641791155121,
+      "bm25_score": 0.22488059705170702,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "349.Soaks.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c9/Black-myth-wukong-flower-primes.jpg",
+        "alt_text": "Black-myth-wukong-flower-primes.jpg"
+      },
+      "document": "A still life image shows a flower-like object with numerous golden-yellow petals and a vibrant pink and yellow center. The object rests in a shallow, metallic, silver-toned dish with ornate legs, all set against a solid black background."
+    },
+    {
+      "fused_score": 0.06702394420116595,
+      "bm25_score": 0.22341314733721981,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "375.Consumable_Items.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/8/83/Black-myth-wukong-celestial-nonary-pill.jpg",
+        "alt_text": "Black-myth-wukong-celestial-nonary-pill.jpg"
+      },
+      "document": "A decorative object is shown against a solid black background. It features a textured, golden sphere that appears to be floating above a bowl shaped like a lotus flower. The lotus bowl has layered petals with a rustic, multi-toned finish in shades of dark blue, black, and bronze."
+    },
+    {
+      "fused_score": 0.06648313031603953,
+      "bm25_score": 0.22161043438679842,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/4/49/Black-myth-wukong-monkey-head-fungus-seeds.jpg",
+        "alt_text": "Black-myth-wukong-monkey-head-fungus-seeds.jpg"
+      },
+      "document": "A still life photograph shows a dark, elongated, footed tray with a decorative, scalloped rim. Inside the tray are five small, light-colored, roundish objects with a textured surface. The entire scene is set against a solid black background."
+    },
+    {
+      "fused_score": 0.06553020493075569,
+      "bm25_score": 0.2184340164358523,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/c/c4/Black-myth-wukong-preservation-orb.jpg",
+        "alt_text": "Black-myth-wukong-preservation-orb.jpg"
+      },
+      "document": "A close-up shot shows a vibrant green, translucent orb with a marbled or veined pattern inside. The orb rests on an ornate, dark-colored pedestal that is intricately detailed with raised, circular patterns. The entire object is set against a solid black background."
+    },
+    {
+      "fused_score": 0.06411708281500741,
+      "bm25_score": 0.21372360938335805,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "377.Crafting_Materials.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/3/31/Black-myth-wukong-celestial-ribbon.jpg",
+        "alt_text": "Black-myth-wukong-celestial-ribbon.jpg"
+      },
+      "document": "This is a digital illustration of a mat with a blue and purple gradient, partially rolled up against a solid black background."
+    },
+    {
+      "fused_score": 0.06370402197586444,
+      "bm25_score": 0.21234673991954817,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "268.Curios.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/6/6f/Tiger_Tally_.jpg",
+        "alt_text": "Tiger Tally .jpg"
+      },
+      "document": "A dark, stylized sculpture of a crouching, beast-like creature is set against a solid black background. The figure has a fierce expression with its mouth wide open, revealing large, blocky teeth. The sculpture is rendered in an angular style from a textured, possibly metallic or stone material."
+    },
+    {
+      "fused_score": 0.061976862863831216,
+      "bm25_score": 0.2065895428794374,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "100.Non-Able.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/7/75/Wukong_Brook_28.jpg",
+        "alt_text": "Wukong Brook 28.jpg"
+      },
+      "document": "This is a screenshot from a third-person video game set in a snowy forest. The player character, seen from behind wearing red and black attire, is confronting a large, muscular enemy in a clearing. The on-screen user interface, which includes health bars and ability icons, indicates a combat scenario."
+    },
+    {
+      "fused_score": 0.06072867265414485,
+      "bm25_score": 0.2024289088471495,
+      "dense_score": 0.0,
+      "metadata": {
+        "source_file": "412.Medicine_Ingredients.md",
+        "img_url": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/black-myth-wukong/b/b8/Black-myth-wukong-fire-date-seed.jpg",
+        "alt_text": "Black-myth-wukong-fire-date-seed.jpg"
+      },
+      "document": "Against a solid black background, a dark, footed tray with a metallic sheen holds five small, light-colored, round objects."
+    }
+  ]
+}
