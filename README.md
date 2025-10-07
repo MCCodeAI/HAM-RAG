@@ -12,10 +12,18 @@ To overcome this deficiency, we introduce **HAM-RAG**, a novel Hierarchy-Aware M
 
 We validate our approach through comprehensive experiments on a newly constructed benchmark for generating text-image game walkthroughs of Black Myth: Wukong. Our results demonstrate that incorporating hierarchy yields significant improvements by approximately 40-60% in both retrieval performance and the quality of the generated multimodal answers, thus providing the first systematic validation of the critical importance of hierarchy awareness in advanced multimodal RAG systems.
 
+## Dataset
+
+The **MM-Wukong** dataset used in our experiments is available on GitHub:
+
+**Dataset Repository**: [https://github.com/MCCodeAI/MM-Wukong.git](https://github.com/MCCodeAI/MM-Wukong.git)
+
+This dataset contains 540 entries of multimodal question-answer pairs specifically designed for Black Myth: Wukong game walkthroughs, including text content, reference documents, and associated images. The dataset serves as a comprehensive benchmark for evaluating multimodal RAG systems in the gaming domain.
+
 ## Installation and Configuration
 
 ### 1. Requirements
-- Python 3.10+
+- Python 3.10
 
 ### 2. Install Dependencies
 ```bash
