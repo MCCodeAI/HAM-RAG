@@ -16,7 +16,7 @@ We validate our approach through comprehensive experiments on a newly constructe
 
 The **MM-Wukong** dataset used in our experiments is available on GitHub:
 
-**Dataset Repository**: [https://github.com/MCCodeAI/MM-Wukong.git](https://github.com/MCCodeAI/MM-Wukong.git)
+**Dataset Repository**: [MM-Wukong](https://anonymous.4open.science/r/MM-Wukong)
 
 This dataset contains 540 entries of multimodal question-answer pairs specifically designed for Black Myth: Wukong game walkthroughs, including text content, reference documents, and associated images. The dataset serves as a comprehensive benchmark for evaluating multimodal RAG systems in the gaming domain.
 
