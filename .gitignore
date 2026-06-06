@@ -1,0 +1,61 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+ENV/
+
+# Local editor / Codex metadata
+.vscode/
+.idea/
+.agents/
+.codex/
+
+# Large local models and model weights
+model/
+*.bin
+*.safetensors
+*.onnx
+*.onnx_data
+*.h5
+*.ot
+*.msgpack
+*.mlpackage/
+
+# Large benchmark datasets, vector stores, and generated experiment outputs
+benchmark/
+benchmark.tar.gz
+VectorDatabase/
+experiment_result/
+evaluation_result/
+
+# Generated local analysis artifacts
+mode_avg_input_tokens.json
+evaluation/token_usage/*.json
+README_zh.md
+
+# Logs, temporary files, and OS artifacts
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Paper upload policy: keep only the compiled paper PDF in git.
+paper/**
+!paper/
+!paper/HAM_RAG_paper.pdf
