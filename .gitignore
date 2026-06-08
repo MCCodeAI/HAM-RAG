@@ -59,3 +59,8 @@ Thumbs.db
 paper/**
 !paper/
 !paper/HAM_RAG_paper.pdf
+
+# APIEMS 2026 paper upload policy: keep only the compiled full-paper PDF in git.
+paper_APIEMS2026/**
+!paper_APIEMS2026/
+!paper_APIEMS2026/apiems_fullpaper.pdf
